@@ -1,0 +1,1210 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-243626-text/text.html">
+<link rel="prev" href="authorities-consulted.html">
+<link rel="next" href="../lib-ic-243697-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Calcutta Faces and Places in Pre-Camera Days (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="calcutta-faces-and-places-in-pre-camera-days.html" class="md-nav__link">
+<span class="md-ellipsis">
+CALCUTTA FACES AND PLACES IN PRE-CAMERA DAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+A FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authorities-consulted.html" class="md-nav__link">
+<span class="md-ellipsis">
+AUTHORITIES CONSULTED
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 9–9 of the <a href="https://www.indianculture.gov.in/rare-books/title=Calcutta_Faces_and_Places_in_Pre-Camera_Days/nid=243626">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>Plate No. Page.</p>
+<p>Plate No. Page. A View of Serampore from the Park</p>
+<p>Old Fort William, 1787 at Barrackpore</p>
+<p>Old Government House, 1788 Calcutta</p>
+<p>Part of Cheringhee {sic) Calcutta, Calcutta from the River Hooghly,,1788</p>
+<p>1792<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup><sup id="fnref:p9-2"><a class="footnote-ref" href="#fn:p9-2">2</a></sup><sup id="fnref:p9-3"><a class="footnote-ref" href="#fn:p9-3">3</a></sup><sup id="fnref:p9-4"><a class="footnote-ref" href="#fn:p9-4">4</a></sup><sup id="fnref:p9-5"><a class="footnote-ref" href="#fn:p9-5">5</a></sup><sup id="fnref:p9-6"><a class="footnote-ref" href="#fn:p9-6">6</a></sup><sup id="fnref:p9-7"><a class="footnote-ref" href="#fn:p9-7">7</a></sup> “ Esplanade Ro w [Calcutta].” (By William Wc</p>
+<p>'od’ Junp* 1833,)</p>
+<p>J ohn Z eph an iah H o lw ell.</p>
+<p>After a portrait in the possession of the r - T1</p>
+<p>*n t'ie ^ast *nc^a Company.</p>
+<p>Alderman and</p>
+<p>Mayor.</p>
+<p>Commanded the defence</p>
+<p>Fort</p>
+<p>' J K j J I f c desertion.</p>
+<p>One of the few persons who survived the Black Hole.</p>
+<p>Was subsequently kept in irons at Moorshidabad.</p>
+<p>Temporary Governor v!^™ralllk.</p>
+<p>Bengal, 1760.</p>
+<p>Erected the first Black Hole obelisk, removed in 1819.</p>
+<p>Died at</p>
+<p>Pinner,</p>
+<p>179^* Marquis Joseph Francis Dupleix. in Indicia tlis statue was eiected^ at I. ondi in i n iiih i!!, f774-</p>
+<p>* iLS of Indian soldier-statesmen. Robert Clive, First Baron Clive of Plassey.</p>
+<p>Meerza Muhammed, ( “ Siraj-ud-Daula,” ) Viceroy of Bengal, &amp;e. ( “ Light of the State.” )</p>
+<p>From a portrait in the’ Palace, Moorshidabad.</p>
+<p>The tyrant who sacked Calcutta in 1756 and who, by reason of the lack of discipline exercised over his hordes on the fall of Fort William, is perhaps somewhat unjustly credited by history with having instigated the tragedy of the Black Hole.</p>
+<p>Deposed by Clive after the battle of Plassey, he was soon afterwards murdered and his body carried through the streets of his capital to the place of burial exposed to view on an elephant. He was also known as “ Hybat Jang ” ( “ Horror in W ar”), is said to have cut off the ears of a fakir (who subsequently betrayed his whereabouts to his assassin), and to have walled up alive a dancing girl of exquisite beauty, named Faizi.</p>
+<p>6. Meer Jaffer Ali Khan, Nawab of Moorshidabad.</p>
+<p>From a portrait in the Palace, Moorshidabad.</p>
+<p>The successor to Meerza Muhammed on the musnud upon which he was placed by Clive after the Battle of Plassey.</p>
+<p>On his deposition by Vansittart in 1760, he took up his residence at Alipur, near Calcutta, and as an unconfirmed tradition has it, gave his name to that locality.</p>
+<p>It has also been loosely asserted that on his restoration in 1763, he presented his entire property at Alipur to Warren Hastings.</p>
+<p>He was known as</p>
+<p>Shuja-ul-Mulk ” ( “ Hero of the Country” ) “ Hashemuddowla ” ( “ Sword of the State”") and “ Mahabat Jan g ” ( “ Horro? in War” ).</p>
+<p>The other figure is Miran, son of Jaffer, the reputed murderer of “ Siraj-ud-Daula.”</p>
+<p>P o rtra it-G roup of C olonel and</p>
+<p>L ady</p>
+<p>Monson.</p>
+<p>Colonel George Monson was born</p>
+<p>1730.</p>
+<p>After distinguished service in Southern India, became</p>
+<p>I « (i &#36; L jjgpJt* f member of the Supreme Council in</p>
+<p>1774.</p>
+<p>With Francis (“ Junius”)</p>
+<p>and Clavering was a persistent fM *. l l f l l . Att thwarter of Hastings.</p>
+<p>Died at</p>
+<p>Hughli, 1776,</p>
+<p>The graves of the</p>
+<p>Monsons in Park Street Cemetery, previously nameless, have been recently suitably inscribed</p>
+<p>Government at the instance of the</p>
+<p>Calcutta Historical Society. A supposed Portrait-Group of Colonel and Lady Monson.</p>
+<p>J ohn E van s, C.d., C haplain of S t. J ohn’s C h u rch, C alcu tta.</p>
+<p>From a painting at Lambeth Palace.</p>
+<p>Chaplain of the Bay, 1678—-92.</p>
+<p>Bishop of Bangor, 1702, and of Meath, 1716.</p>
+<p>Died 1724.</p>
+<p>R o bert M apleto ft, m. a., C haplain of S t. J ohn’s C h u rch, C alcutta.</p>
+<p>From a portrait in the possession of his descendants.</p>
+<p>Born (circa) 1723.</p>
+<p>Chaplain (of St. Anne’s) 1749.</p>
+<p>Died at Fulta, a refugee from the Siege of Fort William, 1756.</p>
+<p>C h a r les S e a l y, R eg istr a r of th e C ourt, C alcu tta.</p>
+<p>From the original portrait in St. John’s Vestry, Calcutta, presented by his descendant the Earl of Northbrook.</p>
+<p>Last Registrar of the Mayor’s Court and first of the Supreme Court.</p>
+<p>Sidesman of the Parish, 1787.</p>
+<p>of S t. J ohn’s C h urch, C alcutta.</p>
+<p>W illiam J ohnson,</p>
+<p>C haplain</p>
+<p>From a painting assigned by some to Zoffany.</p>
+<p>Chaplain 1772.</p>
+<p>Husband of the “ Begum” ■ Johnson whom he married in 1774, leaving her in Calcutta on his departure for England in 1788. At the time of the marriage she was the widow of William Watts, Senior Member of Council. His career after leaving India cannot be traced.</p>
+<p>ivfltjsfi!- 8. John Evans, D.D., Chaplain of St. John’s Church, Calcutta.</p>
+<p>9. Robert Mapletoft M.A., Chaplain of<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">8</a></sup> BKKKMtm ^ EKSaF^ '-■</p>
+<p>C h a r les W esto n,</p>
+<p>Jp M B ffi 1</p>
+<p>B enefacto r of th e P a r ish.</p>
+<p>wjs%VpliSy*''yv'A jffij ', t-v T jd H B H fc’W</p>
+<p>From a portrait in St.</p>
+<p>John’s Church</p>
+<p>VeStrv.</p>
+<p>Born in Tiretta Bazar, Calcutta, 1 ' I'.v itfW Mgtijl</p>
+<p>1731.</p>
+<p>Apprenticed to J. Z. Holvvell.</p>
+<p>Was 4 f ,Vp §|f| mHKk absent at Chin.surah at the time of the siege.</p>
+<p>Clerk at St. John’s Chapel.</p>
+<p>Retired from business a wealthy man and became a ^: vgffia PP~ benefactor of tin* parish. Died 1S09. W xp«f 1</p>
+<p>- *e suffered from rheumatism in the head. , &#36;0ff'yi and when at home always wore an ordinary cotton handkerchief stiffly starched /iMj, iJ1 * as a protection against cold.</p>
+<p>Weston’s i7V</p>
+<p>Lane is called after him. Charles Weston, Benefactor of the Parish.</p>
+<p>Warren Hastings, Governor-General of Bengal.</p>
+<p>From a painting by Sir Joshya Reynolds.</p>
+<p>Born, 1732.</p>
+<p>Came to India, 1750. Imprisoned by the Nawab, 1756.</p>
+<p>Member of Council, Calcutta, 1761.</p>
+<p>Returned to England,. 1764.</p>
+<p>Madras, 1769.</p>
+<p>Governor of Bengal, 1772.</p>
+<p>Instrumental in the execution of Nand Kumar for forgery, 1775. Wounded Sir Philip Francis (“ Junius ”) in a duel at Alipore, 1780. Left India 1785.</p>
+<p>Impeached in England, 1788, and acquitted, 1795.</p>
+<p>Died at Daylesford, 18.18*.</p>
+<p>Twice married.</p>
+<p>First at Fulta, to Mary, widow of Captain John Buchanan, soon after the siege (she died in 1739) ; secondly to the Baroness Imhoff (“ his haughty Marian ” ) in a private house at Ilughli, 1777*</p>
+<p>(Her portrait by Zoffany is published in S. C. Grier’s “ Letters of Warren Hastings to his Wife.” ) His statue, by Sir Richard Westmacott, adorns the Town Hall, Calcutta.</p>
+<p>Hastings’ residences were many, one being the house next to Messrs. Scott Ihomson &amp; Cos., in the Esplanade ; another, that now occupied by Messrs. Burn &amp; Co., Hastings Street, and another (so it is said) Mr. R. D. Mehta’s house in Canning Street.</p>
+<p>Sir Elijah Impey, Kt„ C.J., Supreme Court, Calcutta.</p>
+<p>by r,% Kettle. (“ Liinner” ).</p>
+<p>It, belongs to the High Court,, Calcutta.</p>
+<p>Another (attributed to Zoffany) also hangs p? ancI.yel another by Zoffany is in the National Portrait Gallery, London.</p>
+<p>Born in 1732, became the first Chief Justice l1* 1^?? a !K held-office until 1789,</p>
+<p>He presided (with Hyde and Chambers )Jat thf* trial Grand v. Francis as the llc 1<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">9</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">10</a></sup></p>
+<p>From a small painting by Gerard B'lfpp</p>
+<p>Boin of Kuropean parcels :.u Trnnquebar,</p>
+<p>November,</p>
+<p>1761.</p>
+<p>Married at v, iter m the Company’s service, 1777.</p>
+<p>,'i “ At that time the most beautiful</p>
+<p>,8 woman in Calcutta.”</p>
+<p>Attracted the tention id Pidhq I ’nu cis</p>
+<p>Junius” ) and on the latter being discoverd as her visitor during Grand’s absence from his Alipore house, legal proceedings resulting in a sensational w f f l M trial fo,Io'ved 5,1 &gt;779brands was mulcted in heavy damages, and the lady was permanently separated from olfil; 4* a</p>
+<p>|a w R M</p>
+<p>j OTH her husband.</p>
+<p>She left India in 1780,</p>
+<p>'ffip* % and the greater part of her career is</p>
+<p>. 1 aled in obscurity.</p>
+<p>She is known, however, to have lived in Paris under</p>
+<p>'! the protection of Talleyrand and on</p>
+<p>10th September 1802, was married to</p>
+<p>W I fejg</p>
+<p>|*H h him, his age being given as 48.</p>
+<p>She died in Paris&gt; Ioth December 1835, U?.H H hR H BRH ffli t n H N H H I i age&lt;3 74, and he in 1838. 16. Madame Grand (Princess Talleyrand). Her grave in Mont Parnasse Cemetery is still recognisable. Another portrait of- “ la Princesse de Talleyrand ” is by Madame Vigee le Brun.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">11</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">12</a></sup> —..^ T— —,-..r .. rtgfltaaai|jSiffi6HBSi'ijpswrorttBiyyBMpj8Bpiw^8jB|y^pyB||BM5it y •“</p>
+<p>Portrait by an unknown artist of Princess us,; H S u l of Denmark, wife of Prince</p>
+<p>Frederick Christian of Augustenburg, a relic of the days of Danish rule in SeramfB i y</p>
+<p>It was long supposed to represent</p>
+<p>M adam e C ran d and attributed to Z offany.</p>
+<p>Dr. Busteed in his earlier editions of</p>
+<p>Echoes of Old Calcutta, accepted this view, but in 1903 in his pamphlet “ The Seramf ortran</p>
+<p>Madame</p>
+<p>(h and ? ”</p>
+<p>he goes thoroughly into the question of fljH H jH H K its authenticity and gives cogent reasons</p>
+<p>' 'Is iB N * ® !* for concluding that neither Madame Grand nor Zoffany can be associated with it—the portrait is not given in the 4th edition of g w t j the Echoes published in 1908, and research has proved conclusively that the lady de-</p>
+<p>V-^gF picted was the Danish Princess mentioned.</p>
+<p>Thus disappears a cherished tradition of</p>
+<p>Seram pore and its vicinity, and popular</p>
+<p>V- iftjitl interest in the portrait, which still hangs in the</p>
+<p>Library of the</p>
+<p>Baptist</p>
+<p>Mission</p>
+<p>College there, has almost died away.</p>
+<p>The literature on the subject is an ex- HHh F K fey?</p>
+<p>tensive one and poets have not been silent concerning it.</p>
+<p>On a wall of the college</p>
+<p>"w jf-.</p>
+<p>opposite the supposed “ Madame Grand ’’</p>
+<p>, f; p y is a portrait of Marsimian, one of the founders (with Carey and Ward) of the</p>
+<p>Mission and “ A. C.” (? Auckland Colvin)</p>
+<p>in the Pioneer of 15th March 1886, has a hiniogm itetween th : Baptist and the Lady, thus :—</p>
+<p>“ The Serampore Portrait.”</p>
+<p>Woman from your conversation M arsh m aN.— You seem to have held a somewhat dubious station, If brother Ward 01* Carey could have seen us—* M r s . G rand.—Fear not, Mon vieux, there’s half a room between us. Ah l the old days! the rout, the jaunt, the dinner, • Lizzy the beauty, Lady Anne the sinner, Clavering’s hot oaths and bounteous Rarwell’s boldness, Macrabie’s nonsense, crabbed Hastings’ coldness, Irlis haughty Marian, proud as woman could be— (Haughty, forsooth? No better than she should be!) And that glad dance when Philip to gain credence For his warm vows, vouchsafed to me precedence. “ Lizzy” was “ the celebrated Miss Sanderson,” and “ Lady Anne,” Lady MonSon, divorced from her former husband. Mr. J. J. Cotton too in Corpus Verses has also enshrined the fallacy—</p>
+<p>Come as you appeared before</p>
+<p>Zoffany at Serampore,</p>
+<p>Or as Perigord’s Princess</p>
+<p>In the latest Empire dress.</p>
+<p>,5V c</p>
+<p>Sy,y yb-f</p>
+<p>18, Another supposed portrait of Madame Grand.</p>
+<p>This is the portrait which John Clark Marshman took with him to England in 1853, and which was accepted by his family as being the original Serampore portrait pf Madame Grand by Zoffany. It is really a copy of Reynolds’ Picture of Kitty Fischer (as “ Cleopatra” ), the loveliest Thais of her day.</p>
+<p>Miss Fischer is one of half a dozen or so notorious beauties of the latter part of the eighteenth century whose careers are sympathetically related in an elaborate volume “ Ladies Fair and Frail ” published in London in 1909.</p>
+<p>It may be noted that Zoffany arrived in India for the first time in 1783 and that Madame Grand left India in 1780.</p>
+<p>A portrait by him of her, if ever painted, could not therefore have been executed in India.</p>
+<p>Elizabeth Rivett (Mrs. Carnae).</p>
+<p>From the painting by Sir Joshua Reynolds.</p>
+<p>celebrated</p>
+<p>English</p>
+<p>Court beauty of George I ll’s days.</p>
+<p>Her husband. Major John Carnae, was on active service in India under, Clive, and subsequently was prominent in the settlement of affairs associated with the Patna troubles of 1763 and in Calcutta during Vansittart’s Governorship.</p>
+<p>From a portrait by A. W. Devis.</p>
+<p>Authoress of “ Original Letters from India ” published in</p>
+<p>1817.</p>
+<p>She was the wife of Mr. Anthony Fay</p>
+<p>(a lawyer) with whom she quarrelled and to iiiWfff8' naWh</p>
+<p>WhP&amp;W some extent supported herself by keeping a corner °f Church Lane and Hastings</p>
+<p>. Jic4'(</p>
+<p>(’ In5 the Victoria Hall Collection, Calcutta; there are<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">13</a></sup></p>
+<p>'f ’ '■' ;V hjpr</p>
+<p>^ -Jk t 1 4 ^</p>
+<p>Sir William Jones, Orientalist and Jurist.</p>
+<p>Founder of the</p>
+<p>Asiatic Society of Bengal.</p>
+<p>From the painting by R. Home.</p>
+<p>Born, 1746.</p>
+<p>Judge of the Supreme Court, Calcutta, 1783. Founded the Asiatic Society of Bengal, 1784, and was its president until his death at Garden Reach, Calcutta, in 1794.</p>
+<p>Buried in South Park Street Cemetery, Calcutta.</p>
+<p>His monuments are in St. Paul’s Cathedral, London, and (by Flaxman) in University College, Oxford.</p>
+<p>Translator of the “ Ordinances of Mann.”</p>
+<p>An “ incomparable scholar.”</p>
+<p>He was a member of Dr. Johnson’s Literary Club (1773) and intimate with Burke and Gibbon.</p>
+<p>The accomplished Duchess of Devonshire, the famous beauty, wrote concerning this earnest student of the stupendous fabric of nature:</p>
+<p>Unbounded learning, thoughts by genius framed</p>
+<p>To guide the bounteous labours of his pen,</p>
+<p>Distinguished him whom kindred sages named</p>
+<p>The most enlightened of the sons of men. exhaust some of the titles of the Marquis</p>
+<p>Francis Rawdon, first Marquis of Hasting’s and and his family connexions.</p>
+<p>second Earl of Moira, K.G., G.C.B.,<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">14</a></sup></p>
+<p>c H H H p P w</p>
+<p>S ir G il b e r t E llio t, V iscount M elgu n d, f ir st E a r l of M into.</p>
+<p>|f &lt; r&gt; 4 i S</p>
+<p>By G. Chinnery.</p>
+<p>In the Council Chamber, of</p>
+<p>Government House, Calcutta.</p>
+<p>Born, 1751. Connal Viceroy of Corsica 1794-6.</p>
+<p>Governor-</p>
+<p>General</p>
+<p>India,</p>
+<p>1807-13.</p>
+<p>Died.</p>
+<p>1814 and buried</p>
+<p>Westminster Abbey.</p>
+<p>His bust in</p>
+<p>■ G ’d j.• d</p>
+<p>St. John’s Church, Calcutta, destroyed by the</p>
+<p>.. isi</p>
+<p>I s: r ;.</p>
+<p>ir e;</p>
+<p>Excellency the present Viceroy.</p>
+<p>The business premises of Messrs. Llewellyn jfiwf</p>
+<p>&amp; Co., in Bentinck Street, are said to have been the Government House of his day.</p>
+<p>Sir Gilbert Elliot, Viscount Melgund, first</p>
+<p>Earl of Minto.</p>
+<p>^HHBnwgg ■•.. (26.) M ajo r-G en er a l Sue D avid Oc iit er lo n y, B a r t. Born at Boston, Mass., 1758.</p>
+<p>Appointed British Resident at Delhi,</p>
+<p>1S03.</p>
+<p>Defended</p>
+<p>Dell.i Holkar, 1804.</p>
+<p>Conqueror of Nepal.</p>
+<p>Dio it V f'ch’ fi'!' in 1825.</p>
+<p>A column to his memory, erected by public subscription in 1828, is a conspicuous feature of the fflgjcXy-y.if I S ',’</p>
+<p>nbjp Calcutta Maidan.</p>
+<p>It is recorded that on the completion of the monument a “ unique and hilarious function</p>
+<p>&gt;f 'Wtwyy" a dinner party which did not terminate till “ nine o’clock at night ”—was held at the top of the shaft 145 feet above the ground.</p>
+<p>26. Major-General Sir David Oehterlony, Bart.</p>
+<p>, ? IM |® m 19 ^ ',1 l^W.i!pff ll;SW;?Sl-I</p>
+<p>S p M</p>
+<p>/P g l flB h m f'jg p S</p>
+<p>The Rt Hon’ble General Sir Arthur Wellesley, K B, afterwards Duke of Wellington.</p>
+<p>From a painting (1804) in Government House, Calcutta, by Robert Home, purchased from the artist by Government for Rs. 2,000.</p>
+<p>A replica is at Buckingham Palace.</p>
+<p>The General is depicted wearing the Star of the Bath.</p>
+<p>Born in 1769 his military career practically commenced in India where from 1797 to 1805 he did much to consolidate the British power.</p>
+<p>Vellore, Mysore, Seringapatam and Assaye are names indelibly associated with his Indian achievements.</p>
+<p>His connection with Calcutta was of the slightest, but he attended a service in the Old Mission Church with his brother, the Marquis of Wellesley, on the 23rd September 1^04 the first anniversary of Assaye.</p>
+<p>His later career is written on the pages of English and European History, his Spanish victories followed by those of Quatre Bras and Waterloo crowning his military service.</p>
+<p>He died in 1852.</p>
+<p>The “ Iron Duke” is represented by two busts (one by P. I urnerelli) in the Victoria Hall collection, and of the numberless memorials to him the national monument by Alfred Stevens, in St. Paul’s Cathedral, London, is the most beautiful, while of the poetical tributes Longfellow’s “ The Warden of the Cinque Ports” is perhaps the most striking.</p>
+<p>And down the coast all taking up their burden</p>
+<p>Replied the distant forts,</p>
+<p>As if to summon from his sleep the Warden</p>
+<p>And Lord of the Cinque Ports.</p>
+<p>The Destroyer.</p>
+<p>---------- did not pause to parley or dissemble,</p>
+<p>But smote the Warden hoar;</p>
+<p>Ah ! What a blow ! that made all England tremble</p>
+<p>And groan from shore to shore.</p>
+<p>The First Earl of Munster.</p>
+<p>George Augustus Frederick FitzClarence, first Earl of Munster.</p>
+<p>Born, 1794.</p>
+<p>Died in 1842. The eldest son of William IV by Mrs. Jordan, the actress.</p>
+<p>After military service in Spain he was banished to India, became A.-D.-C. to the Marquis of Hastings, and won distinction both as soldier and diplomatist.</p>
+<p>He did much to promote the study of Oriental literature ■ and customs, and was President of the Asiatic Society.</p>
+<p>Committed suicide in London in 1842. The Bengal Annual for 1836 reveals him as an actor who, at the Chowringhee Theatre in Calcutta, used to personate Fielding’s Mock Doctor “ bouncing with his cane ” with excellent humour.</p>
+<p>William PitC, Earl Amherst of Arracan. Born, 1773.</p>
+<p>Envoy to Pekin,</p>
+<p>1816.</p>
+<p>Governor-General of India, 1823-8.</p>
+<p>Burmese War, 1824.</p>
+<p>Retired from public life on leaving India.</p>
+<p>Died, 1857.</p>
+<p>M r s. C h ristin a P r in g le., Born in Edinburgh in 1804. She married her cousin, an jjk Indian judge, and arrived in Calcutta in 1829, dying here in the following year.</p>
+<p>Her grave and epitaph are in the South Park Street Cemetery.</p>
+<p>The short life she led in India was uneventful, but</p>
+<p>V lt * her letters, while of no special importance, are charmingly interesting as shewing the first impressions made nearly a century ago on a girl’s mind fresh from home amid new' and strange sorroundings. They appear in a recent number of “ Bengal: Past and Present.”</p>
+<p>30. Mfs. Christina Pringle.</p>
+<p>31. Henry Louis Vivian Derozio</p>
+<p>From the Oriental Magazine of October 1843.</p>
+<p>Born 18th April 1809 in Calcutta where he died on 26th December 1831.</p>
+<p>Eurasian poet and reformer.</p>
+<p>As a. poet he was influenced by the conventions of his day and his style has been described as an echo of Byron, Moore and L. E. L[andon].</p>
+<p>He is buried in South Park Street where his grave has recently been renovated and surmounted by a slab with an inscription.</p>
+<p>To quote from a lecture by Mr. E. W. Madge a wealth of fancy and glitter of Oriental imagery characterize his most sustained effort The Fakir of Jungheera.</p>
+<p>There are passing references to him in the works of Max Midler and Kipling.</p>
+<p>Living he numbered among his friends and admirers Henry Meredith Parker, James Kyd, and Raja Ram Mohun Roy.</p>
+<p>Greatly gifted, an enthusiast for the uplifting of the India of his day, his death at the age of 23 was a loss to Calcutta which had learned to regard him as destined to a marked career of light and leading.</p>
+<p>Lola Montez.</p>
+<p>Marie Dolorez Eliza Rosanna Gilbert, better known by her stage name of “ Lola Montez,” from a pen-and-ink sketch.</p>
+<p>Born at Limerick in 1818.</p>
+<p>Versatile adventuress and “ lady fair and frail.”</p>
+<p>Her matrimonial vicissitudes were varied and many.</p>
+<p>As dancer, actress, and mistress of Ludwig I of Bavaria, her exploits were of a remarkable and sensational nature, both in London and many large continental cities.</p>
+<p>Created Baronne de Rosenthal and Comptesse de Lansfeld in 1847, she exercised for a time full control over the Bavarian Government.</p>
+<p>Fortune turning against her she was heard of in Australia and America, and died at New York in 1861 after devoting her declining years to charitable work.</p>
+<p>Her mother, possibly an Indian lady of Spanish descent, died at Dinapore, and she herself in the early years of her first marriage was, by reason of her great beauty, a favourite in Indian Society.</p>
+<p>pounds.</p>
+<p>Each line in a different voice—- Another Portrait of “ Lola Montez.”. “ Oh, what a heavy bag! No, it is an elephant; He is an awful weight, Let us throw his palkee down, Let us set him in the mud— Let us leave him to his fate. Ay, but he will beat us then With a thick stick. Then let’s make haste and get along Jum p along quickly!”<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">15</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">16</a></sup><sup id="fnref:p33-3"><a class="footnote-ref" href="#fn:p33-3">17</a></sup></p>
+<p>l|ig te L __ ...</p>
+<p>J i 5 jnf®Si=aSdHfti»i'</p>
+<p>J 3 E B jj?</p>
+<p>l ^ Z n * ' j p p M p ^ ffit ffi! jiB; |j^_<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">18</a></sup></p>
+<p>n f i S . S S CAI-CAr“ H C ASK M B A S</p>
+<p>Tlrf—</p>
+<p>Temp/am. .Arm num tm, i 13l rr ,7^</p>
+<p>4 J — .i |omJ O^^U^Xi,tl dt^de* (raliorum j rjj jfbfj</p>
+<p>.im . i n . i , . i</p>
+<p>I..MII . 1.1, 1 ■-</p>
+<p>|Wip-'</p>
+<p>JgggDm?- -</p>
+<p>Punkha frames in Warren Hastings’ House, Calcutta.</p>
+<p>At No. 7, Hastings Street, the “ town-house ” of Warren Hastings, and previously the house of Mrs. Imhoff (nee Chapusettin) who became his second wife.</p>
+<p>They are painted in gold and crimson and remain “ stranded rvaifs of the tide of fashion which once filled the old house with its flood.”</p>
+<p>was^Joliln^ ^auff^/y ), present-</p>
+<p>\: h'umt has it^ thac portrait^ o f h&gt;r;;.! ce le b ritie s are tra c o</p>
+<p>‘VJfi, able among the figures represented.</p>
+<p>A Greek Priest, Fr. ^ aB cfflfejt'-*_•</p>
+<p>/MBa 9</p>
+<p>Parthenio, having sat for our of a similar previous exhibi-</p>
+<p>“The Last Supper ” By Zoffany in St. John’s Church, Calcutta.</p>
+<p>tion of his peculiar humour.</p>
+<p>f kC%</p>
+<p>“ The Lord’s Supper ’’ By Zoffany in St. George’s Church, Brentford.</p>
+<p>Another picture by Zoffany now at Brentford.</p>
+<p>The artist himself figured as St, Peter, his wife as St. John, and the apostles were represented by local fishermen.</p>
+<p>The Negro is supposed to be a portrait of the painter’s “ black slave.”</p>
+<p>Included in this work for comparison with the Calcutta altar-piece. ■■i.jagM</p>
+<p>J *8»- T -J^gS.-</p>
+<p>% ' - r i ^iBlSlIlllP</p>
+<p>!?3fr j^-f IsE! “ '</p>
+<p>%- SpgjpE^ ~2?5 *■' ~-%iiS§i^jli ^ '!' jgty fcjp l 39. The Embassy of Hyderbeek from the Vizier of Oudh to Calcutta by way of Patna to me3t Lord Cornwallis.</p>
+<p>f % x S f e</p>
+<p>X I ; r; - i' j M 39. Index to Zoffany’s Embassy of Hyderbeek to meet Lord Cornwallis.</p>
+<p>From the Vizier of Oudh to</p>
+<p>T h e E m b a s s y o f H y d e r b e c k. Calcutta by the way of Patna to meet Lord Cornwallis.</p>
+<p>By Zoffany. The famous Granary of Patna erected at the instance of Warren Hastings may be readily noticed.</p>
+<p>I n d e x</p>
+<p>Z o f f a n y ’s</p>
+<p>E m b a s s y</p>
+<p>H y d e r b e c k</p>
+<p>L o r d</p>
+<p>(i) A male baggage elephant, irritated by his driver, who is C o r n w a l l i s, taken from his seat and destroyed, and by the violence of the elephant’s action are seen the women and children falling from his back.</p>
+<p>This was the moment when M. Zoffaniz (sic) took his design for the picture. A female elephant.</p>
+<p>(3) An elephant driver.</p>
+<p>(4) St. John Kannaway, (sic) the</p>
+<p>Company’s interpreter</p>
+<p>Lucknow.</p>
+<p>The</p>
+<p>Nabab’s interpreter.</p>
+<p>(6) John</p>
+<p>Zoffaniz,</p>
+<p>(sic) Esq. (7) Horse keeper to ditto. (8) An attendant ivho always keeps pace with his horse.</p>
+<p>(9) The River Ganges.</p>
+<p>(10) Patna.</p>
+<p>(11) Granary for preventing famine erected by the order of Warren Hastings, Esq.</p>
+<p>(12) A soldier’s wife and attendants. (13) A nachery with ladies and their attendants.</p>
+<p>(14) A Delhi soldier.</p>
+<p>European army on their march.</p>
+<p>Hyderbeck’s Swarie. Nabab’s horses and colours.</p>
+<p>(18) Patna missionary and attendants. (19) Portuguese Doctor, wife and son.</p>
+<p>(20) Native soldiers.</p>
+<p>(21) A faquier (sic) who always keeps the same position. (22) A ditto. (23) A ditto. (24) Young Hindoos coming from bathing.</p>
+<p>Woman bringing water from the Ganges.</p>
+<p>(26) A Brahmin.</p>
+<p>(27) A girl selling vegetables, etc.</p>
+<p>(28) A Mogul soldier.</p>
+<p>(29) A native sepoy pacaloming or obliging a peasant to carry ¥ ms.</p>
+<p>(30) A faquier.</p>
+<p>(31) A radish girl.</p>
+<p>(32) *A Hindoo.</p>
+<p>(33) A young Persian.</p>
+<p>Bearers or coolies carrying bedding, etc.</p>
+<p>(35) A native soldier.</p>
+<p>(36) A Delhi soldier.</p>
+<p>(37) A mola or priest.</p>
+<p>Col. Mordaunt’s Cockfight at Lucknow in the Province of Oudh, 1786.</p>
+<p>“ At which were present several High and Distinguished Personages.”</p>
+<p>By Zoffany.</p>
+<p>This picture is perhaps out of place in a collection of Calcutta views, but the close connection of Zoffany with the city is some excuse for including a very characteristic example of his brush.</p>
+<p>It represents a favourite “ sport" of the olden days.</p>
+<p>The big man in the centre is Asaf-ud-DauIa, Nabob Vizier.</p>
+<p>The tall man to whom he is speaking is Colonel Mordaunt.</p>
+<p>Colonel Claud Martin is seated on the couch as also is Mr. Wheler with Zoffany himself (also sitting) behind the couch. Eleven of the remaining figures are portraits,</p>
+<p>41. The Death of Heber</p>
+<p>Painted by H. Melville, and engraved by J. Sands.</p>
+<p>Published 1836.</p>
+<p>It appeared in the Keepsake.</p>
+<p>Reginald Heber, born 1773.</p>
+<p>Second Bishop of Calcutta (1823-26).</p>
+<p>Author of the Hymn from ' ‘ Greenland’s icy mountains.” 1 During his espiscopate he reaped in Calcutta, in the Fort, at 3, Harington St. (now a boarding-house), at Impey’s ojd mansion (then entered from Park St.) and at 5, Russell St.</p>
+<p>His sudden death on the 3rd April 1*826, was due to failure of. the heart’s action when bathing at Trichinopoly, where he is buried.</p>
+<p>His statues, by Chantrey, are in St. Paul’s Cathedrals, Calcutta and London.</p>
+<p>Another is in St. George’s Cathedral, Madras. The Calcutta statue originally stood in the eastern portico of St. John’s, behind the altar, and could be seen from the compound.</p>
+<p>flVrtw* *ff*T **</p>
+<p>Li. i U- 'V* »</p>
+<p>.-..WpVV</p>
+<p>4 1 l , - S s J v v iV i; ; # i f f</p>
+<p>“ Fort William at Bengali ” 1736.</p>
+<p>From an engraving by G. Vandergucht—(“ painted and delineated by Laribert and Scot.”). “ Published pursuant to an Act of Parliament, April n g , 1736.”</p>
+<p>This picture of the Fort is interesting from the fact that it gives a contemporary view of St. Anne’s spire’ and steeple prior to the cyclone of 1737, and the subsequent erection of a wooden bell-cote.</p>
+<p>Tombs and Gunpowder Magazine in Burying1 Ground</p>
+<p>(now St. John’s Churchyard) Calcutta, circa 1740. ■huh«| I * ,y Y Y 71 r’r"' “ f f illy ^ Y 'Y f.v rjjj't</p>
+<p>Tombs in Burying Ground</p>
+<p>(now St John’s Churchyard), Calcutta in 1756.</p>
+<p>From</p>
+<p>Maps in the British</p>
+<p>Museum.</p>
+<p>The old Gunpowder</p>
+<p>Magazine yard which had fallen into disuse was at the suggestion of Warren Hastings in 1782 acquired for the Church.</p>
+<p>An older cemetery previously existed to the west.</p>
+<p>In the upper view is shown a portion of the palisades which protected the &lt; town during the Mahratta scare of 1742 and probably earlier.</p>
+<p>the time of. the sack of Calcutta in 1756.</p>
+<p>Destroyed gr-~-f during ‘'the troubles.”</p>
+<p>It stood on, or very near to,</p>
+<p>.jy u L the site of the Bengal Legislative Council Chamber at the Clive Street end of Writers’ Buildings. Dr.</p>
+<p>f f m {</p>
+<p>Busteed’s “ Echoes from Old Calcutta” gives another</p>
+<p>4j H J</p>
+<p>(a conjectural) view of the Church.</p>
+<p>Built by public</p>
+<p>.........subscription.</p>
+<p>Consecrated by commission by the Bishop</p>
+<p>} l| ffi</p>
+<p>Of London, 1709.</p>
+<p>It is spoken of as “ a fair and beautiful church” and its dedication to St. Anne was ' Vujl-ii si ' it |k§j 111 !M V robably by way of a compliment to-the Queen.</p>
+<p>,ay ‘n ruins for twenty years, and its site was ultimately leased as waste land in perpetuity to Thomas Lyons.</p>
+<p>i ill</p>
+<p>In Vandergucht’s engraving of “ Fort William at</p>
+<p>! If 4</p>
+<p>Bengali” (1736) the Church is shown with a steeple h“ 71,1 fH f 1 1 jj |{</p>
+<p>(instead of a cupola) which was, however, destroyed by a great storm in 1737.</p>
+<p>Asiatic us wrongly attributes to the “ Gentleman’s Magazine” a descriptive account of</p>
+<p>St. Anne s Church, Calcutta. 1756.</p>
+<p>the cyclone to the effect that „ ,he high aHnd magnificenl steeple of the English Church sank into the ground without breaking.”</p>
+<p>The actual magazine article does not state this, but the mis-statement has gained the currency of a tradition difficult to displace.</p>
+<p>7 " ~ gggi| g h h h « h h h h h h b m h h</p>
+<p>Acl</p>
+<p>46. The Military Orphan School, Howrah.</p>
+<p>From a painting by W. Baillie.</p>
+<p>Built about 1767 for a rum distillery, and afterwards known as “ Levett’s gardens.”</p>
+<p>Purchased in 1785 by the Military Orphan Society as a school for the children of private soldiers who occupied it till 1815.</p>
+<p>In 1790, some of the inmates were transferred to Barwell’s mansion at Kidderpore, now known as “ Kidderpore House,” and in 1815, the remainder were removed to Baraset.</p>
+<p>It is now the Court-house.</p>
+<p>Thomas Daniell in Calcutta 1786-88.</p>
+<p>Thomas Daniell was born at Kingston-on-Thames in' 1749, and his nephew, William in 1769.</p>
+<p>The former died in 1840, and the latter in 1837. They came to India in 1784 and remained for about ten years.</p>
+<p>When in Calcutta, 1786-88, Thomas engraved and published the series of twelve views now reproduced.</p>
+<p>O ld F ort S t r e e t (looking North).</p>
+<p>Showing Black Hole obelisk, and eastern curtain and bastions of</p>
+<p>Old Fort William.</p>
+<p>r i t e r s ’ B u i l d i n g s , 1786.</p>
+<p>M a y o r ’ s C o u r t a n d W</p>
+<p>With original Black Hole obelisk in distance.</p>
+<p>T h e G r e a t T a n k , 1787 (looking East).</p>
+<p>Showing the present Mission Church, the steeple of which was destroyed in the earthquake of June 1897, and Militia men parading in uniform.</p>
+<p>In C h i t p o r e R o a d , 1787.</p>
+<p>A similar water-colour sketch is in the Victoria Hall Collection,</p>
+<p>Calcutta, the description appended to it stating that the house with the verandah was that of the Dewan of Warren Hastings.</p>
+<p>S u p r e m e C o u r t , 1787.</p>
+<p>On the site of the present High Court.</p>
+<p>i l l i a m , 1787.</p>
+<p>O l d F o r t W</p>
+<p>Afterwards elaborated into' “ Old Fort Ghat” in a “ Picturesque</p>
+<p>Voyage to India by way of China ” shown on another page.</p>
+<p>C h o w r i n g h e e , 1787.</p>
+<p>C a l c u t t a f r o m t h e R i v e r H o o g h l y , 1788.</p>
+<p>An oil painting of this hangs in one of the reception rooms at</p>
+<p>Belvedere, the official residence of the Lieutenant-Governor of</p>
+<p>Bengal.</p>
+<p>O ld C ourt H o u s e S t r e e t , 1788 (looking South).</p>
+<p>An oil painting of this also hangs at Belvedere, but differs in detail.</p>
+<p>The figure of the fakir and the couple under a sunshade are absent, but two dogs have appeared to right and left.</p>
+<p>E s p l a n a d e R ow, 1788.</p>
+<p>O l d G o v e r n m e n t Ho u se, 1788.</p>
+<p>S t. J ohn’s C hurch, 1788.</p>
+<p>A similar view from an engraving by W. Baillie, but without the figures, is given on another page.</p>
+<p>Views from the Second Vol. of Thomas and William Daniell's “ Oriental Scenery ” (Six Vols., 144 plates and 9 plans published 1796-1808.)</p>
+<p>The titles are as given on the original plates, the order being preserved and the dates are those of publication.</p>
+<p>These 6 views were taken in 1792.</p>
+<p>( A u g u s t 1797.)</p>
+<p>V i e w t a k e n o n t h e E s p l a n a d e , C a l c u t t a.</p>
+<p>( A u g u s t 1797.)</p>
+<p>V i e w i n C h i t p o r e R o a d , C a l c u t t a.</p>
+<p>T he C ouncil H o use, C alcu tta.</p>
+<p>(F eb r u a r y 1798,)</p>
+<p>T he W r it e r s’ B u ild in g s, C alcu tta.</p>
+<p>(F e b r u a r y 1798.)</p>
+<p>( A u g u s t 1798,)</p>
+<p>G o v i n d a R a m M i t t e r ’ s P a g o d a , C a l c u t t a.</p>
+<p>Probably an aspect of the building shown in the print by Thomas Daniell “ In Chitpur Road, Calcutta,” previously given,</p>
+<p>Govinda Ram Mitter was known in Holwell’s time as the “ Black Zemindar.</p>
+<p>I he “ Pagoda ” was built about 1730, and its cupola, a dominating architectural feature of the city, is said to have fallen with a crash in an earthquake probably about 1820.</p>
+<p>It is said that the ruins may still be seen. another contemporary view the building is designated “ The</p>
+<p>Black Pagoda,”</p>
+<p>P a r t o k C h e r i n g h e e (sic) C a l c u t t a.</p>
+<p>( A u g u s t 1798.)</p>
+<p>A later version of the same view as given in Thomas Daniell’s earlier print.</p>
+<p>The Tank is Monohar Dass’ Tank, opposite Lindsay Street, com­ pleted about 1790.</p>
+<p>It is shown however in both prints, in process of excavation.</p>
+<p>The large house to the right with the bow windows facingsouth has since had verandahs added to the west front.</p>
+<p>The following information relating to the draining of the maidan extracted from the</p>
+<p>Calcutta</p>
+<p>Gazette of</p>
+<p>19th</p>
+<p>February</p>
+<ol>
+<li>(“ Torksowars : ” —Body-guard “ To'rk” being possibly a corruption of Toone, Colonel S. Toone, the Commander of Warren Hastings’ Body­ guard and “ Birdjee ” referring to the native name of the part of the maidan where the Cathedral and Jail now stand.)</li>
+</ol>
+<p>“ Government have resolved on filling up the several excavations in the Esplanade and on keeping it level, in future.</p>
+<p>This well judged measure will be of considerable, use to Calcutta in general, and to the houses fronting the-Esplanade in particular.</p>
+<p>Those at Chowringhee also will be much more healthy if the plan be extended to drain the marsh between the Tork-sowars and the Ja il; and on the opposite side of the great road near the Birdjee talau, or tank, to the westward of Mr. Some’s school.</p>
+<p>The Jail also, which is now almost surrounded by this marsh, will become less detrimental to its unfortunate occupants when the accumulation of stagnant water about their place of confinement shall be prevented.</p>
+<p>This alone would be an object cheaply purchased at a large sum of money ; but probably the expense will not be considerable, as the digging a few tanks will furnish sufficient earth, and this species of labour is of all the most reasonable.” 47. Old Fort Street (looking- North). Mayor’s Court and Writers’ Buildings—1786. Great Tank (looking" East)—1787</p>
+<p>In Chitpore Road—1787. Supreme Court-1787. Old Fort William—1787. 53. Chowringhee—1787.<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">19</a></sup> Old Court House Street (looking1 South)—1788.</p>
+<p>Esplanade Bow—1788. Old Government House—1788. 58. St John’s Church-1788 View taken on the Esplanade, Calcutta—1792. View in CMtpore Road, Calcutta-1792. 61. The Council House, Calcutta-1792.<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">20</a></sup> Govinda Ram Milter's Pagoda, Calcutta—1792. Part of Chefinghee (sic) Calcutta—1792,</p>
+<p>65. Old Fort Ghaut, Calcutta. w .„FrOIV</p>
+<p>“ Picturesque Voyage to India by way of China.”</p>
+<p>By Thomas Daniel, r.a., and 1 tarn Darnell, a .r . a ., London, 1810, elaborated from an earlier painting of the same view already given.</p>
+<p>The original descriptive matter is as follows</p>
+<p>Within the walls of this fort is the Black Hole, whose name is eternized by the sufferings of Mr. Holwell and his ill-fated companions in 1756.</p>
+<p>The low range of buildings attached to the Fort consists of wherehouses belonging to the East India Company.</p>
+<p>The ghaut, or flight of steps leading from the river is usually the landing-place where strangers are immediately surrounded by palankeens and a train of natives importuning them to accept their respective services.</p>
+<p>Near this spot it is the daily practice with men, women and children to bathe promiscuously in the river; and Brahmins are here often seen performing their devotions.</p>
+<p>Calcutta rose about 120 years ago on the site of Cossimpoor, an inconsiderable Indian village, and was originally included in the small number of edifices adjoining tfie fort; but the splendour of the British arms produced a sudden change in its aspect, the bamboo roof suddenly vanished ; the marble column took the P'a('e of kr'ck walls; princely mansions were erected by private individuals, hospitals were endowed with royal munificence, and colleges with republican liberality.</p>
+<p>Calcutta is now the metiopolis of British India, the seat of a powerful and prosperous empire, which has already com­ municated to these remote regions a portion of its national laws and liberties and is probably destined to disseminate those arts and sciences which have conferred such honourable distinc-' tion on the people of Europe.” View of Calcutta from the (sic) Garden Reach (circa) -1792. V i e w o f C a l c u t t a f r o m t h e ( s i c ) G a r d e n R e a c h , c i r c a 1792. From a Picturesque Voyage to India by way of China. By Thomas Daniel), r . a ., and William Daniell, a . r . a ., London, 1810. The original accompanying letterpress is as follows :— “ Calcutta is situated in the part of Bengal called the Sunderbund, a woody peninsula, which from its triangular figure has acquired the appellation of the Delta of the Ganges.</p>
+<p>It is the Hooghly, the western branch of that magnificent river, which is here visible. A few miles below the town the stream becomes narrower, and at Garden Reach is but twice the breadth of the Thames at London. It is from a situation near this part, the present view of Calcutta is taken.</p>
+<p>On the south side *of the river is erected Fort William, part of which appears in the plate.</p>
+<p>Between the fort and the town is a broad walk called the Esplanade and frequented by people of all descriptions, for air and amusement. Contiguous to the Esplanade is the Government House, a superb edifice, approached by four colossal gates emblazoned with the Britannic Arms.</p>
+<p>To the west of this palace appears the Council House ; and almost in the same line the new church.</p>
+<p>The buildings are covered with chunaur, a species of a stucco possessing the delicacy and lustre of marble. The houses at Calcutta are without chimneys, and have universally terrace roofs : those on the Esplanade are insulated from each other, and approached by a flight of steps under a projecting portico. The streets are spacious, and from the diversity of European and Oriental manners present a scene of inexhaustible variety and amusement.</p>
+<p>The chariot often comes in contact with the palankeen, and the phaeton is seen lightly rolling before the litter-like hackney, a covered cart slowly drawn by bullocks, and appropriated to the service of secluded females.</p>
+<p>Amidst the promiscuous concourse of people and equipages, stalks a tall meagre crane, nicknamed the adjutant, which performs the useful office of scavenger, and is perfectly familiar with the inhabitants.</p>
+<p>The bird is remarkable for the slowness of its movements, and often stands on some roof, drooping its head with ludicrous solemnity, and looking as abstracted as a Fakir at devotions.</p>
+<p>The river presents a scene of almost equal animation and variety.”</p>
+<p>The Church of St. John, Calcutta (The “ Chapel-at-the-Bay”), 1794.</p>
+<p>From an engraving by W. Baillie.</p>
+<p>The Original Parish Church of the whole Presidency of Bengal.</p>
+<p>Consecrated 1787 and the sixth edifice in succession to hold rank as sole Presidency Church.</p>
+<p>Its five predecessors were as follows : (1) The Factory Chapel at Hughli.</p>
+<p>(2) A “ decent and convenient place ” within the original Fort William.</p>
+<p>(3) The Church of St. Anne, on the site of the present Bengal Legislative Council Chamber in Writers’ Buildings. , Consecrated 1709. Destroyed 1756.</p>
+<p>(4) The Portuguese Church seized for Anglican use, but restored in 1760 and (5) St. John’s Chapel within the ruined Fort William from July 1760.</p>
+<p>Warren Hastings, Lord Cornwallis, and Lord Minto were actively associated with its erection or improvement.</p>
+<p>Among those buried in the churchyard are Job Charnock (1692), Surgeon William Hamilton (1717)&gt; William ( “ Billy” ) Speke (1737), Vice-Admiral Charles Watson C1757)» ar)d the “ Begum ’ Johnson vi8i2). Here the marriages of Francis Grand with Catherine Noel Verleeandof Warren Hastings with the Baroness Imhoff (both in 1777I, are recorded.</p>
+<p>The ceremonies took place elsewhere.</p>
+<p>Chantrey s statue of Bishop Heber now in St. Paul’s Cathedral, formerly stood in this Church.</p>
+<p>^--L2'V T</p>
+<p>68. The Esplanade, Calcutta.</p>
+<p>Engraved by E. Radclyffe from a painting by T. Allom.</p>
+<p>It appears in Nolan’s “ The British Empire in India from the earliest times to the suppression of the Sepoy mutiny.”</p>
+<p>One of the lion gateways of Government House (circa, 1803) is shewn.</p>
+<p>1 he statue of Britannia struck by lightning on 30th March, 1838, during Lord Auckland’s Governor-Generalship, and afterwards demolished, is indicated.</p>
+<p>The dome was afterwards altered to its present shape.</p>
+<p>The well-remembered “ Belati Bungalow,” only removed a few years ago, is easily recognisable.</p>
+<p>Though overdrawn, the scene has a semblance of accuracy, and is probably one of the exaggerated earlier views of the city which led to generally accepted fallacies regarding the splendour of the place. Parker in “ Chateaux en Espagne ” may have had it in mind when he referred to—</p>
+<p>“ The Palace City which he sketch’d *</p>
+<p>Into vast splendour starting</p>
+<p>Like one by Pirenisi etch’d</p>
+<p>Or Babylonian Martin ”—&amp;c</p>
+<p>Pirenisi being a popular etcher and Martin the painter of Biblical and classical scenes* celebrated for the expression of too fervid an imagination.</p>
+<p>C a l c u t t a.</p>
+<p>Drawn by Henry Salt.</p>
+<p>Engraved by D. Havell.</p>
+<p>Published May</p>
+<p>1809.</p>
+<p>A view in the vicinity of the present Middleton St., probably showing the Company's kitchen-garden.</p>
+<p>Salt accompanied Lord</p>
+<p>Valentia on his travels in the East.</p>
+<p>T he Old C ourt H ouse, C alcu tta.</p>
+<p>Drawn by Colonel Francis Swain Ward, engraved by Harraden, and published by Orme in January 1805. One of a series by Ward and</p>
+<p>Daniell bound up with Blagden’s History of Ancient and Modern</p>
+<p>India.</p>
+<p>The Court House, or Mayor’s Court, occupied the site of</p>
+<p>St. Andrew’s Church, and was demolished in 1792.</p>
+<p>A similar view is given in Calcutta, Past and Present, but without the man and dog on the right.</p>
+<p>From “ Views of Calcutta and its Environs” by .Sir</p>
+<p>Charles D’Oyly, Bart.: published (in lithograph) in London in 1849. DOyly, was described by Heber as “ the best gentleman artist I ever saw. ’ More views in the set are “ the procession of the Churruckpoojah," and the church entrance to Dhurrumtollah shewing the present Roman Catholic “ Church of the Sacred Heart” with the steeple destroyed in the earthquake of 1897.</p>
+<p>There are also others.</p>
+<p>Offic e of the S u d d er B oard of R ev en u e from K y d S t.</p>
+<p>The office is seen across the tank, the Jhinjherrie Talao, (or</p>
+<p>“ Meshwork Tank”) so called from the perforated wall beneath the arch fronting the ghat steps, still extant in a somewhat altered condition.</p>
+<p>S tatue of the Marq uis of H astin gs in T an k S q u a re.</p>
+<p>The canopy shewn is now the porch of the Dalhousie Institute.</p>
+<p>The statue is by Flaxman and is destined for the , Victoria</p>
+<p>Memorial Hall.</p>
+<p>[T h e] E spla n a d e.</p>
+<p>The dorfie of Government House bears the statue of Britannia destroyed by lightning in 1838. (74.T S u spen sio n B r id g e at A lipo r e o v er T o lly’s Na lla h.</p>
+<p>The following appeared in the Calcutta Gazette of 3rd September</p>
+<p>, 7g5 ;_&lt;&lt; Last week the Alipore Bridge, which had been in a ruinous condition, gave way and fell into the nullah : fortunately it happened in the night, when no passengers were going over.”</p>
+<p>Calcutta. The Old Court House, Calcutta.</p>
+<p>mwm* Office of the Sudder Board of Revenue from Kyd Street, Statue of the Marquis of Hastings in Tank Square.</p>
+<p>[The]</p>
+<p>Esplanade. 74. Suspension Bridge at Alipore over Tolly’s Nallah.</p>
+<p>ijl.</p>
+<p>“ /r-V v St. Andrew’s Church, Calcutta (the “ Scotch Kirk”), 1824. S t. A ndrew ’s C hurch, Caecutta .(the “ S cotch K ir k ” ), 1824. From one of a series of paintings by James Baillie Fraser (1824.) It stands on or near the site of the Court House or Mayor’s Court&gt; and the foundation-stone was laid by the Countess of Loudoun and Moira in 1815. It is still known as the “ Lat-Sahib-Ki-Girja ” prob­ ably on account of Lord Moira’s close connection with its earliest days.</p>
+<p>;the clock was placed in the tower in 1835.</p>
+<p>There is a tradi­ tion that Bishop Middleton having used his influence to prevent sanction being given to the erection of a spire, Dr. Bryce, the Scotch Chaplain, decided that not only would they have a steeple higher than that qf St. John’s, but that a cock should be placed on the top of it. ’ The cock was brought to the ground a few years ago for the purpose of being repaired.</p>
+<p>It was replaced and is still on the top-</p>
+<p>The corner building in the view to the right was demolished in 1909.</p>
+<p>The W riters’ Buildings are shown as they were before the erection of the present frontage.</p>
+<p>A view of Serampore from the Park at Barrackpore Another of the series by J. B. Fraser, engraved by R. Hafvell, and published in 1820.<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">21</a></sup><sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">22</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">23</a></sup></p>
+<p>* 0 it (78.) T h e “ S a n s S o u c i ” T h e a t r e , P a r k S t r e e t , C a i 1c u t t a '(C !R C A , 1840). Completed in May, 1840, the successor to the “ Chowringhee” Theatre at the corner of Chowringhee and Theatre Road.</p>
+<p>Ihe “ Chowringhee” was burnt down in May 1839, after a career starting in 18&gt;3 and the “ Sans Souci” took its place.</p>
+<p>Mrs. Esther Leach, “ the Indian Siddosis,” a gifted and beautiful actress, was closely associated with both houses, but in November 1843 met with a fatal accident owing to her costUme being set fire to by one of the oil footlights.</p>
+<p>The tragedy terminated the popu­ larity of the house, and its sale in 1846 led to its becoming St. John’s, and, in i860, St. Xavier’s College.<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">24</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0010.jpg" alt="Page 10 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1690" height="888">
+<figcaption><strong>Scan page 10.</strong> Page 10 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1108" height="818">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="818" height="1108">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0052.jpg" alt="Page 52 of the scan: a picture, a plate or a page with little text." loading="lazy" width="818" height="1108">
+<figcaption><strong>Scan page 52.</strong> Page 52 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1108" height="818">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0063.jpg" alt="Page 63 of the scan: a picture, a plate or a page with little text." loading="lazy" width="818" height="1108">
+<figcaption><strong>Scan page 63.</strong> Page 63 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0064.jpg" alt="Page 64 of the scan: a picture, a plate or a page with little text." loading="lazy" width="818" height="1108">
+<figcaption><strong>Scan page 64.</strong> Page 64 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0065.jpg" alt="Page 65 of the scan: a picture, a plate or a page with little text." loading="lazy" width="818" height="1108">
+<figcaption><strong>Scan page 65.</strong> Page 65 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0066.jpg" alt="Page 66 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1108" height="818">
+<figcaption><strong>Scan page 66.</strong> Page 66 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 9–70 of the <a href="https://www.indianculture.gov.in/rare-books/title=Calcutta_Faces_and_Places_in_Pre-Camera_Days/nid=243626">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>Chandernagore, Hugli and Bandel,</p>
+<p>Pitt,</p>
+<p>William,</p>
+<p>Earl</p>
+<p>Amherst Plans of</p>
+<p>Arracan Chowringhee, 1787</p>
+<p>Pringle, Mrs. Christina ... Clive, Robert, First Baron Clive of</p>
+<p>Punkha Frames in Warren Hastings’ Plassey</p>
+<p>House, Calcutta Col. Mordaunt’s Cockfight at Luck-</p>
+<p>Rawdon, Francis, First Marquis of now in the Province of Oudh, 1786</p>
+<p>Hastings and Second Earl of Moira 24 Cornwallis. Charles, K.G., First Mar-</p>
+<p>Rivett, Elizabeth (Mrs. Carnac) quis and Second Earl Cornwallis...</p>
+<p>Sealy, Charles, Registrar of the Court, Derozio, Henry Louis Vivian</p>
+<p>Calcutta Dupleix, Joseph Francis, Marquis ...</p>
+<p>Statue of the Marquis of Hastings Elliot, Sir Gilbert, Viscount Melgund,</p>
+<p>in the Tank Square ... First Earl of Minto ...</p>
+<p>St. Andrew’s Church, Calcutta (the Esplanade Row, 1788&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-2">
+<p>Scotch K irk” ), 1824 Evans, John, D.D., Chaplain of St.</p>
+<p>St. Anne’s Church Calcutta, 1756 John’s Church, Calcutta</p>
+<p>St. John’s Church, 1788... Fay, Eliza, Mrs.</p>
+<p>Supreme Court, 1787&#160;<a class="footnote-backref" href="#fnref:p9-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-3">
+<p>Fort William at Bengali,” 1736</p>
+<p>Suspension Bridge at Alipore over Government House early in the 19th</p>
+<p>Tolly’s Nallah Century</p>
+<p>Tank Square, Calcutta, 1824 Govinda Ram Miner’s Pagoda, Cal-</p>
+<p>The Church of St. John, Calcutta cutta, 1792</p>
+<p>(The “ Chapel-at-the-Bay”), 1794 Grand, Madame (Princess Talley-</p>
+<p>The Council House, Calcutta, 1792... rand)</p>
+<p>16,18</p>
+<p>10,12</p>
+<p>The Embassy of Hyderbeck from the Great Tank (looking East), 1787</p>
+<p>Vizier of Oudh to Calcutta Hastings, Warren, Governor-General</p>
+<p>The Death of Heber of Bengal</p>
+<p>The Esplanade Holwell, John Zephaniah</p>
+<p>The Esplanade, Calcutta Impey, Sir Elijah, Kl., C. J., Supreme&#160;<a class="footnote-backref" href="#fnref:p9-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-4">
+<p>The Last Supper.”</p>
+<p>By Zoffany in Court, Calcutta</p>
+<p>St. John’s Church, Calcutta In Chitpore Road, 1787...&#160;<a class="footnote-backref" href="#fnref:p9-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-5">
+<p>The Lord’s Supper.”</p>
+<p>By Zoffany in Index to Zoffany’s Embassy of Hyder-,</p>
+<p>St. George's</p>
+<p>Church, Brentford beck to meet Lord Cornwallis</p>
+<p>The Military Orphan School, Howrah Johnson, William, M.a., Chaplain of</p>
+<p>The Old Court House, Calcutta ... St. John’s Church, Calcutta&#160;<a class="footnote-backref" href="#fnref:p9-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-6">
+<p>The Serampore Portrait ” Jones, fjir William, Orientalist and</p>
+<p>The “ Sans Souci” Theatre, Park Jurist</p>
+<p>Street, Calcutta, circa 1840 Kasimbazar, Saidabad and Murshida-</p>
+<p>Tombs in Burying Ground (now St. bad, Plans of</p>
+<p>John’s Churchyard), Calcutta, 1746 44&#160;<a class="footnote-backref" href="#fnref:p9-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-7">
+<p>LolaMontez”</p>
+<p>32,33</p>
+<p>22,23</p>
+<p>Tombs and Gunpowder Magazine in Mapietoft, Robert, m. a., Chaplain of</p>
+<p>Burying Ground (now St. John’s St. John’s Church, Calcutta</p>
+<p>Churchyard) Calcutta, circa 1740 43 Martin, Claud, Major-General</p>
+<p>View in Chitpore Road, Calcutta, Mayor’s Court and Writers’ Buildings,</p>
+<p>1792 1786</p>
+<p>View of Calcutta</p>
+<p>from the {sic) Mear Jaffer Ali Khan, Nawab of</p>
+<p>Garden Reach, circa 1792 Moorshidabad</p>
+<p>View</p>
+<p>taken</p>
+<p>the</p>
+<p>Esplanade, Meerza</p>
+<p>Muhammed</p>
+<p>( “ Siraj-ud-</p>
+<p>Calcutta, 1792 Daula” ), Viceroy of Bengal, etc.</p>
+<p>W’atson, Charles, Vice-Admiral of the Monson, Colonel and Lady</p>
+<p>White Munster, The First Earl of</p>
+<p>Wellesley, Richard Colley—Marquis Ochterlony,Major-General Sir David,</p>
+<p>Wellesley Bart.</p>
+<p>Wellesley, The Right Hon’ble Sir Office of the Sudder Board of Rev-</p>
+<p>Arthur, K.B., afterwards Duke of enue from Kyd Street</p>
+<p>Wellington Old Court House Street (looking</p>
+<p>Weston, Charles, Benefactor of the South), 1788</p>
+<p>Parish Old Fort Ghaut, Calcutta</p>
+<p>Writers’ Buildings, Calcutta, 1792 Old Fort Street (looking North)</p>
+<p>1Art?</p>
+<p>f e ir lM M S S&#160;<a class="footnote-backref" href="#fnref:p9-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>St. John’s Church, Calcutta.</p>
+<p>■ tv,r ,W, ‘/^. [Skt.] pioi^,”l&lt; JilL luM. i Charles Sealy, Registrar of</p>
+<p>William Johnson, M.A., Chaplain of the Court, Calcutta.</p>
+<p>St. John’s Church, Calcutta, IVJajo k-G en era l C laud Ma r t in. Marble bust by Thomas Banks, r.a., in the Victoria Hall Collection, Calcutta. Born 1735 at Lyons. Soldier of fortune. Served with credit and distinction with both the French and the British in Southern India. Ultimately took service with the Nawab Wazir of Oudh. Died at Lucknow, 1800. Left large bequests for the endowment of colleges at Lucknow, Calcutta, and Lyons, as well as considerable sums for the poor at those places and* at lJL IT L L — iL „..«&amp;*£fe :—— USa- Chandernagore. 13. Major-General Claud Martin. A/'.: dAkATr? «8I8&gt;&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>“ sband of Madame Grand was awarded Rs. 50,000</p>
+<p>While Impey was pronouncing judgment, Hyde, in ^ niorahty, interposed with £ siccas, siccas, brother Impey;” the rupee of that day being worth about eleven vvifii ai? * 1 eSS 1 . n,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>siccf-* y’ ; ™ a*so presided at Nuncomar’s trial in 177c and delivered sentence of death in accordance with the law as it then stood.</p>
+<p>He died in tSoc). [Skt.] A; [Skt.] l'Tq a a7/T;a 'A ANA. ...A To&gt; quote Mr. J. j. Cotton in Corpus Verses:— Was it the half-Danish air Once I wandered many miles Of your birthplace made you fair? Through the paintings at Versailles Surely some auspicious star&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>'ll 1 lighted upon one Shone that night at Tranquebar,</p>
+<p>By Gerard’s own finger done, And a more than human hope</p>
+<p>Portrait of a fairy form Cast the childish horoscope,</p>
+<p>Which took-continents by stoim,&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>whose eyes we still may see How you were reserved to reign Queen of Ganges, Queen of Seine.</p>
+<p>Wondrous Indian witchery.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>also statues at Madras and Bombay.</p>
+<p>21. Charles Cornwallis, K.G., first Marquis and</p>
+<p>second Earl Cornwallis.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Governor-General of Bengal.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>And off they started in a jog trot keeping chorus all the time of “ Jump along quickly.”&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>I remember though ” (sheadds) “ to have been amused at the merry chant of my own human horses as they started off on the run : ”&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-3">
+<p>She’s not heavy</p>
+<p>Cabbada ! (take care),</p>
+<p>Little baba (missie)</p>
+<p>Cabbada!</p>
+<p>Carry her swiftly</p>
+<p>Cabbada!</p>
+<p>Pretty babaCabbada! ” HUG L 3 B AXI3ER u i eft Porius Ilitijlin tii, v j j .-•/;/• Stu-tic nJimviii • i f jJ y i_pjn j A Tcnif?him •/ t j [Skt.] v j l j*&#160;<a class="footnote-backref" href="#fnref:p33-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>C ’i.U ^ a c r a .K e k y .r S 'c 1'su. D . y f / i * ' In tef c c o n s tr u c ta</p>
+<p>■ I.y ir^ g ^ F &amp; f</p>
+<p>Schttkq&lt;tns</p>
+<p>AMMSSju</p>
+<p>m B n a c e e B r # -*" * 31, 1W1.MT:!■?!w^</p>
+<p>Plans of Chandernagore, Hugli and Bandel.</p>
+<p>From Tieffenthaler's ‘1 Description de l’ hide." ) [Skt.] X W m m m ^ g - jj LMf [Skt.] ■■■——- v;J d^z^jlfczzzd Plans of Kasimbazar, Saidabad and Murshidabad f From Tieffenthaler's “ Description de F h id e” )&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>'* * ^MbSS*!^ fm * jjr</p>
+<p>t'tll ih,''“ 'f [Skt.] v / jjffiM</p>
+<p>*t M 4j^( ■ 7ii",ri‘. ij "i'i ■■■■</p>
+<p>ffls! 'i ‘^^V1 Calcutta from the River Hooghly—1788.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>The Writers’ Buildings, Calcutta—1792&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>Tank. Square, Calcutta, 1824. A third of the series by J. B. Fraser (1824). Shows a portion of the present Dalhousie Square, East,</p>
+<p>with St. Andrew’s Church and the former pillared entrance to the walk of the lal-bagh skirting the great tank (the “ lal-diggee”). The water-course depicted has long since disappeared. f£ ,h J '^MBS i r i :- t [Skt.] a N O R T H W r V i r M t V^ ^ i M s ^ . ' i i n T u r , [Skt.] o c*&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>u U i, \:*rik&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>h k n t h u U u D a . ^ u ^ r r e H l / p i</p>
+<p>n U U d e if T i^ ^ The “ Sans Souei” Theatre, Park Street, Calcutta (Circa, 1840).&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>. f,ff ' VTv Government House early in the 19th Century</p>
+<p>. 19790&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="authorities-consulted.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: AUTHORITIES CONSULTED">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+AUTHORITIES CONSULTED
+</div>
+</div>
+</a>
+<a href="../lib-ic-243697-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
