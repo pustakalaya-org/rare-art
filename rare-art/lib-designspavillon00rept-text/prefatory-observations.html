@@ -1,0 +1,575 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-designspavillon00rept-text/prefatory-observations.html">
+<link rel="prev" href="designs-for-the-pavillon-at-brighton.html">
+<link rel="next" href="of-the-situation-character-and-general-outline.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PREFATORY OBSERVATIONS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#prefatory-observations_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PREFATORY OBSERVATIONS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Designs for the pavillon at Brighton (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="designs-for-the-pavillon-at-brighton.html" class="md-nav__link">
+<span class="md-ellipsis">
+DESIGNS FOR THE PAVILLON AT BRIGHTON
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PREFATORY OBSERVATIONS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="prefatory-observations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PREFATORY OBSERVATIONS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#prefatory-observations_1" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY OBSERVATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="of-the-situation-character-and-general-outline.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OF THE SITUATION, CHARACTER, AND GENERAL OUTLINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shape-of-ground.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SHAPE OF GROUND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="artificial-character.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ARTIFICIAL CHARACTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-garden-entrances.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GARDEN ENTRANCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-inquiry-into-changes-in-architecture-palaces-and-houses.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. AN INQUIRY INTO CHANGES IN ARCHITECTURE, Palaces and Houses in England
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gothic-style.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE GOTHIC STYLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grecian-style.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE GRECIAN STYLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-modern-style.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE MODERN STYLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-grecian-construction.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. OF GRECIAN CONSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gothic-construction.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. OF GOTHIC CONSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-indian-construction.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. OF INDIAN CONSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="application-of-indian-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. APPLICATION OF INDIAN ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="interior.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. INTERIOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dining-room.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. DINING ROOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-ornaments-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. OF ORNAMENTS, &c.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#prefatory-observations_1" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY OBSERVATIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="prefatory-observations">PREFATORY OBSERVATIONS<a class="headerlink" href="#prefatory-observations" title="Permanent link">&para;</a></h1>
+<h2 id="prefatory-observations_1">PREFATORY OBSERVATIONS<a class="headerlink" href="#prefatory-observations_1" title="Permanent link">&para;</a></h2>
+<p>Iw a small Work published in 1800,° it was mentioned (page 41), “That ‘““we were on the eve of some great change in Landscape Gardening “and Architecture, in consequence of our having lately become better ‘acquainted with Scenery and Buildings in the interior provinces of “ India:” it was also mentioned, that ‘“‘ my opinion had recently been “required in some great works of this style, THEN in too early a stage “of progress.to be referred to.”</p>
+<p>This was in allusion to my having at that time completed the original MS. of which the following Work is an exact Copy. As many parts of this volume may appear to recommend a degree of novelty, to which I have frequently objected in former publications, it will perhaps subject me to some severity of criticism.</p>
+<p>I must therefore plead for candid and indulgent hearing, while I explain the origin of the following work, and endeavour to justify its intentions. At a time when the wealth of individuals has been increasing in this country beyond the example of all former periods, it would not be an uninteresting subject of enquiry, to consider how far the more general diffusion of Goop TasTE has kept pace with the increased wealth of individuals; or rather, the effect which that increased wealth has produced on the taste of the country generally.”</p>
+<p>But in the following pages I shall confine my observations to the united Arts of Landscape Gardening and Architecture. The natural effect on the human mind of acquired wealth, is either an ostentatious display of its importance to others, or a close application of it to selfish and private enjoyment; and very frequently both in the same individual.</p>
+<p>And this effect may be traced in the modern<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup><sup id="fnref:p9-2"><a class="footnote-ref" href="#fn:p9-2">2</a></sup> practice of what is called improving both Houses and Palaces.</p>
+<p>In the former, if the inside display of magnificence or comfort be accomplished, the external Architecture is little attended to; while in Gardening the perfection of improvement seems to consist in the extent of ground appropriated to the private enjoyment of the possessor and his friends. It has frequently been observed, “ that England would in time become the Garden of Europe, by the continual increase in the number and extent of its improved places:” but the improvement of individual places has rather injured than benefitted the traveller, because all view is totally excluded from the highways by the lofty fences and thick belt with which the improver shuts himself up within his improvement. This arises from the seclusion which is perhaps in some cases necessary;</p>
+<p>but which in the course of long practice I have generally observed to be carried too far, and has introduced the fashion, that in all places, whether of five acres or of five thousand, the first step is, to inclose with a wall or pale, and the next, to cover that boundary with a belt or ° plantation. This gratifies the desire of seclusion and private enjoyment, while that of displaying great possessions has introduced the fashion of considering the importance of a place by its extent, rather than by its variety; and describing it rather by its number of acres, than of its beauties! ! This same false principle of mistaking greatness of dimensions, for greatness of character, has of late extended itself to the arts of every kind...the Statuary surprises by the immense blocks of marble which fill the Abbey and St. Paul’s!...the Painter by an expanse of canvass too large for any private houses!...the Jeweller, by large masses of amber and aqua marina, which by their size outweigh, though they cannot outshine the diamond and the ruby!... while in Architecture, the first question concerning a house is, WHAT ARE THE DIMENSIONS OF THE Rooms?...Indeed every thing is swelled out in the same proportion.</p>
+<p>‘Thus we continually see, in modern houses, Windows too large to be glazed... Doors too large to be opened... Furniture too large to be moved...and even Beds too lofty to be reached without a ladder!​!!​<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">3</a></sup> Having long regretted the prevalence of this mistaken fashion, I was rejoiced to receive his Royal Highness’s commands to deliver my opinion concerning a place which was deemed by every body too small to admit of any improvements; and indeed such it actually was, according to the modern system, which required UNCONFINED EXTENT WITHIN ITSELF, AND ABSOLUTE EXCLUSION FROM ALL WITHOUT. On my arrival at Brighton, I found the same system already begun by the preparation for a belt of shrubs close to the garden wall: and, in conformity to another fashion of modern gardening, there was to have been a coach-road, to enter by a pair of lodges, and to proceed to the house through a serpentine line of approach, as it is called.</p>
+<p>‘The principle on which this plan was suggested arose from confounding the character of a Garden“ with that of a Park; and it is hardly possible to give a more striking example of the absurdity of applying a general system to every situation.</p>
+<p>It is not therefore to be wondered at, that the acknowledged good taste of his Royal Highness should see the necessity of having recourse to new expedients; what these are, will appear in the following pages: but I shall candidly acknowledge, that for many of them I am indebted to the elegance and facility of the Prince’s own invention, joined to a rapidity of conception, and correctness of taste, which I had never before witnessed. It was evident in the present instance, that every attempt to increase the apparent extent of ground on these principles must have betrayed its real confinement; while, on the contrary, I trust it will appear that, if there were a thousand acres attached to the Pavillon, such a Garden as is here described would not reasonably occupy more than five or six. Although it may at first appear that the following observations are more especially applicable to the Garden of a Palace, under peculiar circumstances of confinement, yet they may be extended to every other place, from the ornamented Cottage to the most superb Mansion; since every residence of elegance or affluence requires its Garden Scenery; the beauty and propriety of which belong to art, rather than to nature. In Forest Scenery we trace the sketches of SatvaTor and of RipINGER;<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">4</a></sup> in Park Scenery we may realise the landscapes of CLaupr and Poussin: but in Garden Scenery we delight in the rich embellishments, the blended graces of WaTTEAUv, where nature is dressed, but not disfigured by art; and where the artificial decorations of Architecture and Sculpture are softened down by natural accompaniments of vegetation.</p>
+<p>In the Park and Forest, let the Painter be indulged with the most picturesque objects for his pencil to imitate; let the sportsman be gratified with rough coverts and impenetrable thickets; let the active mind be soothed with all the beauty of Landscape, and the contemplative mind roused by all the sublimity of Prospect that nature can produce; but we must also provide artificial scenes, less wild, though not less interesting, for ty se eae Oh</p>
+<p>Retired Leisure,</p>
+<p>‘¢ That in tram Gardens takes his pleasure.”</p>
+<p>Miron. For these reasons I cannot too strongly recommend a due attention to the following circumstances, which will be deemed innovations in the modern system, by those who contend that Landscape forms the basis of Landscape Gardening, viz. First, To reduce the size of the pleasure ground, as it is called, within such limits that it may be kept with the utmost artificial neatness. Secondly, Not to aim even at the appearance of extent in Garden Scenery, without marking its artificial boundary or separature from the natural Landscape.</p>
+<p>Thirdly, When the dressed ground forms part of the view from the windows, especially those of the principal rooms, let it be artificial in its keeping, and in its embellishments; let it rather appear to be the rich frame of the Landscape, than a part of the Picture.</p>
+<p>Fourthly, Whether the dressed Garden be seen from the windows, or in a detached situation, let it be near the house, and if possible, connected with it by a sheltered, if not a covered way.</p>
+<p>And lastly, As the winter of England extends from November to May, it is highly desirable to provide a Garden for those months, and thereby artificially to prolong our summers beyond the natural limits of our precarious climate. In the summer every field is a Garden, but in the winter our open Gardens are bleak, unsheltered, dreary fields.</p>
+<p>Where the walks are extended to the lengths which too commonly prevail, we find that no one uses them except the nursemaid and-children, who are compelled to do so; or the unfortunate visitor, who is not less compelled to walk round hs place on the first day of his visit, and who ever afterwards makes his escape into the neighbouring lanes or inclosures to enjoy the country; while in the artificial Garden, richly clothed with flowers, and decorated with seats and works of art, we saunter or repose ourselves, without regretting the want of extent, any more than while we are in the saloon, the library, or the gallery of the mansion. The luxury of a Winter Garden has of late been in some degree supplied by adding large conservatories to the apartments of a house; but this is not in all cases practicable, nor in some advisable; yet in most situations it is possible to obtain a covered line of connexion with the Green-house, and other appendages of a Winter Garden, at a little distance from the house.’ If by the various expedients suggested, I have succeeded in lengthening the summers, by shortening the walks; or if I have increased the comforts or pleasures of a Garden, by diminishing what is too often miscalled the Pleasure Garden, I shall not have exercised my profession in vain; since I hope it will tend to curtail the waste of many thousand acres, which may be more profitably employed. I shall now proceed to explain the reasons for recommending in the present instance a departure from the styles of Architecture hitherto used in this country.</p>
+<p>It happened that a little before my first visit to Brighton, I had been consulted by the proprietor of Sesincot, in Gloucestershire, where he wished to introduce the Gardening and Architecture which he had seen in India.‘</p>
+<p>I confess the subject was then entirely new to me; but from his long residence in the interior of that country, and from the good taste and accuracy with which he had observed and pointed out to me the various forms of ancient Hindu Architecture, a new field opened itself; and as I became more acquainted with them, through the accurate Sketches and Drawings made on the spot by my ingenious friend Mr. T: Dante,</p>
+<p>I was pleased at having discovered new sources of beauty and variety, which might gratify that thirst for<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">5</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">6</a></sup> novelty, so dangerous to good taste in any system long established; because it is much safer to depart entirely from any given style, than to admit changes and modifications in its proportions, that tend to destroy its character.</p>
+<p>Thus, when we are told, that “a Pediment is old fashioned, and a Doric Column.too thick and clumsy,” the corruption of Grecian Architecture may be anticipated.</p>
+<p>And since the rage for Gothic has lately prevailed, the sudden erection of spruce Gothic Villas, threatening to vitiate the pure style of those venerable remains of ancient English grandeur, which are more often badly imitated in new buildings, than preserved or restored in the old.</p>
+<p>It is not therefore with a view to supersede the known styles, that I am become an advocate for a hew one, but to preserve their long established eee ene pure and unmixed by fanciful innovations. Immediately after I had reconciled my mind to the adoption of this new style at Sesincot, I received the Prince’s commands to visit Brighton, and there saw in some degree realized the new forms which I had admired in drawings.</p>
+<p>I found in the gardens of the Pavillon a stupendous and magnificent mutans g, which, by its lightness, its elegance, its boldness of construction, and the symmetry of its proportions, does credit both to the genius of the Artist, and the good taste of his Royal Employer.</p>
+<p>Although the outline of the Dome resembles rather a Turkish Mosque than the Buildings of Hindustan, yet its general character is distinct from either Grecian or Gothic, and must both please and surprise every one not bigotted to the forms of either. When therefore I was commanded to deliver my opinion concerning the style of Architecture best adapted to the Additions and Garden Front for the Pavillon, I could not hesitate in agreeing that neither the Grecian nor the Gothic style could be made to assimilate with what had so much the character of an Eastern building.</p>
+<p>I considered all the different styles of different countries, from a conviction of the danger of attempting to invent any thing entirely new.</p>
+<p>The Turkish was objectionable, as being a corruption of the Grecian; the Moorish, as a bad - model of the Gothic; the Egyptian was too cumbrous for the character of a villa; the Chinese too light and trifling for the outside, however it may be applied to the interior; and the specimens from Ava were still more trifling and extravagant.</p>
+<p>Thus, if any known style were to be adopted, no alternative remained, but to combine from the Architecture of Hindustan such forms as might be rendered applicable to the purpose.</p>
+<p>Vil After various experiments, the original MS. and Drawings of this present work had the honour to receive his Royal Highness’s most flattering approbation, with gracious permission to lay this Fac Simile before the public.</p>
+<p>However fruitless the attempt to avert the cavils of. criticism, I must not conclude these prefatory observations without endeavouring to anti-cipate some of the objections that I suppose will be urged against this novel application of the most ancient style of ornamented Architecture existing in the world.?</p>
+<p>‘These objections may perhaps be classed under the following heads:</p>
+<p>I: The difference in the climate from whence this style is taken.</p>
+<p>II. The brevity of remarks for so important a subject.</p>
+<p>Ill. The want of positive data and accurate measurement.</p>
+<p>IV. The want of space for its introduction at Brighton.</p>
+<p>V. The costliness of its ornaments and decorations. The first objection will obviously arise from the difference between the climates of India and of England: but this would apply with equal force against the adoption of Architecture from parts of Greece and Italy,’ which are hotter than those mountainous tracts of Hindustan, where the climate differs less from that of England than in the southern provinces near the sea coasts. In answer to the second objection, I shall observe, that this work was not intended as a detailed treatise on Hindustan Architecture, but as an. Kssay describing the reasons for recommending that particular style for a-particular spot; where the confinement of the place, the character of the garden, and other circumstances, justify its adoption; and it is now before the public to judge how far the beauties and advantages of the same style may deserve to be extended to other places. may also observe, that, as there was no occasion to discuss more at length the inapplicability of Grecian or Gothic forms, when both had been previously rejected, it became my duty to compress the subject into the narrowest possible compass. It has frequently been remarked, that a spirit of party and prejudice<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">7</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">8</a></sup></p>
+<p>Vill is so natural to man, that it extends from religion and politics to the arts and sciences of a country.</p>
+<p>Thus, in philosophy, in poetry, and in all the liberal arts, a difference of opinion is supported or condemned with all the zeal of party bigotry.</p>
+<p>The admirers of Grecian Architecture, and those who have studied the ruins of ancient Italy, from the time of Inrco Jones and Sir CuristorHer WReEN to the Artists of the present day, speak with contempt of all other styles, and reproachfully call them Gornic; while those who have directed their attention to the variety and beauty of forms among the old English remains; glory in changing the term Goruic to ancrenT Eneiisn ARCHITECTURE, as a style doing honour to their country.</p>
+<p>Whatever is written in praise of one style, will be condemned by the partisans of the other.</p>
+<p>What then must an author expect, who dares to become an advocate of a style totally different from either? especially where his opinions appear under the high sanction with which the following pages have been honoured! So far, therefore, from regretting the brevity of this work, it may be feared that I have said too much on a subject which few can understand, and in which my own knowledge must have been derived from the representations and drawings of others, and not from an actual view of the existing models.</p>
+<p>‘This naturally leads to the third objection, viz. That there are no certain data for the style recommended; that in our knowledge of Grecian forms, we have the most minute admeasurements of the detail of ancient buildings; that in the Gothic forms we can have recourse to a thousand examples in the remains of various dates; but in that of Hindustan we have few or no details, and those from drawings made by Artists who considered the subject as Painters, and not as Architects.'. This objection I shall answer by observing, that, although the Grecian proportions are nearly reduced to fixed rules, yet such occasional deviations may be discovered in every fragment remaining, that no two writers on the subject exactly agree.</p>
+<p>Therefore in the application of Grecian forms, both in modern Italy and in this country, the correct eye is continually offended by false proportions to suit modern purposes of habitation!</p>
+<p>But in India, the same forms are applied<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">9</a></sup> to buildings of very different sizes, and therefore in adapting the Hindu Architecture to the purposes of European houses, we have only to satisfy the eye of the painter with pleasing forms of beauty, and the eye of the mathematician with the safety of its construction; while that infinite variety of proportions, which this new style admits, may be adapted to every possible purpose, and every kind of material, unfettered by the restraint which so painfully operates in the Grecian or Gothic proportions.* The fourth objection, respecting the want of space, will in some degree be answered by considering the expedients proposed; but this objection arises chiefly from the absurd idea,’ that every house requires to be insulated and surrounded on all sides by its own territory.</p>
+<p>If we consider the Pavillon as a Palace in a large town, we shall find it connected with its garden to the west, open to the Parade towards the north, and to the Steyn towards the south east, and only contiguous to the town by its offices towards the south.</p>
+<p>Since this degree of local freedom is only interrupted by one or two adjoining houses, it is not too much to suppose such a reasonable degree of accommodation, may remove every objection, and give the Pavillon all the space that a Palace in a town can require. The fifth objection which I propose to answer is founded on the costliness of the ornaments that appear at first sight to belong to this style.</p>
+<p>On amore minute investigation it will be found, that the Hindu enrichments are much more simple than they appear, and far less costly than either those of the Grecian or Gothic styles.” I trust it will not be contended, that all external ornaments and enrichments in Architecture are to be abolished; and that the Palaces of our Princes are to resemble the villas of wealthy individuals, who<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">10</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">11</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">12</a></sup> study only internat comfort and magnificence, neglecting all rules of Architecture in the outside of their houses.</p>
+<p>This effect of combined ostentation and ceconomy is exemplified in the vicinity of every wealthy town; where large rooms, with sumptuous furniture, are “ BoxED UP” under the sHEStion of carpenters, builders, and surveyors, who may be ingenious artisans, but who have no science as Architects.</p>
+<p>We are therefore often led to regret that much bad taste is propagated by the fanciful mixture of false Grectan with pseudo Gothic forms. Every individual claims the right of indulging his own taste, in what relates to himself; but in the Public Edifices of a country the honour of the country should be considered.</p>
+<p>If we were to judge from the public buildings of the metropolis, or from the unfurnished state of its Churches and ‘Theatres, we might suppose that there were no funds for their completion, or no Artists competent to the task of adding ornament to utility.</p>
+<p>Buta very different cause must be acknowledged: so soon as such building are in a state to receive the admission fees of their audiences, their purpose is completed.</p>
+<p>They may be considered as manufactories or warehouses for carrying on a species of traffic, and the external appearance is neglected as useless. In this commercial country, wealth is more denerally diffused than good taste; and private gratification more prevalent than national dignity. While, therefore, the security of private property is the chief motive for the only public buildings now erecting in the country, which are prisons and workhouses, we cannot wonder that our Royal Mansions should have more the appearance of workhouses and prisons, than of Palaces worthy the residence of Royalty!</p>
+<p>ig C</p>
+<p>ANT ity</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0019.jpg" alt="Page 19 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1468" height="2102">
+<figcaption><strong>Scan page 19.</strong> Page 19 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0020.jpg" alt="Page 20 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1443" height="2102">
+<figcaption><strong>Scan page 20.</strong> Page 20 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 9–20 of the <a href="https://archive.org/details/designspavillon00rept">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>An Enquiry into the Changes of Taste in Landscape Gardening and Architecture; printed for J. Taylor, 59, Holborn, octavo.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-2">
+<p>Amongst the most obvious effects of sudden wealth in the country, is the change of property from the hereditary lords of the soil to the more wealthy sons of successful Commerce, who do not always feel the same respect, for the antiquity or dignity of venerable Mansions; and although some may have sufficient taste to preserve the original character of such places, yet in general the display of recent expence in the newness of improvement is too prevalent.</p>
+<p>Hence we have continually to regret the mutilation of the old Halls and Manor Houses; where the large bay windows, the lofty open chimneys, and picturesque gables of Queen Elisabeth’s time, give place to the modern sashes and flat roofs, with all the garish frippery of trellis, and canvass, and sharp pointed pea green Gothic porches, or porticos of Grecian columns reduced to the size of bedposts.&#160;<a class="footnote-backref" href="#fnref:p9-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>This remark will be more striking, when exemplified by a comparison between a new place and an old one. In the former, a brick wall or close paling is put so near the road as to leave no margin of waste land, while the old hedgerow thorns and pollard trees are taken away, to make room for young plantations of firs and larch, and Lombardy poplars.</p>
+<p>How different from the ancient manorial domains! where the public road has a broad margin of herbage, enriched with thorns and spreading timber, under whose twisted branches the rough and knotty pale admits a view into the park, where romantic and decaying oaks denote the old proprietor’s taste and preference for picturesque objects, rather than for the intrinsic value of his timber: while, on the contrary, the new possessor, who has perhaps lately paid dearly for the timber, is too often anxious to realise the value of his purchase, by converting to profit every tree that has ceased to grow, and is therefore deemed ripe for the axe.</p>
+<p>vey&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>This error is so common, that there are few places in which the character of a Garden is preserved near the house; and therefore a detached place called the Flower Garden has been set apart occasionally at such an inconvenient distance that it is seldom visited. Among those few in which the Garden Scenery has been admitted to form part of the landscape from the windows, I can only mention, Wilderness, Earl Camden; Bromley Hill, the Right Hon. Charles Long; St. Leonard’s Hill, General Harcourt; Longleat, Marquis of Bath; and Ashridge, Earl Bridgewater. Out of some hundred places, these are all I can recollect where the views from the windows consist rather of Garden than of Park Scenery. Seed&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>The covered Walk and Corridor at Woburn Abbey is the most extensive of the kind in this country.</p>
+<p>It is a shelter from rain at all seasons, and furnishes a line of connexion with the conservatory, flower-house, tenniscourt, stables, riding-house, &amp;c.</p>
+<p>But this is not covered with glass— Among those on a small scale, I may mention the Flower Passage at Mr. Manning’s Villa at Totterige; the Corridor at Earl Sefton’s at Stoke Farm; and the Winter Walk at the Hon. J. B. Simpson’s at Babworth, Nottinghamshire: all which add great comfort to the interior, while they contribute by their exterior to ornament the Garden Scenery.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>Although I gave my opinion concerning the adoption of this new style, and even assisted in the selecting some of the forms from Mr.'T’. Daniell’s collection, yet the architectural department at Sesincot of course devolved to the Brother of the Proprietor, who has displayed as much correctness as could be expected in a first attempt of a new style, of which he could have no knowledge but from drawings, but who has sufficiently exemplified in various parts of his building, that the detail of Hindd Architecture, is as beautiful in reality as it appears in the drawings, and does not shrink from a comparison with the pure Gothic in richness of effect.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Some of the forms here introduced are taken from the ornaments of the subterraneous and excavated remains, which being worked: in the hardest grey granite, were found by Mr. Daniell to be as fresh as if just finished from the chisel of the sculptor; although they are of a date beyond all record, and are mentioned as being found in the same state at the time when Alexander the Great conquered India.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>The Grecian style: was introduced without any attention to the difference of climate; and so rare is the combination of fashion with good taste, or the union of genius with common sense, that even to the present day we see lofty porticos to shade the north side of houses, where the sun never shines; and ballustrades on the tops of houses, where no one can ever walk, and where the slanting roof marks the absurdity.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Although the Works of Mr. Thomas Daniell hitherto published relate to the general forms and picturesque effect of Hind Buildings, yet he has measured many</p>
+<p>of them with such accuracy on the spot, and has collected such ample materials for the detail of this style, that the Architects who have access to them can be at no loss for the minutiz.</p>
+<p>‘These he means to lay before the public; and after the unreserved manner in which he has permitted me to avail myself of his sketches, it would be unpardonable in me to do any thing which might interfere with his future views respecting the detail of Hinda Architecture, of which my knowledge i is chiefly derived from his liberal communications.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>A very trifling departure from the relative proportions in any of the Grecian orders will be detected immediately by a correct and classic observer;</p>
+<p>but the laboured littleness with which some of our Artists have imitated in stone or wood, or plaster, what they found in marble, without any consideration of the difference in the materials, is a melancholy proof of the distinction between genius and science: the one will occasionally dare “ to snatch a grace beyond the reach of art,” while the other will only attend to the feet and inches; and after having studied amidst the finest remains of the ancient world, is as contracted in his ideas as the most ignorant “ Ripley with a rule.”&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>I call this a most absurd idea, because I have so often witnessed the demolition of whole villages, that the mansion may stand in the middle of its park or lawn, to give it imaginary importance; while, on the contrary, many of our ancient Palaces derive true consequence and dignity from being contiguous to the town or village, over which their influence is supposed to extend.</p>
+<p>‘The same mistaken partiality for insulation would perhaps extend to the demolition of Windsor, for being too near the Castle, and of Pall Mall, for being too near St. Jaines’s Palace.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>If we compare the workmanship, whether in stone or in composition, of Grecian mouldings, even when not carved, with the plain fillets and chamfers of the Hindfstan:;</p>
+<p>or the laboured detail of pinnacles and crockets, and perforated battlements of Gothic work, with the ornaments of Hinddstan, which are chiefly turned by a lathe, with very litile carving; the difference in ceconomy will be found greatly in favour of the latter, notwithstanding the general appearance of richness and magnificence in the outline.&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="designs-for-the-pavillon-at-brighton.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: DESIGNS FOR THE PAVILLON AT BRIGHTON">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+DESIGNS FOR THE PAVILLON AT BRIGHTON
+</div>
+</div>
+</a>
+<a href="of-the-situation-character-and-general-outline.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. OF THE SITUATION, CHARACTER, AND GENERAL OUTLINE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. OF THE SITUATION, CHARACTER, AND GENERAL OUTLINE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
