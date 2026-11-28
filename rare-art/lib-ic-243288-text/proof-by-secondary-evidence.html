@@ -1,0 +1,878 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-243288-text/proof-by-secondary-evidence.html">
+<link rel="prev" href="primary-and-secondary-evidence.html">
+<link rel="next" href="notice-to-produce.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>27. PROOF BY SECONDARY EVIDENCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#271-proof-by-secondary-evidence" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+27. PROOF BY SECONDARY EVIDENCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Law of Evidence Applicable to British India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="law-of-evidence-british-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+LAW OF EVIDENCE BRITISH INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-relevancy-of-facts.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. RELEVANCY OF FACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="state-of-mind-or-body.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. STATE OF MIND OR BODY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="course-of-business.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. COURSE OF BUSINESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="admissions.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ADMISSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="irrelevant-confessions.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. IRRELEVANT CONFESSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="information-leading-to-discovery.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INFORMATION LEADING TO DISCOVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="confessions-of-co-accused.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONFESSIONS OF CO-ACCUSED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statement-by-persons-not-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STATEMENT BY PERSONS NOT WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="documents-relating-to-rights-and-customs.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DOCUMENTS RELATING TO RIGHTS AND CUSTOMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="depositions-in-former-trials.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. DEPOSITIONS IN FORMER TRIALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="books-of-account.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. BOOKS OF ACCOUNT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="entry-in-public-record.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ENTRY IN PUBLIC RECORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statements-in-maps.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. STATEMENTS IN MAPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statements-in-law-books.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. STATEMENTS IN LAW BOOKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judgments-in-probate-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. JUDGMENTS IN PROBATE, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judgments-on-matters-of-a-public-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. JUDGMENTS ON MATTERS OF A PUBLIC NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-judgments.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. OTHER JUDGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fraud-collusion-incompetency.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. FRAUD : COLLUSION : INCOMPETENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="experts.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. EXPERTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="handwriting.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HANDWRITING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="character.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHARACTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judicial-notice.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. JUDICIAL NOTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oral-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ORAL EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="documentary-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. DOCUMENTARY EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="primary-and-secondary-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRIMARY AND SECONDARY EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+27. PROOF BY SECONDARY EVIDENCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="proof-by-secondary-evidence.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+27. PROOF BY SECONDARY EVIDENCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#271-proof-by-secondary-evidence" class="md-nav__link">
+<span class="md-ellipsis">
+27.1 PROOF BY SECONDARY EVIDENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notice-to-produce.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. NOTICE TO PRODUCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="attestation.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ATTESTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="records-of-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RECORDS OF EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="documents-admissible-in-england.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. DOCUMENTS ADMISSIBLE IN ENGLAND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maps.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. MAPS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#271-proof-by-secondary-evidence" class="md-nav__link">
+<span class="md-ellipsis">
+27.1 PROOF BY SECONDARY EVIDENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-27-proof-by-secondary-evidence">Chapter 27: PROOF BY SECONDARY EVIDENCE<a class="headerlink" href="#chapter-27-proof-by-secondary-evidence" title="Permanent link">&para;</a></h1>
+<h2 id="271-proof-by-secondary-evidence">27.1 PROOF BY SECONDARY EVIDENCE<a class="headerlink" href="#271-proof-by-secondary-evidence" title="Permanent link">&para;</a></h2>
+<p>Z. reasonable that a party’s right to give evidence should be taken away bythe wilful, negligent, and possibly fraudulent refusal of another to produce a document which the law requires him to produce.</p>
+<p>It may be that the person refusing to produce the original does so at his own peril and is liable to an action for damages in which he may be required to make good to the party calling for a document the loss which he has sustained by its non-production. remedy of this kind would, however, in many cases be illusory.</p>
+<p>Thus a suit for several lakhs of rupees might be dismissed or decreed owing to the inability of the parties to give secondary evidence of a document, while the person in possession of the original against whom an action would lie might be a man of straw,</p>
+<p>On the other hand the danger of collusion must not be overlooked.</p>
+<p>The question, however, next arises whether the act has made any, and if so what, provision for the giving of secondary evidence of documents which the person in possession is ju s tifie d in refusing to produce.</p>
+<p>If, for example, a person summoned to produce a document brings it to Court, as he must(l), but, as he may, objects to its production in evidence on the ground of privilege, being his title-deed, or the like(2 ), and the Judge decides that the objection is a valid one(3), may secondary evidence, in such a case, be given by the party calling for the original, as he would be undoubtedly entitled to do according to the English rule abovementioned ?</p>
+<p>According to the wording of the section, as it now stands, the person so summoned would n ot be a ‘ person legally bound to produce.’</p>
+<p>It has been suggested that in such case he is not qua such production, ‘ subject to the process of the Court ’(4), for he cannot be compelled by the Judge to produce the document. (5 )</p>
+<p>But this is open to the objection that by section 6 6 , clause (6 ), no notice to produce is necessary where a person is ‘ not subject to the process of the Court.’</p>
+<p>And not only is it difficult to suppose that notice would be excused in such a case, but such notice would clearly be necessary in order that the document be produced for adjudication by"the Court on the question of privilege, and moreover the last paragraph to this clause expressly and plainly requires such notice to be given.</p>
+<p>Another con­ struction is that which reads the words ‘ legally bound ’ as meaning legally bound b y virtu e o f the subpoena to produce in C ou rt.</p>
+<p>The clause would in such case include all persons in possession of documents which they are summoned to produce, whether those documents be privileged or not (section 162).</p>
+<p>But this construction is also open to objection.</p>
+<p>‘ Produce ’ ir. this clause seems to mean to produce in evid en ce, for section 162 makes a distinction between ‘ bring­ ing to Court ’ and ‘ production.’</p>
+<p>Further, a person is only legally bound by virtue of a process of C ou rt ; e.g ., a su bpoen a d u ces tecum.</p>
+<p>Process emanating from a party, such as a ‘ notice to produce ’ in its technical and English sense of a ‘ notice by a party or the attorney of such party ’ to the other party or to his attorney, strictly speaking creates no legal obligation.</p>
+<p>The only penalty, if it be one, attached to refusal to produce on such a notice, is that secondary evi­ dence may be given.</p>
+<p>If then ‘ legally bound ’ means legally bound by virtue of the subpoena, it is plainly unnecessary to give a person already affected with notice to produce by virtue of the subpoena any further notice to produce. But the section would then read “ or of any person subpoenaed to produce it and when a fter the n otice mentioned, etc.”</p>
+<p>On the other hand, this argument is weakened by the fact that there has, in respect of another matter, been a clear error of draughtsmanship in the last paragraph of this clause.</p>
+<p>Mr. Markby says that if the word “ not ” has been omitted in the fourth paragraph of cl. (a) then by the express provisions of that section secondary evidence is admissible, and" this is also the English law.(6 )</p>
+<p>By implication,<sup id="fnref:p620-1"><a class="footnote-ref" href="#fn:p620-1">1</a></sup> /tbcTefore, lie would consider secondary evidence inadmissible under the clause as it now stands.</p>
+<p>And this also appears to be the view taken by Mr. Field, who says that “ as section 65, clause (a ), para. 4, admits secondary evidence of the existence, condition or contents of a document only when a p erson legally bou n d to p rod u ce it refuses after notice to do so, it may appear that neither the owner nor any one else can be called to give secondary evidence of a document which the person in possession of it is not legally bound to produce.</p>
+<p>If this be so, it is contrary to the rule of English law, which admits secondary evidence of a document in the hands of a stranger, who is not compellable by law to produce it, and who refuses to do so.” (l)</p>
+<p>If the case is not covered by the words of the section, according to those constructions already given favouring the admissibility of secondary evidence, there has been either an intentional or accidental omission to provide for the admission of secondary evidence under the circumstances mentioned.</p>
+<p>It is difficult to assign any reason for its intentional omission.</p>
+<p>For the effect of such omission should be to establish a rule contrary to English law, and to the general principles controlling the reception of secondary evidence, which might in many cases cause serious and unreasonable injury to a litigant.</p>
+<p>If, there­ fore, it be held that this section does not make provision for the case mentioned, it may perhaps nevertheless be held upon the English cases and the general principles and considerations adverted to, that where a person is justified in refusing to produce a document on the ground of privilege, secondary evidence may be given by the party calling for the document, for he has, in the words of Parke, 11(2), done everything in his power to obtain it.(3)</p>
+<p>It is also appre­ hended that the rule with regard to documents, the subject of lien, is the same under this Act as it is in England.(4)</p>
+<p>Whore oral evidence was given to prove the contents of a letter, which was neither produced nor called for, but no objection was raised to the giving of the evidence, held that this was secondary evidence of the contents of a document and. could not be given without satisfying the conditions of this section.</p>
+<p>Section 6 6 rendered it legally inadmissible, although no objection was raised to the giving of it. (5)</p>
+<p>This decision is unsustainable, and has been dissented from. (6 )</p>
+<p>It fails to draw the distinction between evidence which is irrelevant and relevant evidence proved in a particular manner without objection.</p>
+<p>An objection to the irregularity of proof should not be entertained in the Appellate Court where no objection on this head has been taken in the Court of first instance. (7)</p>
+<p>C L A U S E (B ).</p>
+<p>O ral admissions of the contents of documents are ordinarily inadmissible, unless and until the party proposing to prove them shows that he is entitled to give secondary evidence. (8 )</p>
+<p>The present clause, however, provides that a written admission is receivable as proof of the existence, condition, or contents of a document, even though the original is in existence, and might be, but is (1) Field. Ev., 6th Ed., 423.</p>
+<p>(6) Kishori Lai v. Rakhal Das, 31 C., (2) See Hibbcrd v. Knight, 2 Ex., 12</p>
+<p>155</p>
+<p>(1903).</p>
+<p>Approved in Ram Lochan ante.</p>
+<p>Misra v. Pandit Harmath Misra, 1 1 at. (3) But see also Field, Ev.. 6th Ed., 423;</p>
+<p>606, approving Chimnaji Gomnd Godbole Cunningham, F.v.. 213.</p>
+<p>v. Dltinkar Dhandev Godbole, 11 B., 320; (4) V. ante, p. 512.</p>
+<p>L,akshm am Govind v. Amrit Copal, 24 B., (5) Kameshwar Pcrshad v. Amanutulla,</p>
+<p>591.<sup id="fnref:p621-1"><a class="footnote-ref" href="#fn:p621-1">2</a></sup><sup id="fnref:p621-2"><a class="footnote-ref" href="#fn:p621-2">3</a></sup> not, produced.(l)</p>
+<p>The written admission is the secondary evidence admissible in the case mentioned in this clause.(2)</p>
+<p>This clause will not apply or avail a party where the original document is inadmissible for want of a stamp(3) or of registration.(4)</p>
+<p>In the undermentioned criminal case(5) it was held that inasmuch as the record of the statement of the accused was not admissible, secondary evidence thereof could not be given ; the Court observing as follows — “ Reference is made by the Sessions Judge to section 65 of the Evidence Act, the words appearing in clause (b) of that section being quoted : but for the reasons above stated, I am of opinion that it was not open to the Magistrate to procure an admission in writing— if the affixing of his mark to the whole statement by the accused can be held to constitute an admission in writing for this purpose— in respect of the contents of the previous statements.”</p>
+<p>This clause must be read with section 22.</p>
+<p>The result seems to be this :— The written admission may always be proved.</p>
+<p>The oral admission can only be proved in the cases stated in section 65, (a), (c) and (d ).</p>
+<p>Of course, admissions as to the contents of documents are frequently made by the parties or their pleaders at the hearing.</p>
+<p>The reference now under consideration has no appli­ cation to such admissions(6 ) which are governed by section 58.</p>
+<p>The admis­ sions spoken of in sections 22 and 65 are evidentiary admissions.</p>
+<p>Admissions under section 58 dispense with proof.</p>
+<p>C L A U S E (C ).</p>
+<p>When the original has been destroyed(7) or lost(8 ) or when the party offering evidence of its contents for any other reason, not arising from his own default or neglect, produces it in reasonable time(9), any(10) secondary evidence of the contents of the document is admissible.</p>
+<p>“ If the instrument be des­ troyed or lost, the party seeking to give secondary evidence of its contents must give some evidence that the original once existed (1 1 ) and must then either prove its destruction positively(1 2 ) or at least presumptively, as by showing that it has been thrown aside as useless(13), or he must establish its loss, by proof that a search has been unsuccessfully made for it, in the place or places where it was most likely to be found.</p>
+<p>What d egree o f d ilig en ce is necessary in the search cannot easily be defined, as each case must depend much on its own peculiar circumstances(14) but the party is generally expected to show that he has, in good faith, exhausted in a reasonable degree all the sources of inform­ ation and means of discovery, which the nature of the case would naturally (1; Cunningham, Ev., 214; Phillips and</p>
+<p>(8) See Hurrish Chunder v. Prosunna Arn.. Ev., 325, 320; Goss v. Quinton, 3</p>
+<p>Coomar, 22 W. R., 303 (1874); in the M. &amp; G., 285.</p>
+<p>matter of a Collision between the ' Ava ’ (2) See last para, but two of s. 65.</p>
+<p>and the ' Brcnhilda,’ 5 C., 568</p>
+<p>(1879); (3) Damodar</p>
+<p>1 egannath v.</p>
+<p>Khcttur Chunder v. Khettur Paul, 5 C.,</p>
+<p>Atmaram Babaji, 12 B., 443, 446 (1888).</p>
+<p>886; Roopmonjooric Chowdlirancc v. Ram (4) Divethi</p>
+<p>Call, 1</p>
+<p>145</p>
+<p>(1864);</p>
+<p>Varada</p>
+<p>Krishnasami</p>
+<p>Luchman Ayyangar, 6 M., 117 (1882); Samhayya v.</p>
+<p>Singh v. Puna, 16 C., 755, 756 (1889). Gangayya, 3 M., 308 (1890).</p>
+<p>(9) See</p>
+<p>Womesh</p>
+<p>Chunder v. Shama (5) R. v. Viram, 9 M„ 234, 240 (1886).</p>
+<p>Sundari, 7 C„ 98, 100 (1881) and post. (6) Markby, Ev., Act, 59.</p>
+<p>(10) v. pp. 517—518, post• (7) See Syed Abbas v. Yadeem Rainy,</p>
+<p>(11) Doe v. IVittcomb, 6 Ex. R., 601, 3 Moo. 1. A., 156 (1843) ; Luchmeedhur</p>
+<p>605, 606. Pattuck v. Raghoobur Singh, 24 W.</p>
+<p>(12) See Mufeesooidcen Kazec v. .le cr 284, 285 (1874),</p>
+<p>[.destruction of record</p>
+<p>Ah, 1 W. R., 212, 213 (1864). during the mutiny]; Kunneth Odanga v.</p>
+<p>(13) R. v. Johnson, 7 East., 66 ; 29 How. Vayoth Palliyil, 6 M., 80 (1882) ; Muham-</p>
+<p>St. Tr., 437—440, S. C. mad Abdul v. Ibrahim, 3 Bom. II. C. R-,</p>
+<p>(14) Brewster v. Sewell, 3 B. &amp; A., 303; A. C. T., 160, 162. 163 (1866) ; Krishna</p>
+<p>Gully v. Bp. of Exeter, 4 Bing., 298.</p>
+<p>See Kishori v. Kishori Lai, 14 C.</p>
+<p>489, 490</p>
+<p>Pardoe v. Price, 13 M. &amp; W., 267; R v-</p>
+<p>Gordon, 25 L. J., M. C., 19. Sagfely to establish a reasonable presumption of the loss of the instrument, and as this is a preliminary inquiry addressed to the discretion of the Judge(2), the party offering secondary evidence need not on ordinary occasions have made a search for the original document, as for stolen goods, nor be in a posi­ tion to negative every possibility of its having been kept back. (3)</p>
+<p>If the document be important, and such as the owner may have an interest in keeping, or if any reason exist for suspecting that it has been fraudulently withheld, a very strict examination will properly be required ; but if the paper be supposed to be of little or no value, a very slight degree of diligence will be demanded, as it will be aided by the presumption of destruction or loss, which that cir­ cumstance affords.” (4)</p>
+<p>It is not necessary that the search should be recent or made for the purpose of the trial(5 ), though it will be more satisfactory if the search be made shortly before the trial.</p>
+<p>Hearsay evidence of the answers given by persons likely to have had the document in their custody is admis­ sible.(6 )</p>
+<p>Where there is one person chiefly interested in a document, enquiry should be made of him ; where two persons have an equal title to its custody, as a lessor and lessee, enquiry should be made of both; though perhaps such strictness is not legally necessary.(7)</p>
+<p>If the party entitled to the custody of the document be dead, enquiries should generally be made of his heirs and representatives, though such steps will not be necessary should it appear that another party is in possession of the papers of the deceased.(8 )</p>
+<p>It has been already observed that before copies of other secondary evidence will be admis­ sible there must be evidence of a search for the originals.(9)</p>
+<p>Whether or not sufficient proof of search for, or loss of, an original document, to lay ground for the admission of secondary evidence, has been given, is a point proper to be decided by the Judge of first instance and is treated as depending very much on his discretion.</p>
+<p>His conclusion should not be overruled, except in a clear case of miscarriage.(1 0 )</p>
+<p>Where the plaintiff stated the accidental destruction of a document and prayed leave to put in evidence a registered copy, which the Court allowed, and at the same time ordered the fragments of the original bond to be produced, which was done, and the Court admitted the registered copy as evidence, the Judicial Committee reversed this finding, on the ground that the registered copy, in the absence of satisfactory evidence of the destruction of the original bond, was improperly admitted as secondary evidence.</p>
+<p>There was nothing to show that the fragments produced were fragments of the original. (11)</p>
+<p>In a suit by the purchaser of a debt, the plaintiff stated that in 1873, A executed a bond in favour of B to secure the repayment of Rs. 1,000, and that he had pur­ chased the interest of B , at a sale in execution of a decree against him.</p>
+<p>The plaintiff now sued A upon the bond, making B a party.</p>
+<p>At the trial, A denied the execution of the bond, and it was not produced by the plaintiff who, having (1) R. v. Saffron Hill, 22 L. J., M. C.,</p>
+<p>1 ; R. v. Kenilworth, 7 Q. B., 642; Taylor, and</p>
+<p>See Moriarty v. Gray, 12 Ir. Law R.. N. S.,</p>
+<p>(9) M eer Vsdoollali v. Mussumat Beeby, (3) McGahcy v. Alston, 2 M. &amp; W.,</p>
+<p>1 Moo. I. A., 41 (1836) ; Bhubancshzvari 214; Hart v. Hart, 1 Hare, 9.</p>
+<p>Dcbi v. Harisaran Surma, 6 C., 723, 724 (4) Taylor, Ev., § 429; Gathercole v.</p>
+<p>(1881) Krishna Kislwri v! Kishori Lai, 14 Miall, 15 M. &amp; W., 319, 322, 329, 330,</p>
+<p>C., 490 (1887); Harripriva Dcbi v. Ruk- 335, 336; Brewster v. Swell, 3 B. &amp; A., mini Dcbi, 19 C., 438 (1S92). 299, 300, 303; Kensington v.</p>
+<p>higlis,</p>
+<p>(10) Haripriya Dcbi v. Rufthiini Dcbi, Hast., 278; R. v. East Fairlcv, 6 D. &amp; R.,<sup id="fnref:p623-1"><a class="footnote-ref" href="#fn:p623-1">4</a></sup> ,wt^&gt;®erve&lt;i R with notice to produce, tendered secondary evidence of its contents, B was not examined as a witness, and no evidence was given of the loss or des­ truction of the bond.</p>
+<p>It was held by Pontifex and Morris, JJ. (Prinsep, J., dissenting), that secondary evidence was not admissible.(1 )</p>
+<p>Secondary evidence of the contents of a document requiring execution, which can be shown to have been last in proper custody, and to have been lost, and which is more than 30 years old may be admitted under this clause and section 90, p o st, without proof of the execution of the original. (2 )</p>
+<p>In the Court of Probate where a will itself has, after the death of the testator, been irretrievably lost or destroyed, if its su b stan ce can be distinctly ascertained (either by the original instructions, by copy of the will, or even by the recollection of witnesses who have heard it read), probate may be granted of a copy embodying such substance.(3 )</p>
+<p>It was held prior to the Act that when a party himself fraudulently des­ troys a document he is not entitled to give secondary evidence of it.(4)</p>
+<p>But a party in possession of a document cannot refuse to produce it and give second­ ary evidence because the document has been in the possession of the opposite party who might have, or had, tampered with it.(5 )</p>
+<p>The second portion of this clause deals with the case of a person, who bv no fault of his own, is unable to procure the production of the original.</p>
+<p>It has been said that perhaps under this portion of the clause [if the word ‘ not ’ has been omitted from the penultimate paragraph of clause (a)]​(6 ), a party might give secondary evidence of a document which a person having n o legal right to refuse the production of, nevertheless refuses on notice to produce.^)</p>
+<p>If the party interested in the production of a document appears after diligent efforts to have had difficulty in producing it, the Court ought to give him more time.(8 )</p>
+<p>It is not enough for a party desirous of adducing secondary evidence of the contents of a document which ought to have been registered, to show that he cannot pro­ duce it because it is not registered : he must show that its non-registration was not due to any fault or want of diligence on his part, or he must shew that the party against whom he desires to use it was guilty of such fraud in the matter of non-registration that he cannot be allowed to object on that ground to the production of the secondary evidence.(9)</p>
+<p>In the undermentioned case(10) it became necessary to prove that in July 1877 certain immovable property vested in one K S as a purchaser at an auction-sale.</p>
+<p>A certified copy under section 57 of the Registration Act was tendered and objected to.</p>
+<p>The case was remanded by the Appellate Court in order that a subpoena d u ces tecum might be served on K 8 , the Court observing that if the party seeking the production of the document could not compel I i 8 t o produce it and could show that- the non-production was not due to his own default or neglect, then secondary evidence could be given under this clause ; and in such "a case by section 57 of the Registration Act a copy of the entry made in the registrationrecord was admissible.</p>
+<p>A n y secondary evidence may be given in this case.(II)</p>
+<p>So where a reg is­ tered deed of sale had been lost, it was held that oral evidence of the transaction 0 ) Womesli Chunder v. Shama Sundari, mud, 1 Bom. H. C. R., A.</p>
+<p>177<sup id="fnref:p624-1"><a class="footnote-ref" href="#fn:p624-1">5</a></sup><sup id="fnref:p624-2"><a class="footnote-ref" href="#fn:p624-2">6</a></sup><sup id="fnref:p624-3"><a class="footnote-ref" href="#fn:p624-3">7</a></sup></p>
+<p>be received, and that it was not necessary to insist upon the production o£ a certified copy.(l)</p>
+<p>And in the undermentioned case it was held that oral evidence was admissible to prove the contents of a written acknowledgment which had been lost.</p>
+<p>In this case it was said by Channell, J., that a Judge should carefully scrutinize such evidence, following the analogy of claims against the estate of a deceased person which are often disallowed unless corroborat­ ed. (2 )</p>
+<p>Where a deed has been executed and lost or destroyed, it is not neces­ sary that the witnesses called to give oral testimony of its contents should be attesting witnesses ; if they have seen and know the contents of the deed it will be sufficient, provided the Court gives credit to them and is satisfied of the due execution. (3)</p>
+<p>C L A U S E (D ).</p>
+<p>Secondary evidence may be given when the production of the original is either physically impossible or highly inconvenient.</p>
+<p>Thus inscriptions on walls(‘i) and fixed tables, mural monuments, gravestones(-5), surveyor’s marks on boundary trees, notices fixed on boards to warn trespassers, and the like, may be proved by secondary evidence, since they cannot conveniently, if at all, be produced in Court.</p>
+<p>For instance, on one occasion, a man was convicted of writing a libel on the wall of the Liverpool gaol, on more proof, of his hand­ writing.</p>
+<p>In order, however, to let in this description of secondary evidence, it must clearly appear that the document or writing is affixed to the freehold, and cannot be easily removed;</p>
+<p>and, therefore, where a notice was merely suspended to the wall of an office by a nail, it was considered necessary to produce it at the trial.</p>
+<p>If, too, a document be deposited in a foreign country, and the laws or established usage of that country will not permit its removal, secondary evidence of the contents will be admitted, because in that case, as in the case of mural inscriptions, it is not in the power of the party to produce the origi­ nal.(6 )</p>
+<p>Any secondary evidence of the contents of the original is here ad­ missible.(7)</p>
+<p>C L A U S E (E ).</p>
+<p>Secondary evidence may be given when the original is a public document within the meaning of section 74.(8)</p>
+<p>This provision is intended to protect the originals of public records from the danger to which they would be exposed bv constant production in evidence.(9)</p>
+<p>In this case a certified copy(lO) of the document is admissible ; but other secondary evidence of the contents has been admitted under cl. (&lt;7 ).(11)</p>
+<p>But this provision applies only when the public (1) Hurish Chunder v. Prosttnno Cooapprehended that the ease would come<sup id="fnref:p625-1"><a class="footnote-ref" href="#fn:p625-1">8</a></sup><sup id="fnref:p625-2"><a class="footnote-ref" href="#fn:p625-2">9</a></sup> V document is still in existence on the public records, and does not interfere with the general rule in clause (e) that any secondary evidence may be given when the original has been destroyed or lost.(l)</p>
+<p>A certificate of sale granted under the Civil Procedure Code, Act V III of 1859, and before section 107 of Act X II of 1879 was enacted, is a document of title, but is not a public document so as to allow secondary evidence of it to be given under this clause. (2)</p>
+<p>A certified copy of a ru b a k a ri is admissible. (3)</p>
+<p>See further p. 509, an te, as to cases in which two causes for non-production of the original are combined, and notes, to s. 8 6 , 'post.</p>
+<p>C L A U S E (F ).</p>
+<p>When the original is a document of which a certified copy is permitted by this Act(4), or by any other law in force in India(5), to be given in evidence, a certified copy is the only evidence admissible (but v. p o st).</p>
+<p>The words “ to be given in evidence ” mean to be given in evidence in the first instance without having been introduced by other evidence.(6 )</p>
+<p>A registered deed of sale is not a document of which a certified copy is permitted by law to be given in evidence in the first instance without having been introduced by other evidence. Section 57 of the' Registration Act only shews that when secondary evidence has in any way been introduced, as by proof of the loss of the original document, a copy certified by the registrar shall be admissible for the purpose of proving the contents of the original ; that is, it shall be admitted without other proof than the Registrar’s certificate of the correctness of the copy, and shall be taken as a true co p y ; but that does not make such a copy a document which may be given in evidence without other evidence to introduce it.(7)</p>
+<p>Section 8 6 of this Act contains an instance of documents to which this clause seems to refer.(8 )</p>
+<p>The Bankers’ Books Evidence Act (X V III of 1891) is an instance of an Act, other than the present one, which permits certified copies of original documents to be given in evidence.(9)</p>
+<p>So also under the Powers of Attorney Act a certified copy of an instrument deposited shall without further proof be sufficient evidence of the contents of the instrument and of the deposit thereof in the High Court. (10)</p>
+<p>And as to production of verified copies of entries in business books, see Civil Procedure Code, 0 . X I, r. 19.(11)</p>
+<p>Although the section provides that in clause (/) a certified copy of the document, but no other kind of secondary evidence is admissible, yet in a case, falling under clause (/) and also under clause (a) or (c) of the same section, any secondary evidence is admissible.(1 2 ) (1) Kunneth v. Vayoth, note (9), supra;</p>
+<p>correct copy of some document registered see also In the matter collision in the office, this circumstance does not between the " Ava " and the " Brcnhilda,”</p>
+<p>make that registered document evidence or S C., 568</p>
+<p>(1879);</p>
+<p>Sing v.</p>
+<p>render it operative against the persons who</p>
+<p>Bishendyal</p>
+<p>Khadecma, Marshall’s Rep., 213 appear to be affected by its terms. Musst. (1862).</p>
+<p>document registered in and brought from (2) Vasanji v. Haribhai, 2 Bom. L. R., a public registry office requires to be proved 533 (1900), per Candy, J.</p>
+<p>when it is desired that it should be used (3) Radhanath Kabarta v. Emperor, 22 as evidence against any party who does C. W. N., 742; s. c., 19 Cr. L. J., 769.</p>
+<p>not admit it, quite as much as if it came (4) See s. 78: and as to this clause, out of private custody.</p>
+<p>Saikh Faiz v.</p>
+<p>Lai, 14 C., 491</p>
+<p>Omedee Singli, 21 W. R., 265</p>
+<p>(1879). Krishna Kishori V. Kishori (1887).</p>
+<p>(8) Hurrish Chundcr</p>
+<p>Prosunno (5) E g., Act XVIII of</p>
+<p>1891</p>
+<p>(The</p>
+<p>Coomar, supra. Bankers’ Books</p>
+<p>Evidence Act), v. post,</p>
+<p>(9) Act XVIII of 1891, s. 4:</p>
+<p>see see also Woodroffe and Ali’s</p>
+<p>Civ.</p>
+<p>Appendix to last Edition. Code, O. XLV, r. 15, 2nd Ed., p. 1343.</p>
+<p>(10) Act VII of 1882, s. 4, cl. (d). (6) Hurrisli</p>
+<p>Cliunder</p>
+<p>Prosunno</p>
+<p>(11) P. 797.</p>
+<p>(2nd. F.d.). Coomar, 22 W. R., 303 (1874).</p>
+<p>(12) In the matter of a collision between (7) Hurrish</p>
+<p>Cliunder</p>
+<p>Prosunno the " A va’’ and the " Brenhitda," 5 C., 568 Coomar, 22 W.</p>
+<p>C1874);</p>
+<p>and although such a copy may be taken as a This provision is for the saving of public time.</p>
+<p>If the point to be ascer­</p>
+<p><em>Scan pages 620–626 of the <a href="https://www.indianculture.gov.in/rare-books/title=Law_of_Evidence_Applicable_to_British_India/nid=243288">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p620-1">
+<p>(1) S. 162, post.</p>
+<p>ii, 892. (2) See ss. 130, 131, pc,it.</p>
+<p>(S) S, 165, post. (3) S. 162.</p>
+<p>(6) Markby, Ev. Act 94, (4) Whitley Stokes Anglo-Indian Codes&#160;<a class="footnote-backref" href="#fnref:p620-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p621-1">
+<p>C.. 53 (1898) ; s. c., 2 C. W. N., 649;</p>
+<p>Notes to s. 5, ante</p>
+<p>Objections Rampini, J., observing that “ there is no</p>
+<p>parties,</p>
+<p>and</p>
+<p>Shohsadi _ law in this country that the absence of</p>
+<p>for India. objection to evidence, which is legally&#160;<a class="footnote-backref" href="#fnref:p621-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p621-2">
+<p>C., 1059; L. R., 34 I- A., inadmissible, makes it admissible.”</p>
+<p>^2 ante.&#160;<a class="footnote-backref" href="#fnref:p621-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p623-1">
+<p>C.. 843 (1892):</p>
+<p>see also</p>
+<p>Shooktam 153 ; Freeman v. Arkell, 2 B. &amp; C., 494. Sookul v. Ram tall, 9 W. R., 249 (1868). (5) Fits v. Rabbits, 2 M. &amp; Rob., 60; (H ) Syud Abbas v. Yadeem Ramy, 3 Taylor, Ev., [Skt.] 435. Moo. I. A., 156 (1843). (6) R. v. Braintree, 28 L. J., M. C.»&#160;<a class="footnote-backref" href="#fnref:p623-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p624-1">
+<p>C„ 98 (1881).</p>
+<p>(1864). (2) Khettur Cliunder v. Khettur Paul, S</p>
+<p>(5) Him I.all v. Ganesh Prasad, 4 A., C., 886 (1880); 6 C. R. R., 199.</p>
+<p>406, 411 (1882). (3) Taylbr, Ev., [Skt.] 436, and cases there</p>
+<p>(6) v, ante. p. 513, note (1)- cited, and see Harris v. Knight, L. R., 15</p>
+<p>(7) Norton, Ev., 247, 248. P. D., 170; Woodward v. Goulstonc, L. R-,</p>
+<p>(8) Wueccr Ali v. Kalee Coomar, 11 W.&#160;<a class="footnote-backref" href="#fnref:p624-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p624-2">
+<p>Ap. Cns.. 469; Sugden v. St. Leonards,</p>
+<p>R., 228 (1869).&#160;<a class="footnote-backref" href="#fnref:p624-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p624-3">
+<p>P. D„ 154; see Act X of 1865 (Indian</p>
+<p>(9) Kumeeeooddcen Holdar v. Rajjub Succession), ss. 208, 209; Phipson, Ev.,</p>
+<p>Ali, 9 W. R., 528 (1868). 5th Ed., 306.</p>
+<p>See notes on ss. 101— 104,</p>
+<p>(10) Vasanji v. Haribhai 2 Bom. L. R-, post, sub voc. "W ills.”</p>
+<p>533 (1900). (4) Sheikh Abdulla v. Sheikh Muhatn-</p>
+<p>(11) S. 65. 303 (1874). within the purview of the third paragraph of (2) Read v. Price (1909), 1 K. B., 577. cl. (a), because the document woidd under (3) Syud Lootfoollah Mussamat the circumstances given be in the posses- ATusccbun, 10 W. R., 24 (1868). sion or power of a person or persons out (4) See s. (definition&#160;<a class="footnote-backref" href="#fnref:p624-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p625-1">
+<p>docu-</p>
+<p>of reach or not subject to the process of ment 1-</p>
+<p>the Court. (5) See s. 32, cl. (6), ante.</p>
+<p>(7) S. 65. (6) Taylor, Ev., [Skt.] 438, and authorities</p>
+<p>(8) See Notes to s. 74, post: so an there cited.</p>
+<p>The case last cited in the</p>
+<p>examined copy of a quinquennial register text would not strictly come within the</p>
+<p>was held to be evidence without the r ! oduewording of s. 65, clause (d), which refers</p>
+<p>tion of the original: Sreemuty Oodoy v. to originals not easily movable;</p>
+<p>the</p>
+<p>Pishonath Putt, 7 W. R„ 14 (1867).</p>
+<p>See instance</p>
+<p>given</p>
+<p>the</p>
+<p>originals</p>
+<p>are</p>
+<p>not</p>
+<p>this</p>
+<p>clause</p>
+<p>Krishna</p>
+<p>Kishori v. movable at all.</p>
+<p>In Whitley Stokes’ Anglo-</p>
+<p>Kishori l.al, 14 C., 491 (1877). Indian Codes ii, 892, it is suggested that</p>
+<p>(9) Kunneth Odangal v. Vayoth Palliyil,&#160;<a class="footnote-backref" href="#fnref:p625-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p625-2">
+<p>M.. 80, 81 (1882) ; Doc v. Ross, 7 M such a case is not provided for unless perhaps by the latter part of cl. (c).</p>
+<p>But it</p>
+<p>&amp; W.. 106. can hardly be said that the original cannot</p>
+<p>(101 See ss. 76. 77, post. be produced in reasonable time when it</p>
+<p>(11' bandar</p>
+<p>Kuar</p>
+<p>Chamheshnar cannot be produced at</p>
+<p>time.</p>
+<p>It is</p>
+<p>Prasad Narqi„ Singlt (1907), 34 C„ 293.</p>
+<p>any&#160;<a class="footnote-backref" href="#fnref:p625-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="primary-and-secondary-evidence.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 26. PRIMARY AND SECONDARY EVIDENCE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+26. PRIMARY AND SECONDARY EVIDENCE
+</div>
+</div>
+</a>
+<a href="notice-to-produce.html" class="md-footer__link md-footer__link--next" aria-label="Next: 28. NOTICE TO PRODUCE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+28. NOTICE TO PRODUCE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
