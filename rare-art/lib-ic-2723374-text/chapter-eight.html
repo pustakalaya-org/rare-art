@@ -1,0 +1,711 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-2723374-text/chapter-eight.html">
+<link rel="prev" href="chapter-seven.html">
+<link rel="next" href="chapter-nine.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. Chapter Eight - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-chapter-eight" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Fine Art in India & Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-fine-art-in-india-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF FINE ART IN INDIA & CEYLON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-its-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INDIA AND ITS ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter Three
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-five.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Seven
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-eight.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-eight" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Chapter Eight
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter Nine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter Twelve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter Thirteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fifteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-eight" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 Chapter Eight
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-chapter-eight">Chapter 8: Chapter Eight<a class="headerlink" href="#chapter-8-chapter-eight" title="Permanent link">&para;</a></h1>
+<h2 id="81-chapter-eight">8.1 Chapter Eight<a class="headerlink" href="#81-chapter-eight" title="Permanent link">&para;</a></h2>
+<p>TH E EA R LY SCHOOLS OF IN D IAN PA IN TIN G</p>
+<p>Part I. A JA N T A AN D BAGH very few, people realize that the art of painting in India and Ceylon Long history has a long history, illustrated by extant examples ranging over a period of painting in India .A.</p>
+<p>exceeding two thousand years, and that during the so-called Dark Ages</p>
+<p>Indian and Ceylonese painters attained a degree of proficiency not eyon, matched in Europe before the fourteenth or fifteen century. Nevertheless, such are the facts. In this chapter and the next following the history of the art in India and Ceylon, so far as its practice was dominated by Hindu ideas, will be traced from the earliest times of which there is record until the present day; but, unfortunately, the incompleteness of the record compels the historian to leave many gaps in his narrative. The widest of those gaps lies between the close of the Ajanta series in the seventh and the introduction of the Indo-Persian style by Akbar in the sixteenth century. During that long period of more than nine hundred years hardly anything definite is known concerning the productions of Indian and Ceylonese painters. The ancient literature of India and Ceylon contains many references to Literary evidence, pictorial art, the earliest, perhaps, being those in books of the Pali Buddhist canon dating from some three or four centuries before the Christian era. Several passages in those books tell of pleasure-houses belonging to the kings of Magadha and Kosala in Northern India as being adorned with painted figures and decorative patterns, presumably similar to the earliest known frescoes in Orissa and at Ajanta.' Painted halls are also mentioned in the Ramayana; and allusions to portraits are frequent in the dramas of Kalidasa and his successors from the fifth to the eighth century after Christ. The Ceylonese chronicle, the Mahavamsa, composed probably in the fifth century, tells of the mural paintings decorating the relic-chamber of the Ruwanweli dagaha constructed by King Dutthagamini about 150 B.c. The testimony of native writers is confirmed by that of the Chinese pilgrims in the fifth, sixth, and seventh centuries, who notice several examples of celebrated Buddhist pictures; and by Taranath, the Tibetan historian of Buddhism, who, when writing at the beginning of the seventeenth century, ascribes the most ancient pictures to the gods, and declares that they were so marvellous as to bewilder beholders by their realism.*<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">1</a></sup></p>
+<p>le literary evidence thus summarily indicated would alone amply prove Range in the early and continuous practice of the painter’s art in both India and Ceylon; time^of but it is unnecessary to labour the proof from books, because evidence of a more satisfactory kind is furnished by the considerable surviving remains of ancient painting from the second century before Christ; which, even in their present fragmentary and mutilated state, enable the modern critic to appraise the style of the early Indian artists, and to recognize the just claim of the art of India and Ceylon to take high rank among the ancient schools of painting. We will now proceed to give in this chapter an account of the extant remains of Indian and Ceylonese painting from the second century before Christ to the middle of the seventh century of the Christian era. The oldest Indian pictures are found in the Jogimara Cave of the Ramgarh The oldest Hill to the south of the Mirzapur District now attached to the Central Provinces, pamtmgs. These pictures, apparently executed in the customary Indian method of fresco, which will be explained presently, are divided into concentric circles by bands of red and yellow, sometimes enriched with a geometrical design, these circles seemingly being again subdivided into panels. The general nature of the subjects of the four best preserved panels can be understood from the following brief description: A. In the centre a male figure is seated under a tree, with dancing girls and Description, musicians to the left, and a procession, including an elephant, to the right. B. This panel exhibits several male figures, a wheel, and sundry geo­ metrical ornaments. C. One half of this panel merely shows indistinct traces of flowers, horses, and clothed human figures. In the other half is seen a tree having a bird and apparently a nude child in its branches, while round the tree are grouped other nude human figures, wearing their hair tied in a knot on the left side of the head. D. The upper part of one half of this panel contains a nude male figure seated and attended by three clothed men standing, with two similar seated figures and three more attendants on one side. In the lower part are depicted a house with the horseshoe or so-called chaitya window, an elephant, and three clothed men standing in front. Near this group are shown a chariot drawn by three horses and surmounted by an umbrella, and a second elephant with an attendant. In the second half of the panel the figures are generally similar in character. The early date of the paintings, which are fairly well preserved, is attested Date and by inscriptions, evidently contemporary, and by the style, which recalls that of the sculptures at Sanchi and Bharhut. They probably date from, the second century, and cannot well be later than the first century before Christ. The subjects cannot be interpreted at present, but the nudity of the principal figures suggests a connexion with the Jain rather than the Buddhist religion, if the cave and paintings had any religious significance, which is doubtful. As regards technique, the designs are painted usually in red, but occasionally in black, on a white ground. The outlines of the human and animal figures are drawn in black. Clothing is white with red outlines, hair is black, and eyes are white. Yellow appears in the dividing bands only, and blue does not seem to occur.^ The Story of the art of painting in India is continued by the celebrated Topography. frescoes of the Ajanta caves in the west, ranging in date from about A.D. 50 or earlier, to about the sixth century, a period of some six or seven centuries, and constituting the most important mass of ancient painting extant in the world, Pompeii only excepted. The caves, twenty-nine in number, are ‘ex­ cavated in the face of an almost perpendicular scarp of rock about 250 feet high, sweeping round in a curve of fully a semicircle, and forming the north or outer side of a wild and lonely glen, down which comes a small stream’. This glen or ravine, a scene of great natural beauty and perfect seclusion, admirably adapted for a monastic retreat, is situated about three and a half miles south-west from Phardapur, a small town in the Nizam’s Dominions, standing at the foot of a pass across the Indhyadri Hills, which divide the table­ land of the Deccan from the Khandesh District in the Tapti valley, and four miles WN W. from the town of Ajanta, not far from the battle-field of Assaye. ‘The caves extend for a distance of about 600 yards from east to west round The caves. the concave wall of amygdaloid trap which hems in the stream on its north or left side, and vary in elevation from about 35 to 100 feet above the level of the torrent.’ The numbers by which authors have agreed to designate them begin at the east end. Four of the excavations. Nos. IX, X, XIX, and XXVI, are churches (the so-called chaityas), the rest being monastic resi­ dences, the viharas of English writers. Some have never been completed. The principal works are elaborate architectural compositions, executed in the solid rock, the nature of which is very inadequately expressed by the term ‘ caves ’. In 1879 paintings to a greater or lesser extent remained in sixteen caves, Extwit and p a S g ^</p>
+<p>VII, IX, X, XI, XV, XVI, XVII, XIX, XX, X X I, X X II, and XXVI. The most important fragments were then to be seen in nine caves. Nos. I, II, IX, X, XI, XVI, XVII, X IX , and XXI, those in Cave XVII being the most extensive.^ The most ancient excavations. Nos. V III, X II, and X III, have no paintings. No. X III, perhaps the earliest of all, has polished walls, and may date from 200 b.c. Six of the caves. Nos. VIII, IX,<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">2</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">3</a></sup><sup id="fnref:p158-3"><a class="footnote-ref" href="#fn:p158-3">4</a></sup><sup id="fnref:p158-4"><a class="footnote-ref" href="#fn:p158-4">5</a></sup></p>
+<p>early Hinayana form of Buddhism, and may be considered to cover a period of about three and a half centuries from 200 b .c . to a .d . 150. All the others were dedicated to the Mahayana forms of worship. Nos. VI and V II may be assigned to the century between a .d . 450 and 550. The rest, namely Nos. X IV to X X , X X I-X X IX , and I-V seem to have been excavated between c. A .D . 500, several having been left incomplete. No. I was held by Fergusson to be the latest of the completed works. The paintings are not necessarily of exactly the same age as the caves which they adorn. The most ancient unquestionably are certain works in Caves IX and X , partially overlaid by later pictures. These earliest paintings are so closely related to the Sanchi sculptures that they may be referred to approxi­ mately the same age, about the beginning of the Christian era, or earlier. They may, perhaps, be credited to the patronage of the powerful Andhra kings of the Deccan, who, even if not themselves Buddhists, certainly put no obstacle in the way of Buddhist worship.</p>
+<p>So far as appears, no paintings were executed for centuries afterwards.^ The bulk of the paintings unquestionably must be assigned to the time of the great Chalukya kings ( a .d . 550-642) and of the earlier Vakataka kings of Berar. A Vakataka inscription exists in Cave X V I. It is unlikely that any can have been executed later than the second date named, when Pulakesin II was dethroned and presumably killed by the Pallava king of the South. The resulting political conditions must have been unfavourable for the execution of costly works of art dedicated to the service of Buddhism, the Pallava kings having been, as a rule, ardent worshippers of Siva. The related paintings at Bagh in Malwa may be dated at some time in the sixth century, or the first half of the seventh. A close relation exists between the frescoes and certain sculptural additions at Ajanta such as the Temptation scene in Cave 26 as well as with the earliest work at Ellora which is also Buddhist. The Ajanta paintings first became known to Europeans in 1819, but failed Recent to attract much attention until 1843, when Mr. James Fergusson, the historian of architecture, published a description of them and persuaded the Directors paintings, of the East India Company to sanction the preparation of copies at the public expense. In pursuance of the orders of the Court, Major Gill, a competent and conscientious artist, was deputed some years later, and continued at work until the outbreak of the Mutiny in 1857.^ The copies then executed, thirty or more in number, were sent home from time to time, and with the exception of five, the last executed, perished in 1866 in a fire at the Crystal<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">6</a></sup> Palace, where they were exhibited. Nothing remains of the lost copies except a few small-scale outline engravings in Mrs. Speir’s Ancient India (1856), and reproductions of them in Ancient and Medieval India (1869) by the same lady under the name of Manning, and also in the Notes on the Bauddha Rock- Temples of Ajafita (1879) by Dr. Burgess. Since then fresh copies have been prepared between 1872 and 1885 by Mr. Griffiths of the Bombay School of Art, and his pupils, which have been pub­ lished in two magnificent atlas folio volumes entitled The Paintings of the Buddhist Cave Temples of Afanta, Khandesh, India (1896). The India Office also possesses a fine volume of photographs arranged by Dr. Burgess. The Crystal Palace fire did not exhaust the ill-luck of these famous paint­ ings. A subsequent fire at the South Kensington Museum destroyed or damaged many of Mr. Griffiths’s copies, as shown in detail in the Appendix to volume ii of his work. The copies, more than a hundred in number, which escaped the fires are exhibited in the Indian Section of the Victoria and Albert Museum at South Kensington, but many of them have been damaged. Publicity has been fatal to the originals, and the Government of H.H. the Injuries Nizam, in whose territories the caves are situated, for some time showed little paintings^ concern for their preservation. Indeed, thirty years ago one of his sub­ ordinate officials wrought much damage by cutting out heads to present to visitors; and, shameful to say. Dr. Bird, a Bombay archaeologist, was guilty of the same crime with the intention of benefiting the Museum at Bombay. Of course, all the fragments of plaster thus abstracted cnimbled to dust and were lost irretrievably. Much injury also has been done by smoke from the fires of Hindu ascetics camping in the caves, by the folly of irresponsible scribblers of various nationalities, and by the unchecked action of bats, birds, and nest-building insects. In 1903-4 wire screens were fixed up in all the more important caves, and a good deal of cleaning was done. In 1908 the Department submitted a scheme for further conservation to the Government of the Nizam. Since then the caves have been amply protected and a curator appointed. Exact copies have also been made of the frescoes by means of trac­ ing and photography and the frescoes themselves have been finely preserved. 'Phe long-continued neglect of these precious remains offers a painful con­ trast to the vigorous and effective action taken by the Government of Ceylon to preserve the fifth-century paintings at Sigiriya which will be described in due course. At Ajanta the result of neglect and wilful injury is that the exist­ ing paintings are only a small fraction of those visible in 1819, when the caves were first brought to notice. Nevertheless, in spite of all mischances, enough either remains or has been recorded to indicate the course of Indian pictorial art for some six centuries or more. Many of the paintings referred to in this chapter, which existed in 1879, when Dr. Burgess wrote, have since disappeared. PLATE 5 3 . T h e Goddess Yam una. Lankesvara shrine, Ellora</p>
+<p>UiH&lt;</p>
+<p>he Ajanta pictures may be correctly termed frescoes, although the process T h e used is not exactly the same as any practised in Europe.</p>
+<p>paintings ‘The Indian practice of wall-painting at Ajanta, as elsewhere’, M r. Griffiths obseiwes, ‘is in fact a combination of tempera with fresco. The hydraulic nature of Indian lime, j^dian kind, or chmam, maltes it possible to keep a surface moist for a longer time than in Europe, and the Indian practice of trowelling the work— unknown in Europe— produced a closer and more intimate liaison between the colour and the lime, and a more durable and damp-resisting face than the open texture of European fresco. The art has been practised all over India since the time of the Ajanta frescoes, and to this day houses, mosques, and temples are thus decorated. The modern method is first to spread a ground of coarse mortar {chunam) of the thickness of from half to one inch on the wall. This is allowed to stand for a day. If on the next day the ground is too dry, it is moistened, and then tapped all over with the edge of a small piece of wood of triangular section, to roughen it and give it a tooth. Then, with a coarse brush a thin coating of fine white plaster {chunam) is applied, and the work is allowed to stand till the next day, being moistened all the time. If the painting is to be highly finished, the ground, is carefully smoothed with a small flat iron trowel about the size of a dessert spoon, which produces a surface on which the design is first sketched, or transferred by pouncing from a perforated drawing on paper, and then painted. The outline is usually put in first in brown or black; local colour is filled in with flat washes, on which the details are painted. The colours are ground with rice or linseed-water with a little coarse molasses {gur), and water only is used in painting. Then, when the painting is completed, it is again rubbed over with the same small trowel. . . . It is considered absolutely necessary that the work should be kept damp from beginning to finish, so that the plaster is not allowed to set until the completion of the picture. When once the smoothly trowelled surface is dry, it bears a distinct sheen or gloss and the colours withstand washing. Between the methods of modern India and that employed at Ajanta, the only differ- The process ence is that instead of a first coat of mortar, a mixture of clay, cow-dung, and pulverized used at trap rock was first applied to the walls and thoroughly pressed into its [«c] surface, Ajanta. when the small cavities and air-holes peculiar to volcanic rock and the rough chisel marks left by the excavators served as keys. In some instances, especially in the ceilings, rice husks were used. This first layer— ^which, according to our modern notions, promises no great per­ manence— was laid to a thickness varying from one-eighth to three-qtiarters of an inch, and on it an egg-shell coat of fine white plaster was spread. This skin of plaster, in fact, overlaid everything— mouldings, columns, carven ornaments, and figure sculp­ tures, but, in the case o f carved details, without the intervention of the coat of earthen rough-cast; and, from what remains, it is clear that the whole of each cave was thus plaster-coated and painted. The texture of the volcanic rock, which is at once hard, open, impervious to damp, and yet full of air-holes, is especially suitable for this treat­ ment. Great pains were taken with the statues of Buddha; one in the small chamber to the right of the first floor of Cave V I is covered with a layer of the finest plaster one-eighth of an inch thick, so painted and polished that the face has the smoothness and sheen of porcelain.*<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">7</a></sup> It will be seen that a parallel to the technique of the Ajanta paintings is scarcely to be found in the Italian frescoes. But it is evident from specimens of the Egyptian work in the British Museum that loam or clay mixed with chopped straw formed the substratum over v^hich, as at Ajanta, a layer of fine plaster was laid to receive the final painting. It may not be impertinent again to point out the exceeding simplicity of the Indian and Egyptian methods, which have ensured a durability denied to more recent attempts executed with all the aids of modern chemical science.’ The foregoing description of the technique of the Ajanta paintings, based upon Mr. Griffiths’s patient study for thirteen years on the spot, may be accepted with confidence as authoritative, although Mr. Havell may be right in adding that the pictures were sometimes touched up in tempera after the .surface had dried. Italian workers in true fresco (fresco huono) often permit themselves the same liberty.^ But it will be well to supplement Mr. Griffiths’s account by the recent Observations of M rs. observations of Mrs. Herringham, also an expert artist, who writes: Herringham. ‘The technique adopted, with perhaps some few exceptions, is a bold red line­ drawing on the white plaster. Sometimes nothing else is left. This drawing gives all the essesitials with force or delicacy as may be required, and with knowledge and intent’ -u. Next comes a thinnish terra-verde monochrome showing some of the red through it; then the local colour; then a strengthening of the outlines with blacks and browns giving great decision, but also a certain flatness; last, a little shading if necessary. There is not much definite light and shade modelling, but there is great definition given by the use of contrasting local colour and of emphatic blacks and whites.’ Mr. Griffiths, it will be observed, does not mention the first outline in red. The nature of fresco-painting in any of its forms implies the use of a limited Pigments. range of pigments capable of resisting the decomposing action of lime, and consequently composed of natural earths. At Ajanta and Bagh the colours most freely used are white, red, and brown in various shades, a dull green, and blue. The white is opaque, mainly composed of sulphate of lime; the reds and browns derive their tints solely from compounds of iron; the green is a silicate, similar to the mineral now known as terre verte; and the blue is ultramarine, which was obtained in ancient times by grinding calcined lapislazuli, a costly semi-precious mineral usually imported from either Persia or Badakshan. All the other pigments are to be found locally. The long panels<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">8</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">9</a></sup></p>
+<p>early paintings of the Ramgarh Hill, Orissa {ante, p. 273), and the fifth-century works at Sigiriya in Ceylon (post, Sec. 5 of this chapter), blue never occurs. At Ajanta, yellow, so largely used at Anuradhapura in Ceylon, appar­ ently IS very rare.</p>
+<p>The yellow of ancient painters is believed to have been always orpiment, a natural arsenic sulphide.</p>
+<p>The subjects of the pictures, as distinguished from the purely decorative Subjects of devices, are almost exclusively Buddhist. They include, of course, numerous pictures, figures of Buddha and representations of sacred objects and symbols. The more complex compositions for the most part deal with either the incidents of the life of Gautama Buddha or those related in the Jataka stories, which narrates the events of his former births. In at least two cases the Jataka story IS indicated beyond dispute by a painted label, but the fragmentary condition of the pictures renders difficult the identification of most of the scenes.^ There is, however, no difficulty in recognizing in Cave X the tale of the six-tusked elephant, and a few other legends may be identified with more or less certainty.^</p>
+<p>Miscellaneous edifying Buddhist subjects, not taken from the j^ataka collection, include the Litany oj Avalokitesvava and consecutive scenes from the life of the Buddha; the Wheel of Life, formerly miscalled the Zodiac.3 achievement of the Ajanta artists in decorative design executed Decorative with masterly skill is most freely exhibited in the ceiling panels of Cave I, painted in the first half of the seventh century (Plate 55). Mr. Griffiths, ‘who took so much pleasure in copying the designs, describes their variety as infinite, carried into the smallest details, so that repetition is very rare; fancy IS given full play, and the simplest objects of nature, being pressed into the artist s service, are converted into pleasing and effective ornament. ‘The smaller panels’, he observes, ‘are ornamented with designs as varied and graceful as they are fanciful. Some with grotesque little figures, rich in humour and quaintly dressed in Persian turbans, coats, and striped stockings; gambolling amid fruits and nowers; dancing, drinking, or playing upon instruments; or chattering together; some with animals combined with the lotus, drawn with remarkable fidelity and action: as the elephant, hipped bull, and the monkey; parrots, geese, and conventional birds singly and m pairs, with foliated crests, and tails convoluted like heraldic lambrequins,<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">10</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">11</a></sup></p>
+<p>showing the upper and under surface of the ornament. Some contain the large pink lotus, full-bloom, half-bloom, and in bud, as well as the smaller red and white; some with the mango (Mangifera indica), custard apple {Anona squamosa) a round fruit which may be the hel (Aegle marmelos) or the lime {limbu) ; another that looks like the brinjal or aubergine (Solarium melongena), and many others.</p>
+<p>The ornament in these panels is painted alternately on a black and red groimd. 1 he ground colour was first laid all over the panel, and then the ornament painted solidly upon this in white. It was further developed by thin transparent colours over the</p>
+<p>The reader who desires to realize fully the justice of Mr. Griffiths s Examples of small panegyric must study his numerous plates, or the full-sized copies m the</p>
+<p>Section of the Victoria and Albert Museum at South Kensington; or, panels, best of all, Mrs. Herringham’s recent copies. Here it is not possible to give more than a few specimens.</p>
+<p>Gave II presents some very good work. The circular panels (Griffiths, Panels in Cave 11. Plates 1 15, 1 17-19 coloured and 120, 121 uncoloured) are very fine, the figures in the spandrils being particularly good and full of movement. These circular panels have a distant resemblance to the carved moonstones of</p>
+<p>Ceylon. The long ceiling panels (Griffiths, Plates 122—31 coloured and 132 uncoloiired) are admirable.</p>
+<p>The decorative designs in Cave I include a minor picture of considerable Picture of fighting interest painted on a bracket capital (Griffiths, Plate 114). The subject is that of two bulls fighting, and its treatment proves the artist’s knowledge of animal form and his power of expressing vigorous action. The same stffiject, with variations of detail, is treated in a sculpture at the ancient cave of Bhaja, dating from about the beginning of the Christian era or earlier, and again in a sixteenth-century painting at Akbar’s capital, Fatehpur Sikri. It occurs also in a well-known sculpture in the Louvre, brought from the Doric temple at</p>
+<p>Assos in the Troad, and dating from about 500 b.c.^</p>
+<p>In the sixth-century Cave X V II, the charming floral designs combined Cave X V II.</p>
+<p>with human figures on the panels of the pillars (Griffiths, Plates i 44~9)</p>
+<p>closely related to the slightly earlier sculptured work on the Garhwa pillars in Northern India {ante, p. 166). The kirttimukha grinning faces in Plate</p>
+<p>146 are common throughout medieval Indian art. As chaste decoration it would be difficult to surpass the frets in Griffiths, Plates 143 and 149.</p>
+<p>The pair of lovers in a spandril of the central panel of the ceiling of Cave I Spandril picture in -g admirably drawn, and although forming only a subordinate member of a decorative design, is worthy of reproduction as a cabinet picture (Plate 55^)*</p>
+<p>W e now proceed to describe, so far as space permits, characteristic ex­ W all-pictures. ^</p>
+<p>The Fathpur Sikri frescoes are reproduce^ by</p>
+<p>^ For Bhaja see Fergusson and Burgess,</p>
+<p>£ . W . Smith, vol. i, rl, X I X li l,</p>
+<p>TeOT/)/eso/7n£?fa (1880 ),p. 536 ;fo r Assos,Texier</p>
+<p>X V a, b, c C I X -C X X , and also partly m the and Pullan, Principal Buildings in Asia Minor,</p>
+<p>J . T . A . I. (July 1894), and Griffiths, op. cit.</p>
+<p>PI. I ; or Texier, Asie Mineure, vol. ii, pp, 1 1 2 -1 4. ^ :? ^ p le s of the larger pictures on the walls of the caves in chronological order. But the pictures being too large to admit of intelligible reproduction as com­ plete compositions, except on a scale far beyond the dimensions of this book, the illustrations will be confined to extracts from the paintings, which are generally overcrowded and lacking in the unity derived from skilled com­ position.</p>
+<p>The earliest works, as already stated, are certain paintings in Caves IX and Early X, closely related to the Sanchi sculptures. The seated woman is a pleasing pictures in example from the painting H in Cave IX (Plate 56 a), which Mr. Griffiths</p>
+<p>Outline of elephant in Cave X , Ajanta. exposed by rernoving a later and damaged picture. The old composition was painted on a thin porcelain-like skin of fine plaster applied direct to the rock. In Cave X the remains of early paintings are, or were thirty years ago, more Early extensive. The fragments on the right-hand wall then consisted chiefly of pictures in elephants drawn in outline ‘in a strikingly bold and true style’.</p>
+<p>Cave X; On the left ‘was a procession of men, some on foot, some on horseback, ^ variously armed, some with halberts, and differently dressed; and behind were groups of women; but all have been defaced by native visitors within the ast twenty years or less’, that is to say, prior to 1879. Numerous heads and gures m these scenes, admirably drawn and full of spirit and character, are reproduced in Plates V III-X of Dr. Burgess’s Notes, from drawings pre-sei-ved at the India Office, made by a Hindu student of the School of Art, Jayrao Raghoba. The group shown in his Plate X , a Raja in the midst of attendants (see illustration on p. 103), is unusually well com­ posed. The perspective of the numerous figures is satisfactory, and the drawing of the hands and arms is particularly good.</p>
+<p>I am disposed to think that the figures of Buddha painted on the pillars of Figures of Buddha, c^ve X (Griffiths, Plates 42, 43, and cover) are the next in date, and should be assigned to the fifth century, but they might be later. The nimbus and draperies recall early Christian art and the sculptures of Gandhara. The best is shown in Plate 56 B. These are now (1910) the only paintings left in Cave X. The whole interior of Cave XVI was once covered with paintings of high Cave XVI. merit, but even thirty years ago many of them had been destroyed. The plates in Mr. Griffiths’s work include little from this cave, although his copies, except three burnt, are preserved at South Kensington. The scene known as the ‘Dying Princess’, reproduced by Mr. Griffiths in The ‘Dying Princess.</p>
+<p>deservedly praised by him in glowing language, endorsed by Dr. Burgess and Mr. F'ergusson, which merits quotation: ‘A lady of rank sits on a couch leaning her left arm on the pillow, and an attendant behind holds her up. A girl in the background places her hand on her breast and looks towards the lady. Another with a sash across her breast wields the pankha [fan], and an old man in a white cap looks in at the door, while another sits beside a pillar. In the foreground sit two women. In another apartment are two figures; one with a Persian cap has a water-vessel {kalasa) and a cup in the mouth of it; the other, with negro-like hair, wants something from him. To the right two kanchukinis [female servants] sit in a separate compartment. . . . For pathos and sentiment and the unmis­ takable way of telling its story this picture, I consider, cannot be surpassed in the history of art. The Florentine could have put better drawing, and the Venetian better colour, but neither could have thrown greater expression into it. The dying woman, with drooping head, half-closed eyes, and languid limbs, reclines on a bed, the like of which may be found in any native house of the present day. She is tenderly supported by a female attendant; whilst another with eager gaze is looking into her face, and holding the sick woman’s arm as if in the act of feeling her pulse. The expression on her face is one of deep anxiety as she seems to realize how soon life will be extinct in the one she loves. Another female behind is in attendance with a pankha, whilst two men on the left are looking on with the expression of profound grief depicted in their faces. Below are seated on the floor other relations, who appear to have given up all hope and to have begun their days of mourning, for one woman has buried her face in her hand and apparently is weeping bitterly,’ * Other figures wearing the Persian cap appear in a second painting (No. 6 Persian figures, o f Burgess) in the same cave, and may be compared with the representation of the so-called Persian embassy and connected minor pictures in Cave T. Cave XVII, which is little later in date than Cave XVI, and thirty years Cave XVII. ago, whatever may be the case now, could show more painting than any of the others, may fairly be considered the most interesting of the s e r i e s N o less than sixty-one distinct scenes are described in Dr. Burgess’s Notes. The<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">12</a></sup></p>
+<p>VoW^^j 1%</p>
+<p>I iSF&gt; »I&lt;Si two large pictures, reproduced in outline in his Plates X V III and X IX , are so excessively crowded with figures and so deficient in unity of composition that they cannot be presented satisfactorily except on an enormous scale. The representation in the left end of the verandah of the Buddhist Wheel The ‘Wheel</p>
+<p>Life, commonly miscalled the Zodiac, is interesting rather as an illustra­ of Life’, &amp;c. tion of popular Buddhist teaching in the sixth century than as a work of art. Similar pictures are still frequently exhibited in I ’ibetan monasteries and used by the Lamas for purposes of instruction. The dimensions of the Ajanta painting, now a mere fragment, are 8 feet 7 inches by 5 feet i inch.^ The huge painting indicated in Burgess’s Plate X IX was supposed to represent the legend of the landing of King Vijaya in Ceylon and his coronation as described in the Pali chronicles, but is actually a faithful rendering of the Simhala Avadana. Painting No. L IV (Griffiths, Plate 82) gives the story of Sibi Raja, already mentioned. Among the later caves the Chaitya or church, Cave X IX , which is elabo­ Cave X IX. rately carved throughout and has its porch and whole front covered with beautiful sculpture, was considered by Mr. Fergusson to be ‘one of the most perfect specimens of Buddhist art in India’. The paintings include many effigies of Buddha (Griffiths, Plate 89), and some exquisite panels on the roof of the front aisle, as well as rich floriated patterns on the roofs of the side aisles. We now pass to Caves I and II, No. I being probably the latest of the Cave II. completed works. Mr. Griffiths has devoted a large number of plates (Nos. 20-35 and 115-32) to Cave II, besides nine text illustrations. The individual figures are remark­ able for clever drawing, the artist having apparently gone out of his way to invent specially difficult poses. Mr. Griffiths’s figure 8, a woman prostrating herself, and figure 16, snake-hooded Nagas, or water-sprites, are good ex­ amples of such tours deforce. The woman standing, with her left leg bent up (Plate 56 c), is capital, the feet being as well drawn as the hands; and the woman in the swing (Fig. 66) is pleasing and life-like. Fig. 5 of Griffiths is reproduced (Plate 56 c). The elegant decorative designs of Cave I have already been described. The Cave I. numerous large wall-pictures include the Temptation of Buddha, a subject also effectively treated in sculpture in Cave X X V I, not far removed in date. In this cave is also the so-called Persian embassy scene. The identification is based (a) upon the pointed caps which are considered to be Persian; (b) upon the statement of an Arab historian that an embassy was sent by Pulakesin II to the Persian court in A.D. 626.<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">13</a></sup></p>
+<p>smaller pictures placed symmetrically at the corners of the central Khusm square of the principal design of the roof, and all replicas of one subject, with variations, evidently have some connexion with the other ‘Persian’ pictures, which measures 15 by 6|^ feet. The best of these small compositions has been illustrated by Mr. Griffiths both from a photograph (Plate 95, Fig. 4) and from a water-colour drawing (Plate 94, Fig. 4). The colours of the latter seem to be too brilliant, and a more faithful reproduction by Mr. Griggs was published by Fergusson, which is here reproduced uncoloured by permission of the Council of the Royal Asiatic Society (Plate 57 b). Fergusson, developing the Persian myth, assumed that the principal personages depicted must be King Khusru and his famous consort, Shirin, but this attractive hypothesis cannot be said to be proved.* The foregoing descriptions and illustrations will enable the reader to form Aesthetic a judgement concerning the aesthetic value of the Ajanta paintings, and I value, trust that nobody will be found to agree with the opinion expressed in Sir George Watt’s book that they ‘can hardly be classed among the fine arts’.^ The pictures and decorative designs in the caves, when compared with Egyp­ tian, Chinese, or other ancient paintings, which did not profess to show the relief effect of modern pictures, are fairly entitled to high rank as works of fine art. In judging them the critic should remember that the wall-paintings were executed on an enormous scale, some being more than 20 feet in diameter, and that they were intended to be looked at in the mass from a distance, and not in minute detail. Small reproductions on a page a few inches long cannot possibly give a just idea of the effects aimed at by the artists. Moreover, those artists were much concerned to tell sacred stories, and make their pictures serve for the edification of devout worshippers as instructive illustrations of the Buddhist Bible; whereas all the religious sentiment in the spectator on which they relied for sympathetic understanding is wanting in the modern European critic. Yet, in spite of the disadvantages inherent in small-scale reproductions and criticism by judges out of touch with the spirit of the artists, the paintings stand the unfair test wonderfully well, and excite respectful admiration as the production of painters capable<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">14</a></sup> of deep emotion, full of sympathy with the nature of men, women, children, animals, and plants, and endowed with masterly powers of execution.</p>
+<p>The considered verdict of Mr. Griffiths, the artist who spent thirteen years Mr.Griffiths’s close, lovmg study of the paintings, may be accepted as a sound general ver ict. criticism, not attempting to distinguish periods and styles:— ‘ In spite’, he writes, ‘of its obvious limitations, I find the work so accomplished in execution, so consistent in convention, so vivacious and varied in design, and full of such evident delight in beautiful form and colour, that I cannot help ranking it with some of the early art which the world has agreed to praise in Italy. . . . Th e Ajanta workmanship is admirable; long subtle curves are drawn with great precision in a line of unvarying thickness with one sweep of the brush; the touch is often bold and vigor­ ous, the handling broad, and in some cases the iynpasto is as solid as in the best Pompeian work. . . . Th e draperies, too, are thoroughly understood, and though the folds may be somewhat conventionally drawn, they express most thoroughly the peculiarities of the Oriental treatment of unsewn cloth------For the purposes of art-education no better examples could be placed before an Indian art-student than those to be found in the caves of Ajanta. Here we have art with life in it, human faces full of expression, limbs drawn with grace and action, flowers which bloom, birds which soar, and beasts that spring, or fight, or patiently carry burdens; all are taken from Nature’s book— growdng after her pattern, and in this respect differing entirely from Muhammadan art, which is unreal, unnatural, and therefore incapable of development.’ * Whatever be the value of the incidental criticism on Muhammadan art— Comparison Italian arL ^ subject to be discussed in due course—Mr. Griffiths’s hearty appreciation of the Ajanta frescoes is, in my judgement, just and well deserved. In support of his comparison with the performance of the early Italians, he aptly cites the fragment of a fresco with heads of nuns by Ambrogio Lorenzetti, executed in the fourteenth century, and now in the Sienese Room of the National Gallery, as being ‘singularly like the Ajanta work in colour, execution, and treatment; the forms being drawn with a delicate brown out­ line, and the flesh-tints and drapeiy flatly put in with very little modelling’. The obvious comparison with ancient Italian art was also made by Mr. Fergusson, who considered the Ajanta paintings to be better than anything in Europe before the time of Orcagna in the fourteenth, or even Fiesole (Fra Angelico) in the fifteenth century.</p>
+<p>Similarly, Mr. Havell, another trained artist, who selects the charming Mother and Child in Cave XVII (Griffiths, Fig. 76) as the most attractive specimen of Ajanta art, finds in the frescoes the same intense love of nature and spiritual devotion as are evident in the sculptures of Borobodur’, and compares the ‘exquisite sentiment’ of the picture selected with the wonderful Madonnas of Giovanni Bellini<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">15</a></sup> Mr. Fergusson was of opinion that while the art of Ajanta resembled that Comparison of China in flatness and want of shadow,^ he had never seen ‘anything in</p>
+<p>Chinese China approaching its perfection’. Forty years ago so little was known in England about Chinese art that this sentiment might pass muster, but Fer­ gusson’s dictum could not now be accepted in the light of fuller knowledge. It is interesting to set against it the deliberate judgement of Mr. Laurence Binyon, a learned connoisseur in the art of the Far East. ‘T h e art o f A ja n ta ’ , he observes, ‘is characterized b y the strong outline w h ich m arks the early A siatic s ty le ; the colouring appears to have been heavy and h o t; the figures and faces are anim ated— there is force and individuality in them , a strong sense o f life. W e feel that the painters w ere possessed b y their su b ject; th ey w orked w ith fervo u r and devotion. . . . T h is , and the scale o f the frescoes, m ake a forcible and im posing im pres­ sion. Y e t the art o f A jan ta has not passed the prim itive stage. W ith all the feeling for life in individual figures that the painters show , they betray as yet little o f that instinct by w h ich an art develops— the instinct tow ards unity, tow ards the conception o f a subject as a synthetic w hole.</p>
+<p>T h e ir com positions are crow ded and incoherent. details and in single groups and form s, on the other hand, there is grace, dign ity and character. . . . W h a t is lacking in the A jan ta paintings, w hat is so signally m anifest in Chinese painting throughout its history, is that pow erful creative instinct and aesthetic perception w h ich m ake fo r synthetic unity in art, that sense o f controlling rh ythm and balance w hich inspires all fine design .’ 2 The expert criticisms above quoted all agree in being general in their terms. Various Lady Herringham, in the too brief article already cited more than once, carries periods and the aesthetic valuation of the paintings farther by distinguishing various ®T les. periods and styles. She holds that the frescoes ‘fall into about six distinct groups, representing various schools and periods rather than the steady development of one school’. Going a little into detail, the critic proceeds:<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">16</a></sup><sup id="fnref:p175-2"><a class="footnote-ref" href="#fn:p175-2">17</a></sup><sup id="fnref:p175-3"><a class="footnote-ref" href="#fn:p175-3">18</a></sup></p>
+<p>on the main west wall m ight, but for the type, be an assem blage o f Chinese sages; they are drawn w ith a magnificent bravura. T h ere is not m uch colour left, but the som e­ w hat caligraphic drawing in forcible blacks and reddish browns is so freely executed that one scarcely regrets the destruction w hich has laid bare such vital work. O n a separate part of this west wall there is a subject o f m en and white geese in a w ater-lily pool, w hich, though closely linked to the earlier definitely Indian types o f painting, suggests the freedom and at the same time the perfect balance of the very best Chinese period. T h e colour scheme is very beautiful— brilliant white, deep purple-brow n, a vivid but rich m alachite-green, w ith touches o f a clear red. Three</p>
+<p>Further, in C ave 17 there are three paintings b y one hand very different from all notable the rest. T h e y are (i) a hunt o f lions and black b u c k ;' (2) a hunt o f elephants; ^ and paintings.</p>
+<p>elephant salaaming in a king’s court— the com panion picture to N o . 2 . T h ese pictures are com posed in a light and shade schem e w hich can scarcely be paralleled in</p>
+<p>Italy before the seventeenth century. T h e y are nearly m onochrom e (warm and cool greys understood), except that the foliage and grass are dull green. T h e whole posing and grouping is curiously natural and m odern, the draw ing easy, light and sketchy, and the painting suggestively laid in with solid brush strokes— in the flesh not unlike som e exam ples of m odem Fren ch painting. T h e anim als— horses, elephants, dogs and black buck— are extrem ely well draw n.’</p>
+<p>development of criticism on the lines indicated by Lady Herringham Paintings in Bagh would require a bulky monograph based on detailed notes taken on the spot by a competent expert. It is impossible to work out the differences of the supposed schools merely from the fragmentary published r e p r o d u c t io n s .^</p>
+<p>The vigorous school of art which produced the Ajanta frescoes did not confine its operations to the caves at that place. Several similar excavations near Bagh, a village or decayed small town in the Gwalior State, situated on an ancient road connecting Gujarat with Malwa, exhibit traces of a set of works resembling in general style the Ajanta paintings, and at one time of almost equal importance. Unfortunately, the crumbling of the rock, and absolute neglect, combined with the effects of the smoke from vagrants’</p>
+<p>fires, have left hardly anything of compositions which once covered thousands of square feet.</p>
+<p>The principal group of caves contains eight excavations, the largest being</p>
+<p>94 feet square. The whole of the roof, walls, and columns of this great cham­ ber was coated with fine stucco and decorated with paintings of high merit and infinite variety. Smaller remnants of painting may be still discerned in<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">19</a></sup> P LA TK 58. bigiriya frescoes; ‘Pocket B ’ , Figs. 3, 4 PI.ATK 5 9 . Si^iriya frescoes; ‘Pocket B ’, Figs. 7, 8 ^ 5sW ^other caves, and there is reason to believe that the work is not all of one period.* The paintings appear to have rivalled those of Ajanta in variety of design, Subjects vigorous execution, and decorative quality, life being treated in both places ® with equal gaiety and hardly a trace of asceticism. Two of the Bagh groups illustrate the performance of the hallisaka, a kind of operetta or musical play, acted by a troupe of women led by a man. According to the books the female performers should number seven, eight, or ten. At Bagh they are six in one case and seven in the other. They are represented as elaborately dressed, singing, and performing with much enjoyment on drums, cymbals, and other instruments. Our surprise at finding such gay scenes depicted on the walls pf a Buddhist monastery may be lessened when we consider the nature of many of the sculptures at Mathura and in the Aurangabad caves; but we do not know quite enough about the real nature of the later popular Buddhism in India to understand fully the significance of such frivolous sculptures and paintings .2 The Bagh caves do not contain an inscription of any kind, and their date Chronology, can be determined only by considerations of style. The hair-dressing of many of the male figures and the transparent close-fitting robes connect the sculptures with the later Gupta rather than with the medieval period. The general character of the paintings is sufficiently known to make it certain that they are not earlier than the late works at Ajanta. Probably the paintings may have been executed between the middle of the sixth and that of the seventh century. The paintings include patterns executed in black and white with touches of Indian red, as well as works executed in ‘excessively vivid’ colours, with ‘marked contrasts in blue, red, and yellow’. The two styles may belong to different ages.</p>
+<p>Part II.</p>
+<p>C E Y LO N. Having been constrained to comment upon the long-continued neglect of Sigmya. the Ajanta and Bagh paintings, and the failure of the authorities to take the simple measures needed to save pricelessworks from destruction, it is a pleasure to turn to Ceylon and recognize the well-considered and successful policy of the island government with regard to the closely related frescoes at Sigiriya.^<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">20</a></sup><sup id="fnref:p181-2"><a class="footnote-ref" href="#fn:p181-2">21</a></sup><sup id="fnref:p181-3"><a class="footnote-ref" href="#fn:p181-3">22</a></sup> The marvellous citadel at that place, perched upon the summit of a P isolated, tower-shaped hill, 600 feet high, and rising abruptly from the plain, was constructed as an impregnable refuge by the parricide king, Kasyapa I, who reigned from a .d . 479</p>
+<p>497* The rock-cut galleries leading to the tyrant’s aerie having crumbled away in the course of ages, the summit had become inaccessible save to occasional adventurous cragsmen. The work of excavation, repair, and restoration undertaken in 1895 by the Government of Ceylon was carried on systematically under the capable guidance of Mr. H. C. P. Bell, Archaeological Commissioner, until its completion some ten years later, as recorded in Sessional Paper X X of 1909* The paintings, with which alone we are now concerned, have been secured by wire nettings and other devices in such a way that ‘they can be examined closely, without difficulty, and in perfect safety; from one end of the caves to the other they are for ever secure from further damage’. The story of the operations, as related in Mr. Bell’s Reports, terminating with the document cited above, is a most interesting record of successful wrestling with formidable engineering difficulties, and of the completion of a well-devised plan, without parsimony and without extravagance. The paintings are found in tw'o irregular rock-chambers, usually described Position of the as ‘pockets’, situated on the western cliff, about fifteen yards above the floor southern end of the gallery. Six such ‘pockets’ exist, but the remains paintings. of painting are confined to four, and those of any importance exist only in ‘pockets A and B’—two rough, natural chambers fonning a cave 67^ feet in length, divided into two sections by a cramped ledge. ‘Pocket B ’, 4 11 feet long, is comparatively roomy, whereas ‘Pocket A ’, 26^ feet in length, is cramped. The paintings comprise twenty-one half or three-quarter-length female portraits, besides the hand of another figure. Seventeen of these are in ‘Pocket B ’ and only five in ‘Pocket A ’. The figures in the more spacious chamber B are mostly above life-size, w’hile those in chamber A, where space was limited, are below life-size. In 1889 Mr. A. Murray succeeded with great difficulty in obtaining copies Copies. of thirteen figures in either pastel or coloured photographs, now preserved in the Colombo Museum. His meritorious work, performed when the ‘pockets’ were all but inaccessible, has been superseded by a magnificent series of facsimile copies made in oils on canvas by Mr. Perera, which also are ex­ hibited at Colombo. These copies, which are described as reproducing with minute accuracy every detail of the originals in size, colour, and all other respects, have been carefully photographed. Some of the photographs have been reproduced in Mr. Beil’s Reports and Mr. Plavell’s book, and a selection is now given from copies liberally supplied by the Government of Ceylon. The paintings were executed on a carefully prepared surface formed by the Technique. application of fine lime-plaster from a quarter to half an inch thick laid on about half an inch in thickness, composed of tempered clay mixed with kaolin, and strengthened by the admixture of rice-husks, with, perhaps, some coco-nut fibre.</p>
+<p>Mr. Bell believes that the pictures were wrought in tempera on a dry surface. The process, possibly, did not differ much from that used at Ajanta. Except that Fig. 14 in ‘pocket B ’ has a black background, the range of colours is confined to three-—red, yellow, and green. The blues, so conspicuous at Ajanta and Bagh, are absent. The subject is a procession of noble ladies carrying flowers, and attended by Subject, female servants, all moving in the direction of the Pidurangala Buddhist temple to the north of the hill, as if about to make offerings at that shrine. All the figures are fully clothed from the waist downwards iri coloured kambaiyas^ and above the waist in short-sleeved jackets made of the finest material, and in some cases barely indicated by a line of deeper colour. The noble ladies are painted in pale yellow or orange, their attendants being distinguished by a greenish complexion. All the women are decked with a profusion of ornaments. Each ends below in a cloud-like mass, a peculiarity best explained by Mr. Bell’s suggestion that it is due to the irregu­ lar form of the cramped rock space available, on which the artist could not have drawn the legs without unsightly distortion. The suggestion made by another author that the clouds are intended to indicate the divine character of the personages appears to be incorrect. In accordance with the usual Indian practice, the figures were fiist outlined in red and black, and then painted in, not necessarily by the same hand. In one instance it is apparent that the outline was not exactly followed. The date of the frescoes in the closing years of the fifth century is fixed Chronology with sufficient accuracy by the known limits of the reign of Kasyapa I, a . d . 479 and 497. They are, therefore, practically contemporary with the paintings icism. at Ajanta; all critics recognize the fact that the art of Sigiriya is closely related to that of Ajanta. For instance, the lady carrying a lotus in Plate 59 may be compared with the similar figure in Cave II at Ajanta, as reproduced in Griffiths, Plate 31. But the limitation of the colours and the total absence of blue in the Ceylonese paintings are important differences, and I do not think that the Sigiriya work equals the best at Ajanta. Mr. Havell is bold enough to credit the ladies of Sigiriya with ‘Botticellian grace’, a criticism which may not meet with universal acceptance. But, whatever may be the final verdict of experts as to the intrinsic merits of the Ceylonese paintings, there can be no doubt that they are extremely remarkable productions of their age, and well deserving of careful study and serious criticism. There is nothing to indicate who the Ceylonese artists were, whence they came, or how they learned their skill. 1'he Sigiriya figures, although by far the most important and interesting, Paintings at are by no means the only remains of ancient painting in the island. Numerous 'traces of early wall-paintings have been detected at Anuradhapura, of which the best preserved are those on the walls of the detached building (‘frontis­ piece’ of Smither) on the eastern side of the Ruwanweli dagaha. Besides white, three primary colours, yellow, red, and blue, are used, the yellow and blue being sometimes combined to produce green. Yellow in various shades is the favourite, and was obtained from the natural arsenic sulphide called orpiment. The blue is indigo, not lapis lazuli. The style of the specimens reproduced in colour by Mr, Smither is dis­ tinctly antique and closely allied to that of the later Ajanta paintings, being characterized, as they are, by bold free-hand execution of curves, with a truthful and at the same time decorative treatment of plant motives. Two examples are offered (Plate 6i), which may be dated at any time from the sixth to the eighth century. The date of the building of the dagaha., of course, gives no clue to the date of mural decorations, which, in all probability, were retouched from time to time on the old lines. The colours are white and tints of brownish yellow. Ancient paintings are necessarily so rare that a work hitherto unpublished Cave painting at cannot be passed over, although it is of but slight intrinsic importance. Mr. kaduwa discovered two caves at a place called Tamankaduwa (Pulligoda galkanda), in a southerly direction from Kuda Ulpota and Dimbulagala, North Central Province, one of which contains a painting of five men, with halos and conical head-dresses, seated in an attitude of adoration. The colours are said to be ‘well preserved’, but no further details are recorded, and the ‘short inscription’ in the adjoining cave does not appear to have been deciphered. The age of the painting, therefore, is doubtful, but, so far as can be judged from a photograph, it must be of early date, possibly of the seventh century. It may, however, be later.</p>
+<p>l( Ik E' I d k i a A . Kinnara and lotuses</p>
+<p>R u w am veli, A n u rad h ap u ra</p>
+<p>D w a rf: R u w an w e li, A n u rad h ap u ra A . M uktesvara tem ple, Bhuvanesvar, O rissa. C ir. 900 a .d.<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">23</a></sup> Chapter Nine</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0161.jpg" alt="Page 161 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 161.</strong> Page 161 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0162.jpg" alt="Page 162 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 162.</strong> Page 162 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0165.jpg" alt="Page 165 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 165.</strong> Page 165 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0166.jpg" alt="Page 166 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 166.</strong> Page 166 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0171.jpg" alt="Page 171 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 171.</strong> Page 171 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0178.jpg" alt="Page 178 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 178.</strong> Page 178 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0179.jpg" alt="Page 179 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 179.</strong> Page 179 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0180.jpg" alt="Page 180 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 180.</strong> Page 180 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 156–186 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Fine_Art_in_India_&amp;_Ceylon/nid=2723374">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p156-1">
+<p>Rhys-Davids, Buddhist India, p. 96; citing</p>
+<p>Schiefner, p. 278. His testimony will be dis- Vin., ii. 1 5 1 ; iv. 47, 61, 298; Sam., 42, 84.</p>
+<p>cussed in the next chapter, ^ Geschichte des Buddhismus, ch, xxiv, transl.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>X, XI (with some sculpture possibly later), XII, and X III are concerned with&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>The only information on the subject is re-</p>
+<p>able remains only in Caves I, II, IX , X , X V I, corded by the late Dr. Bloch in Ann. Rep. A . S.,</p>
+<p>and X V II {Burlington Magazine, vol. xvii, June Bengal Circle, 1903-4, pp. 1 2 - 1 4;</p>
+<p>Ann. Rep.</p>
+<p>1910, pp. 136 -8 , with two Plates). See also her A . S., India, 1903-4, p. 130.</p>
+<p>remarks in Catalogue and Guide to the Indian&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-3">
+<p>The amount remaining is now much reduced.</p>
+<p>Court, Festival of Empire, published in July In 1909-10 M rs. Herringharn found consider-&#160;<a class="footnote-backref" href="#fnref:p158-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-4">
+<p>11.&#160;<a class="footnote-backref" href="#fnref:p158-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>The Buddhas on the pillars of Cave X have scribed by Burgess in 1879 have disappeared, been considered to antedate the bulk of the</p>
+<p>^ His portrait appears in Plate 34 of Fergusson’s paintings, but they show signs of poor crafts-</p>
+<p>scarce octavo work entitled llie Rock-rut Tctnmanship rather than of antiquity. According to pies of India, illustrated by 74 photographs taken Mrs. Herringham, these are the only paintings on the spot by Major Gf//(Murray, 1864); photo­ now left in Cave X . The wall-paintings dc- gr'nph.lXio. bib in India Office List of Negatives.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>In Cave I X the early picture H which M r.</p>
+<p>of finest plaster, 3*2 inch thick, applied directly Griffiths exposed and copied, after removing a</p>
+<p>to the rock, and polished like porcelain, later damaged painting, was executed on a coat of the ceilings in Cave II, dating from about a .d . 600, offer well-preserved examples of charming floral decorations in blue (Griffiths, Plates 123-5).&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Griffiths, op. cit., p. 18.</p>
+<p>good style, is true fresco-painting, the buono ^ For a good summary account of the European</p>
+<p>fresco of the Italians, and, like the inlaid ceramic processes see the article ‘Fresco’ in Chambers’s</p>
+<p>work, is now no longer practised, modern native Encyclopaedia (igo&#36;). M r. J. L . Kipling, a com-</p>
+<p>decoration being usually fresco secco, or mere petent authority, states that the fresco-painting</p>
+<p>distemper painting’ (Lahore&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>76 ; quoted on the walls of the mosque of Wazir Khan at</p>
+<p>in Birdwood, Industrial Arts of India (1880), Lahore, ‘which is very freely painted and in</p>
+<p>p. 228). A , B, C , D, and lA Small panels from ceiling of Cave I, Ajanta F. Figures in spandril of central ceiling panel, Cave T, Ajanta PLATE 55 III ,nr,to Female figure, Cave II, B. Buddha, Cave a , Ajanta Ajanta I ’ L A T K 5 6&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>Close upon twenty Jatakas may be identified.</p>
+<p>Ajanta’, Nachr. d kontgl. Geselhchaft d. W m en- Uutde Ajanta Frescoes. A rch. Dep. Hyderabad</p>
+<p>schaften zu Gottingen, Phil.-H ist. Klasse, 1902,</p>
+<p>[Skt.] u</p>
+<p>P - 758). T h e Story of the six-tusked elephant is in Cave X V I I the story of Sibi Raja, who gave</p>
+<p>N o. 5 1 4 (Cowell and Francis, vol. v, p. 20). IS eyes to the beggar (N o. 499; Cowell and</p>
+<p>^ Fergusson identified one of the scenes in</p>
+<p>labelled.</p>
+<p>Cave I portraying foreigners in pointed caps as cave U the Kshantivadm and Maitribalaya/«/t«</p>
+<p>the reception of an embassy from</p>
+<p>Khusru</p>
+<p>accom panied by quotations from</p>
+<p>Parviz, K ing of Persia, to Pulakesin II, c. a .d. int Jataka M ala of A rya Sura, inscribed in&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>26 ; the representation of such a secular scene cnaracters</p>
+<p>about the sixth century, the former</p>
+<p>is contrary to the general trend of Ajanta paintbemg also labelled by name (Heinrich Liiders,</p>
+<p>ing and Indian art as a whole. Arya bura s Jataka-rnala und die Freshen von&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>/«&lt;/,^Mt.,vol. iii.pp. 25</p>
+<p>with uncoloured</p>
+<p>^ Mrs. Herringham notes that ‘in Cave XVI, plate. The text is quoted in Burgess, Notes, p.58.</p>
+<p>slightly the earlier, nearly everything is obscured, He numbers the painting as 5. The picture is</p>
+<p>but in Cave X VII many interesting subjects still not included in Mr. Griffiths’s special w’ork.</p>
+<p>remain intelligible’.&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>The picture and its Tibetan counterparts are</p>
+<p>J . A . S . B., vol. Ixi (1892), Part I, pp. 133-55, discussed fully by Col. Waddell in ‘The Bud-</p>
+<p>with plates.</p>
+<p>His PI. V II corresponds with dhist Pictorial Wheel of Life (Zodiac) ’ in</p>
+<p>Griffiths, PI. 56.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>J. Fergusson,‘On the Identification of the por-</p>
+<p>by the frescos on the walls of the caves of trait of Chosroes II among the Paintings in the</p>
+<p>Ajanta. . . .The first mentioned is more decora- Cayes at .^anta^ (J. R. A . S., April, 1879); five than pictorial, so that it can hardly be classed Kajendralala Mitra, ‘On Representations of</p>
+<p>among the Fine Arts, and is therefore omitted roreigners in the Ajanta Frescos’ (J. A . S, B,,</p>
+<p>from a description of what is intended to be an vol. xlvii (1878), Part I, pp. 66-72, and four un-</p>
+<p>account of painting in the pictorial sense only. coloured plates). His PI. IV corresponds with The earliest true pictures, therefore, of which ^ ergusson s plate and the small outline copy in</p>
+<p>we have any record are the productions of the Burgess, Notes, PI. IV, Fig. 2.</p>
+<p>old Moghul painters’ (Sir George Watt, Indian It IS only fair to quote this dictum in full:— Art at Delhi (1904), p. 454). The opinions re-</p>
+<p>Phis may be said to be divided into corded in the book are partly those of M r. Percy three distinct styles. The Buddhist, exemplified</p>
+<p>Brown. Griffiths, Ihe Paintings of the Buddhist Caves used for the decoration of pottery made at the of Ajanta, pp. y, 9 ; Ind. Ant., iii. 28. The work Bombay School of Art. Examples are shown in done by the Bombay students shows that they the Indian Section of the Victoria and Albert were capable of appreciating the ancient models Museum. set before them. Many of the designs have been&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>Indian Sculpture and Painting (1908), p. 164.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>have already alluded to several styles and classes o f painting in C aves 1 and 9,&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-2">
+<p>and ly. T h e re are, besides, later developm ents o f the narrative style o f C a v e 17, w hich w e find in C aves i and 2 . T h e se are ( i) a m ore em phatic and stylistic m anner, with m ore form alism in the draw ing, m ore action and less tenderness; (2) a m ore popular, lively, and forcible dram atic narrative, w ith m ore incidents and less idealism. In C ave 2 are three m ore distinct style s: on both the side walls o f a secondary shrine we find four or five elaborately posed, nearly nude life-size figures. I ’hese are sinuous in outline, quite Cirnabuesque in proportion, attitude and general feelin g; the arrange­ m ent suggests bas-relief.</p>
+<p>T h e late date o f this cave indicates the period o f the painting. In a sim ilar shrine on the opposite side are corresponding decorations, and the figures&#160;<a class="footnote-backref" href="#fnref:p175-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-3">
+<p>Actually the painting at Ajanta is not at all flat</p>
+<p>Horiuji, which was repaired or built between but renders the contours delicately and faithfully,</p>
+<p>a .d . 708 and 7 15 , is quite Indian in character, I.aurence Binyon, Painting in the F a r East</p>
+<p>and ‘there seems no doubt that it is modelled UQ08), pp. 3 5 , 50. See also the same author’s</p>
+<p>upon the Ajanta frescoes’ {Painting in the Far article, A Chinese Painting of the Fourth Cen-</p>
+<p>East, p. 87).</p>
+<p>Anderson gives the date as 607, ury in Burlington Magazine, Jan. 1904, p. 44.</p>
+<p>hut other critics date it a century later. iJne Japanese work, the fresco in the temple of&#160;<a class="footnote-backref" href="#fnref:p175-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>Burgess, Notes, Cave X V II, No. 28.</p>
+<p>P -92, Lady Herringham states th at‘there are at ^ Ibid,, Nos. 36, 37. I cannot trace the ‘com-</p>
+<p>least twenty different kinds of painting. Some panion picture’.</p>
+<p>Burgess does not notice the</p>
+<p>pictures recall Greek and Roman composition distinctions of style.</p>
+<p>and proportions, a few late ones resemble the ^ Lady Herringham has generously presented</p>
+<p>Chinese manner to a certain extent, but the her copies of the frescoes to the India Society,</p>
+<p>majority belong to a phase of art which one ran T hey were exhibited in the Indian Section of</p>
+<p>call nothing except Indian, for it is found nothe Festival of Empire (19 11). In the Catalogue</p>
+<p>where else.’ and Guide to the Indian Court, Festival of Empire, A . Woman earning child; Cave X V l l , Ajanta B. Group of foreigners; from ceiling of Cave 1, Ajanta [Skt.] 57&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>The existing paintings have since been copied,</p>
+<p>plans and plates). The Bagh Caves {Ind. Soc., References are:— Dangerfield, Capt.,'Some Ac-</p>
+<p>London). count of the Caves near Baug, called the Panch&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-2">
+<p>For the definition of hallisaka see Sylvain Ldvi, Pandoo, with three drawings’ {Trans. Lit. Soc.,</p>
+<p>Thidtre Indien, App. p. 30. Bombay, vol. ii (1820), pp. 194-204). Impey,&#160;<a class="footnote-backref" href="#fnref:p181-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-3">
+<p>The name, in all its forms, means ‘Lion-hill’, Dr., ‘Description of the Caves of Bagh, in Rath’</p>
+<p>with reference to the passage connecting the {J. Bo. Br. R. A . S., vol. v, pp. 543-73). Bur-</p>
+<p>galleries, which was wrought in the shape of a gess, J., Notes on the Bauddha Rock-Temples of</p>
+<p>gigantic lion. The hill stands in the Inamaluwa Ajanta (1879), PP* 94&gt; 95* Luard, Major C. E.,</p>
+<p>Korale of the Matale District, Central Province, ‘The Buddhist Caves of Central India’ {Ind.</p>
+<p>about twenty miles almost due west from the Ant., vol. xxxix, August 1910, pp. 225-35, with</p>
+<p>medieval capital, Polonnaruwa.&#160;<a class="footnote-backref" href="#fnref:p181-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>. ^faaiBlllBWBI.iijftii [Skt.] B. Details of Rajarani tem ple, Bhuvanesvar. Cir. 1000 a .d.</p>
+<p>f'LA'I'E 62&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-seven.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Chapter Seven">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. Chapter Seven
+</div>
+</div>
+</a>
+<a href="chapter-nine.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. Chapter Nine">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. Chapter Nine
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

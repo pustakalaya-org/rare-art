@@ -1,0 +1,643 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-2723374-text/chapter-four.html">
+<link rel="prev" href="chapter-three.html">
+<link rel="next" href="chapter-five.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Chapter Four - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-chapter-four" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Fine Art in India & Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-fine-art-in-india-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF FINE ART IN INDIA & CEYLON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-its-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INDIA AND ITS ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter Three
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-four.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-four" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Chapter Four
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-five.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Seven
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter Nine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter Twelve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter Thirteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fifteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-four" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Chapter Four
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-chapter-four">Chapter 4: Chapter Four<a class="headerlink" href="#chapter-4-chapter-four" title="Permanent link">&para;</a></h1>
+<h2 id="41-chapter-four">4.1 Chapter Four<a class="headerlink" href="#41-chapter-four" title="Permanent link">&para;</a></h2>
+<p>M A T H U R A A N D A M A R A V A T I</p>
+<p>Part I. T H E K U S H A N P E R IO D a t h u r a is th e c h ie f fin d -s p o t o f K u s h a n s c u lp tu r e a n d , sin ce it is lin k e d The d ir e c tly to B h a r h u t a n d S a n c h i b y m a n y w o r k s fr o m its stu d io s w h ic h Kushan<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">1</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">2</a></sup><sup id="fnref:p69-3"><a class="footnote-ref" href="#fn:p69-3">3</a></sup> ta n ce b y fin d s o f fin e s c u lp tu re s o f re d M a th u r a s a n d sto n e in s c r ib e d in th e K u s h a n e ra.</p>
+<p>Its r ic h ly a d o rn e d b u ild in g s , c r o w d e d w ith s c u lp tu r e , w e r e in v o lv e d in c o m m o n ru in b y th e v io le n c e o f th e fie rc e h o sts o f Is la m a t th e clo se o f th e tw e lfth c e n tu r y . T h e B r a h m a n ic a l H in d u s la v ish e d th e ir d e v o tio n o n th e n e ig h b o u rin g c ity o f B e n a r e s , a n d sh a re d th e m is fo rtu n e s o f th e ir riv a ls.</p>
+<p>T h e s c u lp to r s o f S a r n a th o rd in a r ily u se d th e e x c e lle n t p a le s a n d ­ sto n e fr o m th e q u a rrie s o f C h u n a r in th e M ir z a p u r D is t r ic t , w h ic h h a d s u p p lie d th e b lo c k s fo r A s o k a ’s p illa rs.</p>
+<p>B u t , as a lr e a d y o b s e r v e d , w e a lth y d o n o rs so m e tim e s p r e fe r re d to im p o rt re d sa n d sto n e i m a g p fr o m M a th u r a. D u r in g th e last fe w y e a r s m u c h p r o g re ss h a s b e e n m a d e in u n e a rth in g th e b u rie d tre a su re s o f S a r n a th , b u t m u c h m o re re m a in s to b e fo u n d.</p>
+<p>S e v e r a l sta tu e s o f B o d h is a ttv a s , e x e c u te d in th e ro u n d o n a la rg e sca le , a re a lm o st id e n tic a l w ith th e M a th u r a s p e c im e n re p ro d u c e d a b o v e (P la te 2 0 c ) , a n d o n e o f th e se is d a te d in th e th ird y e a r o f th e re ig n o f K a n is h k a , w h ic h m a y b e re g a rd e d p r o v is io n a lly as e q u iv a le n t to A .D . 8 0.</p>
+<p>T h e K u s h a n a g e o f s u c h w o rk s is th u s d e fin ite ly d e te rm in e d.</p>
+<p>H a lo s , w h e n p re s e n t, a re p la in , n o t h ig h ly d e c o ra te d as in th e G u p t a p e rio d. A fin e ly e x e c u te d b a s -re lie f, w h ic h o n ce d e c o ra te d a d o o i*w ay a n d e x h ib its a rtistic lo tu s a n d v in e p a tte rn s , b e sid e s a p ic tu r e o f a n e le p h a n t w o r s h ip p in g stupa, is q u ite in th e M a th u r a s ty le , a n d m a y b e a ssig n e d w ith s o m e c o n ­ fid e n c e to th e first c e n tu r y o f th e C h r is tia n era.^</p>
+<p>T h e s ty le o f th e S a rn a th w o rk s IS so c lo s e ly re la te d to th a t o f M a th u r a th a t illu stra tio n s m a y b e d is ­ p e n se d w ith. Relief of A s at B h a r h u t a n d S a n c h i th e e a rlie r s c u lp tu re s a t M a th u r a a re d e riv e d stupus. a Jain stupa.</p>
+<p>M a n y o f th e m a re p r e -K u s h a n a n d m a y b e d ire c tly c o m p a re d</p>
+<p>T h e Lonasobhika to B h a r h u t a n d S a n c h i as b e lo n g in g to th e e a rly p e r io d. v o tiv e -ta b le t s h o w n in P la te 1 5 B m a y b e tak en as illu s tra tin g th e M a th u r a stupas, o f w h ic h n o n e h a v e e s c a p e d th e h a n d o f th e ic o n o c la st.</p>
+<p>I t m u s t b e re fe rre d to K u s h a n tim e s , h o w e v e r , b e in g d is tin g u is h e d fr o m th e la te st w o rk o f th e E a r ly S c h o o l (S a n c h i) b y its th re e s u p e r im p o s e d tie rs, th e fo r m o f its c o rn e r p illa rs, a n d th e s ty liz e d re p re se n ta tio n o f th e o c ta g o n a l ra ilin g p illa rs, as w e ll as b y th e fr e e r tre a tm e n t o f th e fly in g s p irit-h o s t. T h i s ‘ ta b le t o f h o m a g e ’ , w it h a re lie f s c u lp tu re o f a Ja in stupa ( 2 fe e t<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">4</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">5</a></sup> A. T w o Yakshis; Indian Museum</p>
+<p>B. Female, half-hack view;</p>
+<p>Mathura Museum</p>
+<p>C. A Bodhisattva, from Katra; Mathura Museum<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">6</a></sup> hanging from it. The stupa was surrounded by a plain railing, and two similar railings were carried round the drum. The posturing females are unmistakably nude. The side columns are of the so-called Persepolitan type and bear the Wheel and Lion.^ Not only are certain of the Mathura sculptures definitely comparable to Early Bharhut and Sanchi, but it is evident that the tradition was never broken, sculpture at Kushan sculpture springing directly from the older school.</p>
+<p>As has been said, most of these sculptures had as their function the adornment of Jain or Buddhist stupas and consist chiefly of railing pillars and medallions. Many of the ancient motives are preserved such as the bull of Plate 1 8 e and the fish-elephant {Makara) of Plate 18 f. The bracket figure in Plate 18 c is a development of the ‘Woman and Tree’ motive used for the same structural purpose as at Sanchi. Here the rendering is a little more schematic and architectural but much of the bold sinuous freedom of the East Gateway nymphs is preserved. The work of this period shows an increasing schematic and patterned quality, well illustrated in the knotted foliage of Plate 18 b. This delicate abstract treatment of foliage, suggesting the half unfurled leaves of the vine, was afterwards used with great effect in the doonvays of Gupta shrines. The excavations at Mathura have yielded numerous specimens of pillars Sculptures of stone railings associated with stupas, both Jain and Buddhist. Most of railings, the Buddhist ones were found on the site of Huvishka’s monastery in the Old Jail or Jamalpiir mound, now entirely removed. The Jain specimens came from the Kankali mound, which included the remains of an early stupa and two temples. The pillars have high-relief statuettes, usually of females, on the front, and other panelled scenes one above the other, or floral patterns on the back. Plate i 8a represents a Jain railing pillar on which is carved a in the conventional Woman and Tree pose. Her beaded belt, heavy ear-rings and anklets are interesting and typical of the period. The sword she holds is of the ancient Indian kind which was still in use in Mughal and Maharatta days. Such rather immodest females adorning many of the pillars were supposed by Cunningham to be dancing-girls, an opinion certainly erroneous. They appear rather, as argued by Dr. Vogel, to belong to the Yakshi class, like the similar figures of the Bharhut railing. Some of the figures seem to be naked, but in others the apparent nudity is merely an artistic convention, the female drapery being treated schematically by flowing incised lines. This treatment of drapery persists throughout Indian art, and is radically different from the deeply undercurnaturalistic drapery of certain Gandharan work.^ Plate 16 c represents a variant of the common Woman and Tree motive. The<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">7</a></sup> female stands on a prostrate dwarf, a male Yaksha. The pose, as in many other cases, is easy and graceful. A sculpture in Calcutta shows two females together, under a tree. A pillar in the Mathura Museum (Plate 17 b ) presents a half-back view of a female. The unusual attitudes shown in Plate 19 A and B are treated much more skilfully, the first being obviously a dancing pose. The male figure, seemingly of a soldier, in Plate 19 D is quite exceptional and effectively designed. A well-executed sculpture in the Indian Museum (Plate 19 e ) represents a youth riding a conventional lion.^ There is a dearth of photographs of the magnificent sculptures in the Mathura Museum and an illustrated catalogue is urgently needed. A seated Bodhisattva (Plate 17 c) in the Mathura Museum, bearing a dedi- A Bodhisattva. catory inscription, ‘for the welfare and happiness of all beings’, is of special interest as exhibiting the saint seated in the traditional yogi attitude, which became general subsequently, with his right shoulder bare, and the right hand raised in Ahhaya Mudra.^ The drapery is excessively formal in its folds, though the modelling of the figure is very suavely accomplished. The two flying spirits are early examples of a motive common in the sculpture and painting of later periods. The formal portrayal of their scarves and the knotted waist-clothes of the other two attendant figures is typical of Kushan work. The ushnisha or skull-protuberance is simply represented in a unique manner which must be accepted as the primitive form of this divine sign of Buddhahood, afterwards influenced by Gandharan forms. The figure is called a Bodhisattva in the inscription, although he is seated underneath the Bodhi~tree and wears the orthodox costume of the Buddha. The tree is the Pipal [ficus religiosa]y the proper tree of Gautama. This sculpture closely corresponds to the Anyor Buddha [Mathura Museum, No. A 2], and is typical of the middle Kushan period to which the bulk of Mathura sculpture belongs. T’he standing Buddha of the Mathura school found at Sarnath, mentioned above, is the earliest dated Buddha-figure, being inscribed in the Kushan third year. It may be compared to a Bodhisattva in the Indian Museum, Calcutta (Plate 20 c). In the Sarnath sculpture the ushnisha seems to have been inset in the head by means of a tenon or mortice. It is interesting to note how naively this divine excrescence is treated by the sculptors who first dared to portray the Buddha in stone; quite different is the sophisticated attempt at disguisement of the Graeco-Buddhist tradition. The treatment of<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">8</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">9</a></sup><sup id="fnref:p74-3"><a class="footnote-ref" href="#fn:p74-3">10</a></sup></p>
+<p>hS S R B ^ - v BLiM</p>
+<p>Female with right leg bent;</p>
+<p>■M H lIH lillD lH I hlathura Museum A. Female with right arm bent;</p>
+<p>Mathura IMuseum</p>
+<p>D. A soldier; Mathura Museum</p>
+<p>F t.A T E I ( ) A. Pali Khera block, front group. Mathura Ahiseum Kuvera, Mathura hluseum</p>
+<p>C. Bodhisattva from Alathura;</p>
+<p>Indian iMuseuin and jewellery in these Kushan Buddhas and Bodhisattvas is purely Indian. However, a distinct type of Buddha-figure is to be found at Mathura, which approaches the Gandharan image in its treatment of the clothing and its drapery. Most of these figures appear to belong to the later reigns of the dynasty. They have a certain clumsiness about them that suggests foreign influence. Among the Mathura sculptures of the Kushan period is a rather anomalous Western group which is usually considered to be the result of foreign influence. The influence, technique of these sculptures is one with that of the purely Indian sculptures already discussed. The treatment of the figure is easy and naturalistic, ' although somewhat heavy and lacking in rhythm when compared to Bharhut ! and Sanchi. The drapery is somewhat markedly less stylistic than that of 1 the early Buddhas and Bodhisattvas. The foliage backgrounds are also absolutely according to the Indian tradition.</p>
+<p>However, the subjects of this group of sculptures do not seem to be either Jain or Buddhist. The much discussed group, usually described as ‘Herakles and the Nemean Herakles and Lion’, was discovered by Cunningham serving a lowly purpose as the side the Nemean of a cattle-trough and is now in the Indian Museum, Calcutta. It is 2 feet 5 inches high. The hero grasps the beast with his left arm and presumably threatened it with a club in the missing left hand. He is nude, except for a skin hung behind his back, and fastened by the paws round the neck. The lion with stylized mane is typically Indian, like the lions supporting Kushan thrones. The naturalistic, full modelling of the figure has been considered to be the result of Greek reminiscences.’ The Herakles-and-Lion motive is of great antiquity, going back to Assyrian art,which represented Gistubar,the ‘Assyrian Hercules’, dubbing and strang­ ling a lion in the same way.^ This Indian version is usually dubbed Hellenistic with an airy indication of Western Asia as the source of the foreign influence. A certain group of sculptures from Mathura or its neighbourhood, all deal- Bacchanalian ing with strong drink and intoxication, which may be classed together as images. ‘Bacchanalian’, have excited much interest and discussion, in spite of which their interpretation is still far from clear. The supposed Greek character of these sculptures, when first discovered, was much exaggerated by the early commentators. As with the Herakles and most examples of Western influence in Indian art this ‘Greek character’ is difficult to define.a The block discovered in 1836 by Colonel Stacy at Mathura and now Silenus.<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">11</a></sup> marked M. i in the Indian Museum, Calcutta, was at first supposed to represent Silenus, and so became known as the ‘Stacy Silenus’. But every­ body now acknowledges that the subject is Indian, whether the sculptor was influenced by the Silenus model or not. The stone is 3 feet 8 inches high, 3 feet broad, and i foot 4 inches thick, with a circular basin on the top 16 inches in diameter and 8 in depth, seemingly intended to serve as the socket for a column. Both this block and its replica, to be described presently, were carved on back as well as front, and were evidently designed to be viewed from both directions. Apparently they were the bases of columns, which stood at an entrance, or entrances. But the difference of dimensions suggests that the two blocks may have belonged to distinct buildings. The front group comprises four persons in two pairs, each consisting of a man and woman standing under an asoka tree in flower. The stout man on the right has his left arm round the waist of his female companion, who holds his right hand in hers, thus giving him the support rendered neces­ sary by his intoxicated condition, due to the liquor, pots of which stand on the ground. The couple on the left stand facing, in attitudes apparently in­ different, but their countenances have been destroyed, so that their expres­ sion is lost. Traces of chaplets may be discerned on the heads of all. The reeling man wears nothing except a pair of short bathing-drawers, and a scarf or cloak hanging behind his back and fastened round his neck by a knot. The slighter and perfectly sober man on the left is decently dressed in long drawers extending to his ankles, and a close-fitting tunic reaching below his knees. Both of the women are clad in a short tunic coming down a little below the waist, and possibly also in a long skirt. Each holds a piece of loose drapery, worn as a scarf, across her legs. The woman on the left has it thrown over her left arm in the fashion adopted by some of the Gandhara Bodhisattvas. Both women are adorned with heavy Indian anklets, armlets, and collars. 'Ehe reverse group, much mutilated, comprises five figures, of whom the principal is a fat elderly man sitting on a stone seat with his left leg tucked up, and so drunk that he has to be supported on his left side by a man and a boy, and on his right by a woman dressed like the females in the front group. The drunkard does not wear drawers like the merry fellow in that composition, but has a waistcloth loosely fastened. In style both reliefs are similar, the modelling being life-like, and the action clearly expressed. The companion block of nearly the same dimensions, but somewhat larger, The Pali cliscovcred many years later by the late Mr. F. S. Growse at Pali Khera, Khera a suburb of modern Mathura included within the limits of the ancient city. The reverse group, exhibiting the effects of deep potations, being almost identical with the reverse of the Stacy block, need not be further described. The front group, however, differs from its companion. Five figures under an asoka tree again appear. The principal is a fat man, seemingly nude, seated with his left leg tucked up, on a low heap of stones laid in courses, in the conventional manner usually used to indicate mountain-heights. He is drink­ ing from a noggin, apparently of wood, which a male attendant is ready to replenish. The proceedings are watched by another man, a woman, and a small boy (Plate 20 a). Two other Bacchanalian groups, found among the sculptures in the Bacchana- Mathura Museum by Dr. Vogel and described by him, throw welcome light upon the date and meaning of the earlier discoveries described above. One of these groups, i foot 2 inches high (Plate 20 b), represents a corpulent, coarse-looking man, apparently nude, squatted, and holding in his right hand a cup, which a female attendant is about to fill from a jar. His left hand grasps a long object, presumed to be a money-bag. 1l his last attribute and the physique of the obese drinker permit of little doubt that the personage represented is Kuvera, the god of riches, whose podgy form has become familiar from the many images collected of late years in connexion with Buddhist monasteries from the Punjab to Ceylon. This sculpture, however, is medieval and closely corresponds to another of reddish sandstone, probably of Mathura workmanship, found at Osia, Rajputana.’^</p>
+<p>Kuvera (also called Vaisravana and Jambhala) was king of the Yaksha demi-gods^or sprites, and forms of his effigy are closely related to certain images from Gandnara. Dr. Vogel probably is right in associating all the Bacchanalian sculptures of Mathura with worship.^ Mr. Growse also published a mutilated statue, 3 feet i inch high, lying at Naga Kukargrama in the ^aadahad pargana of the Mathura District—a singularly sculptures, graceful figure of a Naga youth with a canopy of seven cobra heads, holding his right hand above his head, while his left grasps a cup similar in shape to that seen on the Pali Khera block, but apparently without the curved handle. A garland of wild flowers is twined round his body, and he wears a high head-dress of a pattern commonly found in Kushan sculptures. 1 he worship of the Nagas, the spirits of the waters, was much favoured by the ancient inhabitants of the Mathura region in Kushan times.^</p>
+<p>I his drinking Naga is related to another fine life-size statue of a Naga water-sprite from Chhargaon, near Mathura, now in the Mathura Museum, the approximate date of which is fixed by an inscription on the back, recorded in the fortieth year during the reign of Huvishka. According to the chronology provisionally adopted in this work, the statue (Plate 16 b), which is 5 feet high, may be ascribed to the year a.d. 117 or 118. The modelling is good. The arrange-<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">12</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">13</a></sup></p>
+<p>merit of the waistcloth in a twisted roll is typically Kushan. The broken left hand probably held a cup.*</p>
+<p>Besides the Kushan Buddhas or Bodhisattvas and the Nagas, various Subjects of Kushan canonical scenes are found in bas-relief, A common representation is the</p>
+<p>Indra to Buddha in the Indrasila cave. The mountainous locality is sculptures.</p>
+<p>conventionally indicated by ‘rock-work’ and its desolateness by birds and beasts looking out from their lairs. Plate 15 A represents a three-tiered stupa with trees on either side of it and pairs of harpies (Suparnas) and centaurs</p>
+<p>{Kinnaras) bringing offerings and garlands. These ‘offering-bearer’ scenes are very common and, of course, are also to be found at Bharhut and Sanchi. At</p>
+<p>Mathura and in Gandhara they develop into processions and pageants as in the archway spandril (Plate 21). The figure-sculpture here is excellent, the garland-bearers of the middle band being portrayed with a fine rhythmic effect.</p>
+<p>The floral-bands are very simply treated and are typical of a common style of Kushan decoration.</p>
+<p>It is to be noticed that just as there are iemtr Jataka scenes at Sanchi than at Bharhut, there appear to be still fewer at Kushan Mathura. The canon is fast crystallizing into a literary form, to the exclusion of the ancient popular parables. Thtjatakas, which are to be recognized at Ajanta, are on the whole of a different class, most of them being definitely literary.</p>
+<p>Part II. AM A R A V A TI</p>
+<p>The sculptures from the stupa of Amaravati and its surrounding railing or Amaravati wen'knowr marble may claim the distinction of being the most accessible early Indian art. No visitor to the British Museum, however nown.</p>
+<p>indifferent to Indian curiosities, can help seeing the spoils of the stupa and railing displayed on the walls of the grand staircase.</p>
+<p>The small town of Amaravati on the south bank of the Krishna (Kistna) Destmction</p>
+<p>Guntur District, Madras, represents a more important ancient of the stupa, city called Dharanikota, a place of considerable note from at least 200 b .c.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">14</a></sup><sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">15</a></sup><sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">16</a></sup> ^ „^ jc h ly decorated stupa^ known to have been in good repair and still venerated in the twelfth century, continued to exist to the south of the town up to the close of the eighteenth or the beginning of the nineteenth century, when it was utterly destroyed by a greedy local landholder, eager to obtain cheap building material and convinced that marble slabs, plain or carved, formed excellent food for a lime-kiln. About a century ago Colonel Mackenzie visited the place and had drawings made of numerous slabs, now no longer in existence. Various archaeological explorers have salved remnants of the sculptures, which are now mostly housed in either the British Museum or the Central Museum, Madras. Our knowledge of the extraordinary richness of the decoration of the stupa and its railing is derived from the poor remnants thus rescued and Colonel Mackenzie’s drawings, which have been published fully by Mr. Fergusson and Dr. Burgess.</p>
+<p>The stupa in its earliest form was of high antiquity, dating, as inscriptions Date of the } prove, from about 200 B .c .’" But the great mass of the sculpture is much principal i later, and belongs to the KUshan period. The authority of the Kushan. kings, sculptures. ^ however, did not extend as far south as Amaravati, which was then within I the dominions of the powerful Andhra dynasty of the Deccan. By the help of two inscriptions mentioning Andhra kings, the construction of the great railing may be assigned to the half-century between 150 and 200 after Christ. The highly ornate slabs which cased the stupa itself may be a little later. We are almost certainly safe in saying that all the sculptures of the railing and casing fall within the hundred years between a .d . 150 and 250. Originally it was believed that there used to be two railings, and all the printed descrip­ tions give details of an ‘outer’ and an. ‘inner’ railing. But Dr. Burgess later stated that he and everybody else were mistaken, the fact being that no more than one railing, the so-called ‘outer’ one, ever existed. The slabs supposed to have belonged to an ‘inner’ railing really formed a casing applied to the body of the stupa.^ However, two types of sculpture clearly belonging to two different periods are distinguishable. In the first the Buddha figure is not found: in the second it is. The latter is stylistically also very much easier and richer. The bulk of the sculptures belong to this second period. The railing, by far the most magnificent known example of such structures. The railing, was 192 feet in diameter, about 600 in circumference, and stood 13 or .14 feet high above the pavement. It was constructed of upright slabs connected by three cross-bars between each pair of uprights, which stood upon a plinth and supported a coping about 2 feet 9 inches in height. On the outer face each upright was adorned with a full disk in the centre and a half-disk at<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">17</a></sup> top and bottom, minor sculptures filling the interspaces. Similar but ever-varying disks decorated the cross-bars, and the coping was ornamented with a long wavy flower-roll carried by men, numerous figures being inserted in the open spaces. The plinth exhibited a frieze of animals and boys, often in comic or ludicrous attitudes. The decorations on the inner face were even more elaborate; the coping presenting a continued series of bas-reliefs, and the central disks being filled with delicate sculptures, treating every topic of Buddhist legend. Thus every part of the structure, with a surface of about 16,800 square feet, was covered with sculptured reliefs. ^'he slabs forming the casing of the lower part of the stupa, 162I feet in The casing. diameter, were carved more richly even than the inner face of the railing, if that be possible. Apparently there were twelve in each quadrant, the principal object depicted on each slgb being a highly decorated stupa with its railing, the rest of the surface being covered with an infinite variety of figures. Study of Plate 22, reproducing the best preserved of such slabs, will dispense with the necessity for detailed description, and at the same time give a good notion of what the appearance of the Amaravati stupa must have been in the days of its glory. When fresh and perfect the structure must have produced an effect unrivalled in the world. However much severe taste may condemn the characteristic Indian lavishness of decoration which scorned to leave an inch of plain surface, the vast expanse of sculpture in white marble gleaming in the brilliant sunshine cannot have failed to exhibit a scene of unequalled splendour. While abstaining from minute description of Plate 22, which serves as a Details. synopsis of the sculptures generally, I may invite the attention of the reader to a few points. In the relief picture the sculptured decoration is carried high up the dome, but the extant slabs seem to have been attached only to the lower part of the Amaravati stupa. It is possible that higher bands of decora­ tion may have existed and been wholly destroyed. The railing in the relief has four cross-bars, and not only three as in the real monument. The ‘moon­ stone’ at the entrance agrees in form, though not in design, with the Ceylonese examples. The lions and some of the architectural forms are survivals of the Assyrio-Persian patterns of the Asokan age. The meaning of the stelae or pilasters on the face of the stupa is not known. The worshippers in the central scene adoring the chair occupied only by an object which may be the sacred head-dress relic, might have appeared in a Sanchi or Bharhut relief, where images of Buddha are unknown; but here, at the top of the picture, we also find Buddha seated in the conventional yogi attitude. The frieze at the top of the slab contains nearly fifty figures, and the general effect, like that of nearly all the reliefs, is excessively elaborate. But the skill of the artist in design and drawing, and his technical powers of execution, are beyond dispute.</p>
+<p>i 3&amp;i<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">18</a></sup></p>
+<p>infinite variety of the patterns used in the medallions and bars may Medalliras. be realized by study either of actual examples or of the relief pictures, Plate 23 A is an excellent and well-preserved example of a charming decorative design based on the lotus-flower motive. The beauty and delicacy of the floral devices in the border and plinth deserve special notice and admiration. They will repay minute examination with a magnifying glass. The treatment of floral and animal decorative motives has been illustrated Decorative above by photographs on a small scale. Three specimens may be added from motives. Mr. Rea’s drawings on a larger scale, which have not been published except in his book (Plate 25). A few separate images have been found at Amaravati. Two large marble Buddhas, statues, 6 feet 4 inches in height, are illustrated in Plate 24 b . The opaque drapery is treated in a formalized style, quite different from the smooth transparent robes of the Gupta period, to be discussed in the next chapter, but to a certain extent resembling Gandhara work and the Mathura figures discussed above. These images may date from the third or fourth century, or even later; they closely correspond to the Buddhas painted on the columns in Cave X , Ajanta. Fergusson’s opinion that the sculptures of the Amaravati school mark ‘the Criticism, culmination of the art of sculpture in India’, which was generally accepted until recently by English writers, including myself, does not now command such ready assent. I will not presume to say which work marks the ‘culmina­ ting point’, but it is certainly safe to affirm that the pre-eminence claimed for the Amaravati reliefs may be effectively challenged by compositions of later date, at least in some respects. All critics, however, can agree with Mr. Havell that the marbles of Amaravati ofi'er ‘delightful studies of animal life, combined with extremely beautiful conventionalized ornament’, and that ‘the most varied and difficult movements of the human figure are drawn and modelled with great freedom and skill’. The obvious overcrowding of the compositions unfortunately is a defect common in Indian art. Historically, the sculptures are interesting as an academic development of the style of Sanchi and Bharhut. Mr. Havell may be right in believing that originally the effect of the Amaravati marbles was heightened by colour, and in holding that technically they should be regarded as ‘painted rilievos’ rather than as true sculpture. But whether they were painted or not, they must have formed, when perfect, one of the most splendid, exhibitions of artistic skill known in the history of the world.^<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">19</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0086.jpg" alt="Page 86 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 86.</strong> Page 86 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 69–87 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Fine_Art_in_India_&amp;_Ceylon/nid=2723374">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p69-1">
+<p>c le a r ly b e lo n g to th e E a r ly P e rio d o f In d ia n s c u lp tu r e , it is a d v is a b le to d is c u s s th e K u s h a n s c u lp tu re o f th is site b y its e lf, a p a rt fr o m G a n d h a r a n a rt a n d q u e stio n s o f fo re ig n in flu e n c e. T h e c h r o n o lo g y o f th e K u s h a n d y n a s ty is s tilL u n se ttle d , a n d d e c is iv e p r o o f is la c k in g o f a n y o n e o f th e m a n y riv a l th e o rie s o n th e s u b je c t. S i x so v e re ig n s o f th e d y n a s ty a re o f im p o rta n c e fo r th e h is to ry o f In d ia a n d o f In d ia n a rt. T h e first tw o a re m o st c o n v e n ie n tly c ite d a s K a d p h is e s I a n d I I . T h e n e x t fo u r k in g s , K a n is h k a , V a s is h k a , H u v is h k a , a n d V a s u d e v a I , c e r ta in ly re ig n e d in th a t o rd e r fo r a c e n tu r y in ro u n d n u m b e rs.^</p>
+<p>A s a w o r k in g h y p o th e s is I re v e r t to P ro fe s s o r O ld e n b e r g ’s o ld th e o ry , a n d a s su m e th a t K a n is h k a c a m e to th e th ro n e in a .d . 7 8 . T h u s th e first a n d s e c o n d c e n tu rie s a fte r C h r is t are a p p r o x im a te ly fille d b y th e ru le o f th e le a d in g k in g s o f th e d yn asty.^’ I n th e e a rly c e n tu rie s o f th e C h r is tia n e ra M a th u r a o n th e Ju m n a , a c ity Mathura, o f im m e m o ria l a n tiq u ity , a n d p ro s p e ro u s to th is d a y in sp ite o f m a n y d isa ste rs, w a s s a c re d in th e e y e s o f th e a d h e re n ts o f all th e th re e in d ig e n o u s In d ia n re lig io n s — Ja in is m , B u d d h is m , a n d B ra h m a n ic a l H in d u is m.</p>
+<p>T h e a b u n d a n t s u p p ly o f e x c e lle n t re d s a n d sto n e at R u p b a s a n d o th e r q u a rrie s in th e n e ig h ­ b o u rh o o d fa v o u r e d th e d e v e lo p m e n t o f a n a c tiv e s c h o o l o f s c u lp to r s , w h o se w o rk s h o p s s u p p lie d all p a rts o f N o r th e r n In d ia w ith id o ls, m u c h as Ja ip u r d o e s n o w . T h e c r a fts m e n , o f c o u rs e , w e r e p r e p a re d to s u p p ly w h a te v e r w a s w a n te d b y th e ir p a tro n s o f a n y re lig io n.</p>
+<p>T h e c h a ra c te r o f th e lo c a l sto n e is so d is tin c t th a t th e p r o d u c ts o f th e M a th u r a s tu d io s a re e a s ily re c o g n iz e d w h e r e v e r th e y m a y b e fo u n d .^</p>
+<p>W e a lth y w o r s h ip p e r s d id n o t h e sita te to u n d e rta k e th e c o s t o f tr a n s p o r tin g h e a v y , e v e n co lo ssa l, sta tu e s fo r h u n d re d s o f m ile s. S a r n a th , lik e M a th u r a , w a s h o ly g r o u n d to th e J a in s as w e ll a s th e B u d - Sarnath, d h ists, a n d is c o n n e c te d w ith M a th u r a an d d e c la re d a K u s h a n site o f im p o r -&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>Inscribed pillar of Maharaja Shahi Vasishka,</p>
+<p>is thus followed by the Kushan. Period, which he dated in 24th year (Mathura Museum, Q 13,</p>
+<p>applies to everything up to the Guptas (c. A.n. CataL, p. 189). In India the reigns of Kanishka,</p>
+<p>320), including Amaravati. It is better to avoid Vasishka,</p>
+<p>and</p>
+<p>Huvishka</p>
+<p>overlap.</p>
+<p>Probably</p>
+<p>such pseudo-dynastic classifications which are Vasishka reigned in India only, and Huvishka</p>
+<p>literary in origin and arbitrary in application, succeeded to the whole empire on Kanishka’s&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-3">
+<p>Vindhyan sandstone, however, often has a red death about a .d . i 23.</p>
+<p>tinge: mistakes have occurred where the evidence ^ Vincent Smith puts forward a dynastic chrono-</p>
+<p>of the stone has been set above that of the style, log)'^ of Indian Art. His Sunga Period (Sanchi)</p>
+<p>especially with regard to medieval sculptures.&#160;<a class="footnote-backref" href="#fnref:p69-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>in c h e s h ig h , i fo o t 9 I in c h e s w id e ), n o w in th e M a th u r a M u s e u m , w a s fo u n d e m b e d d e d in a w a ll n e a r th e H o li g a te , b u t is sa id to h a v e c o m e fro rn ^ a field n e a r th e v illa g e o f M a h o li.</p>
+<p>I t w a s d e d ic a te d b y a c e rta in c o u rte sa n n a m e d Lonasobhika to th e Arahat Vardhamana o r Mahavira, a n d g iv e s a g o o d p ic tu re o f a n a n c ie n t J a in stupa, w h ic h w a s c o n s tr u c te d a n d d e c o ra te d o n e x a c tly th e sa m e lin e s a s th e B u d d h is t e d ifice s o f a sim ila r k in d.</p>
+<p>I n th is ca se th e b u ild in g d e p ic te d s to o d on a h ig h p lin th , a n d w a s a p p ro a c h e d b y n in e ste p s, le a d in g to a torana g a te w a y o f th e S a n c h i ty p e , w it h a g a rla n d&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>See Ann. Rep. A. S., India, pp. 59-104.&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>A . X i i d e ^ l c o ^ ^</p>
+<p>D, Medallion, Mathura</p>
+<p>h. Medallion, Mathura M edallion, M athura</p>
+<p>P L A T E 18&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>The palaeographical dates quoted in V. Smith’s Jain Stupa cannot be accepted.</p>
+<p>^ Marshall, Taxtla, FI. X X II.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Dr. Vogel describes a mutilated statue (height&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>It is of interest as the only polycephalic image&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-3">
+<p>feet TO inches or i metre 17) of a male deity</p>
+<p>which can be attributed to that epoch.’ standing with his left hand resting on his hip</p>
+<p>^ In the Kushan period the hand in this Mudra (Mathura Museum, E. 12, Catal., p. 108), which</p>
+<p>is left en bloc with the shoulder. The Abhaya is evidently had three heads, of which that on the</p>
+<p>the usual Mudra, both at Mathura and Amaraproper right has been lost. The style indicates</p>
+<p>vati. that the image belongs to the Kushan period.&#160;<a class="footnote-backref" href="#fnref:p74-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>The group is M . 1 7 ,1. M ., Calcutta: Anderson,</p>
+<p>p. 136, Fig. 36; Maspero, Ancient Egypt and Catal., Pt. I, p. 190. See Cunningham, A . S.</p>
+<p>Assyria (trans. 1892), p. 302, Fig. 152. Eep., vol. xvii, p. 139, PI. X X X . Vincent Smith</p>
+<p>^ V. Smith says that many of these groups have refers to the bronze figure, 2^ feet high, from</p>
+<p>‘nothing Hellenistic about them’.</p>
+<p>Like the Quetta, Baluchistan: y. A . S. B., Pt. I, vol. Ivi,</p>
+<p>Gandharan sculptures their subjects are clearly p. 163, PI. X.</p>
+<p>Indian though neither Buddhist, Hindu, nor ^ Bonomi, Nineveh and its Palaces, 2nd. ed.,</p>
+<p>Jain.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>‘Etudes de Sculpture bouddhique’ {Bull, de</p>
+<p>60. The second group in the Mathura Museum VBcole franfaise d'Extretne-Or., t. viii (1908),</p>
+<p>differs little from the one figured. Nos. 3, 4, Fig. 2); Ann. Rep. A . S., India, 1906-&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>See A . S. Rep., 1906-7. 7, ‘The Mathura School of Sculpture’, pp. 13 7 -</p>
+<p>^ loc, cit.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Vogel in Prog. Rep. A . S., N . Circle, 1907-8,</p>
+<p>expressive, as Mr. Growse suggested, of a little p. 38; y. R. A . S., 1910, p. 1313 n. These so-</p>
+<p>understood sensual form of popular Buddhism, called ‘ Bacchanalian’ sculptures of Mathura can-</p>
+<p>not indicated by literature until a time seemingly not be at all understood if considered by them-</p>
+<p>much later than the second century. But when selves. They evidently belong to a large class</p>
+<p>the true history of Indian Buddhism comes to be of Buddhist works of art, represented by the</p>
+<p>written it must be based on the evidence of the ‘scenes bacchiques’ of Gandhara, which fill two</p>
+<p>sculptures and pictures as much as on the books, plates ofM . Foucher’s book (Foucher, L ’Art</p>
+<p>M. Roller’s question, addressed to Christian grico-bouddhique du Gandhara, Figs. 127--33 h),</p>
+<p>ecclesiastical archaeologists with reference to several reliefs on railing pillars at Mathura, the</p>
+<p>the art of the Catacombs, may be repeated to ‘Indian Bacchus’ of the Tank silver dish, and</p>
+<p>Indianists: ‘La pierre ne servirait-elle pas i conthe festive scenes depicted in the Aurangabad</p>
+<p>troler le manuscrit?’ [Les Catacombes de Rome and Bagh Caves, All such works appear to be</p>
+<p>(1881), Preface, p. ii.) ii’ V i■; w i-litrfV I •) •■• •&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>K.-ift 4 J* kPA t:'' PLATE 2 1 . Torana arch; Mathura I r . r : l T ^ P'ti/&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>Tf^tr "</p>
+<p>■sis’V./": ii</p>
+<p>t e f</p>
+<p>22. Slab</p>
+<p>base of the'^rc^</p>
+<p>AmaravaU^' '&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>These inscribed slabs are unsculptured. The</p>
+<p>not earlier than second century a .d . and most characters are described as being of ‘Mauryan</p>
+<p>of them later— on palaeographical evidence, type’, a rather inexact phrase. Konow doubts</p>
+<p>^ Fergusson, Hist, of Ind. and E. Archit., 2nd whether any sculpture is pre-Christian. Buhler</p>
+<p>ed. (1910), vol. i, p. 119. seems to regard the inscribed sculptures as being&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>gjltSfc.xUdfc. •■&lt;(« ^</p>
+<p>A. Basal medallion, Amaravati B. Undulating roll motive on coping of rail, Amaravati</p>
+<p>PLATE 23 A . M an and boy, Am aravati B. M arble Buddhas, Am aravati PLATE 24&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Considering the</p>
+<p>geographical and political</p>
+<p>in the seventh century, did not really describe separation of the Kushan and Andhra empires,</p>
+<p>the stupa as being ‘ornamented with all the mag- I think the presumption is that the sculptors of</p>
+<p>nificence of the palaces of Bactria (I'ahia)’, as Amaravati had not direct knowledge of the Gand-</p>
+<p>Fergusson and Burgess suppose him to have hara school, although it is possible that they may</p>
+<p>done. A slight slip of the pen in the Chinese have had it. Hiuen Tsiang, the Chinese pilgrim,</p>
+<p>text used by Julien introduced the word mis- 329*&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-three.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Chapter Three">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Chapter Three
+</div>
+</div>
+</a>
+<a href="chapter-five.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Chapter Five">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Chapter Five
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
