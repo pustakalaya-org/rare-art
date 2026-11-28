@@ -1,0 +1,713 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-in-ernet-dli-2015-206753-text/dramatic-elements-in-vedic-literature.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="post-vedic-literature-and-the-origin-of-the-drama.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Dramatic Elements in Vedic Literature - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-dramatic-elements-in-vedic-literature" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Dramatic Elements in Vedic Literature
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sanskrit Drama (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Dramatic Elements in Vedic Literature
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="dramatic-elements-in-vedic-literature.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Dramatic Elements in Vedic Literature
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dramatic-elements-in-vedic-literature" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Dramatic Elements in Vedic Literature
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="post-vedic-literature-and-the-origin-of-the-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Post-Vedic Literature and the Origin of the Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-development-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Part II. The Development of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-bhasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. Bhasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-precursors-of-kalidasa-and-sudraka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Precursors of Kalidasa and Sudraka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. Kalidasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-candra-harsa-and-mahendravikramavarman.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. Candra, Harsa, and Mahendravikramavarman
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-bhavabhuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII. Bhavabhuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajasekhara-their-murari-predecessors-and-successors.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rajasekhara, Their Murari, Predecessors and Successors
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-decline-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Decline of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="characteristics-and-the-achievement-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Characteristics and the Achievement of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-the-theory-of-the-dramatic-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XIII. The Theory of the Dramatic Art
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-the-indian-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XIV. The Indian Theatre
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+English Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Sanskrit Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dramatic-elements-in-vedic-literature" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Dramatic Elements in Vedic Literature
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-dramatic-elements-in-vedic-literature">Chapter 1: Dramatic Elements in Vedic Literature<a class="headerlink" href="#chapter-1-dramatic-elements-in-vedic-literature" title="Permanent link">&para;</a></h1>
+<h2 id="11-dramatic-elements-in-vedic-literature">1.1 Dramatic Elements in Vedic Literature<a class="headerlink" href="#11-dramatic-elements-in-vedic-literature" title="Permanent link">&para;</a></h2>
+<p>The Indian Tradition of the Origin of the Drama Indian tradition, preserved in the Ndtyagdstra^ the oldest of the texts of the theory of the drama, claims for the drama divine origin, and a close connexion with the sacred Vedas themselves. The golden age had no need for such amusements : ignorant of all pain, the sorrow, which is as essential to the art as joy itself,</p>
+<p>The creation of the new form of literature was inconceivable. was reserved to the silver age, when the gods approached the all-father and bade him produce something give pleasure to the ears and eyes alike, a fifth Veda which, unlike the other four, would not be the jealous preserve of the three twice-born castes, but might be shared by the Qudras</p>
+<p>Brahma gave also.</p>
+<p>to fashion a Veda ear to the pleading, and designed in which tradition [itihdsa) should be combined with instruction all</p>
+<p>To accomplish the ends of men.</p>
+<p>task he took from the his Rgveda the element from</p>
+<p>Sd^naveda recitation, song, from the Yajurveda the mimetic art, and from the Atharvaveda</p>
+<p>Then he sentiment bade Vi9vakarman, the divine architect, build a playhouse in which the sage Bharata was instructed to carry into practice the art thus created.</p>
+<p>The gods accepted with joy the new creation</p>
+<p>; Qiva contributed to it the Tandava dance, expressing violent emotion, Parvatl, his spouse, the tender and voluptuous</p>
+<p>Lasya, while Visnu was responsible for invention of the four dramatic styles, essential effect of any play.</p>
+<p>To Bharata fell the duty of transferring earth celestial Veda this inferior and truncated form of the Ndtyagdsira.</p>
+<p>The legend is interesting for its determination to secure the every member</p>
+<p>Hindu participation of</p>
+<p>Trinity of the creation of the new art, and for its effort to claim that the fifth Veda of tradition was the Veda of the dramatic art.</p>
+<p>The older tradition, recorded and exploited by the epic,^ recognizes as the fifth Veda the mass of traditions, and the Naiyagdstra tacitly concedes this by representing the Natyaveda as including these</p>
+<p>The legend, therefore, is not of great antiquity, nor traditions. need we place it long before the compilation of the Ndtyagdstra</p>
+<p>The date of that text is uncertain, but we cannot with itself. any assurance</p>
+<p>With place before century a.D.</p>
+<p>third the Indian tendency to find divine origins, it may well be that tradition existed much absence of any earlier, but in the corroboration that must remain a mere hypothesis, for which no</p>
+<p>What conclusive ground can be adduced.</p>
+<p>is important is that none of the theorists on the drama appeal to any Vedic texts as representing dramas, whence is natural to draw the con* elusion that there was no Indian tradition extant in their time preservation among the sacred texts of which pointed to the it were worth while, the conclusion might dramas.</p>
+<p>Indeed, legitimately be drawn that the absence of any drama in the literature was Vedic was recognized, necessary since for the gods to ask Brahma create a completely new type of for an age posterior to in which the suitable literature, that Vedas already existed.</p>
+<p>The Dialogues of the</p>
+<p>Veda all the more remarkable silence of Indian tradition in the Rgveda itself a number of hymns because there do exist which are obviously dialogues, and which are expressly recognized as such by early Indian tradition.^</p>
+<p>The number of such hymns to add those which uncertain, possible for others whose interpretation might clearly bear that character improved by assuming a</p>
+<p>There division of persons.</p>
+<p>are, however, fifteen whose character as dialogues least is quite undeniable, and most of these hymns are of marked interest.<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">1</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">2</a></sup></p>
+<p>poet, with a more refined sentiment than legend, this primitive incest, and represents Yarn! as uneasy r^arding intent on an effort, fruitless so far as the hymn goes, to induce Yama make and her accept proffered fruitful love.</p>
+<p>interesting, hymn in the same book tantalizing, but certainly the nymph gives a dialogue between</p>
+<p>Pururavas, and (x. 95)</p>
+<p>he rebukes her inconstancy, but does not succeed Urva9l making her refrain from withdrawing from his gaze.</p>
+<p>viii. too Nema Bhargava to Indra, to which the god utters an appeal</p>
+<p>Sometimes there are pleased to give a reply.</p>
+<p>three interlocutors; thus Agastya, the sage, has a conversation</p>
+<p>(i. 179) of an enigmatic type with his wife, Lopamudra, and their son;</p>
+<p>not between Indra and Vasukra, obscure dialogue less which the wife of the latter plays a small part, in x. 28 and iv. 18 we have a most between confused dialogue</p>
+<p>Indra, Aditi, and Vamadeva.</p>
+<p>Even famous less intelligible debate between Indra, his wife, IndianI, and Vrsakapi (x. 86), is able to show the absurdity of the each interpreter of which versions of his predecessors but seems incapable of recc^^nizing</p>
+<p>Or one of the interlocutors may be the defects of his own.</p>
+<p>Thus Sarama, the troop, not messenger of individual. Indra, seeking the kine which have been taken away, goes to demons, and them</p>
+<p>Panis, holds with debate lively gods have a hard</p>
+<p>108).</p>
+<p>also</p>
+<p>(x. 51-3)</p>
+<p>business persuade Agni, the fire, to persevere in the tedious ocliving cupation of bearing to them the oblations of mortals, and the dialogue in which they engage is vivid in the extreme, extending even to the breaking of a stanza into portions for two inter-</p>
+<p>Two locutors.</p>
+<p>dialogues are interest for their historical allusions, the converse ofVigvamitra and the rivers (iii.33) which he seeks to cross, and that of Yasistha with his sons</p>
+<p>(vii. 33), if indeed that is the correct interpretation of the speakers of the hymn.</p>
+<p>Indra ^[ain disputes with the Maruts</p>
+<p>(i. 165 and 170), who had disgraced themselves in his eyes by deserting him in the thick of his contest with the demon Vrtra, but who succeed at last in placating his anger ; in the former hymn Agastya seems also to intervene, by summing up the result at the close, and mvoldng the favour of the gods for himself.</p>
+<p>Similarly the aa»unt of Vi^vamitra’s diali^e ends with the assertion that the Bharatas successfully crossed the rivers in search of booty, having won a passage by the intercession of their priest.</p>
+<p>obscure, hymn interesting, but and which</p>
+<p>Indra Vanina seem to engage a dispute as relative pre-their clearly commented on by himself, and eminence, the poet his intervention may be suspected even where it is not essential. Now is clear that the tradition of the ritual literature did not know what to make of the dialogues of the Rgveda, genre of composition was one which died out in the later Vedic is significant that the Atkarvaveda knows but one hymn age of that type (v. ii) in which the priest, Atharvan, begs the god for the payment due, a cow ; the god little inclined to accord to relent and to add to the prayer, but is induced his finally not guerdon due promise of eternal friendship. the least surprising, therefore, if we find that Yaska and Qaunaka in the fifth century B.C. were at variance as to whether the hymn X. 95 was a dialogue, as the former held, or a mere legend, as the commentary of Sayana we latter believed,^ find that the tradition was unable to ascribe any ritual use for nearly all the hymns the case of x. 86 an exception, but significant that that hymn has little of a true dialogue, the three it was uttering enigmas than conversing, and speakers rather it occupies therefore easier to fit it into the inconspicuous part</p>
+<p>We must, therefore, admit that we have in in the later ritual.</p>
+<p>dialogues the remnant of a style of poetry which died these out in the later Vedic period.</p>
+<p>obscure, but a very original purpose interesting sug- Its gestion was made in 1869 by Max Muller in connexion with his</p>
+<p>He conjectured that the ‘dialogue version of Rgveda i. 165.^</p>
+<p>Maruts was honour of the or that repeated sacrifices it was acted by two parties, one representing Indra, possibly the other the Maruts and</p>
+<p>In 1890 the sugtheir followers'.</p>
+<p>Ldvi,® who approval by gestion was repeated with</p>
+<p>Professor it the argument that the Sdmaveda shows that the added</p>
+<p>Moreart of music had been fully developed by the Vedic age. over the Rgveda ^ already knows maidens who, decked in splendid raiment, dance and lovers, and the At/iarvaveda^ tells attract<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">3</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">4</a></sup></p>
+<p>it in ritual drama is illegitimate, and the be found, and to find in any case must for accepting the view only justification lie it affords a better explanation of the hymn than in the fact that any which can be given otherwise.</p>
+<p>is impossible to feel any certainty that the necessary proof has been brought in any case. The hymn ix. 112, which describes in a rather humorous style the various ends of in four stanzas</p>
+<p>‘ O Soma, flow men, ending with the in each refrain case, for marching song of a popular is transformed Indra’, into which mummers represent vegetation and festival deities tradition knows nothing symbols of fertility are carried. of these happenings, and the hymn certainly suggests none to average it seems very contrary, intelligence.</p>
+<p>is lent by the of witty sarcasm, to which natural piece point refrain, and to deny the use of the possibility of sarcasm thinkers who produce the advanced and sceptical views in the Rgveda</p>
+<p>To explain the expressed is certainly unwise.^ Vrsakapi hymn (x. 86) as a piece of fertility magic in dramatic form is ingenious, but unluckily it in no way contributes towards the explanation of the hymn, and, therefore, is as valueless as the other possible explanations which have been offered. same condemnation must be passed on the effort to find a mimic race at a festival described in the strange Mudgala hymn (x. 102) which all, seems to have a mythological intelligible at if it reference, and not to refer either to actual or mimic races.</p>
+<p>that made ingenious adduce effort ethnological parallels to prove that the hymn x.</p>
+<p>119, which is a straightforward monologue, placed in the mouth of Indra, celebrating effect of drinking the Soma, must be regarded as part of a ritual in which at the close of the drinking of the Soma in the rite, a piiest comes forward, assuming the r61e of Indra, and in monologue the strength of the juice of the holy celebrates</p>
+<p>Among the Cora Indians, after a wine plant festival, a god is introduced showing the effects of the drink, while a singer its potent merits. celebrates</p>
+<p>There is, however, a fatal hiatus</p>
+<p>; the poem by itself is perfectly in the proof clear, and to seek</p>
+<p>^ Soma<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">5</a></sup> for an explanation so far-fetched is idle expenditure of energy. The same condemnation must be expressed of the effort to find in the frog hymn</p>
+<p>(vii. 103) a song sung by men masked as frogs,</p>
+<p>If we grant that the hymn dancing as a spell to secure rain. is really intended as a rain spell, which is moderately probable though not proved, it needs no further explanation whatever, and, if we do not accept this suggestion but adopt the older view in an amusing way the antics of certain perthat it satyrizes character of the hymn as a formers of the ritual, the fertility spell vanishes at once. The errors of method are seen excellently the gambler’s hymn in the conclusion that fantastic in which a gambler deplores the fatal love for the dice which has reducing even beloved wife to is a led his his ruin, dramatic monologue which dancers leaping represent of Yama and YamI</p>
+<p>The dialogue and reduces falling dice. itself to a fertility drama, from which the prudishness of the Vedic age has omitted the vital part of the union of the pair. The curious hymn, iv. 18, which tells of Indra’s unnatural birth becomes a drama by the assumption that of thirteen verses seven</p>
+<p>We are in fact in every case are ascribed to the poet himself.</p>
+<p>possibility, which sometimes presented with bare involves absurdities, and all cases does nothing whatever to help interpreting the hymns.</p>
+<p>There nothing, true, conceivable in the view that the hymn of Sarama and the Panis recited by two parties, and thus was a was actually different ritual drama in nuce ; what is certain is that the later Vedic period the only hymn knew nothing whatever of such a practice dialogue form for which finds a use is assigned an employment in which there is nothing dramatic whatever.</p>
+<p>whole process reaches perhaps absurdity its fullest exhibition in the dissertation on the hymn regarding Agastya and Lopamudra (i. 179}, for it becomes a fertility rite performed</p>
+<p>; Lopamudra becomes</p>
+<p>‘ that which after the corn has been cut has the seal of disappearance upon it a feat which is impossible the hymn the Vedic language;</p>
+<p>better the itself suits far</p>
+<p>‘ one who enjoys obvious alternative ^ love cost of explain the hymns of Indra breaking her marital vows’.</p>
+<p>(i. 170, 1 71, and 165) we are to hold that we and the Maruts<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">6</a></sup> have three scenes of a dramatic performance, which takes place at a Soma sacrifice to celebrate the victory of Indra over the serpent Vrtra, ending wdth a dance of the Maruts, represented</p>
+<p>This weapon dance by youths is a fully armed.</p>
+<p>relic of old ritual, the driving out of the old year, winter, vegetation death, which is the foundation of the dances of the Roman Salii, the Greek Kouretes, the Phrygian Korybantes, and the German</p>
+<p>How can it be justifiable to spin theories thus swordj dancers.</p>
+<p>explain hymns which taken themselves order are without serious difficulty save in detail ?</p>
+<p>find any cogency in Dr. Herters is equally impossible to necessity of assuming two arguments from sets of performers, since the hymns were sung and a single voice in singing</p>
+<p>Doubtless, if we accepted could not distinguish the interlocutors. this necessity, we would be inclined to admit a priori that the song would tend to be accompanied by action and by the dance, so that drama would be on the way to development.</p>
+<p>But we do not know that the hymns of the Rgveda were always sung on the contrary we do know with absolute certainty that, while the verses of the Samaveda were sung {gai the verses of the</p>
+<p>True, we do Rgveda have were not recited precise</p>
+<p>{gafis). information of the exact recitation, but there character of the is not the slightest ground to suppose that a reciter could not in his mode of recitation the have conveyed by differences distinction between two different interlocutors, and fact that is ignored in the argument</p>
+<p>Moreover, this point fatal wc must admit that we are wholly ignorant as to the degree in which it was desired by the authors or reciters of these hymns</p>
+<p>We do not know, and to convey these differences of person.</p>
+<p>what way not know, text-books did exactly ritual</p>
+<p>We find in the Rgveda a number of these hymns were used. philosophic hymns</p>
+<p>; why should we not admit that a philosophic of Yama and Yami dialcgue such as that possible without</p>
+<p>We have demanding that it should be a fragment of ritual ? historical hymns why in Mandala should turn vii dialogue of Vigvamitra and the rivers into a drama ? Why should all hymns were composed for insist that use, when ritual we know that anci«it tales were among the things used to pass the period immediately foliowii^ the disposal of the dead, and during the pauses sacrifice, performed that in the great horse king, both Brahmins and to assert the wide sovereignty of the</p>
+<p>We may legitimately fill up the time? warriors sang songs to assume that in the Rgveda we have hymns of other than directly the gambler’s hymn cannot by any ritual or magic purpose; reasonable stretch of the imagination be taken as ritual.^ is also impossible to accept the view that the Vedic drama died out under the of the disapproval of the chilling effect</p>
+<p>We find, on the contrary, that fertility priests of fertility ritual.</p>
+<p>is fully recognized later in the Mahavrata ceremonial, and ritual sacrifice, which are both known to the other also in the horse Vedic Samhitas, though this feature of the rite is not referred to,</p>
+<p>Rgveda.</p>
+<p>Moreover, even if the directly disleast, real, why should it have had been approval fertility rites</p>
+<p>The dialogues of Agni and the brought to a close the drama ? gods, of Sarama and the</p>
+<p>Panis, of Varuna and Indra, of Indra singer—and perhaps Vayu and loo), have no also</p>
+<p>(viii.</p>
+<p>this aspect of drama need not have fertility, and connexion with in demanding traces of</p>
+<p>Dr. Hertel is certainly right perished. development, not of decadence, but his great effort to find a full drama must</p>
+<p>Sttparnddhydya pronounced definitely a failure.</p>
+<p>It involves an elaborate invention of stage directions, of dramatis personae largely on the of a the preparation list basis of imagination, and a translation of the piece based on this theory, which can be shown in detail to be open to the certainty</p>
+<p>Add is no hint to this the fact -that there in Indian of error.</p>
+<p>Snparnddhydya, that face late tradition imitation of Vedic work proper, had ever any dramatic intention or use. A very different theory of the purpose of these hymns is that which we owe to Professors Windisch,^ Oldenberg,^ and Pischel.^ They type, Indo-European antiquity, of old</p>
+<p>I'epresent composition of epic character, in which the verses, representing the points of highest emotion, were presei*ved, and the connecting in prose which was not stereotyped, and therefore links were<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">7</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">8</a></sup> has not come down to us.</p>
+<p>The theory is capable of combination with the suggestion that these hymns in dialogue were dramatic thus Prof. Pischel explained the combination of prose and verse in the Sanskrit drama as a relic of this early form of literature, which thus might serve both epic and dramatic ends.*</p>
+<p>Despite the considerable vogue which the theory has at one time or attained, and other it by energetic defence of</p>
+<p>Professor Oldenberg, who has based upon it an elaborate theory of the development of Indian doubtful whether we prose, can accept the view.* is a very real difficulty here also that the tradition shows no trace of knowledge of this characteristic of the hymns, and we do not find any work actually in this form in the whole of the Vedic literature.</p>
+<p>The alleged instances of this such as those of the tale of ^unah9epa in the Aitareya type, Brahmana, or the working up in the Qatapatha Brdhmana of the legend of Pururavas and Urva9T cannot possibly be made latter case we have a theory.</p>
+<p>fit tale, which manifestly does not agree with the verses of the Rgveda, and which is openly and obviously an attempt to work that hymn into the explanation of the ritual;</p>
+<p>in the former we have the use of gnomic verses to illustrate a theme, a form of literature which is preserved through the history of Sanskrit prose, and portions of a verse narrative.</p>
+<p>The true type, verses used at the point of emotion, especially, therefore, to give the vital speeches is thus not represented by any text of the Vedic replies,</p>
+<p>Whether it ever existed at all in the sense postulated literature. by the theory, whether there are traces of it in the Pali Jatakas, or whether its existence even there is a misunderstanding</p>
+<p>, are questions which are not vital connexion with the origin of Sanskrit drama, and may, therefore, here be undiscussed.</p>
+<p>left One consideration, however, is germane;</p>
+<p>it were necessary to explain the Vedic dialogues by this theory, it would certainly possible to do so far more effectively and simply than by the theoty of their being the remains of ritual dramas. most serious objection to both theories that they are not really necessary.</p>
+<p>Professor Geldner® who formerly patronized</p>
+<p>-Dm Ltieraiur a!ten Indun, p. 241.</p>
+<p>JRAS.</p>
+<p>1911, pp. 981 It;</p>
+<p>/ii^ecla Brahmanas,</p>
+<p>1912, pp. 429 S.; pp, gg<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">9</a></sup></p>
+<p>the hymns the theory of Oldenberg has sought to explain question as ballads.^ Nor of course it necessary to make any use of this theory in order to explain the mixture of prose and verse in the Sanskrit</p>
+<p>The use of prose needs no defence or explanation drama.</p>
+<p>; that is what was essentially to be expected, in view of the of verse importance of song as a form of amusement as well as in worship both in Vedic times and later, and of the fact that our extant dramas draw so largely on epic tradition, preserved in versified</p>
+<p>Nothing indeed is more noteworthy in Sanskrit literature texts.</p>
+<p>astronomy, than determination turn everything, law, form.</p>
+<p>even philosophy metrical architecture, into rhetoric, The theorists on the drama give no suggestion that the prose was regarded as any less fixed in character than the verses, or it was not the duty of the author of the drama to be as that in preparing the one as the other, and the manuscript careful tradition of the drama does not hint at any distinction of the two elements as regards source.</p>
+<p>Dramatic Elements in</p>
+<p>Vedic Ritual When we leave out of account the enigmatic dialogues of the Rgveda we can see that the Vedic ritual contained within itself the germs of drama, as is the case with practically every primi-</p>
+<p>The ritual did not consist merely of the five form of worship. singing of songs or recitations in honour of the gods it involved in some there was a complex round of of which ceremonies undoubtedly the element of dramatic representation present is the performers of the rites assumed for the time being that</p>
+<p>There own.</p>
+<p>other than interesting personalities their of the Soma purchase for the instance of this ritual Soma in some versions at the close of seller sacrifice. the ceremony deprived of his price, and beaten or pelted with</p>
+<p>Now there can be no doubt that we have here, not a clods.</p>
+<p>in Soma, but a mimic of a disapproval trafficking reflex account of the obtaining of Soma from its guardians the Gancomparison drawn between the Qudra who plays the role of the mishandled seller and the much misused Devil of the mediaeval mystery plays.^ But we must not exaggerate the amount of representation short of an approach to drama, a point which very far fails is overlooked by Professor von Schroeder throughout his discussions, A drama proper can only be said to come into being when the actors perform parts deliberately for the sake of the performance, to give pleasure to themselves and if not others, includes elements of representation, the profit also;</p>
+<p>if a ritual aim is not the representation, but the actors are seeking a direct religious or magic</p>
+<p>It would be absurd, for instance, to result. treat the identification in the marriage ritual of the husband and the sky and in any sense dramatic or wife with earth to see any drama in the performance of the royal consecration, carefully on which is based the divine consecration of Indra, doubtless in the view that thus the king was for the time being god, and so acquired some measure identified with the great of his prowess. In the Mahavrata ^ we find elements which are of importance as indicating the materials from which the drama might develop. The Mahavrata is plainly a rite intended to strengthen at the it may resume winter its vigour and sun, so that solstice</p>
+<p>Now an make fruitful the earth.</p>
+<p>essential part of the rite a struggle between a Vai9ya, whose colour is to be white, and a fjudra, black in colour, over a round white skin, which ultimately falls to the victorious Vai^ya.</p>
+<p>It is impossible, without ignoring the obvious nature of this rile, not to see in it a mimic contest to gain the sun, the power of light, the Aryan, striving against that of darkness, the Qudra.</p>
+<p>In the face of the ethnological parallels is impossible also to sever this episode from the numerous forms of the contest of summer and winter, the first represented by the white Aryan, the second by the dark</p>
+<p>We have Qudra.</p>
+<p>fact a primitive dramatic ritual, and one it may be added was popular throughout the Vedic age. which The same ceremony also marked by a curious episode Brahmin student and a hetaera are introduced as engaged coarse abuse of each other, and in the older form of the ritual<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">10</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">11</a></sup> we actually find that sexual union as a fertility rite is permitted, though later taste dismissed the practice as undesirable. ritual purpose of this abuse is undeniable is aimed at producing fertility, and has a precise parallel in the untranslatable language employed in the horse sacrifice during the period when the unlucky chief queen is compelled to lie beside the slaughtered secure, we may horse, order certainty of assume, obtaining a the monarch son whose conquests thus for are celebrated.^ There are, however, nothing but elements here, and we have reasonable certainty that no drama was known.</p>
+<p>In the Yajurveda we have long lists of persons of every every kind covering possible sort of occupation, and the term Nata, which is normally is unknown. the designation of the actor in the later literature We find but one term^ which later ever has that sense, ^ailusa, and nothing whatever to show that an actor here there dancer may be meant both musician denoted, for dancing and singing are mentioned in close proximity. Professor the other hand, satisfied that</p>
+<p>Hillebrandt,^ we have actual us, and Professor Konow^ ritual drama before these are indeed ritual dramas, but that they are insists that borrowed by the popular mime of the ritual from time, must have known which accordingly abusive condialogue, versation and blows, but of which the chief parts we*e dance, song, and music which in the Kausltaki Brdhare reckoned mam ^ as the arts, but of which the Pdraskara Grhya Sutra disapproves for the use of men of the three higher castes.</p>
+<p>assumption and evidence lacking, for this entirely extremely that the Vedic texts ignore the Nata,^ significant whose activity belongs according to all the evidence to a later any deprecate period.</p>
+<p>always possible course, argument from silence, though the value of this contention diminished by the very remarkable enumerations of the different forms of occupation given in the Purusamedha sections of the</p>
+<p>^ VS. xxx. 4</p>
+<p>; TB. iii, 4, ^ Keith, IIOS. XVIir. cxxxv.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">12</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">13</a></sup><sup id="fnref:p24-3"><a class="footnote-ref" href="#fn:p24-3">14</a></sup><sup id="fnref:p24-4"><a class="footnote-ref" href="#fn:p24-4">15</a></sup> Yajurveda^ where in the imaginary sacrifice of men the imagination of the Brahmins appears to have laboured to enumerate every form of human activity.</p>
+<p>But in the absence of any proof that secular pantomime is older than religious throughout the world, and in the absence of anything to indicate that it was it seems impossible case of India, quite accept Professor Konow’s suggested origin of drama. Of other elements which enter into drama we find the songs</p>
+<p>Thus of the Samaveda, and the use of ceremonial dances. the Mahavrata maidens dance round the fire as a spell to bring down crops, and to secure prosperity of the for the rain marriage ceremony is completed^</p>
+<p>Before the there herds. a dance of matrons whose husbands are still alive, obviously to</p>
+<p>When secure that the marriage shall endure and be fruitful. a death takes place, and the ashes of the deceased are collected, to be laid away, the mourners move round the vase which conrelics of the dead, and dancers are present who tains last dance to the sound of the lute and the flute dance, music, and</p>
+<p>Dancing song whole day mourning.^ closely fill associated throughout the history of the Indian theatre with the drama, and of ?iva and Visnu-Krsna it has an in the ritual important part.</p>
+<p>Hence the doctrine which has the approval of Professor Oldenberg ^ and which finds the origin of drama in the course, accompanied by gesture of dance, a sacred dance, pantomic combined with song, and enriched character;</p>
+<p>later by dialogue,</p>
+<p>If we further this would give to the drama.</p>
+<p>rise accept the view that the dialogue in prose was added from the ritual element seen in the abuse at the horse sacrifice and the ritual we may Mahavrata, then within the Vedic discern all the elements for the growth of drama present. In this sense we may speak of the drama as having its origin it may be doubted whether anything in the Vedic period, but gained by such the hymns of the</p>
+<p>Unless proposition. Rgveda present us with real drama, which is most implausible, we have not the slightest evidence that the essential synthesis of elements and development of plot, which constitute a true</p>
+<p>On the contrary, there drama, were made the Vedic age.</p>
+<p>it was through the use of epic is every reason to believe that of drama were evoked, recitations that the latent possibilities</p>
+<p>One very important point in this and the literary form created.</p>
+<p>The Sanskrit drama regard has certainly often been neglected. does not consist, as the theory suggests, of song and prose as vital elements; the vast majority of the stanzas, which are its one chief features, were sung, and was not recited, its doubtless from the epic that the practice of recitation was the main</p>
+<p>Professor Oldenberg^ admits derived.</p>
+<p>fact great importance of the epic on the development of drama, but it may be more accurate to say without that epic recitation there would and could have been no drama at</p>
+<p>Assuredly all. we have no clear proof of such a thing as drama existing until later than we have assurance of the recitation of epic passages by Granthikas, as will be seen below. ORIGIN OF THE DRAMA</p>
+<p>Tke Epics The great</p>
+<p><em>Scan pages 13–26 of the <a href="https://archive.org/details/in.ernet.dli.2015.206753">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p14-1">
+<p>Yama and Thus</p>
+<p>twins, whence</p>
+<p>the primeval</p>
+<p>Yarn!, in the legend are derived the races of men, engage in debate</p>
+<p>^ Hopkins, Great Epic of India pp. 7, 10, 53.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Keith, [Skt.] 1911, pp. 981 ff.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>[Skt.] xxxii. 182&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Sieg, Die Sagmstoffe des Rgveda, p. 37.</p>
+<p>I. 41.</p>
+<p>i. 307</p>
+<p>i. 92- 4-</p>
+<p>xii.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>wish* offering suggested ^ remarks on lo^ in Rgveda^NQten, vii. ii 67.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Oldenberg, [Skt.] 1909, p. 77, n. 4.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Keith, [Skt.] 1911, p. 1006.</p>
+<p>Cf. Samk, PkiL pp. 404 ff.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>[Skt.] xxxvii. 54 ff. ; xxxix. 52 ff. ; [Skt.] 1909, pp. 66 ff. ; [Skt.] 191 1 , pp. 441 Zur GeschichU der altindischcn Prosa (1917), pp. 53 ff.; Das Mahabharata^ pp. 21</p>
+<p>[Skt.] X891, pp. 351</p>
+<p>ii. 42&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>DUmiiaUBaUade,tiithtu»g{i^^^ [Skt.] is some dharvas, and there truth the ^ The existence of this type in the Epic is certainly most improbable, and in the ; cf. Charpentier, Die SufarnasagCi and Wintemitz’s admisis not frequent Jatakas ii. 368 with Oldenberg, [Skt.] 1918, pp. 429 ft sions, GIL. 1919, pp. 61&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Hillebr^dt,</p>
+<p>Myth., i. G9&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>Kekh, ^itklioyana Araijyaha, pp, 74 ff.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>AID. pp. 22 f.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>ID. pp, 42&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-3">
+<p>XXIX. 5.</p>
+<p>li, 7. 3.&#160;<a class="footnote-backref" href="#fnref:p24-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-4">
+<p>The Piikritic form of the term as opposed to Vedic</p>
+<p>jtriit and nrUa is legitimate</p>
+<p>circles more popular than evidence for the development of pantomimic dancing in</p>
+<p>it does nothing to show that such dancing was originally secular, or</p>
+<p>But priestly. that it rather than religious dancing gave a factor to drama Grhya Suira^ i. ri. 5. Dit nUindUchen Todim- und Besiattungsgehrauche^ pp. 138 ff. Die Litemherdes alien IndUn^ P* 237 j Macdonell, Sanskrit Literature^ p. 347. ^ Did LiUrafur des alteti Indim^ p. 241. In Mexico we have the material of a ritual drama (K. Th. Preuss, Archiv fur AnthropohgUt 1904, pp. 158 ff.), but not the epic element.&#160;<a class="footnote-backref" href="#fnref:p24-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="post-vedic-literature-and-the-origin-of-the-drama.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Post-Vedic Literature and the Origin of the Drama">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Post-Vedic Literature and the Origin of the Drama
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

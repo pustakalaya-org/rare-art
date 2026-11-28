@@ -1,0 +1,780 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-in-ernet-dli-2015-189231-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="part-i-historical-the-persian-and-indian-traditions.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0d3ed04d1f"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Painting Under The Mughals (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-i-historical-the-persian-and-indian-traditions.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I: HISTORICAL: THE PERSIAN AND INDIAN TRADITIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-babur-humayun-akbar.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II: BABUR; HUMAYUN; AKBAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-jahangir-the-aesthete.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART III: JAHANGIR THE AESTHETE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-shah-jahan-aurangzeb-and-the-decline.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART IV: SHAH JAHAN; AURANGZEB, AND THE DECLINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v-akbars-school-of-book-illustrators.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART V: AKBAR’S SCHOOL OF BOOK ILLUSTRATORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vi-the-meridian.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART VI: THE MERIDIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-vii-portraiture.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PART VII: PORTRAITURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-viii-european-influences.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PART VIII: EUROPEAN INFLUENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ix-methods-and-materials.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PART IX: METHODS AND MATERIALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a-list-of-painters-of-the-mughal-school.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A: LIST OF PAINTERS OF THE MUGHAL SCHOOL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c-list-of-collections-of-indian-pictures.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C: LIST OF COLLECTIONS OF INDIAN PICTURES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE GREAT MUGHALS Akbar .... Babur</p>
+<p>1526-1530</p>
+<p>Jahangir</p>
+<p>1605-1627 Humayun</p>
+<p>Shah Jahan</p>
+<p>1 530-1 556</p>
+<p>1627-1658</p>
+<p>Aurangzeh</p>
+<p>1556-1605</p>
+<p>1658-1707</p>
+<p>HE art of painting in India has become known through its two developments—the</p>
+<p>Buddhist principal frescoes the first centuries of the Christian era and the later mediaeval miniatures. Owing the the former student inaccessibility the these unique examples of Indian unable usually pictorial art see them in situ , and so is dependent for his knowledge on reproductions is confronted with no such but in his researches in the latter art, he disabilities, as numbers of the original pictures are available for his inspection in many of the larger libraries, and in most collections of is with the miniature painting of India in one of its Indian art.</p>
+<p>this work proposes a form of expression aspects that deal.</p>
+<p>itself into two phases, which the art has resolved for convenience may be referred to as schools.</p>
+<p>These are the Rajput, which is the is the Muhammadan Hindu form of the art, and the Mughal, which however, owed both schools, their origin the incentive artistic of a Muhammadan</p>
+<p>The Mughal</p>
+<p>Mughals.</p>
+<p>dynasty, that the emperors came to India from Central Asia, and were the descendants of the Amir Timur—Tamerlane.</p>
+<p>They began to establish an empire in Northern India—Hindustan—towards the middle of the sixteenth of their power during height the seven-century, attaining to the</p>
+<p>Then their dominions included almost the whole teenth century.</p>
+<p>‘ Great Mogul’ had of the Indian peninsula, and the empire of the the reputation of being one of the mightiest</p>
+<p>In the the</p>
+<p>East. first half of the eighteenth century their authority weakened under end towards sovereigns, and, the that succession effete century, the dynasty and the empire which as a political ruled,</p>
+<p>As the art of factor, had to all intents and purposes ceased to exist.</p>
+<p>its Mughal aspect, was dependent entirely the miniature painter, in<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> on the ruling power for its support, the history of the school follows the same course as that of the Mughal dynasty, flourishing when flourished and declining when</p>
+<p>The it declined.</p>
+<p>step in initial its development was taken by the Emperor Humayun, when he retained his service two artists from Persia, but the actual foundation of the school was laid by the constructive genius of his famous son, Akbar the Great, in the course of his long reign which extended from</p>
+<p>Under aesthetic Jahangir, with the his</p>
+<p>1556</p>
+<p>1605.</p>
+<p>its meridian, which was maintained intelligent patronage, it reached in a slightly less degree during the magnificent reign of Shah Jahan,</p>
+<p>The decline of the art began with the builder of the Taj Mahal. Aurangzeb, who occupied the throne from a.d.</p>
+<p>1707, and</p>
+<p>1658 from whose little encouragepuritanical zeal the painters received emperors who was rung ment.</p>
+<p>death-knell the feeble</p>
+<p>Its immersed in domestic strife and political dissension, they followed did not attempt to stem the tide of its decay.</p>
+<p>Akbar—introemperors—Humayun</p>
+<p>The</p>
+<p>Mughal and earlier duced into Hindustan from the of miniature painting</p>
+<p>Persia.</p>
+<p>art Their action this particular represents, however, only one com-</p>
+<p>From the nature paratively small item in a fairly wide movement.</p>
+<p>4 Persianization</p>
+<p>’ of Northern of this movement it may be termed the</p>
+<p>In the train of these emperors was a great medley of Asiatic India. tribes—Persians, Mongols, Uzbegs, Turks, Kalmacks, and Afghans who came under generic name</p>
+<p>Selections from of Mughals.</p>
+<p>the these comprised the Mughal court, and they also figured prominently</p>
+<p>When the Mughals among the officials of the administration.</p>
+<p>first arrived in Hindustan, they found the country in a state of chaos, out of which they proceeded to bring some kind of order, and, subse-</p>
+<p>To help them quently, to reorganize many of its native institutions.</p>
+<p>their work of reconstruction they instinctively turned to Persia for guidance, a neighbouring empire which under the effective rule</p>
+<p>Safavids was tne beginning proclaim power.</p>
+<p>great itself Although not actually of that country themselves, the traditions of the Mughal its Timurid dynasty, through ancestry, were linked with</p>
+<p>Further, throughout much of their history, Persia those of Persia.</p>
+<p>India were geographically much and closer than they are to-day, is now the barrier of as their boundaries marched together, where</p>
+<p>Evidences of an intermittent association between the Afghanistan. two civilizations before the arrival of the Mughals are well known. While it cannot be said that Akbar took as nis model the rule of</p>
+<p>Safavids—he was too original and independent to be a mere the plagiarist—that he leaned heavily on it for some of his projects</p>
+<p>In this he was naturally aided by the many Persian officers clear. in his service, the number of whom, instead of diminishing as the</p>
+<p>Even dynasty progressed, tended to increase under his successors. as late as the last half of the seventeenth century they continued to find employment for a writer of Aurangzeb’s time all over India,</p>
+<p>‘ that in the Empire of the Great Mogul, as well as in the remarks kingdoms of Golconda and Bijapur, the Persians are in possession of the highest posts V it came about that Northern India was ruled by a government which used Persian its court language, the same and conducted state correspondence through foreign all medium.</p>
+<p>In the official records and in the whole of the departmental was employed.</p>
+<p>language</p>
+<p>Naturally</p>
+<p>Persian the usually routine, this reacted on every activity of the country.</p>
+<p>But though Persianized it must not be inferred that the administration was this extent one, imposed on country without any entirely an conthe alien</p>
+<p>On the contrary the Mughal its indigenous culture. sideration for emperors, notably Akbar, made every possible use of the conditions encouraging systems that already the their existed, traditional</p>
+<p>Many of the institutions that subjects in the most liberal manner.</p>
+<p>Mughals were the while</p>
+<p>Persian established</p>
+<p>India, origin, modified by Indian contributions to suit their Indian environment. In a variety of the forms of human activity that ensued, a combination of Persian and Indian elements is observable in literature, art, architecture, industries, in the planning of their gardens, even down to fruit cultivation, the best that the two countries could offer was</p>
+<p>Perhaps the effect on the language of the people that this utilized. policy produced will most illustrate what was taking readily place. When the Mughals began the indigenous vernacular of their rule was around Hindustan, country</p>
+<p>Hindi.</p>
+<p>the</p>
+<p>Delhi, especially But, as we have seen, with the establishment of Akbar’s government, Persian was recognized as the official and literary language in court circles and among the bureaucracy generally.</p>
+<p>Gradually the educated a mark Indians accepted tongue, regarding foreign this all those who elegance and fashion, just as French was affected by aspired to any consideration in England after the Norman conquest. Persian words and phrases speedily found their way into the speech of the common convenient medium used being people,</p>
+<p>Mughals communication between extensive entourage the the</p>
+<p>Before long there grew and the original inhabitants of the country.</p>
+<p>* highly up that lingua franca of Northern India, known as Urdu, a Persianized form of Hindi which nevertheless continued retain<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">2</a></sup> the grammatical structure of an Indian tongue V</p>
+<p>And as with the with many other forms artistic and language, expression, literary, identically the same process was taking place.</p>
+<p>of many painting was only one arts and</p>
+<p>Miniature therefore industries which time were imported</p>
+<p>Hindustan, into this tor</p>
+<p>The undergo a transformation in the hands of its skilled craftsmen.</p>
+<p>development, emperors, personally took interested definite its measures for its encouragement, maintaining as part of their retinue artists, both Persian and this form of</p>
+<p>Indian, skilled staff of painting, and employing them in working out their own ideas. in the course of time came into being the Mughal school of miniature art, which, as it was inspired by the founders of the dynasty, reflected in its subject-matter and in its intention the mind of tne ruling power. But this method of expression originally derived from Persia having found its way into the country, although taken up so enthusiastically by the emperors themselves, did not become the close monopoly</p>
+<p>It attracted in addition many of the indigenous of the Mughal court. artists of India—hereditary painters—trained for generations to the use of the brush, but unacquainted, up then, with the art of these readily accepted the new style painting in its miniature form ideas, and soon adapted of technique, their particular suit</p>
+<p>Their method of work resembles the evolved a school of their own. Mughal in treatment, but in its motives, in sentiment, and in art temper generally, entirely different note.</p>
+<p>strikes associated largely with the Rajputs of R5jput3na and parts of the Punjab, this phase of the art has become blown as Rajput or Raja-</p>
+<p>While the Mughal school therefore confined itself to porsthani. traying the somewhat life of the court, with materialistic state its functions, processions, hunting expeditions, and all the picturesque of an pageantry although the barbaric affluent oriental dynasty, living mentally and bodily in another and more R3jput painters, for Hindu and working environment, pictured patrons, abstract scenes from the Indian classics, domestic subjects, and illustrations of the life and thought of their motherland and its creed.</p>
+<p>In defining the main characteristics of each of these phases of miniature painting, it should be emphasized that the distinctions between the two are more</p>
+<p>Except for a few artists brought from real than apparent. Persia who circle of the Mughal entirely within the court, lived arts were in the hands of Indian craftsmen, mainly Hindus, both</p>
+<p>The difference and the heirs of the ancient Buddhist painter-priests. redly was a personal one, and lay in the<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">3</a></sup> service under the emperor, working according to his patron’s ideas and in the recognized official style, or while accepting the advantages of the new and improved method imported by the Mughals, in his continuing to paint according to his own native traditions.</p>
+<p>Moreover some of the painters of an adaptable nature found themselves able to work at will in both styles, and at times produced pictures</p>
+<p>The which displayed the characteristics each.</p>
+<p>dividing line is an indeterminate one and therefore large collections of Indian miniatures will often contain a number of paintings which may be referred to either school.</p>
+<p>art—and the remark also</p>
+<p>In the course of any study of Indian applies to Asiatic art generally—it becomes evident to the occidental is not viewed from exactly the same this subject in the East that is in the West in other words art, to the oriental, standpoint as</p>
+<p>As one of many illustrations its own. has a connotation peculiarly is only necessary to refer to the now well-known fact that of this in most Asiatic countries calligraphy has always been considered as</p>
+<p>India under the Mughals a higher art than that of painting.</p>
+<p>as hereditary craftsmen, men, who, painters were regarded merely under a long course of training gradually became adept in painting other hand khushnavis, beautiful writer, pictures.</p>
+<p>the the art could not be acquired by was a heaven-sent genius, one whose practice, however long-continued, or by working according to rules it was a natural</p>
+<p>There are sayings and anecdotes of the great gift.</p>
+<p>In many instances writers, but none of their brothers the painters. the two craftsmen combined, so that we see on one side of a Mughal miniature a few lines of poetry written by one of the masters of the calligraphic art, and the reverse occupied by a painting, but in no case has either work any relation to the other.</p>
+<p>Both arts appeared</p>
+<p>The of paper country.</p>
+<p>India with the introduction into that will be described</p>
+<p>Mughals, miniature painting of the detail hereafter, was a process of water colour—technically called tempera —applied to the surface of paper.</p>
+<p>Paper was one of the commodities which the Muhammadan invaders brought with them to India, and its employment the to what affected hardly extent realized</p>
+<p>Previously, the Indian, ever conservagraphic arts of the country. five, had clung to his picturesque but somewhat primitive palm-leaf, on which he wrote with an iron style, and continued to do so until long after the rest of Asia had taken to paper as a necessary article century, paper was</p>
+<p>India, even up the fifteenth use. practically unknown, except among the Gujarati traders of the west coast, who were compelled by circumstances to their utilize</p>
+<p>The long delay in the transactions with countries across the seas.</p>
+<p>of paper writing and acceptance both consequently therefore, for is one of the principal reasons why hardly any for artistic purposes, pre-Mughal painting in India is known.</p>
+<p>When, however, under the Mughals, this article came into official, and later, into more general use, it soon found favour with all classes, and the immediate development of painting on paper was one of the results.</p>
+<p>Among the Hindus painting was originally known as Chitravidya, but with the Mughals, to quote definition of a contemporary the</p>
+<p>‘ drawing the likeness of anything is called taswir writer, Abu’l Fazl, and the word taswir is the one generally used in India to the present day including, of course, a miniature for a picture, painting.</p>
+<p>notably among</p>
+<p>French connoisseurs whose Europe, acquaintance far from with pictures from the subject</p>
+<p>India are superficial,</p>
+<p>* Indo-Persian miniatures</p>
+<p>’, a term which has at least referred to as</p>
+<p>When the merit of being descriptive of the art in its earlier stage. fully developed, however, this form of painting took on a character of its own, essentially Indian and closely associated with the Mughal it which was in the circumstances that phase of dynasty, that the word designated by connected with the court ruling best ‘ Mughal *.</p>
+<p>in some quarters to the</p>
+<p>Exception has been taken use</p>
+<p>To describe a Persian</p>
+<p>‘ miniature</p>
+<p>* in this connexion. of the term is a book illustration, as a miniature, may possibly painting, which be open to objection, and the same may be said of the earlier Mughal paintings for an equal reason.</p>
+<p>But as the Indian art matured, the painters were inclined to discard the illustrative art, and to devote</p>
+<p>When the themselves more to the production of separate pictures. Mughal art was at latter form, and the average it took the its best size of one of these, including the mount, approximates to a sheet of</p>
+<p>The dimensions within which a picture may be modern foolscap. termed a miniature are variously given, but it is now generally accepted that any painting that is easily portable, and can be passed from hand to hand to be viewed, is a miniature, and this very reasonable description the Mughal paintings fully conform.. Moreover, according its ancient derivation from minium , the Indian picture can also</p>
+<p>For it was the practice of the lay a claim to the title of miniature. Indian all in a red colour outline his painting first of artist gairika—which, obtained from lead, was although not mineral pigment—an oxide of iron.</p>
+<p>* Mughal</p>
+<p>On the whole the designation form miniature</p>
+<p>Indian has for painting everything this commend</p>
+<p>While the miniatures of the Mughals have become known mainly on account of their artistic qualities, the student will readily recognize that they also form a valuable pictorial commentary on the history of the period in which they were produced.</p>
+<p>They do not, however, profess to concern themselves with the state of the ordinary inhabitants of the country—for this we must to the contemporary refer Rajput art—but as a record of the habits and customs of the ruling</p>
+<p>Much of the work of the school had even class they are unique. a narrower object, its intention being to depict almost the daily life of the monarchs themselves.</p>
+<p>As these emperors were Muhammadans, asked, how were they will be the question able reconcile their artistic proclivities with the strict tenets of their religion</p>
+<p>In other words, how could they not only permit, but command, pictures of themselves and other living beings to be painted when the Prophet</p>
+<p>‘ on the day of resurrection those who had had declared in effect that been guilty of making pictures of animate objects would be ordered to breathe life into their handiwork, and those unable to do so would</p>
+<p>It is now generally accepted that Muhammad &gt;erish in torment aid down this law with the sole object of preventing idolatry among his followers, the pernicious effects of which were only too apparent with whom among he was those of other brought religions into</p>
+<p>And on the whole it was observed by Muhammadans in contact.</p>
+<p>strictly, where it concerned religion, but less so their their art,</p>
+<p>In those countries dominated by the Sunnis it was its secular form. more literally obeyed, because these took their name from the Sunnat,</p>
+<p>‘ usage</p>
+<p>’ of the Prophet, which they faithfully follow,</p>
+<p>‘ path the</p>
+<p>The and in which particular law recorded.</p>
+<p>other</p>
+<p>Islamic this itself more freedom division, the Shiah , allows in such matters, may be seen in the art of Persia, a country chiefly populated by its</p>
+<p>By descent the Mughal emperors were Sunnis , and adherents.</p>
+<p>Muhammad’s would have conformed such ordinarily strictly edicts, in which case there would have been no Mughal school of</p>
+<p>But one of the most striking characteristics of the dynasty painting. as a whole was the complete independence of thought displayed by its members, and in no direction was this more noticeable most of</p>
+<p>The individual ideas of each than in their attitude towards religion.</p>
+<p>Humayun was may be a devout defined.</p>
+<p>believer the briefly faith of his fathers, but during his period of exile from the throne, and dependent for his very existence on being in the good graces of protector, Shah Tahmasp of Persia, he was forced to become his</p>
+<p>The story of Akbar’s struggle with a Shiah.</p>
+<p>convichis religious tions is a long and involved one, in the course of which he became<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">4</a></sup> completely unorthodox, in the end resorting to a peculiar creed devised</p>
+<p>‘ Divine Faith by himself called tne Din</p>
+<p>Ilahl or</p>
+<p>Its doctrines his own inclinations in most things, among enabled him to follow which liberal views on the subject of art were included.</p>
+<p>Jahangir, nominally a Sunni, was too easygoing to allow any of the tenets of his own pleasures or opinions belief which conflicted with this</p>
+<p>In Shah Jahan we a gradual carry weight.</p>
+<p>reversion the see modified, however, by a principles of the orthodox original faith, as shown by his magnificence and craving for worldly pleasures,</p>
+<p>The lives of all these rulers, as manifested by their attitude display. towards every form of art, seem to prove that laws cannot restrain is more and temperament powerful than expression, that belief. No ordinance, however strongly worded or inspired, could prevent them from giving free play to their aesthetic impulses, as the painting and most time</p>
+<p>But architecture of their eloquently that testify. a literal interpretation of the Prophet’s precept could, and did, affect artistic movement is observable in the reign of the last of the this</p>
+<p>‘ Great</p>
+<p>Moguls</p>
+<p>’, Aurangzeb.</p>
+<p>puritanical and real ultrahis orthodox disposition some decline in the arts may be traced, although</p>
+<p>When Aurangzeb it was by no means the only reason for their decay. came to the throne, premonitions of the crumbling of the Mughal empire, and with institutions, were not wanting, and all its this circumstance, more than the strict application of the Sunnat by the royal zealot, which brought about the deterioration of the school. And, while discussing the religion on the influence of the art Mughals, the fact should not be lost sight that in pictorial its it was severely secular in aspect ever, straying character, rarely, into other fields, so that its patrons were guided by the spirit rather than the letter of Muhammad’s</p>
+<p>‘ prohibition</p>
+<p>The interest of European artists in Indian painting ipay be said to have begun with Albrecht Diirer.</p>
+<p>According to an entry in this was some master’s presented through</p>
+<p>Portuguese</p>
+<p>East diary</p>
+<p>‘ a child’s head (painted) on linen, and a wooden Indian traders with weapon from Calicut V</p>
+<p>These articles must have had some merit in their owner’s eyes, otherwise they would have passed unrecorded in a day-book confined only</p>
+<p>Western painters to events of note. were, in Diirer’s time, becoming acquainted with the arts of India, and at one period were fond of introducing into the backgrounds of from draperies and such their pictures objects country, that first great master to become but the carpets actually acquainted</p>
+<p>The Dutch with the miniatures of the Mughals was Rembrandt.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">5</a></sup> artist’s appreciation of the Eastern painter’s genius was of a very a number of Indian</p>
+<p>Having acquired miniatures practical order.</p>
+<p>to make the proceeded early seventeenth century, careful copies of them in sepia line and wash, on Japanese paper, in his own drawings, made about</p>
+<p>These inimitable year the style.</p>
+<p>1656, portraits of Jahangir and other Mughal personages, now preserved in the British Museum, are an interesting commentary by the great painter on the art of his brother craftsmen in the East.</p>
+<p>About the same time examples of Indian miniatures were beginning to arrive</p>
+<p>Through Edward Pococke, an eminent oriental scholar in England.</p>
+<p>century, who for some of the seventeenth in Aleppo, years lived Archbishop Laud obtained those which he subsequently deposited</p>
+<p>At a later date a Mr. Richard Johnson, in the Bodleian Library. who was Warren Hastings’s banker, and resided for some time Lucknow and Hyderabad, acquired the sixty-seven muraqqds now in</p>
+<p>The Elliott collection in the Bodleian the Library of the India Office. Library was obtained by an Indian official of that name, an ardent bibliophile, whose service was mainly spent</p>
+<p>Patna oriental</p>
+<p>Others, such as Hay and Ouseley, acquired miniatures and Bihar. manuscripts from India and the East, which have found homes in England.</p>
+<p>public and</p>
+<p>Continent both the similar collections,</p>
+<p>Of those in England, private, have been obtained in a like manner.</p>
+<p>British Museum was early the year the the series</p>
+<p>1777 attracting the attention of artists, for in July of that year Sir Joshua of some Reynolds records admiration the pictures there, his</p>
+<p>‘ No. 18801. specially signifying six in the famous muraqqa</p>
+<p>Since then, with occasional interludes of neglect, Indian miniatures have received their meed of estimation from artists, connoisseurs, and students of present time learning, while the the prospect oriental their art seems fairly high the sphere attaining place pictorial assured.</p>
+<p>In any attempt characteristics of the graphic to epitomize the it might be said that the most striking feature of the art of Asia, painting of China and Japan is its line, of Persia its line and colour, while the Indian miniature, although displaying a knowledge of both</p>
+<p>The Indian line and form, owes its principal charm to its colour. craftsman of the Mughal period specially craved for colour, as may be seen in his textiles, in his enamels, in his architecture brilliant<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">6</a></sup> with inlay and glaze, and in his painting the rich colour-scheme of which that the nature of his attracts the is possible eye.</p>
+<p>first environment may have had something to do with</p>
+<p>Hindustan this.</p>
+<p>country, which from comprises an the extensive tract alluvial absence of rain during the greater part of the year mainly assumes</p>
+<p>And, as a compensation for these monoa monotonous yellow hue. chrome surroundings, the Indian people fly to colour, as shown in the wonderful tints of their costume, particularly that of the women-</p>
+<p>This appetite for colour, which is met by the lowly with gay kind. garments, is just as pronounced in the upper classes and those whose to make more display, as is proved by circumstances enable them the variegated hues of their household effects, wall-hangings, horse and to be only expected, equipage, furnishings generally.</p>
+<p>that the Mughal court would show what could be done therefore, in luxurious colour-effects by amazing combinations of embroideries and cloths of gold, of painting and gilding, of marble and precious stones, pictures of which the state artists were never tired of repro-</p>
+<p>In his efforts to transfer to paper the kaleidoscopic scenes ducing.</p>
+<p>artist was compelled to employ a lavish palette, thus presented the is not unlikely that this was one of the means of stimulating and such achievements.</p>
+<p>Colour, colour-sense therefore, his fine being the dominant note of the Mughal miniatures, it will be realized that the reproduction of these by monotone prints, as are the majority this work, however well prepared, a very gives illustrations inadequate</p>
+<p>Moreover, any idea their characteristic feature.</p>
+<p>unfairly many of method of black and white to emphasize is apt those qualities which, when associated with a well-conceived colourin the composcheme, their proper place fall quite naturally into</p>
+<p>These remarks apply with greater force to pictures like the sition. Mughal miniatures, as they represent an art not generally known, original examples of which many may not have seen.</p>
+<p>Nevertheless are regarded more if these as shorthand notes of the illustrations subject rather than an attempt at facsimiles of the pictures themfor which they have been introduced will have the object selves,</p>
+<p>To the colour prints, which have been as been attained.</p>
+<p>skilfully prepared as a mechanical process will permit, and which present in each a very case acceptable of the original, the student duplicate may turn with more confidence.</p>
+<p>From these he may be able to their colour-schemessomething and harmonies divine the marvellous contrasts feed on artist intended colour the him to do.</p>
+<p>But even these do not reveal the true spirit of the art, delicacy and air and choice of tones, the sense of space, the its discreet use of gold, the shot greens and silver-threaded greys, that see and the painter so appreciate these successfully realized. unreproduceable qualities the reader must go to the originals—must study collections of the pictures themselves in those public libraries and art galleries which possess examples of the art.</p>
+<p>list of public and private</p>
+<p>Fortunately, as the at the collections end of this volume shows, there is ample material for such study, and the wide distribution of the examples, regrettable in one way,</p>
+<p>From a variety of causes, some of which has also its compensations. will be referred to, a very large number of the finest Indian miniatures</p>
+<p>Sufficient have the course entirely disappeared. has, time,</p>
+<p>But survived, however, to enable us to judge of the art at its best.</p>
+<p>is now it must be admitted the mass material which of the that known to us for even of a decidedly inferior order, the larger few</p>
+<p>Indian only contain very collections pictures rule</p>
+<p>Miniatures of a good quality are specimens of outstanding merit. usually productions of an early date, and are rare because, owing to since they were the passage of time of a longer period executed, liable to more vicissitudes, and accordingly most of they have been</p>
+<p>Later, when the art had degenerated and their kind have perished. passed into the hands of an increasing number of less skilful craftsmen, the bazaars of Northern India were flooded with quantities of ‘ commercial</p>
+<p>’ paintings, which became very common, and, it should</p>
+<p>Out of these be noted, form the bulk of our present-day collections.</p>
+<p>select the few fine examples which is necessary enable us</p>
+<p>The history of some of form a correct conception of the subject.</p>
+<p>older and these the ones, since the pictures, especially better gradual breaking up of the imperial collection of the Mughals has</p>
+<p>Some often been a sequence of adventures.</p>
+<p>exhibit distinct still traces of the careless treatment to which they have been subjected,</p>
+<p>4 loot of being rolled up in a sepoy’s bedding together with other travel, of monsoon of exposure and rough of the relentless rains, of many before they attacks tropical years neglect, insects,</p>
+<p>The marvel have again found their way into safe keeping.</p>
+<p>is that any of these have survived period paintings the delicate after and</p>
+<p>Northern ensued indescribable lawlessness disorder that</p>
+<p>When monarch, India the</p>
+<p>Persian the eighteenth century. Nadir Shah, sacked Delhi in the year 1739, the first real inroad was made on the imperial library of Mughal manuscripts and miniatures, for the conqueror carried away to Teheran with the rest of his vast</p>
+<p>Some, treasure a selection of the most valuable of these works of art. bearing the seals of Jahangir and Shah Jahan, as well as evidences of a temporary sojourn in Persia, and later in Constantinople, have</p>
+<p>During the found homes in</p>
+<p>Berlin, Petrograd, and Vienna.</p>
+<p>Paris, war of the Rohillas, more than thirty years after the Persian’s devastations, much damage to the collections of art at the Mughal capital in Delhi, obtained by and</p>
+<p>Marathas, while took place the later, to the Deccan to some means groups of pictures which they sent be appropriated by the Rajas of Satara ana the Peshwas of Poona.</p>
+<p>library and But the contents of the picture dispersal of the final care by the Mughal emperors gallery brought together with such took place during the mutiny of 1857, when irresponsible people of all kinds, obtaining access to the royal palace, helped themselves to</p>
+<p>Many folios of pictures anything that had an appearance of value.</p>
+<p>but on perished as a result of the interv al of anarchy that ensued the other hand not a few were rescued by the intercession of more and minds.</p>
+<p>Several ardent bibliophiles picture-lovers cultivated manuscripts—the sums nominal obtained for priceless illustrated offer of a rupee to every sepoy who produced one of these is said well-known modem formed least one have the nucleus collection—but the imperial library of the Mughals, and all the works of art that it contained, ceased to exist from this date.</p>
+<p>Fragments of it are now scattered if these by some all over the world, but even miraculous means could again be brought together, they would only form a fraction of the magnificent collection of pictorial art that was for over two centuries the pride of the Mughals.</p>
+<p>Now, however, that these artistic remains of such a remarkable it behoves us to make dynasty have been entrusted to our keeping, every effort to exhibit them so that they are accessible to the intelligent public, and at the same time protected from abrasion or decay. ensure that both these conditions are observed is not an easy matter. Their delicate nature makes it almost essential that each miniature</p>
+<p>Where we have to deal with a separate should be kept under glass.</p>
+<p>it may specimen no in putting arise this into effect, as difficulties be placed between two sheets of glass and sealed up with adhesive</p>
+<p>Different climates may demand modifications or tape.</p>
+<p>alterations of such a simple method, but it has been found generally satisfactory. To carry out this plan, however, in the case of an illustrated book or a muraqqct raises many debatable issues, as it necessitates taking the pictures out of the volume and mounting them separately.</p>
+<p>As a rule the miniatures in a muraqqct have no connexion with one another a muraqqa‘ is literally a scrap-book—so that there should be no hesitathese out and picture by in opening glazing each tion itself.</p>
+<p>a book, and allowed the hands public, the retained of the folios rubs and wears the surface no constant turning over of the matter how protected, and painting accordingly.</p>
+<p>well the suffers With book illustrations the same arises, although trouble oriental readers endeavour to obviate as they have acquired the habit this, in one particular way, of turning over the leaves of a manuscript which reduces wear and tear to a minimum.</p>
+<p>Opening the book at oriental beginning (the occidental end) the student takes each the folio by the left-hand bottom corner, passing from page to page in this manner—so confining</p>
+<p>Such a method, all wear to one place. however, does not prevent damage to the illustrations, the surface after much use becomes abraded while the paper often of which</p>
+<p>The question to be decided splits in the most alarming fashion. whether the manuscript is to be regarded as Literature or Art, for it cannot continue to be preserved as both.</p>
+<p>If it is classified as the latter, the illustrations should be carefully extracted, each one glazed as described, and then kept in a separate case as a supplementary volume to the literary part of the work.<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">7</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="720" height="1038">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="720" height="1038">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0040.jpg" alt="Page 40 of the scan: a picture, a plate or a page with little text." loading="lazy" width="720" height="1038">
+<figcaption><strong>Scan page 40.</strong> Page 40 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0041.jpg" alt="Page 41 of the scan: a picture, a plate or a page with little text." loading="lazy" width="720" height="1038">
+<figcaption><strong>Scan page 41.</strong> Page 41 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 25–42 of the <a href="https://archive.org/details/in.ernet.dli.2015.189231">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>This includes an interregnum of several</p>
+<p>years, while Pathan and Sur kings occupied the throne of Delhi. M3a&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Tavernier, vol. ii, p. 177. artist’s election to take&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>Akbar, p. u.&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Mishkat, Book 16 (Kitab ul-libas), Chapter V (Bab ut-Taswir), Section i.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Literary Remains of Albrecht Diirer, by W. M. Conway.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Catalogue of Drawings</p>
+<p>by Dutch and</p>
+<p>in the Jahrbuch der Preuss. Kunstsammlungen,</p>
+<p>The writer, however, Flemish Artists, Dept, of Prints and Draw*</p>
+<p>xxv,</p>
+<p>refers</p>
+<ol>
+<li>ingp, British Museum, vol.i (1913), pp. 32-3,</li>
+</ol>
+<p>to a portrait of Jahangir as that of Akbar, Nos. H. 74 to 79.</p>
+<p>a mistake which die B.M. Catalogue repeats.</p>
+<p>See also an article by Sarre&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>XLII</p>
+<p>(Memoirs, vol.</p>
+<p>; painted C. A.D. 1623 The Emperor Jahangir shoots a large lion</p>
+<p>ii, p. 284)</p>
+<p>Indian Museum, Calcutta, No. 316</p>
+<p>; size 12J*x7i*.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="part-i-historical-the-persian-and-indian-traditions.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PART I: HISTORICAL: THE PERSIAN AND INDIAN TRADITIONS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PART I: HISTORICAL: THE PERSIAN AND INDIAN TRADITIONS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
