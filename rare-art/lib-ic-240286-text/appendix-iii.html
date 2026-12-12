@@ -1,0 +1,810 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-240286-text/appendix-iii.html">
+<link rel="prev" href="appendix-ii.html">
+<link rel="next" href="../lib-ic-240802-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-iii_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Travels in Ceylon and Continental India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letters-from-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+LETTERS FROM THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-letter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SECOND LETTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reception-at-colombo.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. RECEPTION AT COLOMBO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-iii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-iii_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-iii">APPENDIX III<a class="headerlink" href="#appendix-iii" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-iii_1">APPENDIX III<a class="headerlink" href="#appendix-iii_1" title="Permanent link">&para;</a></h2>
+<p>i s t</p>
+<p>BIItDS OF THE M</p>
+<p>ALAYAN MOUNTAINS/</p>
+<p>(M r Haifa Collection at Simla.) 1— 4. Pyrgita, four doubtful spoeies, 5— 6. P yrri 'da, two doubtful species. A Pnudeator.......... ! Pyrrhospiza.</p>
+<p>A splendid bird, inha­ biting o n ly the loftiest pine forests on the borders of eternal snow. 8. Chloris.<sup id="fnref:p530-1"><a class="footnote-ref" href="#fn:p530-1">1</a></sup><sup id="fnref:p530-2"><a class="footnote-ref" href="#fn:p530-2">2</a></sup><sup id="fnref:p530-3"><a class="footnote-ref" href="#fn:p530-3">3</a></sup></p>
+<p>APPENDIX. 13. Cardvelis caniceps.</p>
+<p>Frequently seen at Shipkee. 14. Chri/mnitrk, Fora.</p>
+<p>The Canary-bird of the Himalayas.</p>
+<p>Common.</p>
+<p>— 18. Several female birds of various species of L in aria,<sup id="fnref:p531-1"><a class="footnote-ref" href="#fn:p531-1">4</a></sup><sup id="fnref:p531-2"><a class="footnote-ref" href="#fn:p531-2">5</a></sup></p>
+<p>APPENDIX.</p>
+<p>519 •58— 66. Sylvia; nine unnamed species.—N.B.— 58 not unlike our red-breast, but, long-legged: only once met with.</p>
+<p>— (30 resembling our wag-tail, but the tail short. 68. Saxicola? 70. Novum Genus.</p>
+<p>Bill yery strong; in other respects re­ sembling Sylvia. 71. E n icu rm .......1 mdculatus.—72.</p>
+<p>Enicurus SeouierL—</p>
+<p>Enicurm intrepidus, nova species, discovered by</p>
+<p>Mr Hay. 74. M otacilla alba.— 75— 76, two unnamed species.— 77. M otacilla boanda.— 78, an unnamed species. 79. A long-legged bird allied to the Motacilla;. 80. Phcenicornis breviroslris.—81. Phcenicornis princeps.—</p>
+<p>82— 85, four unnamed species. 86. Novum Genus.</p>
+<p>Cinclosoma'/ 87. Unnamed. 88. Zosterops; an unnamed species. 89. Prinia, do. 90. Pttrocincla, nova species!—91. Petrocincla cincloryncha. 92. Aloopus nigriceps. 98. Pastor; an unnamed species. 94 An unnamed, Thrush-like bird. 95. Tardus Wardii.— 96.</p>
+<p>Turdus albicollis.—97.</p>
+<p>Tardus airogularis.—98.</p>
+<p>Turdus erythrogaster?— 99— 100, two unnamed species.— 101, Turdus poedlopterm .—</p>
+<p>102.</p>
+<p>Turdus viscivorus.— 103— 104, two unnamed species. 105. Turdus? Novum Genus?</p>
+<p>Bill short, with a high ridge. 106. Cinclosoma variegatum, Gould.— 107. Cinclosoma ergthroceplialum, Gould.</p>
+<p>Frequently soon in Nepaul.—</p>
+<p>108.</p>
+<p>Nova species. 109. Myophorius Temminkii. 110. Oriolm melanocephalus?— 111, an unnamed species. 112. Pomatorhmus erythragenys, Gould.— 113, an unnamed species. 114. Ilypsipetes psaroides, GoTOD. 115. Zoothera monticola,</p>
+<p>Everywhere a rare bird, making its appearance in r. inter. X^y .-m^Z 116. Cinclw Pallasii.</p>
+<p>Common. 117. Upupa, an unnamed species. 118. Cuculus Ganorm.</p>
+<p>Tail black.— 119. Cuculus tparveroides, Gould.— 120.</p>
+<p>Cuculus Ilym alayanm .— 121.</p>
+<p>Nova species.<sup id="fnref:p533-1"><a class="footnote-ref" href="#fn:p533-1">6</a></sup><sup id="fnref:p533-2"><a class="footnote-ref" href="#fn:p533-2">7</a></sup><sup id="fnref:p533-3"><a class="footnote-ref" href="#fn:p533-3">8</a></sup></p>
+<p>APPENDIX.</p>
+<p>5.21 quently seen on the Sutlej.— 173. An unnamed species.</p>
+<p>Only twice seen,— in the valley of the Buspa. 174. Vinago sphenura. 175. TuHvr; an unnamed species. 177. A quila; an unnamed species.</p>
+<p>APPENDIX<sup id="fnref:p535-1"><a class="footnote-ref" href="#fn:p535-1">9</a></sup><sup id="fnref:p535-2"><a class="footnote-ref" href="#fn:p535-2">10</a></sup><sup id="fnref:p535-3"><a class="footnote-ref" href="#fn:p535-3">11</a></sup><sup id="fnref:p535-4"><a class="footnote-ref" href="#fn:p535-4">12</a></sup><sup id="fnref:p535-5"><a class="footnote-ref" href="#fn:p535-5">13</a></sup><sup id="fnref:p535-6"><a class="footnote-ref" href="#fn:p535-6">14</a></sup><sup id="fnref:p535-7"><a class="footnote-ref" href="#fn:p535-7">15</a></sup><sup id="fnref:p535-8"><a class="footnote-ref" href="#fn:p535-8">16</a></sup><sup id="fnref:p535-9"><a class="footnote-ref" href="#fn:p535-9">17</a></sup><sup id="fnref:p535-10"><a class="footnote-ref" href="#fn:p535-10">18</a></sup><sup id="fnref:p535-11"><a class="footnote-ref" href="#fn:p535-11">19</a></sup><sup id="fnref:p535-12"><a class="footnote-ref" href="#fn:p535-12">20</a></sup><sup id="fnref:p535-13"><a class="footnote-ref" href="#fn:p535-13">21</a></sup><sup id="fnref:p535-14"><a class="footnote-ref" href="#fn:p535-14">22</a></sup><sup id="fnref:p535-15"><a class="footnote-ref" href="#fn:p535-15">23</a></sup><sup id="fnref:p535-16"><a class="footnote-ref" href="#fn:p535-16">24</a></sup><sup id="fnref:p535-17"><a class="footnote-ref" href="#fn:p535-17">25</a></sup><sup id="fnref:p535-18"><a class="footnote-ref" href="#fn:p535-18">26</a></sup><sup id="fnref:p535-19"><a class="footnote-ref" href="#fn:p535-19">27</a></sup><sup id="fnref:p535-20"><a class="footnote-ref" href="#fn:p535-20">28</a></sup><sup id="fnref:p535-21"><a class="footnote-ref" href="#fn:p535-21">29</a></sup><sup id="fnref:p535-22"><a class="footnote-ref" href="#fn:p535-22">30</a></sup><sup id="fnref:p535-23"><a class="footnote-ref" href="#fn:p535-23">31</a></sup><sup id="fnref:p535-24"><a class="footnote-ref" href="#fn:p535-24">32</a></sup><sup id="fnref:p535-25"><a class="footnote-ref" href="#fn:p535-25">33</a></sup><sup id="fnref:p535-26"><a class="footnote-ref" href="#fn:p535-26">34</a></sup><sup id="fnref:p535-27"><a class="footnote-ref" href="#fn:p535-27">35</a></sup><sup id="fnref:p535-28"><a class="footnote-ref" href="#fn:p535-28">36</a></sup><sup id="fnref:p535-29"><a class="footnote-ref" href="#fn:p535-29">37</a></sup><sup id="fnref:p535-30"><a class="footnote-ref" href="#fn:p535-30">38</a></sup><sup id="fnref:p535-31"><a class="footnote-ref" href="#fn:p535-31">39</a></sup><sup id="fnref:p535-32"><a class="footnote-ref" href="#fn:p535-32">40</a></sup><sup id="fnref:p535-33"><a class="footnote-ref" href="#fn:p535-33">41</a></sup><sup id="fnref:p535-34"><a class="footnote-ref" href="#fn:p535-34">42</a></sup> Water. Water Water.</p>
+<p>Feet, , I i ^ o E . 1. 10 24^861» Rain at mid-day.</p>
+<p>Colombo. N&lt;Vy' 7 o o ^ 'ra i" 12 2 * 3 &#36; 2l»6.8«t» I. Clear, bright weather. Colombo.</p>
+<p>Journey to handy. 20 A-/8| 23° 6-851" Thunder-storm. 2 0° 77° 1 Si 2 2" 0-83o 18».2-72|* Rain.</p>
+<p>Kandy. &amp; 6 -7 3 i* i n i l j B j. as'.a’asi" l j W</p>
+<p>2 ” 00 M Mlilllf 2U P .7 1«;.8-6W 1 4 » 8 ^ Sunshine.</p>
+<p>Nuwera Mlia. 55,;. SJSSr \: ,pi:hssss: 8 * Sttr !! SKf 2 KEF<sup id="fnref:p536-1"><a class="footnote-ref" href="#fn:p536-1">43</a></sup><sup id="fnref:p536-2"><a class="footnote-ref" href="#fn:p536-2">44</a></sup><sup id="fnref:p536-3"><a class="footnote-ref" href="#fn:p536-3">45</a></sup><sup id="fnref:p536-4"><a class="footnote-ref" href="#fn:p536-4">46</a></sup><sup id="fnref:p536-5"><a class="footnote-ref" href="#fn:p536-5">47</a></sup><sup id="fnref:p536-6"><a class="footnote-ref" href="#fn:p536-6">48</a></sup><sup id="fnref:p536-7"><a class="footnote-ref" href="#fn:p536-7">49</a></sup><sup id="fnref:p536-8"><a class="footnote-ref" href="#fn:p536-8">50</a></sup><sup id="fnref:p536-9"><a class="footnote-ref" href="#fn:p536-9">51</a></sup><sup id="fnref:p536-10"><a class="footnote-ref" href="#fn:p536-10">52</a></sup><sup id="fnref:p536-11"><a class="footnote-ref" href="#fn:p536-11">53</a></sup><sup id="fnref:p536-12"><a class="footnote-ref" href="#fn:p536-12">54</a></sup><sup id="fnref:p536-13"><a class="footnote-ref" href="#fn:p536-13">55</a></sup><sup id="fnref:p536-14"><a class="footnote-ref" href="#fn:p536-14">56</a></sup><sup id="fnref:p536-15"><a class="footnote-ref" href="#fn:p536-15">57</a></sup><sup id="fnref:p536-16"><a class="footnote-ref" href="#fn:p536-16">58</a></sup><sup id="fnref:p536-17"><a class="footnote-ref" href="#fn:p536-17">59</a></sup><sup id="fnref:p536-18"><a class="footnote-ref" href="#fn:p536-18">60</a></sup><sup id="fnref:p536-19"><a class="footnote-ref" href="#fn:p536-19">61</a></sup><sup id="fnref:p536-20"><a class="footnote-ref" href="#fn:p536-20">62</a></sup><sup id="fnref:p536-21"><a class="footnote-ref" href="#fn:p536-21">63</a></sup><sup id="fnref:p536-22"><a class="footnote-ref" href="#fn:p536-22">64</a></sup><sup id="fnref:p536-23"><a class="footnote-ref" href="#fn:p536-23">65</a></sup><sup id="fnref:p536-24"><a class="footnote-ref" href="#fn:p536-24">66</a></sup><sup id="fnref:p536-25"><a class="footnote-ref" href="#fn:p536-25">67</a></sup><sup id="fnref:p536-26"><a class="footnote-ref" href="#fn:p536-26">68</a></sup><sup id="fnref:p536-27"><a class="footnote-ref" href="#fn:p536-27">69</a></sup><sup id="fnref:p536-28"><a class="footnote-ref" href="#fn:p536-28">70</a></sup><sup id="fnref:p536-29"><a class="footnote-ref" href="#fn:p536-29">71</a></sup><sup id="fnref:p536-30"><a class="footnote-ref" href="#fn:p536-30">72</a></sup><sup id="fnref:p536-31"><a class="footnote-ref" href="#fn:p536-31">73</a></sup><sup id="fnref:p536-32"><a class="footnote-ref" href="#fn:p536-32">74</a></sup><sup id="fnref:p536-33"><a class="footnote-ref" href="#fn:p536-33">75</a></sup></p>
+<p>, TSX!</p>
+<p>Even-</p>
+<p>Air.</p>
+<p>Water.</p>
+<p>Remarks.</p>
+<p>Place.</p>
+<p>Bite.</p>
+<p>Air.</p>
+<p>Water.</p>
+<p>Air.</p>
+<p>Water.</p>
+<p>Atr.</p>
+<p>m:ur , ,rwt</p>
+<p>FoC t</p>
+<p>JojieU<sup id="fnref:p537-1"><a class="footnote-ref" href="#fn:p537-1">76</a></sup><sup id="fnref:p537-2"><a class="footnote-ref" href="#fn:p537-2">77</a></sup><sup id="fnref:p537-3"><a class="footnote-ref" href="#fn:p537-3">78</a></sup><sup id="fnref:p537-4"><a class="footnote-ref" href="#fn:p537-4">79</a></sup><sup id="fnref:p537-5"><a class="footnote-ref" href="#fn:p537-5">80</a></sup><sup id="fnref:p537-6"><a class="footnote-ref" href="#fn:p537-6">81</a></sup><sup id="fnref:p537-7"><a class="footnote-ref" href="#fn:p537-7">82</a></sup><sup id="fnref:p537-8"><a class="footnote-ref" href="#fn:p537-8">83</a></sup><sup id="fnref:p537-9"><a class="footnote-ref" href="#fn:p537-9">84</a></sup><sup id="fnref:p537-10"><a class="footnote-ref" href="#fn:p537-10">85</a></sup><sup id="fnref:p537-11"><a class="footnote-ref" href="#fn:p537-11">86</a></sup> S .WJjJr c «■ 1* Oil kE b 'E lE l^i ONLY</p>
+<p>;iti’jfc" I Vi / &#36; §»&gt; 4iff</p>
+<p>CSL-AS-54(R)</p>
+<p>AS002259</p>
+<p>9®^M8WH(f?T</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0538.jpg" alt="Page 538 of the scan: a picture, a plate or a page with little text." loading="lazy" width="517" height="849">
+<figcaption><strong>Scan page 538.</strong> Page 538 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 530–538 of the <a href="https://www.indianculture.gov.in/rare-books/title=Travels_in_Ceylon_and_Continental_India_includi.../nid=240286">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p530-1">
+<p>A. L i &gt;aria rkodochroa, (toult). A rare bird, found at the</p>
+<p>Buranda Pass at a height of 14,000 feet,&#160;<a class="footnote-backref" href="#fnref:p530-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-2">
+<p>B. L in a-</p>
+<p>ria rhodopeplu.— 10.— 11. Two new species.&#160;<a class="footnote-backref" href="#fnref:p530-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-3">
+<p>may perhaps be the Prythrospiza of Pallas, and</p>
+<p>the female may be the Coccothraustes roseus of V4bil­</p>
+<p>lot.</p>
+<p>P rocarduelk1</p>
+<p>Hodgson.</p>
+<p>A rare bird, only once met</p>
+<p>with in a snow-storm on the Buranda Pass. ,* 'rtie translator has not considered it necessary to burden this Appendix with the strictly technical details, interesting to the ornithologist alone, to whom for scientific purposes the original work is accessible</p>
+<p>The numbers the males of which are yet unknown. 17. Novum genus. A dwarf form of Coccothrausta. Once, only, at Nagkanda, a flight of these birds was seen.— Only three male birds obtained. 18. Coeoothrausies icteroides, Gould.— 19. A new species? 20. JSuplectes philippensis? — 23. A m adina; three unnamed species. A bird resembling a Bunting, 24—20. Emheriza; three unnamed species.&#160;<a class="footnote-backref" href="#fnref:p530-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p531-1">
+<p>7 . ------ —; I saw. on the pass, before arriving at. Shipkee,</p>
+<p>below Purkyul, a species of Emb&amp;riza, white, arid appa­</p>
+<p>rently spurred; not in any collection. 28. P am s monticolus.— 29. P a n s ....... t xanthogmys. 30. — ----- melanolophus.— 31— 32.</p>
+<p>Two unnamed species.</p>
+<p>—33. P a n s eryihrocephalm.</p>
+<p>I saw this little bird in</p>
+<p>great numbers in Nepaul. 34. A group nearly allied to the Titmouse; possibly the Ixos.&#160;<a class="footnote-backref" href="#fnref:p531-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p531-2">
+<p>A— 34 B. Ixos; two unnamed species. 35. Certhia...... 7 ( [Skt.] An unnamed species.</p>
+<p>Probably the Om nyrk Gouldiae.</p>
+<p>Met with at very</p>
+<p>elevated places in the mountain region, even as high as</p>
+<p>10,657 feet above the sea; but only singly. 37—38. Tichodroma; two unnamed species. 39—40. Sitta; two unnamed species. 41. Troglodytes; one unnamed species. 42. llg u lv s ; one unnamed species.</p>
+<p>Head not crested, but</p>
+<p>with one spot of vivid sulphur yellow, edged with</p>
+<p>black. 43. MHscicapit. melano)«.— 44.Musticapa, unnamed.— 45— 46.</p>
+<p>----------.— 47. M/rscicapa Paradisea, in all its varieties. 48. Phnenicurus, unnamed.—49. Phtmicurus cwruleocepJiala.</p>
+<p>— 50. Phcenicurns....... t [Skt.]— 52. Two</p>
+<p>unnamed species. 52— 57. Saxicbla; six unnamed species.&#160;<a class="footnote-backref" href="#fnref:p531-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p533-1">
+<p>122. Oxylopkus; an unnamed species. 123. A nearly allied genus.</p>
+<p>Bill like that of a Cuckoo. 124. Chcilcites; an unnamed species, only once met with. 125. Nucifraga hem ispila.</p>
+<p>Very black; in other respects</p>
+<p>similar to our own. 126. Ficus hypcrythrus, Gom.n.—127.PiOiw bm nnifrom , Gould.</p>
+<p>— 128-130. Three unnamed species.— 131. Ficus occi­</p>
+<p>pitalis.— 132. Ficus Shorii.— 133-134. Two unnamed</p>
+<p>species.— 135. Ficus squamatm. 136. ft! crops', an unnamed species. 137. Alcedo gultatus— 137. B. an unnamed species. 138. B u m grandis.— 139-141, three unnamed species. 143, Pirn vagabunda, Goran.</p>
+<p>Ail the specimens have the</p>
+<p>tail shorter than as represented in Gould’s plate.—</p>
+<p>144. P ica erythroryncha.— 145. P ica Sinensis. 146. Garndus lanceolatus.— U T. G arndus bispecularis.— U 8</p>
+<p>an unnamed species.—149, G arndus leucocephalus.—</p>
+<p>150. G arndus striatus.</p>
+<p>Rare. 149. Dicrurus; an unnamed species.— 149 A. .Dicmrus, also</p>
+<p>unnamed. 150. Lamprotoi'nis spilopiens, Gould.</p>
+<p>Common.&#160;<a class="footnote-backref" href="#fnref:p533-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p533-2">
+<p>5 1 — 153. Corpus; three unnamed species. 154. Pyrrhocorax; an unnamed species. 155* Lanins. (GoUurio erythropterus, Gould.) 156. GoUurio erythronotus, Gould.</p>
+<p>Exactly the same as the</p>
+<p>C. Hardwickia, for the size varies in an extraordinary</p>
+<p>degree. 158__159. Caprintulgus; two unnamed species, the latter new. 160. Cypselm; an unnamed species.&#160;<a class="footnote-backref" href="#fnref:p533-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p533-3">
+<p>6 2 — 163. H irundo; two unnamed, species. 166. Psittacus schisticepi. 170. Columba N epalenm.</p>
+<p>Frequently seen on the Sutlej.—</p>
+<p>171.— Colutriba leuconota.— 172. Columba livid. Fre- 178. Qypcetus barbatus. 179. Vultur; an unnamed species. 180. Astur; an unnamed species. 181. Buieo; an unnamed species. A young bird. 182. A Falco mbbuteo........1— 18.2 B— 183. Two unnamed spe­ cies.— 184. Falco eenchris.—216, an unnamed species. 185. Circus; an unnamed species.— 187 ; also unnamed. 186. N auclerm ; an unnamed species. 188. Pandion; an unnamed species. 189—190. Strix; two unnamed species— N.B.— 189 resem­ bling the Uralensis,— 190 resembling the Alum. 191—196. Noctua; six unnamed species. 197. Scolopax monticola.— 198. Scohpax nemorkola. 199—200. T rin g a; two unnamed species.—202, also un­ named. 201. Vanelbm Goensis....... I 203. P hadanm Stocii.— 204. P ham nu* P ucrada—205. Plucsianus albo-cristutus. 206. Tetraogallus Nigellii. 207. Lophophorus refulgens. 208. Tragopan ScUyrus. 210. Perdw francolirm .. 211. FercMx olivaceus.—212. P erdisc picim .—213; an unnamed species. 215. Cotumix; an unnamed species. REGISTER OF TEMPERATURE, W E A T H E R , &amp;c. f i l s water. Air. Water. Air. water. Remark* 1844 Feet. Sept. 19 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p533-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-1">
+<p>[Skt.] 19o 6 »*o</p>
+<p>Corfu. 20". 1-78 non eg g [Skt.]</p>
+<p>Athens, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-2">
+<p>24°.8-88° oTo’A oiV oil! - o.ii0&#160;<a class="footnote-backref" href="#fnref:p535-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-3">
+<p>.2-82“ 1 I b” 4-781°; [Skt.] ly".i;-76J° [Skt.] Voyage on the Modi- Alexandria in the evg, terraaean Sea. [Skt.] 26.5-9 If</p>
+<p>Alexandria. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-4">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-5">
+<p>20“.2-774';&#160;<a class="footnote-backref" href="#fnref:p535-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-6">
+<p>i s s ”76« [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-6" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-7">
+<p>.5-85 n-’e-Sl*</p>
+<p>Cairo. [Skt.] 11' 25“-884* [Skt.] 18*8-74.1°&#160;<a class="footnote-backref" href="#fnref:p535-7" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-8">
+<p>22“.8-83j»&#160;<a class="footnote-backref" href="#fnref:p535-8" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-9">
+<p>26*.3.glf&#160;<a class="footnote-backref" href="#fnref:p535-9" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-10">
+<p>[Skt.] 19".5-76“ 11; [Skt.] 27“ [Skt.] I9*.2-75J°&#160;<a class="footnote-backref" href="#fnref:p535-10" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-11">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-11" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-12">
+<p>t t V t t * [Skt.] jo 10 [Skt.] 23°.5-85“</p>
+<p>Red Sea. [Skt.] 10, 25°.5-85° [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-12" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-13">
+<p>24 -861 .. [Skt.] Lightning in the evg. Red Sea. 24"-S61» [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-13" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-14">
+<p>[Skt.] 23f-854°&#160;<a class="footnote-backref" href="#fnref:p535-14" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-15">
+<p>25f-8!)»&#160;<a class="footnote-backref" href="#fnref:p535-15" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-16">
+<p>o l 8 oJoA 8Oi° High wind. 23°.5-85° ipU 2 o W [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-16" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-17">
+<p>[Skt.] ^ 0 8 8 4 21.5^80 234»-85» [Skt.] IplO 23f-05J'&gt; [Skt.] A P-1 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-17" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-18">
+<p>2 ° [Skt.] High wind.</p>
+<p>Sts. of Babel Mandel. Nov. 1 21f-81» [Skt.] ipU 23i"-84i“ [Skt.] 28#-84* [Skt.]</p>
+<p>Aden at 10 a.m.&#160;<a class="footnote-backref" href="#fnref:p535-18" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-19">
+<p>-34° 22».5-82-f ' „ [Skt.] Rain.</p>
+<p>Aden. [Skt.] 23».5-82f JplO 22f-83-» [Skt.] 7910 20“ [Skt.] High wind.</p>
+<p>Gulf of Aden. VI*79]- [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-19" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-20">
+<p>21--79.].&#160;<a class="footnote-backref" href="#fnref:p535-20" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-21">
+<p>0 [Skt.] . S J&#160;<a class="footnote-backref" href="#fnref:p535-21" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-22">
+<p>; 2 1 ’-,94" [Skt.] 10, [Skt.] *p [Skt.] »2}“-884 2°40-8‘1 1o ■ [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-22" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-23">
+<p>■ 21f-00 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p535-23" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-24">
+<p>[Skt.] 22°-8tf A o t'.'o o [Skt.] </p>
+<p>Indian Ocean.&#160;<a class="footnote-backref" href="#fnref:p535-24" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-25">
+<p>' [Skt.] : 21 [Skt.] 111 [Skt.] do. 39J*-88y do" I [Skt.] # -8 1 i" High wind.&#160;<a class="footnote-backref" href="#fnref:p535-25" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-26">
+<p>j [Skt.] 4pl0, 22°.5-82f“ do. 22».5-32};, 5-821° Hifh wind.&#160;<a class="footnote-backref" href="#fnref:p535-26" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-27">
+<p>[Skt.] «W [Skt.] do. M W&#160;<a class="footnote-backref" href="#fnref:p535-27" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-28">
+<p>^ I s l f [Skt.] S t a. [Skt.] 22.5-82# do.; 23 .5-85 - -nlj ■ 23°2-841*1 [Skt.] Calm.&#160;<a class="footnote-backref" href="#fnref:p535-28" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-29">
+<p>j [Skt.] do. 23“-84» 24*-06j&#160;<a class="footnote-backref" href="#fnref:p535-29" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-30">
+<p>0 1.^ 31*. : 24*5-87i«&#160;<a class="footnote-backref" href="#fnref:p535-30" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-31">
+<p>[Skt.] 23“-84” da : 23^-834“&#160;<a class="footnote-backref" href="#fnref:p535-31" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-32">
+<p>! 22».5-82}» I 23*5-85“ Calm. [Skt.] 900.H 1 Lightning in the evg. Point de Galle. [Skt.] j&#160;<a class="footnote-backref" href="#fnref:p535-32" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-33">
+<p>[Skt.] I Rain in the afternoon. Point de Galle.&#160;<a class="footnote-backref" href="#fnref:p535-33" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-34">
+<p>; [Skt.] Rain at mid-day..</p>
+<p>Colombo. t - jw ssss ,5I, T r ssis:&#160;<a class="footnote-backref" href="#fnref:p535-34" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-1">
+<p>ido'/'iiiO</p>
+<p>Colombo.&#160;<a class="footnote-backref" href="#fnref:p536-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-2">
+<p>2 " a.Rt&gt;i» 21°.6-80i« Thunder-storm. ? a t'- ia d i 2 23°-84° * rrhunt5er'Btorm-</p>
+<p>O,lombo-&#160;<a class="footnote-backref" href="#fnref:p536-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-3">
+<p>l°.8-BHu 23°*84°&#160;<a class="footnote-backref" href="#fnref:p536-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-4">
+<p>2 -8I f 5!.15e 13(&gt; S-KOP0&#160;<a class="footnote-backref" href="#fnref:p536-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-5">
+<p>19°.5-75S°&#160;<a class="footnote-backref" href="#fnref:p536-5" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-6">
+<p>•,5-801° [Skt.]</p>
+<p>Calcutta. roe 7 fjn'O&#160;<a class="footnote-backref" href="#fnref:p536-6" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-7">
+<p>2 1° 5-804° 19«.4 -76 4 0 J8’.5-86j° Mor. and evn. misty. lotglr o g ^ s i s i * Misty morning. jo m o w 22«.5.82i*&#160;<a class="footnote-backref" href="#fnref:p536-7" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-8">
+<p>U H C ’ P&#160;<a class="footnote-backref" href="#fnref:p536-8" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-9">
+<p>18° 5-7 3 *0 23°.5-85» 18°.5-7S4« Misty morning. i« 4 2o° 8-871&#160;<a class="footnote-backref" href="#fnref:p536-9" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-10">
+<p>1°-o63° Misty morning. 10" 541°»&#160;<a class="footnote-backref" href="#fnref:p536-10" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-11">
+<p>17" 5 29"-77n&#160;<a class="footnote-backref" href="#fnref:p536-11" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-12">
+<p>p.« 17“-70i° Misty morning. ? 1141*</p>
+<p>near 6V2-46"&#160;<a class="footnote-backref" href="#fnref:p536-12" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-13">
+<p>17O.2-70I" [Skt.] 28».8-85f</p>
+<p>Forest at Bechiaco. S0 S-441‘ i o0".77» 14*-63f Average temperature. Cathmandoo.</p>
+<p>1.500 u &amp;SP</p>
+<p>SS5t?*S5£.&#160;<a class="footnote-backref" href="#fnref:p536-13" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-14">
+<p>! 18».724»&#160;<a class="footnote-backref" href="#fnref:p536-14" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-15">
+<p>23°.5-85°</p>
+<p>Mooradahad. Lnkcs. . An i a&lt;. in</p>
+<p>Nuinfitfaftl</p>
+<p>6.300&#160;<a class="footnote-backref" href="#fnref:p536-15" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-16">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p536-16" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-17">
+<p>18"-724» 13».8-62J&#160;<a class="footnote-backref" href="#fnref:p536-17" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-18">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p536-18" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-19">
+<p>» / - W i</p>
+<p>Adh Badri. June 2&#160;<a class="footnote-backref" href="#fnref:p536-19" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-20">
+<p>27*-93» 2S«.5-91f»&#160;<a class="footnote-backref" href="#fnref:p536-20" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-21">
+<p>23»-84*</p>
+<p>Adh&#160;<a class="footnote-backref" href="#fnref:p536-21" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-22">
+<p>[Skt.] 24°5"87i° 20°.2-774°; a so*5 78j*&#160;<a class="footnote-backref" href="#fnref:p536-22" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-23">
+<p>z i - ™f&#160;<a class="footnote-backref" href="#fnref:p536-23" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-24">
+<p>27°-93« 4&#160;<a class="footnote-backref" href="#fnref:p536-24" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-25">
+<p>-051°&#160;<a class="footnote-backref" href="#fnref:p536-25" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-26">
+<p>i 250-884</p>
+<p>Bamoth.&#160;<a class="footnote-backref" href="#fnref:p536-26" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-27">
+<p>[Skt.] '&#160;<a class="footnote-backref" href="#fnref:p536-27" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-28">
+<p>20».77O</p>
+<p>Journey to Pokn. 170.6 -714 0 180-794* 15-654&#160;<a class="footnote-backref" href="#fnref:p536-28" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-29">
+<p>t s f f : -1 s I KK.W I j 7*480 4&#160;<a class="footnote-backref" href="#fnref:p536-29" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-30">
+<p>1 00.6-554";&#160;<a class="footnote-backref" href="#fnref:p536-30" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-31">
+<p>3 2t».5-87J01 »&#160;<a class="footnote-backref" href="#fnref:p536-31" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-32">
+<p>j 15”.5-66f</p>
+<p>Duntha. [Skt.] 6 t I 0o.2-55o, gj 12°.5-60° j [Skt.] 17*.2-70r°:&#160;<a class="footnote-backref" href="#fnref:p536-32" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p536-33">
+<p>ll4 *-6 3 r [clear, bright weather.) Purithol,&#160;<a class="footnote-backref" href="#fnref:p536-33" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-1">
+<p>j 18*.6!»&#160;<a class="footnote-backref" href="#fnref:p537-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-2">
+<p>[Skt.] 2a^3-82i»</p>
+<p>5l’' 7</p>
+<p>19°'74^</p>
+<p>Hainy evening.&#160;<a class="footnote-backref" href="#fnref:p537-2" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-3">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p537-3" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-4">
+<p>R S -i?S J' [Skt.]</p>
+<p>C-annetiod.</p>
+<p>6,«00 Iff [Skt.] j r u t i i</p>
+<p>[Skt.]</p>
+<p>Kcdarnath.</p>
+<p>n,80'l [Skt.]&#160;<a class="footnote-backref" href="#fnref:p537-4" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-5">
+<p>20».2-77{» [Skt.]&#160;<a class="footnote-backref" href="#fnref:p537-5" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-6">
+<p>24»-861« lfi».6-C9'</p>
+<p>Gowa na&#160;<a class="footnote-backref" href="#fnref:p537-6" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-7">
+<p>3-5oio&#160;<a class="footnote-backref" href="#fnref:p537-7" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-8">
+<p>23°-«4° July 8 14°-631a&#160;<a class="footnote-backref" href="#fnref:p537-8" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-9">
+<p>9 [Skt.]&#160;<a class="footnote-backref" href="#fnref:p537-9" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-10">
+<p>* 17°'70;1°</p>
+<p>Mookba. 9**52-l* 3«/2-394</p>
+<p>100.2.55’</p>
+<p>Gungotri.</p>
+<p>9,670</p>
+<p>s ii</p>
+<p>{ Foolal Daroo in&#160;<a class="footnote-backref" href="#fnref:p537-10" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-11">
+<p>1 0 7 a 10°-544« Jp,6 ^8-M *</p>
+<p>8,5-511*</p>
+<p>( Valley of the Goomfy. W W W</p>
+<p>J p S S S S f f ' W&lt;» , tMSe</p>
+<p>r * 1 7 *</p>
+<p>K l s t .e’Jn.f</p>
+<p>Wind and Rain.</p>
+<p>Bivouac on theBuspa. 12,278</p>
+<p>S S S</p>
+<p>Pat» of Errengkbal.</p>
+<p>11,500</p>
+<p>..■-m-itiihit- ... N ^ ^ ■ nr m- [Skt.]</p>
+<p>— iri[—&#160;<a class="footnote-backref" href="#fnref:p537-11" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX II
+</div>
+</div>
+</a>
+<a href="../lib-ic-240802-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,672 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-241531-text/appendix.html">
+<link rel="prev" href="travels-in-the.html">
+<link rel="next" href="text.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Travels in the Mogul Empire (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+A S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mogul-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+MOGUL EMPIRE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="travels-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRAVELS IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX.<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX.<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>y f ) ' 'y^Rcunell, that so excellent a barrier as the upper part of the Indus and the deserts beyond Agimere would have induced an emperor o f Hindostan to give up, of choice, all the provinces that lay on the west of this line ; and the neglect o f so prudent a conduct occasioned the peace of the empire to be often disturbed, and ended in their being forcibly taken away at last by the M oguls;</p>
+<p>who, not contented with their new acquisitions on the west of the Indus, crossed that river and invaded the Penjab; and so for­ midable did they appear to Ferose II. that some tribes o f them were permitted to settle in that country in the year 1292.</p>
+<p>In 1293, this emperor determined to invade the Deccan.*</p>
+<p>The riches of Ramdeo, king of<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">1</a></sup> Deogire (now Dowlatabad), one o f the princi­ palities of the Deccan, gave birth to this project; and the projector was</p>
+<p>Alla,</p>
+<p>Ferose’s nephew, governor of Kurrah, which nearly bordered on the devoted country.</p>
+<p>Alla marched against Rarndeo, who possessed ■ the wealth of a long line of kings, and having taken Deogire, he concluded a treaty of peace with that prince upon the follow ing almost incredible terms; that in consideration o f evacuating the country Alla should receive six hundred maunds o f pure gold,* seven maunds o f pearls, two maunds o f diamonds, rubies, emeralds and sapphires, one thousand maunds o f silver, four thousand pieces o f silk, and a long list of other precious com­ modities surpassing all belief.</p>
+<p>Alla had thus the means of increasing the number of his adherents, and having murdered the emperor, his uncle, he assumed to himself the sovereignty o f Hindustan.</p>
+<p>During his reign the Moguls frequently invaded the empire, but were repulsed with great slaughter. Alla subdued Guzerat, the Deccan, and many other provinces, and obliged the rajah of the Carnatic to become tribu­ tary to him.f lie was a sanguinary prince. degree of power until the Mogul conquest; arid the two first preserved their independence until the time of' Aureng- Z&amp;bfc.<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">2</a></sup> Xn^ !i^ ^ &gt;/ Many thousand Moguls, whom he took prisoners, were trodden to death by elephants; and the M ogul mercenaries in his army having incurred his displeasure, he ordered them to be all dis­ charged.</p>
+<p>The greater number remained at Delhi in great distress, and some among them entered into a conspiracy to murder the king.</p>
+<p>Ib is plot being discovered, Alla, instead of punishing the conspirators, extended his inhuman rigour to the whole body.</p>
+<p>He ordered them all to be instantly put to the sw ord; so that fifteen thousand o f those unhappy wretches lay dead in the streets o f Delhi in one day.</p>
+<p>In 1316 Alla died.</p>
+<p>He was succeeded by some o f his children, 'whose reigns, however, weie short.</p>
+<p>The vengeance o f heaven overtook and exterminated the race of that usurper, for his in­ gratitude to his uncle Ferose, and the streams of innocent blood which floived from his hands.</p>
+<p>In the commencement o f the reign o f M uhammed III. who ascended the throne in 13 2-j, hundred and twelve elephants, twenty thousand horses, ninety six thousand maunds of gold, several chests of jewels and pearls, and other precious things.</p>
+<p>This treasure may appear to exceed all belief in the eyes of Europeans; but if we consider the Hindoos as a mercantile people un­ disturbed perhaps by wars for thousands of years, and that it is the invariable custom of that race to live with the abstinence of hermits in the midst of wealth, our wonder will cease, and the credit of Fcrishta remain uuimpeachcd. The gold alone amounts to about one hundred millions of our money. the Moguls invaded Hindostan. Having subdued Limghan, Moultan and the northern provinces, they advanced toward Delhi.</p>
+<p>Muhammed sued for peace; he sent an immense present in gold and jewels to soften the Mo’gul chief, who at last consented, upon receiving almost the price of the empire, to return to his own country, taking Guzerat and Sind in his way, which he plundered of a "world of wealth.</p>
+<p>Muhammed formed a resolution to subdue China, and a prodigious army- was marched into that country ; but the troops were struck with dismay up oh seeing a formidable army prepared to oppose them, and scarcely a man came back to relate the particulars of their defeat.</p>
+<p>In the • year 1348,BeIlaldeo, the Prince of the Carnatic, was informed that the muhammedans had formed a desig'n of extirpating all the Hindoos, and he acted as if he was convinced of such a scheme. drove the muhammedans before him on all sides, and within a few months Muhammed had no pos­ sessions in the Deccan, except Dowlatabad, Many provinces were also lost by rebellions in Bengal, Guzerat and the Panjab.</p>
+<p>Ferose III. succeeded Muhammed in 1350, and reigned nearly thirty-nine years.</p>
+<p>He built fifty great sluices, an hundred palaces, five hospi­ tals, one hundred bridges and many other public Works.</p>
+<p>After his death in J3 8 B the distracted state of the empire prepared it for foreign subjec­ tion ; and a minority in the person of Mahmud III. who succeeded in 1393, brought matters to a crisis. The empire of Persia continued under petty princes till Timour Bee, commonly called Tamer­ lane, mounted the throne of the kingdoms of Zagatay, which comprehended all Maver-ul-Nere or Transoxiana, and the provinces of Cabul, Zabulistan and others toward the Indus.</p>
+<p>After the conquest of the northern Tartary, he turned his arms against Persia, and entered Chorassan, seven years before the death of Ferosc, the Patan empe­ ror of Hindostan.</p>
+<p>He completed the conquest of Persia in less than five years, and when Fcrose died, Timour was employed in the reduction of the provinces on the Euphrates.</p>
+<p>In the year 1398, Timour set out on his expe­ dition to India, and took Delhi, having then an army of near 100,000 horse. But finding a general conquest of India would be attended with much difficulty, lie bent his thoughts on an expedition against the Turks, and three years and eight months after the taking of Delhi he retired from Hindostan.</p>
+<p>The death of Mahmud, in 1413, put an end to the Patan dynasty.</p>
+<p>He was succeeded by Chizcr, a Seid ; that is, one of the race of the impostor Muhammed ; and his posterity continued to fill the throne till the year 1430 ; when Belloli, an Afghan of the tribe of Lodi, took possession of it, on the abdication of Alla II.</p>
+<p>At this time all Hindostan fell into separate governments. A consitjerable part of the empire, however, was re­ covered by the son of B elloli; who in 1501, fixed his residence at Agra.</p>
+<p>During the reign of Ibrahim II. Sultan Baber, a descendant o f Tamerlane, made five expedi­ tions into Hindostan. In the first four he was unsuccessful;</p>
+<p>but in the fifth, he on the first of May 15*26, gave battle to Ibrahim, totally de­ feated him and put an end to the dynasty of Lodi.*</p>
+<p>Baber, died on the 25th of December, 1530, near Agra.</p>
+<p>His son Humaioon was driven out of his country by the usurper Sher-Khan the Afghan, who was killed in 1545.</p>
+<p>After his death five sovereigns appeared in the space o f nine years, but at length the throne was offered to Humaioon, who lived only one year after his restoration.</p>
+<p>Acbar, though under fourteen years o f age, succeeded his father Humaioon in 1555.</p>
+<p>He was the sixth in descent from Tamerlane, and the only sovereign of muhammedan race whose mind ap-<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">3</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">4</a></sup> pears to have risen so far above all the illiberal prejudices of that fanatical religion in which he was educated, as to be capable of forming a plan worthy of a monarch who loved his people and was solicitous to render them happy.</p>
+<p>As the Hindoos formed the great body of his subjects, he laboured to acquire a perfect knowledge of their religion, their sciences, their laws and institutions; in order that he might conduct every part of his government, particularly the administration of justice, in a manner as much accommodated ns possible to their own ideas.</p>
+<p>In this generous un­ dertaking he was seconded with zeal by his vizier Abul Fazel, a minister whose understanding was<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">5</a></sup><sup id="fnref:p223-2"><a class="footnote-ref" href="#fn:p223-2">6</a></sup></p>
+<p>This great prince had not been long seated on the throne, when he reduced the revolted pro­ vinces throughout his vast empire.</p>
+<p>In 1585 he resolved to invade the Deccan, and soon after carried the war into Berar, while another army effected the conquest of Kaslunire.</p>
+<p>But at the time of Acbar’s death, in 1605, no farther progress was made in the reduction of the Deccan and the adjoining’ countries than the taking possession of a part of Berar, Candeish, Tellingana (a division of Golconda) and the northern part of Amednagur.* God is the God of all mankind, not the God of Muhatnmedaus alone.</p>
+<p>The pagan and the nnisehnan are equally in His presence. Distinctions of colours are of His ordination. It is He who gives existence. In your temples to His name the voice is raised in prayer ; in a house of images where the bell is shaken still He is the object of adoration. vilify the religion and customs of other men is to set at nought the pleasure of the Almighty.</p>
+<p>When v.e deface a picture, we naturally incur the resentment of the painter; and justly has the poet said, “ Presume not to arraign or to scrutinize the various works of Divine Power."</p>
+<p>Dr. Robertson was assured by a gentleman who had read this letter in the original, that the English translation (by Mr. Orme) is not only elegant but faithful.<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">7</a></sup></p>
+<p>The great abilities of Acbar confirmed the house of Timour on the throne, and established tranquillity over all their vast conquests in India. Though the empire 'of the muhammedans in that country was not so extensive under Acbar as it had been under some princes of the Patan dynasty, it comprehended a vast tract, divided into twenty-two provinces, each equal to some kingdoms in wealth, fertility and extent.</p>
+<p>A small part only of the Deccan or southern peninsula of India had been conquered ; yet the dominions of the family of Timour, in their northern and southern fron­ tiers, fell under the thirty-sixth and nineteenth parallels of latitude; and they extended them­ selves from east to west, about twenty-five degrees. The revenues, according to the imperial register, were thirty-two millions sterling received into the exchequer, exclusive o f the customary presents, and the estates of the officers of the crown, which at their death reverted to the emperor and amounted, on an average to twenty millions more o f our money.</p>
+<p>These sums were expended in maintaining an army of three hundred thousand horse and as many foot, in support of the splendor of the court, and in payment of the salaries of civil officers f.</p>
+<p>On the death of Acbar, his son Selim as-<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">8</a></sup> cended the throne in Agra, in the year 1C05. He on his succession, assumed the title of Jehan- Guire, or Lord of the W orld, and reigned twenty-two years and ten months, with much more repu­ tation and success than could have been expected from so weak a prince. Under him the conquest of the Deccan was but faintly pursued.</p>
+<p>The rebel­ lions of the emperor’s son, Shah-Jehan, embittered the latter part of his reign, and the influence of his favourite sultana, Noor-Jehan perplexed the councils of the nation. Her abilities were extraordinury ; for she rendered herself absolute, in a government in which women are thought, inca­ pable of bearing any part.</p>
+<p>In the year It! 15, Sir Thomas Roe, the first English ambassador to the court of Ilindostan, arrived at Agimere, where</p>
+<p>Jelian-Guire then kept his court.</p>
+<p>Sir Thomas was received by the emperor with the utmost kindness.</p>
+<p>The presents made by the ambassador were agreeable to him; but a fine coach sent by King James pleased him most of all.</p>
+<p>In the month of January, ]Gl5, a firman was obtained for the establishment of an English factory at Surat.</p>
+<p>Seven children were born to the emperor Jelian- Guire ; five sons and two daughters.. The sons were Chusero, Purvcz, Churrum (afterwards Shah- Jehan), Jehandar and Shariar. Chusero, Purvez, and Jehandar died before their father; Shariar fell a victim to his brother’s jealousy ; and Shah- Jehan succeeded to the empire.</p>
+<p>The prince Chusero left his tw o sons, Dawir Buxsli and Gurshap, who were both murdered at the instance o f Shaft-Jehan.</p>
+<p>The children o f Purvez were a son and a daughter : the first, by dying a natural death, prevented the dagger o f Shah-Jehan from committing another murder ; and the latter be­ came the wife o f Dara, the eldest son o f Shah- Jchan.</p>
+<p>The two sons o f Danial, Baiesar and H oshung, had been confined during the reign o f their uncle, Jehan-Guire.</p>
+<p>Strangers to the world, their nerves were relaxed by inactivity and their minds broken by adversity.</p>
+<p>This state o f debility did not secure them from the jealousy o f the new emperor, by whose command they were strangled at Lahore.</p>
+<p>Shah-Jehan, as was observed in a note, either by the dagger or bowstring dispatched all the males o f the house o f T im ou r; so that he himself and his children only remained o f the pos­ terity o f Baber who conquered India.</p>
+<p>It was in the year 1628 that Shah-Jehan mounted the throne o f the M o g u ls; and, according the pom pous manner o f eastern provinces, as­ sumed the title o f The True Star o f the Faith, The Second Lord o f The H appy Conjunctions, M uhammed, The K ing o f the W orld.</p>
+<p>H e was born at Lahore on the 5th January, 1592, and on the day o f his accession, he was thirty-six years old.</p>
+<p>In this reign the Deccan was invaded by immense armies, and most o f the princes of that country submitted to the M ogul-</p>
+<p>G olconda was partially conquered, but little or no impression was made by the arms of Shah-Jehan on the kingdom of Visiapour or on the Carnatic.</p>
+<p>Casim, Governor of Bengal, having complained to the emperor that the Portuguese, who had estab­ lished themselves at Hoogly on the Ganges had committed acts of violence upon the subjects of the empire, Shah-Jehan wrote to him in these laconic terms : “ Expel the idolaters from my dominions.” Casim appeared with an army before the Portu­ guese factory and carried the place by assault. These were the first hostilities against Europeans recorded in the histories of the east.</p>
+<p>The melan­ choly consequences of the capture of Hoogly are detailed by Bernier.</p>
+<p>According to Colonel Dow, three thousand Portuguese fell into the hands of the Moguls.</p>
+<p>Though the power of Shah-Jehan had, in a great measure, terminated with the sickness, which, as we have seen in Bernier, rouzed his sons to arms, mounted the throne.</p>
+<p>He held the sceptre of India thirty solar years and five months; and when he was dethroned, he had attained the sixty-seventh year of his age.</p>
+<p>The means by which Shah-Jehan obtained the empire of the Moguls, were no more justifiable than those which he so much blamed in Aureng-Zebe. He rebelled against his father, and he sacrificed his relations.</p>
+<p>In 1658 the civil wars, detailed by our tra­ veller, commenced; and in 1GGO Aureng-Zebe was in possession of the throne.</p>
+<p>From that period until the year I07H profound peace ,»&lt; vailerl in Hindostan.</p>
+<p>In the latter part of his reign he conquered the Deccan, to which Ma­ jor Rennell supposes he was incited by the reso­ lution and growing power of Sevajec, the foun­ der of -the Mahratta state; and who, in that cha­ racter, appeared almost as a rival to Aureng- Zebe himself.*</p>
+<p>The emperor’s persecutions of<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">9</a></sup> the Hindoos stirred up the Rajaput tribes in Agimere, and he would have been taken prisoner, had not the enemy thought proper to allow him to escape.</p>
+<p>In 1681 he again attacked the Rajaputs, and destroyed Cheitore, the famous capital of the Rana, and every where demolished the Hindoo temples; hut he was obliged to abandon his enterprise, and the Rajaputs preserved their in­ dependence.</p>
+<p>After the tenth year of Aureng- Zebe’s reign, we know very little of his trans­ actions, as he would not allow any history of them to be written.</p>
+<p>He died in 1 707, in the 00th. year of his age, leaving four sons; Mauzum, after­ wards emperor, under the title of Bahader-Shah; Azem, Kambukhsh, and Acbar, who had fled to Persia thirty years before, on account of a rebel­ lion in which he was engaged against his father.* hardy and enterprising people, at the time of Sahoojee’s death, in 1740, the Mahratta state had swallowed up the whole tract from the western sea to Orisa ; and from Agra to the Carnatic.<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">10</a></sup><sup id="fnref:p230-2"><a class="footnote-ref" href="#fn:p230-2">11</a></sup><sup id="fnref:p230-3"><a class="footnote-ref" href="#fn:p230-3">12</a></sup></p>
+<p>The seeds which produced the decay oi the M ogul Empire, and which in our day have ri­ pened into such malignancy, took a deep root during the reign of A ureng-Zebe; who though one o f the most sagacious princes of the house of Timour, endangered the welfare of the state and the security of his subjects by an injudicious impulse of domestic affection.</p>
+<p>He poitioned among his sons the most valuable provinces o f the em pire; where acquiring an influence and tc There cannot bo a better vizier than Emir-al-Onnali.<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">13</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">14</a></sup><sup id="fnref:p231-3"><a class="footnote-ref" href="#fn:p231-3">15</a></sup><sup id="fnref:p231-4"><a class="footnote-ref" href="#fn:p231-4">16</a></sup><sup id="fnref:p231-5"><a class="footnote-ref" href="#fn:p231-5">17</a></sup><sup id="fnref:p231-6"><a class="footnote-ref" href="#fn:p231-6">18</a></sup><sup id="fnref:p231-7"><a class="footnote-ref" href="#fn:p231-7">19</a></sup> strength Ili.it cannot be held by an Asiatic subject with safety to the monarch, they expected with impatience the event that was to determine their schemes and pretensions.</p>
+<p>On the death of Aureng-Zebe, the sons eagerly took up arms, and after deluging the country with blood, the war was successfully terminated by Bahadcr-Shah, who may be said to have mounted the throne from a mound of fraternal and kindred slaughter. Not being endowed with the genius of his father, the governors of provinces relaxed in their alle­ giance during his short reign of five years.</p>
+<p>The Malirattas, whom Aureng-Zebe had nearly sub­ dued, descended at his death from their moun­ tains, and rapidly recovered the territories from which they had been expelled. Previously to the Persian invasion in the year 1738, the subadars of Oude and the Deccan, having virtually erected their chiefsliips into independent states, com­ manded without the control of the court large armies. The empire thus enfeebled, invited Nadir Shah to . conquest and plunder. The river Attock, the natural western barrier of India, on whose bank Muhammed-Shah, the then emperor, should have stood in person, was crossed by the Persians without opposition; and this inglorious prince surrendered to them, without drawing his sword, the wealth and dominions of Hindostan. pire.*</p>
+<p>Under Aureng-Zebe’s reign, the empire at­ tained its full measure of extent.</p>
+<p>His authority reached from the 10th to the 25th degree of latitude, and nearly as much in longitude; and his revenue exceeded thirty two-millions of pounds sterling, in a country where the products of the earth are about four times as cheap as in England.f CHRONOLOGICAL TABLE OF EMPERORS WHO HAVE REIGNED IN H IN DO ST AN,</p>
+<p>SINCE THE GHIZNLAN CONQUEST.</p>
+<p>G H J Z N I A N E M P E R O R S.</p>
+<p>Began his reign, A.D. Mahmud I.</p>
+<p>1000 Muhammedil. Musaood I. Modood</p>
+<p>1041 Musaood II.</p>
+<p>1051 A li ReSChid</p>
+<p>1.052 Feroch-Zaad S ' Ibrahim I.</p>
+<p>l0o6 Musaood III.</p>
+<p>1093 Arsilla</p>
+<p>. 1 1 1 5 Byram I.</p>
+<p>. 1118 Clmsero I.</p>
+<p>. 1 1 5 2 Chusero II.</p>
+<p>. 1 1 5 9</p>
+<p>G H O U I A N , OH G A U R I A N E M P E R O R, Muhammed II, or Muhami.ed Ghori</p>
+<p>1 1 8 1</p>
+<p>* Forster.</p>
+<p>t Rennell. P A T A N , OR A F G H A N EMPERORS.</p>
+<p>Began his reign, A.D. Cuttub</p>
+<p>1205 Eldoze Aram</p>
+<p>1210<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">20</a></sup><sup id="fnref:p234-2"><a class="footnote-ref" href="#fn:p234-2">21</a></sup><sup id="fnref:p234-3"><a class="footnote-ref" href="#fn:p234-3">22</a></sup><sup id="fnref:p234-4"><a class="footnote-ref" href="#fn:p234-4">23</a></sup> X^S?? .ffltX/</p>
+<p>B e g a n m » reign, A.D. Secunder I.</p>
+<p>1488 Ibrahim II.</p>
+<p>15.10</p>
+<p>MOGUL EMPERORS.' Baber</p>
+<p>1505 Ilumaioon</p>
+<p>1530</p>
+<p>SECOND P A T A N D Y N A S T Y, Shere</p>
+<p>1542 Selim</p>
+<p>1545 Muhammed VI. 1 Ibrahim III.</p>
+<p>1552</p>
+<p>MOGUL D Y N A S T Y RESTORED. Humaioon</p>
+<p>1554 Acbar</p>
+<p>1555 Jehan Guire</p>
+<p>1605 ShahJehan</p>
+<p>1628 Aureng-Zebe, or Allumguire I.</p>
+<p>1659 Jehaunder Shah</p>
+<p>1712 Feroksere</p>
+<p>1713 Ruffieh-ul-Dirjat Ruflieh-ul-Dowlah &#36; Muhammed Shah</p>
+<p>1718 Ahmed Shah</p>
+<p>1748 Allumguire II.</p>
+<p>1753 Shah Aulum</p>
+<p>1760</p>
+<p>N O T E S. T he notes A, B, C, D, and E, are extracted from the third volume of Colonel Dow’s work upon Hindostan.</p>
+<p>There is some discrepancy between him and our author in their respective accounts of the transactions to which these notes refer.</p>
+<p>The colonel says that lie derived the greatest part of his facts from Eastern writers; but it is difficult to conceive that he can have consulted any who was more intelligent and faithful than Bernier, or who possessed easier opportunities of ascer­ taining the accuracy of his statements.</p>
+<p>n o t e s.</p>
+<p>NOTE A. B a r a had not long remained behind his lines, when the princes, on the first of June (1658) appeared on the opposite bank of the Chunbul. Aureng-Z6be’s army consisted not of 40,000 men, and they were fatigued with the length of their march.</p>
+<p>But there was no time to be lost: Solimdn was approaching fast to support his father’s cause.</p>
+<p>No hopes presented themselves to Aureng-Zebe.</p>
+<p>To retreat was ruin: to ad­ vance destruction.</p>
+<p>He was lost in suspense. Morad was for forcing the lines ; but a letter from Shaista, who was third in command in the imperial army, broke oft’</p>
+<p>that measure by presenting a better to the brothers.</p>
+<p>This treacherous lord informed Aureng-Zebe, that to attempt the lines would be folly, and that the only means left him was to leave his camp stand­ ing to amuse Data, and to march through the bills by a bye-road, which two chiefs, who were directed to attend him. in the evening, would point out.</p>
+<p>The princes closed with the proposal. The guides joined them in the evening and they decamped with the greatest silence, leaving their tents, luggage, and artillery under a strong guard, who were to amuse the enemy. The army moved about thirty miles that night; and the next day they were discovered by the scouts of Dara in full march toward Agra.</p>
+<p>Dara decamped from his lines with precipitation, leaving the greater part of his cannon behind him. a forced march he pushed between the enemy and the capital, and on the fourth of June he presented himself before the rebels.</p>
+<p>On the morning of the fifth, the prince ordered the army to be formed in order of battle.</p>
+<p>Rustum-khan, an experienced general from Tartary, marshalled the field.</p>
+<p>The artillery was placed in the front, joined together with chains to prevent the passage o f the cavalry of the enemy.</p>
+<p>Behind the artillery stood a number of camels, mounted with small swivels, which the riders of each camel, without alighting, could charge and discharge with ease. In the rear were drawn up the musqueteers in three lines ; and the two wings were formed o f the cavalry, armed with bows and arrows together with sabres.</p>
+<p>One third of the cavalry formed the reserve behind the lines.</p>
+<p>Dara placed himself in the centre, mounted on a lofty elephant, from which he could command a view of the field. The treacherous Shaista took the command o f the right w ing; and that of the left was destined by Dara for Rustum.</p>
+<p>That officer, who was acknow­ ledged the most experienced commander in Hin­ dustan, was actually at the head of the army. He bore the commission of captain general, and all orders were issued by him.</p>
+<p>He represented to Dai a, befoie the action commenced, that he in­ tended to place himself at the head of the reserve in the rear, where he might direct the movements of the field, and issue out his orders as the circumstances of affairs might require: “ My post” said Bara “ is in the front of battle; and 1 expect that all my friends shall partake of my danger, if they wish to share the glory which I hope to obtain.’’</p>
+<p>The generous and intrepid spirit of Rustum was offended at this reflection. answered with a stern countenance and deter­ mined tone of voice:</p>
+<p>“ The front of battle has been always ray post, though I never contended for an empire; and if I wished to change it to­ day, it was from an anxiety for the fortune of Dara.”</p>
+<p>The prince was struck with the impro­ priety of his own conduct.</p>
+<p>He endeavoured to persuade Rustum to remain at the head of the reserve; but he went beyond hearing, and placed himself in the front of the left wing.</p>
+<p>Aureng-Zebe, on the other hand, having mar­ shalled his army into order of battle, requested of Morad to take the command of the centre. He committed the left wing to his son Mahommed, and he placed himself on the right,</p>
+<p>Morad was astonished, and pleased at the ease with v/hich Aureug-Z^be assigned to him the post of honor.</p>
+<p>But the crafty prince had two reasons for his conduct</p>
+<p>Morad was haughty : he had assumed the imperial titles, and though, out of a pretended complaisance to his father, he had laid them down, he looked forward with undeviating ardour to the throne.</p>
+<p>It was not the business of Aureng-Zfebe to offend him at this critical juncture.</p>
+<p>But his reason was equally prudent. Rustum commanded the left wing of the enemy; and he was the most renowned general of the times.</p>
+<p>H e had passed many years in the service o f the Tartars and Persians, being bred up to the field from his youth, in which he had always eminently distinguished himself.</p>
+<p>He had been present in one hundred general actions; he was habituated to danger, and perfect master of his own mind in the most desperate situations Aureng-Zebe therefore could not trust the ex­ perience of Rustum, against the conduct o f any but his own.</p>
+<p>Both lines began now to move from wing to. wing; and the artillery opened on both sides. Rustum advanced, on the left, with a hasty pace directing the march of his troops by the motion o f his sword.</p>
+<p>Aureng-Zebe ordered a part o f his artillery to point toward</p>
+<p>Rustum;</p>
+<p>and that general received a eannou-ball in his breast, when he had advanced within five yards of the enemy. The whole wing stopt at the. fall o f Rustum : but fittersal, one o f the chiefs of the rajaputs, at the head o f five thousand horse, fell in, sword in hand, with Aureng-Zebe.</p>
+<p>Mahommed, who com­ manded under the prince, opposed the rajaputs with great bravery.</p>
+<p>A sharp conflict ensued; and the rajaputs began to file off', when thenleader engaged personally with</p>
+<p>Malio mined. The rajaputs strove to cover their chief, but in vain; he was cut down by the sabre of Mahommed.</p>
+<p>The whole wing fell into disorder but did not fly ; and a promiscuous slaughter covered the field with dead.</p>
+<p>Dara, mounted on his elephant, in the meantime advanced with the centre.</p>
+<p>He was observed by his army to look over all the line, and they gathered courage from his intrepid demeanor. A part o f the enemy’s artillery was opposed to the very point where Dara advanced.</p>
+<p>A heavy fire was kept up, and his squadron fell into a kind of disorder; but when he waved his hand for them to advance, they resumed their ranks and followed him with ardour.</p>
+<p>Before he could come to blows with the enemy, a second volley occasioned a second disorder.</p>
+<p>He however stood upon his elephant, and, without any change of counte­ nance, called out with a loud voice to advance with speed.</p>
+<p>He himself, in the meantime fell in with the first line of Morad.</p>
+<p>He rushed through with his elephant, and opened a way for his horse, who, pressing into the heart of the enemy, commenced a great slaughter. The whole centre under Morad was broken, and the prince himself was covered with wounds.</p>
+<p>He endea­ voured to lead his troops again to the charge, but they were deaf to his commands. He ordered</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0236.jpg" alt="Page 236 of the scan: a picture, a plate or a page with little text." loading="lazy" width="527" height="840">
+<figcaption><strong>Scan page 236.</strong> Page 236 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 217–242 of the <a href="https://www.indianculture.gov.in/rare-books/title=Travels_in_the_Mogul_Empire_Vol._II/nid=241531">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p217-1">
+<p>The Deccan at that time included all the territory lying to the south of the Nirbidda and Mahanada (or ( attack) rivers:</p>
+<p>an extent of dominion almost equal to all that Ferose already posse ssed in Hindostan ; and which extended from the shores of the Indus, to the mouth of the Ganges; and from the northern mountains, to Cattack, Sirong and Agimere: the greatest part of Malava, with Guzerat and Sindi, being then independent.</p>
+<p>Ferishta, in his history of the Deccan, informs us that its emperors of the Bahrnincah dynasty (which commenced with Hassan Caco, A. D. 1347) appear to have exceeded in power and spleudour, those of Delhi, even at the most flourishing periods of their history.</p>
+<p>I-ike other overgrown empires, it fell to pieces with its own weight; and out of</p>
+<p>were formed four potent kingdoms, under the names of Visiapour (properly Bejapour) Golconda, Buar,</p>
+<p>and Amednagui.</p>
+<p>Each of these subsisted with a considerable&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>The m aundof the Deccan is 251b. avoirdupois,</p>
+<p>f Ferisbta, mentions that Capor, Alfa’s general, pre-enlcd to the empefror as spoils froth the Carnatic, three&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>In the person of Baber, the line of Tamerlane first mounted the throne of Hindostan.</p>
+<p>The conquests of his ancestors, nearly a century and a half before, had no share in, effecting the present settlement.</p>
+<p>Baber was in reality the founder.of the'Mogul dynasty, and from this event, Hindos­ tan came to be called the Mogul Empire.</p>
+<p>Properly speak-&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>ing, indeed, the Mogul Empire was that over which Tamerlane and his immediate successors reigned, and in which India was not included.</p>
+<p>Custom, however, has transferred the name to the empire held by the descendants of Tamer­ lane in Hindostan and the Deccan.— Rennet!. not less enlightened than that of his master.*&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>Robertson. —Thatthe Hindoos retained a grateful recollec­ tion of the mild and equitable government of Acbar, is evident from a letter of Jesswint-Singh, Rajah of Joudpore(whosename occurs so frequently in Bernier’s narrative) to Aureng-Z6be.&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-2">
+<p>Your royal ancestor, Acbar, whose throne is now in heaven, conducted the affairs of this empire in equity and secu­ rity for the space of fifty-two years, preserving every tribe of men in ease and happiness; whether they were followers of Jesus or of Moses, of David or of Muhammed ; were they Brahmins,were they of the sect of Dharians, which denies the e&gt;A.rnity of matter, or of that which ascribes the existence of ti,r. woild to chance, they all equally enjoyed his countenance and favour; insomuch that his people in gratitude for the indiscriminate protection which he afforded them, dis­ tinguished him by the appellation of Juggot Grow, Guardian of Mankind. If your majesty places any faith in those books by distinction called divine, you will there be instructed, that&#160;<a class="footnote-backref" href="#fnref:p223-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>The Deccan at this (jeriod was divided into the king­ doms or states of Candeish, Atnednugur (or Dowlatabad) Golconda and Visiapour.</p>
+<p>Berar and the Carnatic are not specified by the historian aa members of the Deccan.</p>
+<p>The kingdoms which composed the Deccan were governed by muhammedan princes, although we are not in possession of any history of the conquests which transferred them from the Hindoos to the muhammedans.—ltermtll&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-1">
+<p>Candahar, Ghizni, Cabul, Kashinire, Lahore, Moultan, Outch, Sindi, Agimere, Sirhind, Delhi, Dual), Agra, Alla­ habad, Oud, Behar, Bengal, Orissa, Malava, Berar, Chandeish, Guzerat.</p>
+<p>t Dow.&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>Tlie derivation of tire word Mahratta, is from Marhat, the name of a province in the Deccan.</p>
+<p>Sevajee, who plays so important a part in the drama before us, may be considered as the founder of the Mahratta empire.</p>
+<p>His grandfather is supposed to have been an illegitimate son of a Rana of Oudipour, the chief of the Rajaput princes. Having, after the death of his father (the liana of Oudipour) suffered some indignities from his brothers, on account of his birth, he retired to the Deccan and entered into the service of the King of Tisiapour, who conferred upon him a distinguished rank in his army.</p>
+<p>In this rank he was succeeded by his son : but his grandson Sevajee, who was born in 1628, embraced an opportunity, which the dis­ tractions existing in the Visiapour monarchy afforded him, of becoming independent.</p>
+<p>So rapid was the progress of his conquests that he was grown formidable to the armies of the Mogul empire before Aureng-Z6be’s accession to power.</p>
+<p>At his death, in 1680, his domains extended from the northern part of Baglana, near Surat, to the neighbour­ hood of the Portuguese settlement of Goa, along the sea coast; but probably not inland; for Aureng-Zebe’s armies kept the field in Visiapour at. that period.</p>
+<p>His son Sarnbajee was treacherously seized on and cruelly put to death by Aurcng-Zobc in 1689. The M&amp;hrattas continued, however, to increase in power.</p>
+<p>Sahoojeu succeeded his futlu r Sntnbujee and reigned more than fifty years.</p>
+<p>The contusions occasioned by the disputed succession anion s Aureng-Zebes children nd their descendants opener! a with field to this&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>Aureng-Zfibe left a will; of which for the satisfaction of the curious, I shall give a translation.</p>
+<p>It is extracted from a work (The History of Nadir-Shahj published by Mr. James Fraser, in the year 1742.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-2">
+<p>I came empy -handed into the world, and emptyhanded I quit it.</p>
+<p>Whoever of my fortunate children shall chance to rule the empire, let him not molest Muhammod Kambukhsh,* should he rest contented with tire two new Soubahs.f&#160;<a class="footnote-backref" href="#fnref:p230-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-3">
+<p>Mubaturaed Kambukhsh, Aureng-Z6bt s youngest son,</p>
+<p>t The two new Houbths are Viaiapour and Hyderabad, so called as being lately conquered by Aureng-Zfcbe.</p>
+<p>VOL. U,&#160;<a class="footnote-backref" href="#fnref:p230-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>Let all the king’s servants be true and faithful to ftluhammed-Azem-Shah.*&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>Whoever shall chance to have the empire, let him not hurt or molest those born or bred up in my house.&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-3">
+<p>If the division! formerly made proves agreeable to my children, it will prevent a great deal of confusion and bloodshed.&#160;<a class="footnote-backref" href="#fnref:p231-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-4">
+<p>There are two imperial seats, Agra and Delhi: whoever settles in Agra may have the province thereof, Dcccan Malava, and Guzerat: and who resides at Delhi may have Cabul and the other provinces.&#160;<a class="footnote-backref" href="#fnref:p231-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-5">
+<p>I cume naked into the world, and naked I go out o! it. Let no ensigns or royal pomp accompany my funeral.</p>
+<p>Let Hamid odin Khan, who is faithful and trusty, convey my corpse to the place of Shah Zen a! din and make a tomb for it in the same manner as is done for dervises.</p>
+<p>Let not my fortunate children give themselves any concern about a monument.&#160;<a class="footnote-backref" href="#fnref:p231-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-6">
+<p>There is in my private treasury 57,382 rupees, let one thousand rupees be distributed among the pom at my funeral.”&#160;<a class="footnote-backref" href="#fnref:p231-6" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-7">
+<p>Aootliux son o f Aureng-Ztbe. A sub­ sequent train of diversified ruin, moving with a rapidity not paralleled in the history of nations,&#160;<a class="footnote-backref" href="#fnref:p231-7" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Altuumsh Ferose I Sultana Rizia, Empress.</p>
+<p>1236 Byram II.</p>
+<p>1239 Musaood IV.</p>
+<p>1242 Mahmud II.</p>
+<p>1245 Balin</p>
+<p>1265 Kcikobad</p>
+<p>1286* Ferose II.</p>
+<p>12S9 A1'a I-</p>
+<p>1295 Omar</p>
+<p>1316 Mubarick I.&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-2">
+<p>17 Tuglick</p>
+<p>1321 Muhammed III.</p>
+<p>1305 Ferose III.</p>
+<p>1351 Tuglick II.</p>
+<p>1338 Muhammed IV.j&gt;</p>
+<p>IPSO Abu-Bicker&#160;<a class="footnote-backref" href="#fnref:p234-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-3">
+<p>Mahmood III.</p>
+<p>1393</p>
+<p>D Y N A S T Y OF THE [Skt.] Cbizer.</p>
+<p>. 1 4 1 4 Mubarick II.</p>
+<p>1421 Muhamme'd V.</p>
+<p>1433</p>
+<p>D Y N A S T Y OF L O D I. Belloli.</p>
+<p>1450&#160;<a class="footnote-backref" href="#fnref:p234-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-4">
+<p>Tamerlane’s invasion happened in this reign.&#160;<a class="footnote-backref" href="#fnref:p234-4" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="travels-in-the.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TRAVELS IN THE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TRAVELS IN THE
+</div>
+</div>
+</a>
+<a href="text.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Text">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Text
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

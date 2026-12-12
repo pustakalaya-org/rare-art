@@ -1,0 +1,593 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-2723424-text/description.html">
+<link rel="prev" href="history.html">
+<link rel="next" href="climatology.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. DESCRIPTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-description" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. DESCRIPTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bombay (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-the-name-of-bombay.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN OF THE NAME OF BOMBAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. HISTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. DESCRIPTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="description.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. DESCRIPTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-description" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 DESCRIPTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="climatology.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CLIMATOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="archaeological.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ARCHAEOLOGICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="architectural-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ARCHITECTURAL NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statuary.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STATUARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="animals-in-bombay.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ANIMALS IN BOMBAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="places-and-objects-of-interest.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PLACES AND OBJECTS OF INTEREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scientific-and-technical.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SCIENTIFIC AND TECHNICAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="municipal-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MUNICIPAL NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geology.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. GEOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="botany.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BOTANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-interesting-plants.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SOME INTERESTING PLANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bombay-port-trust.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BOMBAY PORT TRUST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="taja-hydro-electric-scheme.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. TAJA HYDRO-ELECTRIC SCHEME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="excursions.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. EXCURSIONS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-description" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 DESCRIPTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-description">Chapter 3: DESCRIPTION<a class="headerlink" href="#chapter-3-description" title="Permanent link">&para;</a></h1>
+<h2 id="31-description">3.1 DESCRIPTION<a class="headerlink" href="#31-description" title="Permanent link">&para;</a></h2>
+<p>Bandrtr^.</p>
+<p>^!.tm.j i<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup></p>
+<p>Colaba, while the other ridge runs along the west Y^,«|;^island and terminates in Malabar Point ; between the two lies the shallow expanse of the sea, known as the Back Bay. The harbour lies to the east of the island of Btjmbay, between &gt;t and the mainland of the Deccan.</p>
+<p>On a strip of land between the Back Bay and the harbour is situated the Fort, the original nucleus around which the city has gradually developed ; it is now chiefly occupied by Govern­ ment Offices, public buildings, business houses and shops. The termini of the G. I. P. and B. B. &amp; C. 1. Railways are also situated in this part of the city.</p>
+<p>To the north of the Fort is the “ Bazaar ” with houses rising from three, four and even to si&gt;: storeys in height, “ some with elaborately carved pillars and front work.'’</p>
+<p>To the west is Malabar Hill, a fashionable locality from which a magnificent view of Back Bay and tlic town can be obtained.</p>
+<p>At the extreme point of Malabar Hill is Government House, while at the other end of Back Bay is Colaba Point with the Prong’s light-house beyond.</p>
+<p>To the north of Malabar Hill, and its continuation, Cumballa Hill, is an embankment known as the Hornby Vellard which joins Cumballa Hill to Worli.</p>
+<p>Before its construction the central part of the island, on account of its low-lying position, was liable to b(^ submerged at high tide.</p>
+<p>Now, however, this district forms the most important industrial part of the city.</p>
+<p>To the east is the hill of Mazagon, upon which in early days stood a w'hitewashed house which used to serve as a guide for vessels entering the harbour.</p>
+<p>It was once the residence of Sterne’s Eliza (Mrs. Draper) and was known as Belvidere House ; it was demolished about 1864. The northern part of the island consists of the districts of Mahim, Parel and Sion and still contains some marshy land. Malum, which in ancient times was a flourishing island under Raja Biinbdev, is now a thickly wooded palm grove ; it is connect­ ed with Bandra by a causeway which is a continuation of the Lady Jamsetjee Road.</p>
+<p>In the District of Parel is situated the Bombay Bacteriological Laboratory, which in olden times was the official residence of the Governors of Bombay.</p>
+<p>To the extreme north is the district of Sion (derived from the Marathi " Simwa,’ a boundary or limit) which is connected with the island of Salsette by the Sion Causeway built by Governor Duncan in 1805,</p>
+<p>The old causeway has lately been considerably widened by recla­ mation, and replaced by a magnificient carriage road. These different parts of the islands are connected by the G I.P. and B. B. 8c C. J. Railways which provide an ample service of local trains.</p>
+<p>Taxi-cabs and hack victorias can also be engaged; their tariff is fixed. The principal Buildings and Hotels are situated in the Fort (see Map HI). The enormous Taj Mahal Hotel is a conspicuous</p>
+<p>C » T V 0#^ ifci II</p>
+<p>BOM B a y V^v%®jt|Wtur('. along thi' Apollo Bander; in the vicinity are th i^ -L i x^j^.w^pollo Hotel and Hotel Majestic, and a little further nnrtixthe Esplanade and Great Western Hotels ; the latter in olden times was the Court of Justice.</p>
+<p>The Apollo Bunder originally constructed by General Bellasis, was until recently the landing place for overseas passengers; it nas been now decided to erect thereon a large archway to be called " The Gate</p>
+<p>India ” in commemoration of the landing of King George ' and Queen Mary on the 2nd of December 1911.</p>
+<p>An extensive view of Bombay harbour, its islands and of the distant hills of the Western Ghauts can be obtained from this spot.</p>
+<p>Along the Bunder Road and over­ looking the harbour is the Royal Botnl^ay Yacht Club with resi­ dential chambers on the opposite side. Further on is the Sailors’ -Home constructed at the expense of a former Gaekwar of Baroda, which is notv used almost entirely as naval barracks. In the open space in front is the Wellington Fountain which was erected in memory of the Duke of Wellington who once resided in this island.</p>
+<p>In the crescent-shaped area to the north is the Brince of WaleY Western India Museum now temporarily occupied by the Lady Hardinge War Hospital.</p>
+<p>A statue of King Georgt; V in naval uniform stands in the compound.</p>
+<p>To the west of the museum building is Elphinstone College, and commencing from the latter and curving westward is an extensive pile of buildings, the Royal Institute of Science with its magnificent luiblic hall, the gift of Sir Cowasji Jeltangir.</p>
+<p>This building is now temporarily occupied by the</p>
+<p>Gerard Freemah-Thoinas War Flospital, and it is in a jiortion of this building that the 6th Session of the Indian Science Congress is to be held.</p>
+<p>In the open space to th.e west is the Band Stand.</p>
+<p>To the south is the Cooperage on which in old day.s was situated a shed for storing " King’s provisions,” hence the name.</p>
+<p>In the vicinity are the Admiral’s House, the Princess Mary, fapanese and Commercial Gymkhanas.</p>
+<p>Further south is the Cuffe Parade reclamation, and beyond it lies Colaha with the Afghan Memorial Church, Military barracks. Station Hospital, and the Colaba Observatory, the chief meteorological and seisrnologica! station for Western India. To the north of the Royal College of Science, and situated along Mayo Road there is a long row of magnificent public buildings.</p>
+<p>The first is the Secretariat, the office of the Secre­ taries to Govenirnent.</p>
+<p>This Venetian-Gothic building which was completed in 1874 contains the Council Hall on the first floor,</p>
+<p>'fo the north of the Secretariat is the University Senate House or Convocation Hall where University degrees are con­ ferred.</p>
+<p>The building is in decoi'ative French-Gothic style and has in the galile a large circular window embellished with the twelve signs of the Zodiac in stained glass.</p>
+<p>The next building is the gift of Mr. Premchand Koychand of this city is 250 ft' dHgh, and forms a very conspicuous land-mark not only from Malabar Hill, but also from across the harbour, and even from steamers when out in the Arabian Sea.</p>
+<p>Both these build­ ings were designed by Sir Gilbert Scott, R. A.</p>
+<p>To the north of the University Buildings is the High Court, a huge pile in early English-Gothic style with the figures of Justice and Mercy near the central tower.</p>
+<p>Further north is the Public Works Secretariat and beyond it is the Telegraph Office.</p>
+<p>The large open space in front of all these buildings, known as the “ Oval " on account of its shape, is often utilized for holding sports.</p>
+<p>To tile north of th«' Oval and opposite Churchgate Street Station arc the Offices oj the B.B. &amp; C.I. Railway, a Gothic structure with Indo-Saracenic domes ; the central gable of the west facade is surmounted by a group of figures by Roscoe Mullins representing</p>
+<p>" Engitieering. "</p>
+<p>Further along Mayo Road in the open sjiace is a line statue of Queen Victoria by Noble under beautiful canopy of Gothic design.</p>
+<p>In the vicinity arc the offices of the Improvement Trust, Bombay Gymkhana and the residence of Sir Dorab Tata.</p>
+<p>Passing between the Public Works Secretariat and the Telegraph Offices is Churchgate Street, and whore it joins Esplanade Road, there is an open space with a fountain erected in honour of Sir Bartle Frere and known as the ■ Flora Fountain-</p>
+<p>Near this spot, when the city fiad its fortifi­ cations around it, .-.Lood the western gate of the ramparts, viz., the the Churchgate.</p>
+<p>From this place Hornby Road runs to the north, and Esplanade road to the south ; the chief shops and Banking houses are situated in th(‘se roads.</p>
+<p>Churchgate Street ends towards the east in Elphinstone Circle in the neighbourhood of which there are some old buildings ; St. Thomas’ Cathedral (1718), The Mint (1824), and the Town Hall (.1833).</p>
+<p>The Elpliinstone Circle houses were built about the year 1865. Behind the Town Hall is the Arsenal— a relic of Old Bombay — the old Portuguese Fort, which still retains the ancient fortifi­ cations.</p>
+<p>To the north of the Mint are the offices of the Bombay Port Trust and close by, the new reclamation for the Ale.xandra Docks.</p>
+<p>At the entrance to the reclamation stands the New Custom House a,nd at the gnd of the mole a railway station. Even largo steamers can now touch the dock-wall and up-country passengers can entrain direct to their destination. Hornby Road, a little to the north, joins Cruickshauk Road, and here in the open space stands Victoria Station, the terminus of the Great Indian Peninsula Railway, and said to be one of the most beautiful Railway Stations in the world.</p>
+<p>It stands on the original site of the old temple of Mumbadevi, the patron Goddess of the island.</p>
+<p>To the east is the newly built Post Office, a handsome pile of Indn-Sarcenic architecture.</p>
+<p>Behind it li(S</p>
+<p>Hospital for Europeans, and in tfie compound S tT -^ of the old wall of Port George which formerly stood there, can still be seen.</p>
+<p>Opposite the Post Office, near Bazaar Gate Police Station stood the old Bazaar Gate of the ancient ramparts. Facing Victoria Terminus are the Municipal Offices, the foundation stone of which was laid by Lord Ripon in 1884.</p>
+<p>The Masonic Hall in Ravelin Street, and Excelsior Theatre are also in thi,s vicinity.</p>
+<p>To the west is an extensive open space known as the Esplanade.</p>
+<p>Here in former times .stood one of the oldr -1 Portuguese churches in Bombay, viz., that of Nossa Senhora da Esperan&lt;pa, Ottr Lady of Elope, which had to be razed to the ground in 1760 as it came in the way of the guns of the f&lt;'rt ramparts.</p>
+<p>The place is now marked by a cross which, stands near the barracks of the old Alarine Battalion.</p>
+<p>In the vicinity is the Marine Lines Hospital for Indian Soldiers, and to the west facing the Queen’s Road are quarters for Military Officers.</p>
+<p>Along the continuation of Hornby Road northward, beyond the Times of India Building, is the Sir J. ]. School of Art; further on are the Police Head­ quarters, and to the east, the Crawford Market, named aftei Mr. Arthur Crawdorcl who held the post of Munidpd Commis­ sioner from 1865 to 1871. Along Cruickshank Road commencing from the Municipal office will be seen the Police Courts, th(; Allbless and Cama Hospitals for women and children, St. Xavier’s College and Elphinstone High School.</p>
+<p>Elsplanade Cross Road begins here and runs eastward and along it arc. St. Xavier’s School rvith a tower 120 feet in height, Gokuldas Tcjpal Hospital and the Police OJpces. The City proper lies to the north of the Esplanade Cross Road. The continuations of Esplanade and Hornby Roads, viz., Kalbadevi Road and Abdul Rehman Street respectively, meet ultimately at Paidhowni or the " footwashing place ” where in olden times the sea used to come m and in which the passers-b}' used to wash the dust from their feet.</p>
+<p>In this part of the city, are situated the Roman Catholic Cathedral (Our Lady of Hope), erecte&lt;l in place of the old church on the Esplanade, the Mumbadem Temple of the Hindoos which replaces the original templ(; of the patron goddess of the island, and the Jama Mashid of the Muhammadans.</p>
+<p>Moreover the cloth and silver markets are also situated in this locality.</p>
+<p>Further north is the old Jail built in 1804, and a little beyond are the extensive grounds occupied by the Jamsetjee Jeejeebhoy Hospital, the Cowasji Jr.hangir ophthalmic Hospital, Bai Motlabai Obstetric Hospital, the Petit Hospital for women and children, and a large residential hostel for studeiits. These are the chief Hospitals for clinical niedical instruction in Western India, and attached to them is the teaching institution, the Grant Medical College, named after Governor Grant and opened in 1845.</p>
+<p>'I'he F. D. Petit Labofor research work; and the newly built Physiological ^^'''K^^r^j^iic Health Laboratories are also situated in the same com ­ pound.</p>
+<p>The Nortkcote Police Hospital is close by, and further vvt:st is Byculla Club.</p>
+<p>The wide carriage drive which skirts Back Bay is known as Queen's Road (See Map II).Commencing at the B. B. &amp; C. I. Rail­ way Offices, it passes the Bombay Brigade Office, and Military Offi­ cers' quarters, the railway line running parallel to it on tlu- west. Further on the road passes by the Hindoo burning grotmd, the Muhammadan burial place, and a disused Christian Cemetery. In olden times the sea used to come quite close to these cemeteries which were situated on the sandy beach of Back Bay.</p>
+<p>Queen's Road then passes by the Royal Opera House over the newly erected Sandhurst Bridge where it dividi.'S into Chowpaty and Hughes Roads.</p>
+<p>The former runs along Back Bay, and as Walkeshwar Road, passes up Malabar Hill, by the lower entrance gate of Government House compound, and a little further up joins Ridge Road.</p>
+<p>Walkeshwar Road then passes Walkeshwar temple, which lies to the right, and ultimately ends at the upper gate of the Governmeirt Hoirse Grounds.</p>
+<p>Government House itself situated the extreme point</p>
+<p>Malabar HiU and consists number of small marine villas. Ridge Road runs northward practically along the top of the Hill between fashionable residences to the Malabar Hill Reser­ voir. and a pretty garden from which magnificent views of Back Bay, the southern part of the city, the harbour and its islands, and even the mainland of the northern Konkan beyond, can be obtained.</p>
+<p>The road then passes further north as Gibbs road with the Parsi Towers of Silence to the left and the Hindu Temple of Bahulnath to the right, until it joins Huglies Road.</p>
+<p>A tuni should here be taken to the left which brings one to Warden Road which passes by the Mahaluxmi battery, the Parsi General Hospital (now temporarily converted into the Cumballa War Hospital), the Swimming Bath, and the Mahaluxmi temple until it reaches Hornby Vellard.</p>
+<p>The Vellard which was built by Governor Hornby effectually checked the inroad of the sea at the place and by reclamation rendered available for cultiva­ tion and settlement a wide area of lowlying land to the east, and " welde&lt;i the eastern and western shores of tVie island into one united area."</p>
+<p>At the southern end of the Vellard. out in the sea can be seen the Diirga of Haji Ali,— a Muhammadan Pir; it can be visited only during low tide.</p>
+<p>At the further end of the Vellard is the palace of H. H. Maharaja Sdndia and close to it is the torn!) of Mama Hajani, another Mnhamm.adan Pir, sister of llaji Ali.</p>
+<p>The road then passes on to Work bv the Love Grove Pumping Station where the major portion of the sewage of Bombay is pumped out into the sea by means of very powerful niachinery.</p>
+<p>To the east of the Vellard arc tlu' %^^^^^mgdon Sports Club with its extensive grounds, and th ^ A ^</p>
+<p>Cotirse.</p>
+<p>To the noi th and east lies the industrial centre of Bombay with its innumerable chimneys.</p>
+<p>To the east is Jacob's Circle where seven roads meet from different parts of Bombay.</p>
+<p>A handsome drinking fountain in memory of General Legrand Jacob ornaments the centre of the circle.</p>
+<p>Further east still is the Victoria Jubilee Technical Institute and opposite to it, the Victoria Gardens which contain the Victoria and Albert Museum, a well laid-out botanical garden, and a collection of wild animals and birds.</p>
+<p>In the vicinity is the Maralha Hospital tor and near Jacob’s Circle, the Arthur Road Hospital for Infections Diseases. Further north in Parel District is the Bombay Bacteriologi cal Laboratory, a large building which in former times was the residence of the Governors of Bombaje</p>
+<p>To the east beyond Golanji Hill is Sewri Cemetery which in olden days was the site of the Agri-horticultural Society's Garden.</p>
+<p>Further north is the Acworth Leper Asylum, with a beautiful garden, a sewage installation and a sewage farm which are well worth a visit. Vincent Road passes tluough the middle of this part of the island and is the main road which leads from Bombay to the mainland. To the north of the Vbdlard is Worli, now a fishing village, but which had a fort of its own.</p>
+<p>'Po the north-cast is Mahim which in ancient times eras a flourishing island named Mahikawati under Raja Bimb ; there is no trace left now of its ancient great­ ness, but its old tempb; Prabhadevi (but not the original one) is.,still in existence.</p>
+<p>This district shows a thick cultivation of cocoanut palms, known as Mahim Woods.' In the northern part of Mahim there is an old shrine in which a Muhammadan Pir named Makhtum Shah was buried in the fourteenth century. Mahim has also two old Portuguese churches, viz., that of Nossa Senhora da Salvacao, Our Lady of Salvation, and that of San Miguel; the latter stands at the end of Lady Jamsetji Road, while on the opposite side of tlur road is the Mahim Tort.</p>
+<p>Mahim is connected with Bandra by the Lady Jamsetji Causeway, and with Sion by a very tortuous old narrow road which passes through a marshy locality.</p>
+<p>The Tannery of the Western India Boot and Equipment Factory is located in this district.</p>
+<p>At Sion there used to be an old fort where the Crrmmandant of the Militia used to reside.</p>
+<p>Sion is now joined to the mainland by a magni­ ficent carriage road which lies to the west of the G. I. P. Railway line.</p>
+<p>It has recently been mad(! by reclamation, and it replaces the old Duncan’s Causeway.</p>
+<p>POPULATION. T he following figures are interesting and show the prfigressive increase of the population of Bombay, and how the little island</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0015.jpg" alt="Page 15 of the scan: a picture, a plate or a page with little text." loading="lazy" width="546" height="854">
+<figcaption><strong>Scan page 15.</strong> Page 15 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0017.jpg" alt="Page 17 of the scan: a picture, a plate or a page with little text." loading="lazy" width="546" height="854">
+<figcaption><strong>Scan page 17.</strong> Page 17 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 15–22 of the <a href="https://www.indianculture.gov.in/rare-books/title=Bombay:_Past_and_Present/nid=2723424">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>^^'nilP;r</p>
+<p>W.U^^ jtiyiinj'a.</p>
+<p>^a/oiar</p>
+<p>-0 a c/f</p>
+<p>W^if/Mi,^fr</p>
+<p>S o j.</p>
+<p>I p r</p>
+<p>ISLAND</p>
+<p>Jl*ki.,Hosp</p>
+<p>B 0 M B A V</p>
+<p>/ ikOfiii^tvapory</p>
+<p>. iavc'6</p>
+<p>U&gt;i^A(/io »&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="history.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. HISTORY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. HISTORY
+</div>
+</div>
+</a>
+<a href="climatology.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. CLIMATOLOGY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. CLIMATOLOGY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

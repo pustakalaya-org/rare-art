@@ -1,0 +1,698 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-in-ernet-dli-2015-206753-text/part-ii-the-development-of-the-sanskrit-drama.html">
+<link rel="prev" href="post-vedic-literature-and-the-origin-of-the-drama.html">
+<link rel="next" href="iv-bhasa.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Part II. The Development of the Sanskrit Drama - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-part-ii-the-development-of-the-sanskrit-drama" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Part II. The Development of the Sanskrit Drama
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sanskrit Drama (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatic-elements-in-vedic-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Dramatic Elements in Vedic Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="post-vedic-literature-and-the-origin-of-the-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Post-Vedic Literature and the Origin of the Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Part II. The Development of the Sanskrit Drama
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-ii-the-development-of-the-sanskrit-drama.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Part II. The Development of the Sanskrit Drama
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-part-ii-the-development-of-the-sanskrit-drama" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Part II. The Development of the Sanskrit Drama
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="iv-bhasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. Bhasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-precursors-of-kalidasa-and-sudraka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Precursors of Kalidasa and Sudraka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. Kalidasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-candra-harsa-and-mahendravikramavarman.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. Candra, Harsa, and Mahendravikramavarman
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-bhavabhuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII. Bhavabhuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajasekhara-their-murari-predecessors-and-successors.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rajasekhara, Their Murari, Predecessors and Successors
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-decline-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Decline of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="characteristics-and-the-achievement-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Characteristics and the Achievement of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-the-theory-of-the-dramatic-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XIII. The Theory of the Dramatic Art
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-the-indian-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XIV. The Indian Theatre
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+English Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Sanskrit Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-part-ii-the-development-of-the-sanskrit-drama" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Part II. The Development of the Sanskrit Drama
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-part-ii-the-development-of-the-sanskrit-drama">Chapter 3: Part II. The Development of the Sanskrit Drama<a class="headerlink" href="#chapter-3-part-ii-the-development-of-the-sanskrit-drama" title="Permanent link">&para;</a></h1>
+<h2 id="31-part-ii-the-development-of-the-sanskrit-drama">3.1 Part II. The Development of the Sanskrit Drama<a class="headerlink" href="#31-part-ii-the-development-of-the-sanskrit-drama" title="Permanent link">&para;</a></h2>
+<p>PART THE DEVELOPMENT OF THE AC:VAGHO&#36;A AND THE BUDDHIST DRAMA</p>
+<p>The (^ariputraprakara'm The discovery of fragments of manuscripts on palm-leaf, of great antiquity, at Turfan, has through the energy of Professor Luders revealed to us the existence of at least three Buddhist</p>
+<p>Of one of these dramas.</p>
+<p>authorship happily certain, for the colophon of the has been presei-ved, and act last records that the drama was the ^ariputraprakarana of A9vaghosa, son of Suvarnaksi it gives also the fuller title Qaradvatiptitraprakarana, and the number of acts as nine.</p>
+<p>is an author whose fame, thanks to his error being a</p>
+<p>Buddhist long has lost</p>
+<p>India, recently attained renewal by the discovery and publication of his Buddhacariia, style and spirit on the court epic in excellent life of the</p>
+<p>His SMralavikdra is also known through the medium Buddha.</p>
+<p>Tibetan translation, and his illustrates ability turnfor propaganda ing instrument tale into support</p>
+<p>Buddhist which tradition ascribes faith. him the Mahayana^raddhoifada he was correct, also founder or expounder of a subtle system of metaphysics akin to the Vijnanavada of the Mahayana school, and the VajrasM in some measure the record of his onslaught seems to preserve on the caste system, which exalted the Brahmins at the expense of the Ksatriyas, and condemned Buddhism on the score that it was unfitting that a Ksatriya like the Buddha should give instructions to Brahmins.</p>
+<p>Certainly genuine is the Sattndarcinanda, in the epic manner, which hke all his works is devoted to the effective exposition of Buddhism in the language of polite</p>
+<p>We recognize litttiature, and also of the Brahmin schools. him one who appreciated it would that never do to allow Buddhism to remain buried in a form inferior to the best that Brahminism could ^produce, and curious that fate should have preserved the work of the rival of the Brahmins, while has permitted his models to disappear.</p>
+<p>That he had abundant precedent to guide him is clear from the classical form already assumed by his dramas;</p>
+<p>the argument of Professor Konow^ that many contrary, ground standing formulae and are derived from characters the popular drama, and show artistic drama had that the not developed yet full independence, is unintelligible, since these features persist throughout the the Sanskrit drama.</p>
+<p>Nor does any weight history attach to the argument that the Ndtjagdstra, assumed of about the same period as A9vaghosa, shows knowledge</p>
+<p>On the contrary it is amazing only a limited variety of dramas. how much literature must have preceded to permit of the setting up of the main types of drama, some of which were evidently represented by many specimens, though others doubtless rested on a small basis of practice.</p>
+<p>of the drama of Afvaghosa brief fragments preserved give us the certainty of his authorship if any doubt could exist colophon, one from after verse taken bodily for Buddhacarita^ just as he twice in the Sutrdlamkdra to refers</p>
+<p>The story of the play that important work.</p>
+<p>is clear;</p>
+<p>it deals with the events which led up to the conversion of the young Maudgalyayana and (Jariputra by the Buddha, and some of the had an interview with A9vajit incidents are certain.</p>
+<p>claims of the Buddha to then he discussed the question of the the Vidusaka, who teacher with his raised friend, a Brahmin master should not accept objection that his like repels the objection by the teaching of a Ksatriya</p>
+<p>Qariputra sick though given reminding his friend that medicine aids the</p>
+<p>Maudgalyaby one of inferior caste, as does water one aheat. yana greets Qariputra, inquiring of him glad the cause of his</p>
+<p>The two go to the Buddha, appearance, and learns his reasons. who receives them, and who foretells to them that they will be<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">1</a></sup> In this point there is a deliberate and certainly artistic deviation from the ordinary version of the incident, followed in the Buddhain which the prophecy of the Buddha is addressed, not carita to the disciples themselves, but to others of the Buddha’s folmarked philosophic play</p>
+<p>The end of the lowers.</p>
+<p>the Buddha, which dialogue between ^ariputra and includes existence of a permanent belief a polemic against in a praise of his two new disciples by the it terminates self; Buddha, and a formal benediction. The most remarkable thing regarding this drama its close correspondence to the classical type as laid dowii in the Natjais a Prakarana, and acts, which it has nine</p>
+<p>The piece gastra. accords perfectly with the rule of the Qastra; the Mrcchakatika</p>
+<p>; the Acts bear no and Mdlattmadham have ten apiece titles, is in accord with the normal usage, though the Mrcchabut this is Qariputra, who corresponds to</p>
+<p>The hero hatikd gives names. the Brahmin hero of the Qastra, and who is emphatically of the</p>
+<p>Whether the noble and calm type enjoined by that authority. heroine was a lady or a hetaera we do not know, nor does appear how far the poet altered the subject-matter by invention,</p>
+<p>The Buddha which is normally the case with later Prakaranas.</p>
+<p>disciples, including, beside the two heroes, Kaundinya and his and a Qramana speak Sanskrit, and use both prose and verse</p>
+<p>The presence this figure</p>
+<p>Prakrit the Vidusaka speaks a remarkable proof of the fixed character attained by the drama, is nothing more absurd than that a youthful itself there for in ascetic seeking after truth should be encumbered by one who is a meet attendant on a wealthy merchant. Brahmin, or minister. It can, therefore, only be supposed that A^vaghosa wms writing a type of drama in which the r61e was far too firmly embedded to permit its omission, and presumably in the story of the drama now lost to us the Vidusaka served to introduce comic relief. With natural good taste, he disappears from the last Act, where ^riputra has no need as a member of the Buddha’s fraternity for encumbrances like a jester.</p>
+<p>find a clear it been claimed</p>
+<p>In one point only has dispractice and that of the crepancy between A9vaghosa’s later</p>
+<p>At the close the theory^ requires that the question,<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">2</a></sup> there anything further that you desire [atah param api priyam</p>
+<p>’ be addressed to the hero by himself or another, to which asti) ?</p>
+<p>replies by uttering a benediction styled the</p>
+<p>Bharatavakya.</p>
+<p>the drama of A9vaghosa omitted, and phrase benediction proceeds, without words, ‘From prelude, with now on shall these two ever increase their knowledge, restraining spoken by the Buddha, not by the their senses, to gain release</p>
+<p>Luders concludes hence regular form of close hero.</p>
+<p>that was not yet established by Aevaghosa’s time.</p>
+<p>The conclusion is clearly fallacious, and rests on a failure to recognize this the readiness of A^vaghosa to give effect to a traditional usage, while not slavishly following</p>
+<p>It would obviously have been last words in the drama absurd to place the in the form of a benediction in the mouth of any one save the Buddha, and there-</p>
+<p>To preface fore he speaks the benediction.</p>
+<p>it with the usual formula was needless his case, but the opening words of the atah param^ which not an obviously verse are incredible coincidence, but a deliberate reference to the ordinary phrase. A^vaghosa shows thus his knowledge of the rule and his power</p>
+<p>Similarly Bhatta Narayana to vary in case of need.</p>
+<p>in the the mouth of Yudhi- Venlsamhdra puts the Bharatavakya sthira, but he makes Krsna end the play by according the favour</p>
+<p>He too felt that prayed for by Yudhisthira.</p>
+<p>it would be absurd to leave the omnipotent one in the position of listening without response to the utterance of a benediction by one who cannot be more than an inferior, though nominally the hero.^</p>
+<p>2. The Allegorical and the Hetaera Dramas The same manuscript which contains portions of the</p>
+<p>^ari-</p>
+<p>There putraprakarana has also fragments of two other dramas. is no evidence of their authorship, other than the fact that they in the same manuscript as the work of Agvaghosa, and appear that they display the same general appearance as the work of</p>
+<p>That they are A9vaghosa’s is much more probable that writer. than that they are the work of some unknown contemporary.^ cent.) Vasava the Farthaparakrama of Prahladanadeva ^ Similarly</p>
+<p>(twelfth pronounces the benediction.</p>
+<p>the Mara legend of<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">3</a></sup></p>
+<p>The first of these is specially interesting as it represents a type of which we have otherwise no earlier specimen than the Prahodhacandrodaya of Krsnarai9ra. We find the allegorical figures of Buddhi, wisdom, Kirti, fame, and Dhrti, firmness, appearing and</p>
+<p>This is followed by the advent of the Buddha himconversing. self, adorned with the halo which he borrowed from Greek art. We do not know whether he appeared later in actual conversation with the allegorical figures, but for this mixture of the real and the ideal we have to go beyond Krsnami9ra, who represents for instance by Faith abstract, Visnu all his characters Visnu, to Kavikarnapura’s glorification of Caitanya in the six-in which teenth mingled with century, allegorical figures are Caitanya and his followers, though they do not actually converse</p>
+<p>It must remain uncertain whether there was a train together.^ of tradition leading from A9vaghosa to Krsnami9ra, or whether the latter created the type of drama afresh</p>
+<p>; the former theory is the more likely.</p>
+<p>The characters all speak Sanskrit, but the fragments are too short to give us any real information on the general trend of the play. The other drama gives us more interesting matter.</p>
+<p>is one hetaera named in which figures</p>
+<p>Magadhavatl,</p>
+<p>Vidusaka named Komudhagandha, a hero styled only Na5raka, but probably named Somadatta, a Dusta, rogue, without further name, a certain Dhanarhjaya, who may possibly be a prince if the term ‘ king’s son which is recognized in ^heNatyagastra as the style of the younger princes of the blood, applies to him, a maid-servant, and ^ariputra and Maudgalyayana.</p>
+<p>The drama was doubtless intended for purposes of religious edification, but what we have is too frj^mentary to do more than show that the author was possessed of humour and that the Vidusaka was</p>
+<p>The drama alludes to an old ^rden as already a hungry soul. the place where part of the action passed, as in the Mrcckakatika, and also as in that drama the house of the hetaera served as the scene of another part of the</p>
+<p>The characters are action.</p>
+<p>often introduced as entering in vehicles {pravakana), a further point ot sstrs^^ra, is preserved in the DwySvad&amp;na (pp. 356 ff,; Windisch, MSra tmd</p>
+<p>(ft Hnber, BEFEO. iv. 414 f.</p>
+<p>pp. i6l ft);<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">4</a></sup> similarity to that drama, while an allusion to a Samaja or festival on a hill-top accords with the frequent reference to such amuse-</p>
+<p>An obscure character merits in Buddhist literature.</p>
+<p>is a person, obviously of lower rank, who is styled Gobam®. The drama shows close agreement with the classical model the name of the Vidusaka is evidence of this, for not only is connected with a real Brahmin family, but it obeys the rule that the name of that character should indicate a flower, the spring, it means literally ‘the offspring of the lotus-smelling’.</p>
+<p>for The name of the hetaera does not observe the rule exemplified in the Cdrudatta that the hetaera’s name should end in send^ siddha^ or datta^ but, apart from the fact that the authority for is very late, the name was very probably given to the the rule poet by the literary tradition.</p>
+<p>The fact that the Dusta and the Nayaka appear by these titles only has a parallel in the Cdrudatta and the Buddhist drama of Harsa, the Ndgdnanda^hxat it is difficult to say whether or not this is a sign of antiquity. The material available in the case of any of the three dramas is too scanty to give us any assurance as to what the practice was regarding the introduction, especially the use of the Nandi,</p>
+<p>What is certain is that the Paripargvikaj or verse of benediction. or assistant of the Sutradhara is found in the later literature, apparently as taking part in the opening of the drama, perhaps the ^driputraprakarana.</p>
+<p>The Language of the Dramas In accordance with the later rules we find</p>
+<p>Buddha, bis disciples, the hero of the hetaera play and Dhanamjaya speaking</p>
+<p>; the same is true of the allegorical characters, and this Sanskrit is also in accord with later practice, for in both Krsnami9ra and Kavikarnapura’s works some of the allegorical characters speak Sanskrit, though others, of more feminine appeal and character,</p>
+<p>Sanskrit, another—con-</p>
+<p>One ^ramana speaks speak</p>
+<p>Prakrit. ceivably an Ajivika—a Prakrit. The Sanskrit contains some errors, which are obvious Prakritisms, and which it would be unjust to attribute to the author, or</p>
+<p>Genuine departures from the norm are scanty; authors. use of drttha has a for artha nearly precise parallel of Mathura; tumzm contemporaneous frequent dialect Buddhist Sanskrit as well as etymologically correct</p>
+<p>; krimiisioMni also in the Buddhacarita where the reading krmi would spoil the metre ; pratlgrhita has many Sanskrit parallels.</p>
+<p>In pradvesam where the metre requires pradosam Buddhist influence is doubtless present, but yeva and tdva are probably merely errors of the scribe, to whom may be assigned such a monstrosity as pagyemas</p>
+<p>But bhagavdm has the support of the pracand Somadattassa. tice of the Mahdvastu where stems in mat and vat end thus, and</p>
+<p>Sandhi grnvam</p>
+<p>These minimal are pitspd.</p>
+<p>explains</p>
+<p>; in the main the Sanskrit is excellent and the fragments variants shows traces of the able versification and style of A^vaghosa. The other characters speak Prakrit, and, by a curious variation from the normal practice, the stage directions, which are freely in the classical drama, are normally expressed in the given as uses, though there are language which the character concerned cases of mixture and apparent confusion which may be due to</p>
+<p>Prakrit may be</p>
+<p>Three different forms distinscribe.</p>
+<p>by the second by the spoken</p>
+<p>Dusta, guished, first mysterious Gobam®, and the third by the hetaera and Vidusaka.</p>
+<p>The Dusta’s speech in three important points is similar to the MagadhI of the</p>
+<p>Prakrit grammarians</p>
+<p>{ox r it substitutes and has the nominative reduces three sibilants to g all singular of masculine nouns in a.</p>
+<p>But it ignores the rules of the grammarians hard letters are not softened in certain matters</p>
+<p>(e. g. komiuiagandhd)^ when (e.g. hhoti)y nor soft consonants elided</p>
+<p>There is no tendency to cerebralize and in kdland intervocalic.</p>
+<p>replaces the</p>
+<p>Fuller forms of consonants dental cerebral. remain in hangho ijiahhd) and bambhana {pamhand).</p>
+<p>later forms of development of consonantal combinations are unknown thus for rj we have jj^ not yy^ as in ajja</p>
+<p>; cch remains in lieu ot becoming gc ; ks becomes kkh^ not sk or kk st and sth give tth^</p>
+<p>In higga we have an older form than kiga^ in ahakam not than ahake^ hak'e^ hage.</p>
+<p>In practically all these details we must see an earlier stage of what becomes MagadhI in the gramit may be compared the metrical inscription of</p>
+<p>With marians. the Jc^imara cave on the Ramgarh hill which belongs to the period of A^oka.</p>
+<p>The Prakrit of the Gobaih*' agrees with this Old MagadhI in<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">5</a></sup></p>
+<p>It thus shows a certain similarity to the Ardhasibilants to s* Magadhi grammarians, but often keeps r that dialect though it frequently alters it has r for the it to / ; for instance</p>
+<p>Prakrit and the Old MagadhL</p>
+<p>Other points of kaleii of this similarity are the retention of the dental for cerebral in vanna the lengthening of the vowel before the suffix ka {vannlkdhi) the accusative plural neuter in pupphd</p>
+<p>; and the infinitive bhutn-</p>
+<p>There are points of difference, but they are jitaye {bhtinjiitae).</p>
+<p>Thus, as in Old Magadhi, probably all cases of earlier forms. we have no softening or loss of intervocalic consonants</p>
+<p>7t is not cerebralised, but even introduced in palmata;</p>
+<p>/ appears in lieu</p>
+<p>; the instrumental in dhi has no nasal</p>
+<p>; the nominative of vat stems appears as in vd, as against va 7h or vanie in the infinitive we find no doubling of the consonant</p>
+<p>The fact, howtaye. ever, of the regular change of to / and the use of the form yeva in Magadhi and</p>
+<p>Pali show that the Old after a long vowel Ardha-MagadhI was more</p>
+<p>Magadhi akin than later Ardha- Magadhi, which came steadily under the influence of the as shown by the tendency to change e of the western dialects nominative to 0. There are strong points of similarity between this Old Ardha-</p>
+<p>They Magadhi and the language of Afoka’s pillar inscriptions.</p>
+<p>the dentals in palinata and s, and agree as regards the use of /, vannlkdhi^ yeva after long vowels, and the long vowel before the</p>
+<p>They disagree in the nominative and accusative plural suffix ka. neuter of a stems, which have dni in the inscriptions as against is of no great importance, as these are doublets. but that infinitive, however, is in tave^ which cannot be equated with taye Ardha-Magadhi ttae may be from either. The A^okan is doubtless the court speech of his kingdialect dom, and a descendant of the Ardha-Magadhi of Mahavira, the founder of the Jain religion, and probably also of the Buddha, whose speech was clearly not akin to the Magadhi of the grammarians, though it is called Magadhi in the sacred texts.^ The theory of the Ndtyagdsira assigns Ardha-Magadhi as the language of savants, sons of kings or Rajputs, and Qresthins, rich merchants, but, with the exception of Bhasa’s Kar^tabhdra,</p>
+<p>Magadhi, on the conit does not appear in the extant dramas.<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">6</a></sup></p>
+<p>in the case of men who live in the women’s trary, is required apartments, diggers of underground passages, keepers of drink himself in time of danger, and the shops, watchers, the hero</p>
+<p>Into which category the Dusta falls is not certain ; the Qakara. Daiarupa ascribes this Prakrit to low people in general. ^aurasenl is ascribed to the hetaera by the ^astra which gives Pracya or eastern dialect to the Vidusaka, but it is clear that the Pracya is a mere variety of QaurasenI, from which it differs only</p>
+<p>This is borne out by in the use certain expressions. dramas, in which there is no real distinction between the speech</p>
+<p>With the Qaurasen! of the grammarians of these two characters.</p>
+<p>It has r in lieu of changing it to it shows remarkable parallels.</p>
+<p>it reduces the sibilants to s ; and for the nominative masculine it has 0.</p>
+<p>it changes into kkk, not cch for chard</p>
+<p>Further, has ckad4, for mard, madd for saQrikam irregularly sassirikaih</p>
+<p>; and in the third with the double s despite the epenthetic vowel</p>
+<p>The gerund hariya is parallel to karia in singular future issiti. Hemacandra’s grammar ; bhatta is the vocative of bhartr ; iyam is feminine as later iam in QaurasenI alone</p>
+<p>; bhavam as nominative is comparable with bhavam</p>
+<p>; bhan is conjugated in the ninth</p>
+<p>; and ddni with loss of i as a</p>
+<p>; viya is parallel to via for iva class particle is similar to danim. In other cases the forms of this Prakrit are clearly older than</p>
+<p>As in the other Prakrits those of the grammarians’ ^aurasenl. of the drama, there is no softening or omission of intervocalic</p>
+<p>Further, initial y is kept, consonants, and no cerebralization of n. not reduced toy;</p>
+<p>the interjection ai in lieu of ai is supported by the language of the Girnar and Udayagiri inscriptions; nirussasam we have an older form than usasida of ^aurasenJ; in and not the later nn give</p>
+<p>; dy gives yy/ (written y) fotjj-, tiivam and tava are both manifestly older than the forms tumam and tuhai while karotka is a remarkable example of the preservation of the old strong base.</p>
+<p>Old also is the preservation of the long vowel in bhavaiH,</p>
+<p>In adantparaho and the dubious arkessi we have two variants on the rule of ^aurasenl, which has i as the epenthetic vowel in arh, but this merely illustrates the uncertmnty of these epentheses; duguna in lieu of diuna is not older, but a variant mode of treating dviguna, and there is no spewl difficulty in holding that ddni and iddni are forms which were originally doublets of danim and iddnim in Qaurasem, and later were superseded. From other Prakrit passages, presumably in the same Old QaurasenI, we obtain old forms like vayam, we, and tiimhdkayk of tumhdTtam lieu edisa for erisa or</p>
+<p>Idisa</p>
+<p>; gahitam for gahidam dissati for dlsadi khu is kept after short of being doubled vowels a long vowel is kept before lieu iti and such forms as mhL</p>
+<p>The future in gamissdma is probably old, while nikkhanta and bambhana admit of this explanation against the later nikkanta and bamhana.</p>
+<p>the words the word surada of the hetaera occurs, with softening of t to d conceivably the passage might be verse, but in all probability we are merely faced with a sporadic instance of a change which in, due perhaps to a copyists error;</p>
+<p>later set it an evidence of Maharastrl would be unwise, especially to find in as the very next word {vimadda) is not in the Maharastrl form</p>
+<p>In the dialect of the Dusta we have a form mak- {vimadda). kaiaho which may be</p>
+<p>Apabhrafi^a, but is not genitive, as in MagadhI; but the sense is too uncertain to permit allowed of any security.</p>
+<p>and most existence use of these</p>
+<p>Prakrits literary interesting in the history both of the language and the literature, for they present archaic features which place them on the same plane of change as Pali and the dialects of the older inscriptions. They may be set beside the in the Sitabenga and inscriptions Joglmara caves on the Ramgarh hill, which both show lyric of the Kavya</p>
+<p>Sanskrit can strophes.</p>
+<p>influence style traced obviously later Nasik</p>
+<p>Prakrit inscription and of the second century even inscription Kharavela of Kalinga perhaps in the second century B. C.^ cannot, therefore, see any plausibility in the idea of the gradual adaptation of Sanskrit, a sacred language, to belles lettres contrary the dramas show that the</p>
+<p>Prakrits literature were already under the influence of the Sanskrit Kavya.</p>
+<p>The Metres Scanty as are, they display another feature the fragments of the drama on significant of the development classical<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">7</a></sup></p>
+<p>The metres employed are very numerous, natural lines.</p>
+<p>in which the verse serves essentially the purpose in a poetry of displaying the skill of the writer.</p>
+<p>In addition to the Qloka we find the Upajati the (Jalini</p>
+<p>)j Vahfastha</p>
+<p>Praharsini w - w ^ u vj — w—), Malini w—), Qikharini</p>
+<p>Vasantatilaka</p>
+<p>, wvwwv</p>
+<p>WWW •—), Harini</p>
+<p>(w w w w w</p>
+<p>—w—www—, —w w—ww —u—), Qardulavikridita ( w—, wwwwww—</p>
+<p>—), and Suvadana j wwwwww—j— WWW —), the last of these metres Sragdhara the drama, though being almost stranger it appears Bhasa, in the Mudrdraksasa^ and once in Varahamihira. tendency to seek sound effects is clear in a (Jikharini verse.</p>
+<p>so many metres That of elaborate form should be found of great interest, not merely as testimony of the early development of the Kavya because we literature, but also see that the drama as A^vaghosa, and early doubtless long before him, had definitely accepted the verses not as essential elements of the dialogue as are the verses in Greek drama, but as more or less ornamental excursions.</p>
+<p>In the absence of any complete play we cannot say what proportion of Qlokas was observed by A9vaghosa; we may suspect it was that not higher than</p>
+<p>Now the Qloka by its comparative simplicity Bhasa, if so high. and brevity, and by the ease of its structure, might well have served the same purpose in the Indian drama as did the trimeter in that of Greece, and is curious to speculate what might have been the fate of the drama if it had been felt possible to write it throughout</p>
+<p>But evidently by verse.</p>
+<p>A^vaghosa’s age distinction between prose and stanzas, essentially lyric in type, was fixed, and the elaborate structure of the stanza, normally with four lines of equal length and identic structure, the longer lines having also rendered caesuras, quite unsuitable as a medium</p>
+<p>Thus conversation.<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">8</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="560" height="882">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 78–89 of the <a href="https://archive.org/details/in.ernet.dli.2015.206753">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p80-1">
+<p>power of in knowledge</p>
+<p>and</p>
+<p>magic the</p>
+<p>his highest</p>
+<p>disciples. For the fragments see Luders, Btuchstiicke bnddhistiscker Dramen ^ ID. p. 50. (1911); [Skt.] 1911, pp. 388 ff.</p>
+<p>For bis philosophy, cf. Keith, Buddhist Vkiloso^by^ The</p>
+<p>Bttddhacarita and</p>
+<p>Satindarananda</p>
+<p>earlier than the Part III, ch, iii. than the Sutrdlamkdra. drama.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>N. xix. 102,&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>A9Yaghosa’s</p>
+<p>dramatic powers</p>
+<p>exhibited</p>
+<p>are</p>
+<p>also&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>In the Jain MoharSjaparSjaya (below, oh. xi, [Skt.] 3) the real and the ideal characters €c»kverse.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>having / for r and e in the nominative singular, but</p>
+<p>it reduces all&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Cf. Liiders, [Skt.] 1913, pp. 999 ff-&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>That any date is given in the is wholly uncertain;</p>
+<p>see discussions in inscription lA. xlvii. 323 f,; xlviii. 134, 206 f.; xlix. 30, 43</p>
+<p>; Jl^AS. 1910, pp. 324&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>drama we</p>
+<p>early</p>
+<p>the</p>
+<p>find a defect in form which was gradually to become more and more marked and to render the dialogue, that</p>
+<p>is the essential feature of the drama,</p>
+<p>less and</p>
+<p>less the subject of the labours of the dramatists.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="post-vedic-literature-and-the-origin-of-the-drama.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Post-Vedic Literature and the Origin of the Drama">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Post-Vedic Literature and the Origin of the Drama
+</div>
+</div>
+</a>
+<a href="iv-bhasa.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. IV. Bhasa">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. IV. Bhasa
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

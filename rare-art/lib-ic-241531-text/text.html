@@ -1,0 +1,757 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-241531-text/text.html">
+<link rel="prev" href="appendix.html">
+<link rel="next" href="../lib-ic-241535-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Travels in the Mogul Empire (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+A S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mogul-empire.html" class="md-nav__link">
+<span class="md-ellipsis">
+MOGUL EMPIRE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="travels-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRAVELS IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="notes">NOTES.<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 243–243 of the <a href="https://www.indianculture.gov.in/rare-books/title=Travels_in_the_Mogul_Empire_Vol._II/nid=241531">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>of the enem y; being determined to fail with his fortune, or, by a brave example, to re-animate his flying troops with hopes of recovering the day.</p>
+<p>His boldness was attended with success. His squadron seeing the enemy surrounding their prince, were ashamed of their terror and poured around him.</p>
+<p>Arib Dass, an Indian chief, thrice strove to reach M orad with his sw ord; but did not succeed, on account of the height of the elephant.</p>
+<p>H e however, cut the pillars which supported the roof of the amari or castle, which falling upon the prince, incumbered him in such a manner, that he could not defend himself. however disengaged himself, and dealt death with his arrows on every side.</p>
+<p>In the meantime, Mahommed, the son of Aureng-Zebe, was cent by his father’s orders from the left to the assis­ tance of M orad.</p>
+<p>H e came up when the prince was in the greatest danger.</p>
+<p>Fresh spirit was given to the troops of M orad, and D ara received a check.</p>
+<p>The battle now raged with redoubled fury. The elephant of M orad, rendered outrageous by wounds, rushed forward through the column ot the enemy.</p>
+<p>Mahommed, ashamed of being left behind, followed him with great ardour.</p>
+<p>Dara did not retreat.</p>
+<p>He gave his orders with ap­ parent composure.</p>
+<p>But a cannon-ball having killed his foster brother, who sat with him on the elephant, he was almost blinded with the blood. A rocket, at the same time, passing by his ear, singed his turban ; a second followed, and having struck in the front of the amari, burst, and broke it all to pieces.</p>
+<p>His colour was seen then to change.</p>
+<p>The lord who drove the elephant ob­ served an alteration in the prince ; and whether through personal fear, or for the safety of his master, is uncertain, retreated a few paces, Dara 1 reprimanded him with severity ; but the mischief was already done. His squadrons saw the retreat of the prince; and their spirit flagged. however ordered the driver to turn his elephant toward the enemy, but that lord represented to him, that now, being marked out by the rebels, it were better for him to mount his horse, and pursue the fugitives, for that now very few re­ mained on the field. He alighted ; but there was no horse to be found.</p>
+<p>He fought for some time on foot.</p>
+<p>At length he mounted a horse whose rider had been killed.</p>
+<p>Almost the whole of both armies had now left the field.</p>
+<p>Not a thousand men remained with Dara, and scarce one hundred horse with Anreng-Zebe and Morad.</p>
+<p>The latter however fought with increasing ardour.</p>
+<p>His young son, of about eight years of age, sat with him upon the elephant.</p>
+<p>Him he covered with his shield, and dealt his arrows around on the enemy. Aureng-Zebe, having in vain endeavoured to rally his flying squadrons, advanced with fifty horsemen to the assistance of Morad, hoping more for an honourable death than for a victory. It was at the v e r y instant that he came to blows with the imperialists, that the unfortunate Dara dismounted from his elephant.</p>
+<p>The squadrons who had still adhered to that prince, seeing the elephant retreating with the imperial standard, thought that Dara had been killed.</p>
+<p>The cause for which they fought, in their opinion, no longer existed.</p>
+<p>They betook themselves to flight, and when Dara had mounted his horse, he found the field bare of all his troops.</p>
+<p>He fled with precipitation, and the rebel princes found them­ selves at the head of only two hundred horsemen. in possession of an unexpected victory.— D ow.</p>
+<p>NOTE B. T h e day after Morad’s arrival at the camp near Muttra, he invited his brother to an entertain­ ment.</p>
+<p>Aureng-Z6be, who never had suspected the open temper of Morad, accepted of the in­ vitation.</p>
+<p>When the brothers sat at dinner, Nazir-Shab&amp;s, high steward of the household, who was in the secret, entered suddenly, and whispered in Morad’s ear, that now was the time to make a rent in a magnificent dress. Aurcng-Zebc, whose eye could trace the thoughts in the features of the face, was alarmed at this , 3x "^m ysterious whispering, as well as at the affected gaiety of his brother.</p>
+<p>He remained silent, and Morad dispatched Shabas, with only desiring him to wait the signal.</p>
+<p>Aureng-Zebe was now con­ vinced that there was a design against his life. He complained suddenly of a violent pain in his bowels; and, rising under a pretence of retiring, joined his guards, and returned to his own quarter of the camp.</p>
+<p>“ Morad ascribed his brother’s departure to his illness, and entertained no idea that he had the least suspicion of his own intentions.</p>
+<p>In three days he recovered of the pretended pain in his bowels. He received his brother’s congratulations with every mark of esteem and affection ; and the day after, he sent him an invitation to come to his tent to see some beautiful women whom he had collected for his amusement.</p>
+<p>Their per­ formances in singing, in dancing and in playing upon various instruments of music, were, he said, beyond any thing ever seen in Hindostan. enlarged upon their grace, their beauty and the elegant symmetry of their limbs.</p>
+<p>The mind of Morad, who was naturally a great lover of plea­ sure, was inflamed at the description ; and contrary td the advice of all his friends, he went to his brother’s quarter.</p>
+<p>On the arrival of the emperor, as Aureng-Zebe affected to call his brother, In was received by the young ladies in an inner tent.</p>
+<p>They were handsome beyond description, vor,. n. and the voluptuous prince was struck with a pleasing astonishment at their charms. “ An elegant entertainment was in the meantime served up to the sound of vocal and instrumental music.</p>
+<p>Morad was elevated and called for wine of Schiraz.</p>
+<p>The ladies sat round him in a circle,, and Aureng-Zebe, throwing off his usual austerity, began to partake of the wrine.</p>
+<p>Morad in a short time became intoxicated, and his brother, instead of wine, imposed upon him bumpers of arrack. He at length fell asleep on a sopha, in the arms of one Oi the ladies.</p>
+<p>Aureng-Zebe had given orders to some of his officers, to entertain the lords who attended Morad in the same voluptuous manner.</p>
+<p>Even his body-guard were intoxicated with wine, so that the unfortunate prince was left without defence.</p>
+<p>“ Aureng-Zebe gave orders to Ziffer-Jung and three other lords, to enter the tent and bind his brother.</p>
+<p>The lady retired upon their coming, and they advanced to the sopha on which he lay. Ilis sword and dagger had been already removed by the care of Aureng-Zebe; and they began softly to bind his hands.</p>
+<p>Morad started up at this operation, and began to deal around bis blows.</p>
+<p>The lords were terrified, and the prince began to call aloud for his sword.</p>
+<p>Aureng-Zebe, w oo stood at the door of the tent, thrust his bead from behind the curtain, and said with u me­ nacing voice, £ He has no choice but death or submission; despatch him if he resists.’</p>
+<p>Morad hearing the voice of his brother, began to upbraid him and submitted to his fate.</p>
+<p>Nazir-Shabas, his principal friend and adviser, was at the same instant seized.</p>
+<p>He had been sitting under a canopy before the pay-master general’s tent, and at a signal given, the ropes of the four poles were at once cut, and before he could extricate him­ self, he was bound.</p>
+<p>The other lords who were attached to the prince, being surrounded with armed men, were brought before Aureng-Zebe to whom they swore allegiance.</p>
+<p>A murmur ran through the camp; but it was an ineffectual sound; and the army, as if but half wakened from a dream, fell fast asleep again. “ The night was not far advanced, when Morad was seized and bound. Before day-light appeared, he and his favourite were mounted on an elephant, in a covered amai'i or castle, and sent off under an escort to Agra.— Dow.</p>
+<p>NOTE C. “ T he prince Mahommed,* who in conjunction with Jumla, commanded the imperial army, had, before the civil war, conceived a passion for one of the daughters of Sujah. Overtures of marriage<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">1</a></sup> x^.-w^V7 jiaci been made and accepted ; but the consuniniatiou of the nuptials had been broken off by the troubles which disturbed the times.</p>
+<p>He seemed even to have forgot his betrothed wife in his activity in the field ; but the princess moved by the misfortunes of her father, wrote with her own hand a very moving letter to Mahommed. She lamented her unhappy fate, in seeing the ■ prince whom she loved, armed against her father. She expressed her passion and unfortunate con­ dition in terms which found their way to his heart.</p>
+<p>His former affections were rekindled in all their fury, and, in the elevation of his mind, he resolved to desert his father’s cause.</p>
+<p>“ The visier, upon affairs of some importance, was in tire mean time at some distance Irom the army which lay at Raja-Mahil.</p>
+<p>The opportunity was favourable for the late adopted scheme of Mahommed.</p>
+<p>He opened the affair to some of his friends: he complained of his father’s coldness and even of his ingratitude to a son, to whom, as having seized the person of Shah-Jehan, he owed the empire.</p>
+<p>He gave many instances of his own services, many of the unjust returns made by Aureng-Zebe, and concluded by declaring his fixed resolution to join Sujah.</p>
+<p>They endeavoured to dissuade him from so rash an action; but he had taken his resolution, and he would listen to no argument.</p>
+<p>He asked them, whether they would follow his fortunes ? they replied, c W e are the servants of Mahommed, and it the prince will tonight join Sujah, he is so much beloved by the army, that the whole will go over to him by the dawn of day.’</p>
+<p>On these vague assurances, the prince quitted the camp that evening with a small retinue.</p>
+<p>He embarked in a boat on the Ganges, and the troops thought that he had only gone on a party of pleasure.</p>
+<p>£“ Some of the pretended friends of Mahommed wrote letters, containing an account of the de­ sertion of the prince, to the visier.</p>
+<p>Tumult, commotion and disorder reigned every where when the visier entered the cam p; but his ap­ pearance soon silenced the storm, and the troops desired to be led to the enemy.</p>
+<p>Accordingly, Jurnla passed the Ganges with his whole army. Mahommed, in the meantime, was received with every mark of respect by Sujah.</p>
+<p>The nuptials were celebrated with magnificence and pom p; and the festivity was scarcely over, when news arrived of the approach of the imperial army. Sujah immediately issued out with all his forces from Tanda, and waited for the enemy. “ Mahommed behaved with his usual bravery; but the effeminate natives of Bengal fled, and he was carried along with their flight.</p>
+<p>The utmost efforts of Sujah proved also ineffectual.</p>
+<p>His troops gave way on all sides.</p>
+<p>A great slaughter was made in the pursuit, and Tanda opened her gates to the conqueror. The princes fled to Dacca; but Jumla, remaining for some time in Tanda to settle the affairs of the now almost conquered empl0yed in levying a new army. &lt;f The news of the flight of Mahommed arriving in the mean time at Delhi, Aureng-Zebe conclu­ ded that the whole army in Bengal had gone over to Sujah.</p>
+<p>He immediately marched with a great force, and took the route of Bengal. He, however, had not advanced far, when intelligence of the success of his arms met him, and he forthwith returned to the capital.</p>
+<p>He there had recpurse to his usual policy, and wrote a letter to his son, as if in answer to one received,; and he con­ trived matters so, that it should be intercepted by Sujah.</p>
+<p>That prince, having perused the letter, placed it in the hands of Mahommed, who swore that he had never once written to his father since the battle of Kidgwu.</p>
+<p>Aureng-Zebe’s letter con­ cluded in terms like these:</p>
+<p>‘ As you seem to repent of your folly, I forget your crimes.</p>
+<p>You have called the name of God to vouch for your sincerity, and my parental affection returns. You have already my forgiveness; hut the exe­ cution of what you propose is the only means to regain my favour.’</p>
+<p>“ The letter made an impression on the mind of Sujah, which all the pi'otestations of Mahotnmed could not remove.</p>
+<p>He told him, in the presence of las council, that after all the struggles of affection with suspicion, the latter had pre­ vailed ; and that, instead of a son and a friend, he beheld him in the light of an enem y; f It is therefore necessary for the peace of both/ continued Sujah,</p>
+<p>* that Mahommed should depart.</p>
+<p>Let him take away his wife, with all the wealth and jewels which belong to her rank.</p>
+<p>The treasures of Sujah are open, he may take whatever he pleases.</p>
+<p>Go.— Aureng-Zebe should thank me for sending away his son, before he has committed a crime.’</p>
+<p>“ Mahommed felt the injustice of the reproach. He knew the stern rigour of his father, who never trusted any man twice. The prospect was gloomy on either side.</p>
+<p>Distrust and misery were with Sujah, and a prison was the least punishment to be expected from Aureng-Zebe. lie took leave of his father-in-law.</p>
+<p>That prince presented his daughter with jewels, plate, and money to a great amount, and the unfortunate pair pursued their journey to the camp of Jumla.</p>
+<p>“ Having approached within a few miles of the imperialists, he sent to announce his arrival. The visier hastened to receive him with all the honours due to his rank.</p>
+<p>Jumla, the very next day, received a packet from court, which contained orders to send Mahommed, should he fall into his hands, under a strong escort to Delhi.</p>
+<p>W hen he arrived at Agra he was confined in the citadel, whence he was soon after sent to Gualior, where he remained a prisoner to his death.” — D o w.</p>
+<p>NOTE D. C o l o n e l D o w says that Aureng-Zebe formed his line on the 23rd o f March, 1659.</p>
+<p>“ He be^an says that writer, “ to fortify himself under the enemy's fire, and continued the work the whole night, and covered his men before day-light appeared, notwithstanding his brother had sallied thrice during that time.</p>
+<p>The sun was scarce risen, when Debere, and some other nobles, issued out o f the camp, and advanced on full speed with five thousand horse near the lines, hoping, by insulting him, to draw Dara from his lines; but the artillery o f the enemy, being well served, obliged the assailants retreat in disorder. Things remained in this doubtful situation for several days.</p>
+<p>The army of Dara, having the country in their rear open, were in no want o f provisions;</p>
+<p>and it was impossible, without a long siege, to overcome their almost impreg­ nable lines.</p>
+<p>“ A petty Indian prince, however, informed himself o f a steep path, by which men might ascend the mountain on the right o f Dara’s line. When night catne on, he marched with his troops j and having ascended the mountain, the appointed signal was ready to be shewn by the dawn of day.</p>
+<p>Aureng-Zebe never rested his hopes upon the success of a single scheme.</p>
+<p>He had, during the night, planned the ruin o f his brother’s affairs, by a more fatal stroke o f policy than the stratagem of the rajah. Debere-Khan, and the Indian prince, Joy-Singh, had, at the beginning o f the war, adhered with warmth to the interests o f D ara; but they deserted the colours o f Soliman, and ruined all the hopes which Dara derived from the army under his son.</p>
+<p>Aureng-Zebe now prevailed upon these chiefs to write an insidious letter to Dara, which finished with these words : ‘ When day-light shall appear, let the gate of the camp be open to receive us, that we may have an opportunity of regaining, by our merit, the favour o f which we have been deprived by necessity. soon as the sun shall arise, we look for admittance into the camp, with all our followers and friends.’</p>
+<p>“ Shaw-Naw&amp;z, in vain, remonstrated to Dara in the strongest terms, that there was danger in confiding in their sincerity.</p>
+<p>He was deter­ mined to risk all on the faith of men who had a few months before betrayed his son. « Aureng-Zebe, who was no stranger to the character of Dara, foresaw that his stratagem would succeed.</p>
+<p>He drew up his army before day behind his own camp, being covered by the tents from the enemy’s view.</p>
+<p>The sun was not yet up, when he ordered Debere to issue forth from his right and Joy-Singh from his left and to advance on full speed toward the camp.</p>
+<p>These officers accordingly rushed forth ; and Aureng- Zebe, to carry on the deceit, began to fire with ]iis artillery, but with powder only, on the pre­ tended deserters.</p>
+<p>Debere, who first advanced, gave the signal of attack, and a dreadful slaugh­ ter commenced.</p>
+<p>Debere hewed on his way to the gate which Shaw-Nawaz was endeavouring to shut; but the thing was now impracticable, from the numbers that crowded into the camp. Debere entered, sword in hand, and</p>
+<p>Shaw- Nawaz advanced to oppose him.</p>
+<p>Debere desired him to surrender, and to fear nothing from his son-in-law.</p>
+<p>‘ No ! Debere-khan ;— I have hither­ to defended my life by my valour ; nor shall I purchase a few years of decrepid age at the expence o f my former fame.’</p>
+<p>Debere, at the word, ran him through with his spear.</p>
+<p>With Shaw-Nawaz the courage o f Dara’s array fell. The treacherous Debere was now within the camp, with his squadron, who, fired vith the example o f their leader, made prodigious slaughter.</p>
+<p>Joy-Singh followed close on their heels. “ Aureng-Zebe in the mean time advanced With his whole line, and the party who had gained the summit of the mountain in the night&gt; shewed themselves above -the camp.</p>
+<p>The hills re-echoed to their shouts; and they began to roll stones and loosened rocks into the valley. universal panic spread over all.</p>
+<p>Dara mounted Ills elephant to be seen by his army.</p>
+<p>lie rushed forward to meet the enemy, but he was loft alone.</p>
+<p>The safety o f his women came then across his mind; he hastened with them from the field, while the spoils o f his camp kept the enemy from pursuing his flight.</p>
+<p>Four thousand fell on the side of Dara in this extraordinary action. Aureng-Zebe lost not above two hundred.”</p>
+<p>NOTE E. C o l o n e l Dow thus describes the conduct of the rajah (or king) of Arracan to Sultan Sujah and family.</p>
+<p>“ Threatening letters from Jumla raised terrors in the mind of the rajah, and a sudden coolness to Sujah appeared in his behaviour. The wealth of his unfortunate guest became also an object for his avarice.</p>
+<p>He sent a message to Sujah requiring him to depart from his dominions’ and the impossibility of the thing was not ad­ mitted a&gt;= an excuse.</p>
+<p>The monsoons raged on the coast; the hills behind were impassable. Sujah sent his son to request a respite for a few days, with which he was indulged. “ O f 1500 adherents with whom the prince quitted Bengal, only forty remained.</p>
+<p>The Sul­ tana, the mother of his children, had been for some time dead : his second wife, three daughters, and two son? composed his family.</p>
+<p>The few days granted by the rajah were now expired. A message came from him, demanding in marriage the daughter of Sujah.<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">2</a></sup> said the prince, * that the race of Timour, though unfortunate, will never submit to dishonour.</p>
+<p>But why does he search for a cause o f dispute ?</p>
+<p>His inhumanity and averice are too obvious to be covered by any pretence.’</p>
+<p>“ The rajah was highly offended at the haughti­ ness of the answer of Sujah.</p>
+<p>But the people pitied the fugitive, and the prince durst not openly do an act o f flagrant injustice.</p>
+<p>T o assassinate him in private was impossible, from the vigilance o f his forty friends.</p>
+<p>A public pretence must be made to gain the wealth of Sujah.</p>
+<p>The report of a conspiracy against the rajah was spread abroad.</p>
+<p>It was affirmed that Sujah had formed a design to mount the throne of Arracan, by assassinating its monarch.</p>
+<p>“ The rajah, in a pretended terror, called sud­ denly together his council.</p>
+<p>He unfolded to them the circumstances o f the conspiracy, and he asked their advice.</p>
+<p>They were o f opinion, that Sujah and his followers should be sent away from the country.</p>
+<p>The rajah was disappointed ; he had hoped that death should be the punishment of projected murder.</p>
+<p>But the natural hospitality of the nobles of Arracan prevailed over liis view's. He, however, under the sanction o f the deter­ mination o f his council, resolved to execute his own designs.</p>
+<p>The prince, with his family and his forty friends, were apprised o f his intentions. They were encamped on a narrow plain which lay between a precipice and a river which, issuing am Arracan, falls into the country of Pegu. At either end of the plain a pass was formed between the rock and the river.</p>
+<p>Sujah, with twenty of his men, possessed himself of one, and his son with the rest, stood in the other in arms. They saw the rajah’s troops advancing.</p>
+<p>The women remained in their tent, in dreadful suspence ; till roused by the clashing of arms, they rushed forth With dishevelled hair.</p>
+<p>The men behaved with wonderful courage, and twice re­ pulsed the enemy, who, afraid of their swords, galled them with arrows.</p>
+<p>The greatest part o f the friends of Sujah w-ere at length either slain or wounded.</p>
+<p>He himself still stood undaunted, and defended the pass against the troops of Arra­ can.</p>
+<p>The officer who commanded the party, sent some of his soldiers to the top of the precipice, to roll down stones on the prince and his gallant friends.</p>
+<p>One fell on the shoulder of Sujah ; and he sank down, being stunned with the pain.</p>
+<p>The enemy rushed forward, disarmed and bound him. " He was hurried into a canoe which lay ready on the river.</p>
+<p>Two of his friends threw them­ selves into it as they were pushing it away from the bank.</p>
+<p>The wife and the daughters of Sujah, threw themselves headlong into the river.</p>
+<p>They were, however, brought ashore, and. carried away, together with the son of Sujah, w ho was wounded, to the rajah’s palace.</p>
+<p>The prince, sad and deso­ late, beheld their distress ; and, in his sorrow, heeded not his own approaching fate.</p>
+<p>They had now rov/ed. to the middle of the stream; but his eyes were turned toward the shore.</p>
+<p>The rowers, according to their instructions, drew a large plug from the bottom of the canoe, and throwing themselves into the river, were taken up by another canoe which had followed them for that purpose.</p>
+<p>The canoe was instantly filled with water.</p>
+<p>The prince and his two friends betook themselves to swimming.</p>
+<p>They followed the other canoe; but she hastened to the shore. The river was broad ; and at last, worn out with fatigue, Sujah resigned himself to death.</p>
+<p>“ Piara Bani, the favourite, the only wife of Sujah, was so famed for her wit and beauty, that many songs in her praise are still sung in Bengal. When the rajah came to wait upon her in the haram, she attempted to stab him with a dagger which she had concealed.</p>
+<p>She, however, w'as disarmed; and perceiving that she was destined for the arms of the murderer of her lord, she disfigured her beautiful face with her own hands; and at last found with sad difficulty a cruel death, by dashing her head against a stone.</p>
+<p>The three daughters of Sujah still remained; two of them found means by poison to put an end to their grief.</p>
+<p>The third was married to the rajah; but she did not long survive what she reckoned an indelible disgrace on the family o f Timour.</p>
+<p>The son of Sujah, who had defended himself to the last, was at length overpowered, by means o f stones rolled down upon him from the rock. was carried to the rajah; and soon after, with his infant brother, fell a victim, by a cruel death, to the jealousy o f that prince. “ No prince was ever more beloved than Sujah; he never did a cruel action during- his life. Misfortune, and even death itself, could not de­ prive him o f all his friends; and though his fate was not known in Hindostan for some years after his death, when it was heard, it filled every eye with tears.”</p>
+<p>NOTE F. A BRIEF SKETCH OF THE PORTUGUESE SETTLEMENTS</p>
+<p>IN THE EAST, MAY BE USEFUL TO SOME READERS</p>
+<p>OF THIS VOLUME. I n the reign of John II. an intelligent prince, who first declared Lisbon a free port, and under whose auspices a new method was adopted of applying astronomy to navigation, the Portuguese doubled the Cape, which is at the extremity o f Africa. It was then called the Cape o f Storms; but the prince, who foresaw that it would open a passage to India, gave it the name of the Cape o f Good Hope.</p>
+<p>Emanuel pursued the plan marked out by his predecessor.</p>
+<p>On the 18th July. 1107, he sent out a, fleet consisting o f four ships, and gave the command of it to Vasco de Gama.</p>
+<p>This admiral x -is^2^x having attempted seas before unknown, landed at length in Hindostan, after a voyage of thirteen months.</p>
+<p>Hindostan was, at the arrival of the Portuguese, divided between the kings o f Cambaya, Delhi, Bisnagar, Narzingua and Calicut, each of which reckoned several sovereigns among their tributaries.</p>
+<p>The last of these monarchs, who is better known by the title o f Zamonn, which answers to that of emperor, than by the name of his capital city, possessed the most maritime states, and his empire extended over all the Malabar.</p>
+<p>Gama, informed that Calicut was the port in which commerce was the most flourishing, took a pilot to conduct him thither. In Calicut he met with a Moor of Tunis, who understood the Por­ tuguese language, and had conceived an attach­ ment for that people.</p>
+<p>He procured Gama an audience of Zamorin, who proposed an alliance, and a treaty of commerce with the king his master. This was upon the point of being concluded, when the muselmans found means to excite sus­ picions against a rival power, whose courage and activity they dreaded.</p>
+<p>The reports they made to him of the ambition of the Portuguese, made such an impression on the mind of the prince, that he resolved to destroy those adventur ers to whom he had just before given so favourable a reception;</p>
+<p>but he did not dare to carry his design into execution, and the admiral w as allowed to return in safety to his fleet. ^yy:;if-i,</p>
+<p>It is impossible to describe the joy that pre­ vailed at Lisbon on his return.</p>
+<p>The inhabitants beheld themselves on the point of establishing the richest commerce in the world;, and the papal court which omitted no opportunity of confirming the opinion o f its supreme authority upon earth, gave to the Portuguese all the coasts they should discover in the east.</p>
+<p>Thirteen vessels that sailed from the Tagus, under the command of Alvares Cabral, arrived at Calicut, and restored some of the Zamorin’s subjects, whom Gama had carried away with him. These Indians spoke in the most favourable terms of the treatment they had received; but it was a long time before the Zamorin was reconciled to the Portuguese: the Moorish party prevailed, and the people of Calicut, seduced by their intrigues, massacred fifty of the adventurers. Cabral in revenge burnt all the Arabian vessels in the harbour, cannonaded the town, and then sailed first to Cochin and afterwards to Cananor.</p>
+<p>The kings of both these towns gave him spices, offered him gold and silver, and proposed an alliance with him against the Zamorin, to whom they were tributary. The kings of Onor and Culan, and several other princes, made the same over­ tures ; flattering themselves that they should all be relieved from the tribute they paid, to the Zamorin, and that they should extend the fron­ tiers of their dominions.</p>
+<p>This general infatuation procured to the Portuguese so great an ascendant</p>
+<p>Vol. n. over the whole country of Malabar, that wherever they appeared they gave the law.</p>
+<p>No sovereign was suffered to enter into an alliance with them, unless he would acknowledge himself depen­ dent on the court of Lisbon, permit a citadel to be built in his capital, and sell his mer­ chandise at the price fixed by the buyer.</p>
+<p>The foreign merchant was obliged to wait till the Portuguese had completed their lading, and no person was suffered to navigate these seas without producing passports from them.</p>
+<p>The wars in which they were unavoidably engaged, gave little interruption to their trade : with a small number o f men they defeated numerous armies; and, in a short time, the ships of the Moors, of the Zamorin and of his dependents, no longer dared to make their appearance.</p>
+<p>Alphonso Albuquerque, the new viceroy, found it necessary that Portugal should have a settle­ ment which might easily be defended, where there was a good harbour and a wholesome air, and where the Portuguese might refresh them­ selves after the fatigues of their passage from Europe.</p>
+<p>W ith this view he east his eyes upon Goa, which he foresaw would be an important acquisition to Lisbon.</p>
+<p>Though not so considerable at that time as it has been since, Goa was looked upon as the most advantageous post in India.</p>
+<p>It belonged to the king of the Deccan; but Idalcan, who was intrusted with the government o f it, had assumed an independency, and endeavoured to extend his power in Malabar.</p>
+<p>While this usurper was pur­ suing his schemes on the continent, Albuquerque appeared before the gates o f Goa and took the city by storm.</p>
+<p>Idalcan returned towards Goa, and the Por­ tuguese having no firm footing there, retreated to their ships ; but the Indian being obliged to take the field again to preserve his dominions from absolute destruction, Albuquerque made a sudden attack upon Goa, which he carried by storm, and fortified himself in the place. the harbour o f Calicut was good for nothing, all its trade and riches were transferred to this city, which became the metropolis o f all the Portuguese settlements in India.</p>
+<p>After the power of the Portuguese had been finally established in the Arabian and Persian Gulphs and on the Malabar coast, they thought o f extending their conquests into the eastern parts o f Asia.</p>
+<p>The island o f Ceylon first presented itself to Albuquerque.</p>
+<p>It should seem that it was the in­ terest of the Portuguese to place all their strength in this island.</p>
+<p>Its harbours were the best in India; it lies in the centre of the East, and is the passage that leads to the richest countries.</p>
+<p>It might have been well peopled and fortified with a small number of m en; while the numerous squadrons that might have been sent out from every port in the island would have kept all Asia in awe.</p>
+<p>The viceroy overlooked these advantages. He also neglected the coast of Coromandel which furnished the finest cottons in the world, and which is admirably situated for the trade of Bengal and other countries.</p>
+<p>Notwithstanding this, Albuquerque made no settlement there.</p>
+<p>The settlements of St. Thomas and Negapatan were not formed till afterward. He thought that when the Portuguese had made themselves masters of Ceylon, a conquest begun by his predecessor</p>
+<p>D ’Almeyda and afterwards completed, they might command the trade of Coromandel, if they got possession o f Malacca. He therefore determined to make the attempt.</p>
+<p>The country o f which Malacca is the capital is a narrow tract of land, about a hundred leagues in length. It joins to the continent towards the northern coast, where it borders on the state of Siam.</p>
+<p>The rest is surrounded by the sea.</p>
+<p>The situation of Malacca had made it the most considerable market in India, and the Por­ tuguese were desirous o f having a share in the general commerce of Asia. At first they appeared at Malacca in the character of merchants: but their usurpations in India had rendered their de­ signs so much suspected, that measures were taken to destroy them.</p>
+<p>Several o f them were massacred, and others were thrown into prison.</p>
+<p>r] hough Albuquerque did not intend to wait for a rupture to afford him a pretence o f seizing upon Malacca, yet this incident gave his enterprise an appearance of justice.</p>
+<p>The enemy ex­ pected a sudden blow ; and accordingly, when he appeared before this place, in the beginning of the year l o l l , he found every thing in readiness to receive him.</p>
+<p>The place was attacked and carried after several doubtful and bloody engage­ ments.</p>
+<p>The Portuguese found in it immense treasure and vast magazines.</p>
+<p>A fort was erected to secure the conquest, and Albuquerque con­ tented himself with the possession of the city.</p>
+<p>After the reduction of Malacca, the kings of Siam and Pegu, and several others, alarmed at a conquest so fatal to their independence, sent am­ bassadors to congratulate Albuquerque, to make him an offer of their trade, and to desire an alliance with Portugal.</p>
+<p>Affairs being in this situation,* a squadron was detached from the fleet to the Moluccas. The inhabitants of this cluster of islands had lived for ages upon the meal of the sago and the milk of the cocoa, when the Chinese, landing there by accident, discovered the clove and the nutmeg.</p>
+<p>They were soon admired all over India, whence they were conveyed to Persia and Europe. The Arabians, who at that time engrossed almost all the trade ot the universe, did not overlook so lucrative a part of it.</p>
+<p>They repaired in crowds to these celebrated islands ; and they had already monopolized the productions of them when the Portuguese, who pursued them every where, came and deprived them of this branch of trade.</p>
+<p>From this time the court of Lisbon ranked the Moluccas among the number of its provinces, and it was not long before they really became so.</p>
+<p>Albuquerque died at Goa in the year 1515, was succeeded by Lopez Soarez, who pursued his designs of aggrandisement. He was for some time employed in preventing the opposition with which the Portuguese w-ere threatened in India ; and as soon as he was relieved from this anxiety, he re­ solved to attempt a passage to China.</p>
+<p>The Chinese nation was unknown in Europe. Marco Paolo, a Venetian, who had travelled to China by land, had given a description of it which was looked upon as fabulous.</p>
+<p>It corresponded, however, with the particulars since transmitted by Albuquerque, who had met w'ith Chinese ships and merchants at Malacca, from whom he procured a particular account of that extensive empire.</p>
+<p>In the year 1518, a squadron sailed from Lis­ bon to convoy an ambassador to China.</p>
+<p>As soon as it arrived at the islands in the neighbourhood of Canton, it was surrounded by Chinese vessels. Ferdinand Andrada, who commanded it, suffered the Chinese to come on board ; communicated the object of his voyage, and sent on shore his am­ bassador, Thomas Perez, who was conducted to Pekin.</p>
+<p>Perez found the court disposed to favour his nation, the fame of which had spread itself throughout Asia.</p>
+<p>It had already attracted the esteem of the Chinese, which the conduct of Fer­ dinand Andrada tended to increase.</p>
+<p>The ports of China were now upon the point of being’ opened to the Portuguese ; Thomas Perez was j ust about concluding a treaty, when Simon Andrada, bro­ ther to Ferdinand, appeared on the coasts with a fresh squadron.</p>
+<p>This commander treated the Chinese in the same manner as the Portuguese had for some time treated all the people of Asia.</p>
+<p>He built a fort without permission in the island of Taman, whence lie pillaged and ex­ torted money from all the ships bound from or to the ports of China.</p>
+<p>He seized upon the Chi­ nese, made slaves of them, and gave himself up to the most licentious acts of piracy.</p>
+<p>The Chinese enraged at these outrages fitted out a large fleet; but the Portuguese escaped.</p>
+<p>The emperor im­ prisoned Thomas Perez, who died in confinement, and the Portuguese nation was banished from China for some years.</p>
+<p>After this, the Chinese gave permission to the Portuguese to trade at the port of Jancian.</p>
+<p>A pirate whose successes had made him powerful, had seized upon the Island of Macao, whence lie blocked up the ports of China, and even proceeded so far as to lay siege to Canton. T he mandarins had recourse to the Portuguese; who hastened to the relief o f Canton, raised the siege, and obtained a complete victory over the pirate. them as a mark of his gratitude,</p>
+<p>They built a town which became very flourishing, and W'as advantageously situated for the trade they soon after entered into with Japan.</p>
+<p>In the year 1542, a Portuguese vessel was driven by a storm on the coasts of these celebrated islands.</p>
+<p>The crew were well received, and ob­ tained of the natives every thing they wanted to refit them for the sea. When they arrived at Goa, they reported what they had seen, and informed the viceroy, that a new' country, no less rich than populous, presented itself to the industry of the merchants.</p>
+<p>Both missionaries and merchants embarked without delay for Japan, and found a great empire, which is, perhaps, the most ancient of any in the wodd, except that o f China.</p>
+<p>The Portuguese were received with joy.</p>
+<p>All the ports were opened to them.</p>
+<p>All the petty princes o f the country invited them to their provinces, each contending who should give them the most valuable advantages and grant them the greatest privileges. These merchants established a prodigious trade.</p>
+<p>The Portuguese carried thither the commodities of India; and Macao served as a repository for their European goods. Immense quantities of the productions of Europe and Asia were consumed by the sovereign, the nobles and the whole nation.</p>
+<p>But what had they to give in return 1 the country o f Japan is in general mountainous, stony and by no means fertile.</p>
+<p>The empire affords no productions proper for export­ ation, and were it not for its mines of gold, sil­ ver and copper, which are the richest perhaps in the world, Japan could not support its own expence. The Portuguese every year carried off quantities o f these metals to the amount of six hundred thousand pounds sterling.</p>
+<p>They married also the richest o f the Japanese heiresses, and allied them­ selves to the most powerful families.</p>
+<p>W ith such advantages the Portuguese might have been satisfied.</p>
+<p>They were masters o f the coast of Guinea, Arabia, Persia and the two pe­ ninsulas of India.</p>
+<p>They were possessed o f the Moluccas, Ceylon and the isles of Sunda, while their settlement at Macao insured to them the commerce of China and Japan.</p>
+<p>Throughout this immense tract the will of the Portuguese was the supreme law.</p>
+<p>No nation dared to make voyages without their permission, A number of articles, by which so many nations have since enriched themselves, were entirely engrossed by the Portuguese.</p>
+<p>In consequence of this monopoly, the prices of the produce and manufactures both in</p>
+<p>Europe and Asia were regulated at their pleasure.</p>
+<p>Nor had the Portuguese neglected that part of Africa which lies between the Cape o f Good Hope and the Red Sea.</p>
+<p>The Arabians had been settled there for several ages, and had formed along the coast of Zanguebur several small independent sovereignties.</p>
+<p>The flourishing state of these settlements was owing to the mines o f gold and silver found within their respective territories.</p>
+<p>Allured by this treasure, the Portu­ guese attacked the Arabians, who were subdued about the year</p>
+<p>1508.</p>
+<p>Upon their ruin was established an empire, extended from Sofala as far as Melinda, of which the island of Mosatnbicjue was made the centre.</p>
+<p>These successes, properly improved might have formed a power so considerable, that it could not have been shaken; but the vices and folly of some o f their chiefs, the abuses of riches and o f power, the distance o f their own country changed the character o f the Portuguese.</p>
+<p>They made no scruple of pillaging and enslaving the idolaters^</p>
+<p>Being absolute masters o f the Eastern seas, they extorted a tribute from the ships o f every country; they ravaged the coasts, insulted the princes, and became in a short time the terror and scourge o f all nations.</p>
+<p>From the era when Portugal was gradually redu&lt; ed under the dominion o f Philip the Second; the Portuguese in India ceased to consider them­ selves as of the same country.</p>
+<p>Some made themselves independent; others turned pirates, and paid no respect to any flag.</p>
+<p>Many entered into the service of the princes o f the country, and almost all these became ministers or ge­ nerals, great were the advantages this nation still maintained over those of India.</p>
+<p>The Portuguese possessions in India were divided into three governments, which gave no assist­ ance to each other and even clashed in their projects and interests; neither discipline, subor­ dination, nor the love o f glory animated either the soldiers or the officers.</p>
+<p>Manners became more and more depraved, and the Portuguese had lost all their former greatness, when the Dutch appeared in India and contended with them for the empire o f that country.</p>
+<p>NOTE G. “ A il M u r d a n K h a n has left behind him many monuments of liberality and taste ; the grandest, though now in ruins, is seen in the vicinity of Delhi, and displays at once a design, useful and magnificent.</p>
+<p>“ During the splendid era of Delhi, the inhabi­ tants who resided at a distance from the Jurana, which skirted only one of its angles, experienced much difficulty in procuring river water, that ot the wells not being esteemed so salubrious.</p>
+<p>Ali Murdan, desirous of relieving this common griev­ ance, surveyed the land to the westward, and saw that a sluice, opened from the Jumna, where that river approaches Karnal, would from the de­ clivity of the ground, introduce water into the i ^ i k c k part of the city and conduct it through all the quarters.</p>
+<p>The design was put into execu­ tion, and to reward his success and preserve the work in good condition, Ali M urdan was vested with the privilege of levying a certain tax on those houses which enjoyed the uses of the canal. W ater was conveyed by this branch of the Jumna, forming a distance of more than one hundred miles, and afforded a commodious supply to all the inhabitants; nor did the canal fall into decay until the period of the Persian and Afghan inva­ sions.</p>
+<p>Ali M urdan, who in his taste and disposi­ tion would not have disgraced the Roman Lucullus, bestowed on the public numerous edifices and gardens ; one of which, thickly shaded with cypress trees, stands in the environs of Peshour, and another at Nimlah, a small village lying about eighty miles to the south-east of Cabul. This omrah erected in the centre of the city of Cabul, four spa­ cious bazaars or m arket places in a line, which consist of a range of apartments on each side of two floors, the lower appropriated to merchants, and that above to private use,</p>
+<p>The intermediate space between the ranges, is covered by an arched ioof, and each bazaar is separated by an open quare, which was supplied with fountains, but now choked with filth or occupied by the mealiest order of mechanics.”—- F o r s t e r.</p>
+<p>N O T E H.</p>
+<p>I subjoin a few extracts from Dr. Claudius Buclianan’s Journal during his tour to the Tem ­ ple o f Juggernaut in Orissa, in the year 180G.</p>
+<p>“ Budderick, May 30,1806. “ W e know that we are approaching Jugger­ naut (and yet we are more than fifty miles from it) by the human bones which we have seen for some days strewed by the way.</p>
+<p>W e have been joined by perhaps 2000 pilgrims, who have come from various parts o f Northern India.</p>
+<p>Some say that they have been two months on their march, travelling in the hottest season o f the year, with their wives and children.</p>
+<p>Numbers o f pilgrims die on the road ; and their bodies generally remain unburied.</p>
+<p>On a plain by the river, near the pil­ grim’s caravansera at this place, there are more than a hundred skulls.</p>
+<p>“ I passed a devotee to-day who laid himself down at every step, measuring the road to Jug­ gernaut by the length o f his body, as a penance of merit to please the God.”</p>
+<p>“ Juggernaut, 14th June, 1S06'.</p>
+<p>“ I Ifhve seen Juggernaut. No record o f his­ tory can give, I think, an adequate idea o f this valley of death : it may be truly compared with valley of Hinnom.</p>
+<p>The idol called J u g g e r^ naut, has been considered as the Moloch of the present age ; and he is justly so named; for the sacrifices offered up to him by self-devotement are not less criminal, perhaps not less numerous, than those recorded of the Moloch of Canaan. Two other idols accompany Juggernaut, namely, Boloram and Shubudra, his brother and sister : for there are three deities worshipped here.</p>
+<p>They receive equal adoration, and sit on thrones nearly equal height.</p>
+<p>“ ---------- This morning I viewed the Tem ple; a stupendous fabric, and truly commensurate with the extensive sway of * the horrid king.’ As other temples are usually adorned with figures emble­ matical of their religion, so Juggernaut, has re­ presentations (numerous and varied) of that vice which constitutes the essence of his worship. The walls and gates are covered with indecent em­ blems in massive and durable sculpture.— I have also visited the sand plains by the sea, in some places w'hitened with the bones of the pilgrims; and another place a little way out of the town, ■ called by the English the Golgotha, where the dead bodies are usually cast fo rth ; and where dogs and vultures are ever seen.</p>
+<p>1 reside at the house of James H unter, Esq. the company’s col­ lector of the tax on pilgrims and supcrintendant of the temple.</p>
+<p>His house is on the sea shore, about a mile or more from the temple.</p>
+<p>He can­ not live nearer, on account of the efHuvia of the 'y town.</p>
+<p>I* or, independently of tlic enormity of the superstition, there are other circumstances which render Juggernaut noisome in an extreme degree. The senses arc assailed by the squalid and ghastly appearance of the famished pilgrims ; many of whom die in the streets of want or of disease; while the devotees, with clotted hair and painted flesh, are seen practising their various austerities, and modes of self-torture.</p>
+<p>Persons of both sexes, with little regard to concealment, sit down on the sands close to the town, in public view ; and the walk about among them and s a c k e d b u l l s eat the ordure.”</p>
+<p>“ Juggernaut, 18 June, 1800.</p>
+<p>“ -------1 have returned home from witnessing a scene which I shall never forget.</p>
+<p>At twelve o’clock of this day, being the great day of the feast, the Moloch of Hindostan was brought out o f his temple amid the acclamations of hundreds of thousands of his worshippers.</p>
+<p>When the idol was placed on his throne, a shout was raised such as I had never heard before. After a short interval of silence, a murmur was heard at a distance ; all eyes were turned towards the place, and behold, a grove advancing. A body of men, having green branches or palms in their hands, approached with great celerity. The people opened a w'ay for them; and when they had come up to the throne, they fell down before him that sat thereon and worshipped.<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">3</a></sup> petidous car or tower about sixty feet in height, resting on wheels which indented the ground deeply, as they turned slowly under the ponder­ ous machine.</p>
+<p>Attached to it were six cables, o f the size and length o f a ship’s cable, by which the people drew it along.</p>
+<p>Thousands of men, women and children pulled by each cable, crowd­ ing so closely that some could only use one hand. Infants are made to exert their strength in this office, for it is accounted a merit of righteousness to move the god.</p>
+<p>Upon the tower were the priests and satellites o f the idol, surrounding his throne. I was told that there were about 120 persons upon the car.</p>
+<p>The idol is a block of wood, having a frightful visage painted black, with a distended mouth o f a bloody colour.</p>
+<p>His arms are o f gold, and he is dressed in gorgeous apparel.</p>
+<p>The other two idols are of a white and yellow colour.— Five elephants preceded the three towers, bearing towering flags, dressed in crim­ son caparisons and having bells hanging to their caparisons.</p>
+<p>“ I went on in the procession, close by the tower o f M oloch ; which, as it was drawn with difficulty, grated on its many wheels harsh thun­ der.</p>
+<p>Alter a few' minutes it stopped; and now the worship o f the vgod began.— A high priest mounted the ear in front o f the idol and pro­ nounced his obscene stanzas.</p>
+<p>* These songs,’ said he, * are the delight of the god.</p>
+<p>Ilis car can move only when he is pleased with the song.’— The car moved on a little way and then stepped. A hoy of twelve years was then brought forth to attempt something yet more lascivious, if peradventure the god would move.</p>
+<p>The ‘ child per­ fected the praise’ of his idol with such ardent ex­ pression and gesture that the god was pleased, and the multitude, emitting a sensual yell of delight, urged the car along.—After a few mi­ nutes it stopped again.</p>
+<p>An aged minister of the idol then stood up, and with a long rod in his hand, which he moved with indecent action, com­ pleted the variety of this disgusting exhibition. But a scene of a different kind was now to be pre­ sented.</p>
+<p>The characteristics of Moloch’s worship are obscenity and blood.</p>
+<p>We have seen the former.</p>
+<p>Now comes the blood.</p>
+<p>« After the tower had proceeded some way, a pilgrim announced that he was ready to offer himself a sacrifice to the idol.</p>
+<p>lie laid himself down in the road before the tower as it was moving along, lying on his face, with his arms stretched forward.</p>
+<p>The multitude passed round him, leaving the space clear, and he was crushed to death by the wheels of the tower.</p>
+<p>A shout of joy was raised to the God.</p>
+<p>He is said to smile when the libation of the blood is made.</p>
+<p>The people threw cowries, or small money, on the body of the victim, in approbation of the deed.”<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">4</a></sup> h e laid herself down on the road in an o b liq u eH I j direction so that the wheel did not kill her instantaneously., as is generally the case, but she died in a few hours.</p>
+<p>This morning as I passed the place of skulls, nothing remained of her but her bones.”</p>
+<p>“ Juggernaut, 2]st June, 1806.</p>
+<p>“ The idolatrous processions continue, hut my spirits are so exhausted by the constant view of these enormities, that I mean to hasten away. I beheld another distressing scene this morning at the place of skulls ; —a woman lying dead, or nearly dead, and her two children by her, looking at the dogs and vultures which were near.</p>
+<p>The people passed by without noticing the children. I asked them where was their home.</p>
+<p>They said, they had no home hut where their mother was.— O, there is no pity at Juggernaut!</p>
+<p>“ As to the number of worshippers assembled here at this time, no accurate calculation can he made.</p>
+<p>The natives themselves,. when speaking of the numbers at particular festivals, usually say that a lack of people (100,000) would not he missed.</p>
+<p>I asked a brahmin how many he sup­ posed were present at the most numerous festival he had ever witnessed.</p>
+<p>‘ How can I tell,’ said he, ‘ bow many grains there are in a handful of sand ?’ ”</p>
+<p>The English nation will not expect to hear that the blood of Juggernaut is known at Calcutta; but alas, it is shed at the very doors of the English, almost under the eye of the supreme government.</p>
+<p>Moloch lias many a tower in the province of Bengal; that fair and fertile province, which has been called * The Garden of Nations.’ Close to Ishera, a beautiful villa, on the river’s side, about eight miles from Calcutta, once the residence of governor Hastings, and within view of the present Governor-General’s country house, there is a temple of this idol which is often stained with human blood.</p>
+<p>At the festival of the Rut Jattra, in May, 1807, Dr. Buchanan visit H it. One of the victims of that year was a well-made young man, of healthy appearance and comely aspect.</p>
+<p>He had a garland of flowers round his neck, and his long black hair was dishevelled. He danced for a while before the idol, singing in an enthusiastic strain, and then rushing suddenly to the wheels, he shed his blood under the tower of obscenity.</p>
+<p>The doctor was not on the spot at the time, his attention having been engaged by a more pleasing scene.</p>
+<p>On the other side, on a rising ground by the side of a tank, stood the Christian missionaries, and around them a crowd of people listening to their preaching.</p>
+<p>The town o f Serampore, where the Protestant missionaries reside, is only about a mile and a half from this temple of ■Juggernaut.</p>
+<p>Doctor Buchanan sat down on an elevated spot to contemplate this scene,— the tower of blood an(j impurity on the one hand, and the Christian preachers on the other.</p>
+<p>How is so great and glorious a ministry applauded by the holy angels, who f have joy in heaven over one sinner that r e p e n t e t h a n d how far does it transcend the work of the warrior or statesman, in charity, utility and lasting fame!”</p>
+<p>The pious doctor could not help wishing that the represen­ tatives of the church of Christ in our own country had been present to witness the scene, that they might have seen how practicable it is to offer Christian instruction to our Hindoo subjects.</p>
+<p>N O TE I. “ T h e city of Benares, for its wealth, costly build­ ings and the number of its inhabitants, is classed in the first of those now remaining in the pos­ session of the Hindoos.</p>
+<p>There are numerous temples at Benares dedicated to the almost innu­ merable deities of the Hindoos; and this city is the chief repository of the scienc&lt; yet existing among them.</p>
+<p>At the distance of eight miles from the city of Benares, as it is approached on the river from the eastward, the eye is attracted by the view of two lofty minarets which were erected by Aureng-Zebe on tbJ foundation of an ancient Hindoo temple d c '"1_ cated to the Mhah Deve.</p>
+<p>The construction on this sacred ruin of so towering a nnih;tmr1C(^an r .Ie, which from its elevated height seems to look down with triumph on the fallen state of a city so profoundly revered by the Hindoos, would appear to have been prompted to the mind of Aureng-Zebe by an intemperate desire of in­ sulting their religion.</p>
+<p>If such were his wish, it has been completely fulfilled.</p>
+<p>For the Hindoos consider this monument as the disgraceful record of a foreign yoke, proclaiming to every stranger that their favourite city has been debased and the worship of their gods defiled.</p>
+<p>From the top of the minarets is seen the entire prospect of Benares, which occupies a space of about two miles and an half along the northern bank of the Ganges and generally a mile in-land from the river.</p>
+<p>Many of the homes, which are remarkably high, some of them having six and seven floors, are built of stone, resembling that species found in the quarries of Portland and which abounds in this part of the country.</p>
+<p>But the streets where these lofty buildings stand are so narrow as not to admit of two common carriages abreast. In addition to the pernicious effect which must proceed from a confined atmosphere, there is in the hot season an intolerable stench arising from the many pieces of stagnated water dispersed in different quarters of the t&lt; wo, whose waters and borders are appropriated to the necessary uses of the inhabitants.</p>
+<p>The filth also, which is indis­ criminately thrown into the streets and there left exposed (for the Hindoo? possess but a small portion o f cleanliness) adds to the compound of ill smells. The irregular and compressed manner, which has been invariably adopted in forming the streets of Benares, has destroyed the effect which symmetry and arrangement would have otherwise bestowred on a city, intitled from its valuable buildings to a preference of any capital which I have seen in I n d i a — Forster.</p>
+<p>NOTE K. *</p>
+<p>Mr. Hal lied gives the following account of the four aeras of Indian chronology.</p>
+<p>“ 1. The Suttee Jogue, or age o f purity, is said to have lasted three million two hundred thousand years ; and the Hindoos hold that the life of man was in that age extended to one hundred thou­ sand years, and that his stature was twenty-one cubits.</p>
+<p>2. Tirtah Jogue, or age in which one-third of mankind were reprobate, they suppose consisted of two millions four hundred thousand years; and that men then lived to the age of ten thousand years.</p>
+<p>3. The Dwapaar Jogue, in which half of the human race became depraved, endured one mil­ lion ix hundred thousand years ; and men a lives were i jeed to one thousand years.</p>
+<p>4. The Collee Jogue, in which all mankind corrupted, or rather"lessened, for that is the meaning o f Collee, is the present aera, which f suppose ordained to subsist for four hundred usand years, of which near five thousand are</p>
+<p>«• aady past; and man’s life in this period is limited one hundred years.”</p>
+<p>There can be no doubt that the information which we have hitherto received concerning the chronology of the Hindoos is very incorrect. W e have, according to Dr. Robertson, only five ori­ ginal accounts of the different jogues or aeras of the Hindoos. The first is given by M. Roger, who received it from the brahmins on the Coromandel coast. According to this account, the Suttee Jogue is a period of one million seven hundred and twenty-eight thousand years ; the 1 irtah Jogue is one million two hundred and ninety-six thou­ sand years ; the Dwapaar Jogue is eight hundred and sixty-four thousand years.</p>
+<p>The duration of the Collee Jogue he does not specify.</p>
+<p>The next original account is that of our author, M. Bernier, who received it from the brahmins of Benares. According to him, the duration of the Suttee Jogue was two millions five hundred thousand years; that of the Tirtali Jogue one million two hundred thousand years; that of the Dwapaar Jogue was eight hundred and sixty-four thousand years.</p>
+<p>Concerning the period of tlje Coll e Jogue Bernier gives no information.</p>
+<p>The third original account is that of Colonel Dow, according to which the Suttee Jogue was a period of fourteen vW&amp;S' millions of years ; the Tirtah Jogue one million a.1 eighty thousand years; the Dvvapaar Jogue seven two thousand; and the Collee Jogue thirty-six th sand years.</p>
+<p>The fourth account is that of Le Gentil, who received it from the brahmins the Coromandel coast; and as his information w acquired in the same part of India and derived from the same source with that of M. Roarer, h agrees with his in every particular.</p>
+<p>The fiftl' account is that of Mr. llalhed.</p>
+<p>From this dis­ crepancy, not only of the total numbers but of many of the articles in the different accounts, it is manifest, as is observed by Dr. Robertson, that our information concerning Indian chrono­ logy is hitherto as uncertain as the whole system<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">5</a></sup></p>
+<p><em>Scan pages 243–285 of the <a href="https://www.indianculture.gov.in/rare-books/title=Travels_in_the_Mogul_Empire_Vol._II/nid=241531">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p248-1">
+<p>Mahmud is called by Colonel Dow, Mahommed.&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Go, tell your master,’&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>The throne of the idol was placed on a stu-&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>Juggernaut, SOtli June, 1806.</p>
+<p>____ The horrid solemnities still continue. Yesterday a woman devoted herself to the idol</p>
+<p>VOL. II.&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>of it is wild and fabulous.</p>
+<p>THE END.</p>
+<p>ThOKU White, Printer,</p>
+<p>Cx»u. Court.&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX.
+</div>
+</div>
+</a>
+<a href="../lib-ic-241535-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,822 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-243357-text/introduction.html">
+<link rel="prev" href="errata.html">
+<link rel="next" href="part-first.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Antiquities of Orissa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-the-first-volume.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS OF THE FIRST VOLUME
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-first.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART FIRST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="descriptive-list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+DESCRIPTIVE LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I E H</p>
+<p>‘ V If w /</p>
+<p>*j^A ,V j&amp; i</p>
+<p>I N T R O D U C T I O N.</p>
+<p>EITHER Ganos'a, the Hindu patron of wisdom, nor Sarasvatf, the goddess of learning, seems ever to have A K paid any encouragement to history, and, as a consequence, Indian literature is almost void of all authentic historical records. Twice ten thousand volumes* even now attest the literary activity of the Indian votaries of those divinities, and almost every branch of ancient learning has had its earnest and most devoted cultivators.</p>
+<p>Nor are the works we allude to, bearing in miiid their, age,, in any way wanting in value as monuments of antiquity, profound erudition, and superior; intelligence. In antiquity the Sanhitd of the Rig Veda, as the fjX Jyj?</p>
+<p>earliest record of the Aryan race extant, holds a higher rank than even. the''.oldest writings of the Jewish race. jfVt</p>
+<p>In general excellence, the Rdm&amp;yann yields not the palm of superiority to tiro Iliad of Homer. And in depth of knowledge and subtlety of argument the Dars'anas of India bear no unfavourable comparison to those of the greatest philosophers of ancient Greece, f</p>
+<p>The Grammar ' of Pdnini stands unrivalled. and unique in its own line; and in astronomy, mathematics, logic and rhetoric, in romaneo and legends, in law and civil polity, in medicine, music and dramatic composition, there is an extent of ancient litcraturo still existing, the like of which can no where bo met with, except perhaps in Rome and Chin a. if Yet India never produced a Xenophon or a Thucydides, and her heroes and then’ mighty exploits, her greatness and her early civilization, where they live, live but in song. Again, the Indian sages strove hard to developo a thoroughly scientific system of chronology, and many learned, elaborate and intricate schemes for calculating the lapse of time are to this day current to boar witness to their energy and ability; but there are very few ancient books which bear authentic dates, or, bearing them, give the dates of con-' temporary or previous historical occurrences. Nor are the shortcomings of the written history of India supplied by her ancient monuments. The ravages of time and of her climate, the hostility of rival sectaries and governments, and the iconoclastic zeal of Moslem fanatics, have swept away most of them from the face of the earth, arid the few that remain can ill tell their tale with sufficient precision to meet the requirements of the historian. To quote the language of Sir Thomas Browne, “ oblivion reclineth on her pyramids, gloriously triumphing, making puzzles of Titanian erections, and turning old glories into dreams.</p>
+<p>History sinketh before her cloud.</p>
+<p>The traveller, as he passeth amazingly through those deserts, asketh of her, who builded them; and she mumbleth something, but what it is, ho hoareth not.”§ Tho prospect thus of the historian of India is far from being promising.</p>
+<p>There is, however, no limit to human inquiry; and much may be done by diligence and industry even in fields whichappcar at first sight to be'gloomy and forbidding. Moreover, every literature, however fabulous or mythical may bo its character,, has a historical value, and that of India cannot bo an exception.</p>
+<p>Tales, traditions and romances, the ordinances of kings and the pandects of law­ givers, the rituals of religion and the musings of poets, must all take .their tone and character from the state of society in which they are developed, and cannot but serve, imperfectly though it be, as annals of civilization.</p>
+<p>In the same<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup> way, almost every monument or carved stone, every ornament or utensil, however rude, or monstrous or grotesque may be its design, bears on its face an index to the intellectual condition of some individual or community, and may be made, with proper care, to yield an acceptable contribution to the cause of history. And inasmuch as such materials are by no means wanting in this country, though they lie scattered, unknown, or neglected, covered by the shroud of dead languages, or buried under the rubbish of ages, there is yet room for hope.</p>
+<p>From their peculiar nature, such materials may be expected most in isolated places, which have boon comparatively little exposed to the tide of foreign invasion.</p>
+<p>There they are least subject to external, religious, moral and social influences, and are better able to retain their original' character than in the great seats of commerce where many nations constantly come into familiar contact.</p>
+<p>Tlio Province of Orissa is a place of this description. Cut off from the rest of India by ranges of hills and inhos­ pitable wilds on the one side, and hemmed in by the sea on the other,' it enjoyed perfect immunity for a long time from the inroads of the Muhammadans, and even in its worst days did not suffer ,so much as the rest of India. Commerce it had next to none, and its people lived happily and contented for ages under a national government, with every oppor­ tunity to cultivate the arts of peace, and to promote the prosperity of their fatherland.</p>
+<p>The ancient monuments it contains are, therefore, more authentic than what are to he met with in most other parts of India, and, as such, have a peculiar interest and significance for the antiquarian.</p>
+<p>The greater part of the ground is all but a terra incognita to oriental explorers; but few comparatively have ventured upon it, and then only upon its borders as it were, to confirm a foregone opinion, or indulge a momentary curiosity; so that the important question of its arclueology remains, for all practical purposes, unanswered, to this hour.* Even the origin of its very name is involved in doubt. Unquestionably the word Orissa is a corruption of the Sanskrit Odra-des 'a, the country of the Odras or Udras ; hut who the Odras were, remains yet to he determined.</p>
+<p>According to gram­ marians the word Odra is derived from the root Ud “ to e m b ra c e b u t this derivation does not in any way serve to elucidate how the province came to bo so designated.</p>
+<p>According to some, it is a compound of the prefix a (ssf) “ slight increase” and the root undi 3^1 “ to soil” with the affix raka, the d being changed _to d, meaning “ the country of the dirty people,” the Uriyas being-, in the estimation of the Bengalis, unmindful of cleanliness; but the derivation, on the face of it, appears so fanciful that it may ho at once rejected as an after-thought.</p>
+<p>Lassen takes it to be a Prakrit form of the Sanskrit Uttara “ north”—the northern countryf. A connnon ornamental plant with large bright red flowers (Hibiscus rosa sincnsisXj is in Sanskrit named Odra, and it has been alleged that the province derives its name from the plant “ the land of hibiscus flower,” in the same way that India is called Jambudvipa “ the island of the jam fruit” from the Eugenia jambolana which is said to have been at one time very widely spread over the country.</p>
+<p>I do not, however, remember to have noticed the hibiscus or shoe-flower as particularly abundant in those parts of the Puri and Cuttack districts through which I have passed, and, though greatly esteemed by the Uriyeis under the name of Manddra, or the representative on earth of the fabled pdrijdta§ of Indra’s heaven, it does not appear to form by any means a prominent feature in the flora of Orissa.</p>
+<p>It is not likely, therefore, that the province should he named after the plant. In the Institutes of Manu mention is made of a tribe of men named Odras who were originally Kshatriyas,|| hut who were degraded and deprived of the privileges of their caste for non-observance of religious rites. They are put under the same class as the Paundras, Dfavidas, Kambojas (Afghan), Yavanas, S'akas (Scythians), and other aboriginal or non-Aryan races.^f The Mahabharata, in the IlarivaAsa Parva, names them along with the Surashtras, Bdhlikas, Madras, A'bliiras, Bhojas, Pdndyas, Angas, Kalingas, Tamraliptakas, Paundras, Vamiichulas and the Keralas,—most, if not all, of whom were<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">2</a></sup> either aboriginal or non-Aryan * In the same way the Edmdyana^ reckons thcSl with affreat number of barbarous races, none of whom found a place within the pale of pure Brahmanism, and it may be fairly concluded that they wore a race of aborigines like the Coles, Bhecls, Khonds and other primitive races, and the province was named, as supposed by Sterling, after its inhabitants, “ the country of the Odra race.” If this inference bo tenable, it would afford a curious clue to the meaning of the second name, UtMa, by which the province is known to Sanskrit writers.}:</p>
+<p>Mediaeval etymologists take it to be a compound of Ut “ above,” or an expletive, and /cal “ to go,” meaning “ one who travels with a load,” “ a porter,” and secondarily Uriyas who are extensively employed even to this day as load-carriers and palki-bearers.</p>
+<p>The root leaf also means “ to sound indistinctly,” and some imagine that it has been used to indicate the imperfect sounds of Uriyfi speech.§ Both these derivations are, however, fanciful, and we must look to other than the Sanskrit for the true radicals of the word under notice.</p>
+<p>Odra is by far the most extensively used term for tho Uriyas, and its vernacular form is Od, or Ud, both according to the rules of the' Prsikrita grammar and popular- usage. If this, as a specific tribal designation, be added to Kola, the generic name for the aborigines, we get UtMa “ a kola of the Od. or Ud class ” the sonant d being required by a well-known euphonic law to change to the surd t.</p>
+<p>The subsequent conversions of Ut into wt and Kola into Jcala are the results of phonetic decay, or vernacular corruption and regeneration of which innumerable examples may easily bo adduced. In corroboration of this derivation it may be observed that in Sanskrit, Utkala means a bird-catcher, a term which is peculiarly appropriate to a kola (.Angiioi Cole), whether of the Od or any other tribe. According to Colonel Wilford, Utkala is equal to ud/cala, and “ implies the great and famous country of cola ;”|] it is the same with the “ Encolla” of Nonnius mentioned in his Dionysiacs.f Dr. Hunter, in his Dissertation on the non-Aryan Languages of India, accepts Od to be the archetype of Odra, and then points out its previous transmutations through three different stages.</p>
+<p>“ The specific term for man among a large section of the Indian aborigines is,” he observes, “ ha or ho, lengthening through the Visarga into hah, has, had (liar) hod (hor).” Dropping the h of the last by a process of cockneyism of which instances may be met with in many Indian vernaculars and notably in that of Dacca, where the common people are as averse to pronounce the initial, h as a London labourer, the remnant is od “ whence, Odra, Uriya, Uriliar, Odilon,”** &amp;c. He takes kala, however, to be also a modification of ho, and if this be admitted, the question arises as to how the same word should occur in two such markedly different forms as ut and kala in the compound Utkala. Two diametrically opposite series of changes of one word cannot simultaneously go on in one language, and it is not at all likely that the result of one of them should be adopted to imply a generic idea, and that of the other the differentia. It seems probable, therefore, that the ka series of race names are independent of the ho series; or, what is more pro­ bable, the Brahmanic races who first came in contact with the Coles in Upper and Central India, used it as a generic term,</p>
+<p>-irpgpKx w sm txrelN ? I arose as to who should possess her, and it was ultimately decided that sho</p>
+<p>«rsn: VTOITO snrre should change her sex, and alternately become a man and a woman.</p>
+<p>In her feminine capacity sho abided with Budha, son of the Moon (Soma), and became the mother of Pururavas; (and as a man, under the name of anvansa, v.</p>
+<p>Sudyumna, sho had three sons, the eldest of whom Utkala, got Orissa, the</p>
+<p>WS I second Gaya became the master of Gaya, and the third Vinatas'va was</p>
+<p>®wn*T wr&lt;TTW*tT I invested with the sovereignty of the Western country.</p>
+<p>It does not appear, sflglw'TrsrfkJmr’T</p>
+<p>TlffCTTfvWl'r II however, that the son of Sudyumna gave his name to the country, si^rn'</p>
+<p>srrarppw*!'*#;: i jj tfunvisTO wavifinw 1 suiyfpnw wsramtw vtsutw xtw&lt;ufwm 11 fajnrrcps uirfr 11</p>
+<p>Mahabharata, Sablidparva, I p. 374.</p>
+<p>W , f t p n n w fiuii jiw 3 Jtuupl 11 uftpriWl WV®: I</p>
+<p>Again,</p>
+<p>Harivansa, Chap. 10.</p>
+<p>Mahibharata, I p. 3o0.</p>
+<p>ifJ,B Bhagavata Purana give this story with slight variations, and the</p>
+<p>^r«r vajpr</p>
+<p>Vishnu and Brahma Purinas attribute the change of sex to a malediction</p>
+<p>Goressio’s R&amp;nayapa, IV. 38.</p>
+<p>______ S sterling says it means “ the famous portion,” and some of his Pandits elaborated this into the region famous m the Kali uga for its temples and</p>
+<p>9WCT*T</p>
+<p>II ^ II</p>
+<p>Kshetras.</p>
+<p>As Rs. XV. 166.</p>
+<p>Mr. Beames derives it from Ut “ out” and</p>
+<p>£ala “ a strip” an “ out-lying strip,” but doubting the applicability of the</p>
+<p>JnwTTTW vw kritm WtTT^fr I second term, he adds “ in classical Sanskrit we have only HT^rT fern., hut the masculine must also have been in use, as is shown by numerous forms in the modern languages.” Proceedings, Asiatic Society, Bengal, 1870, p. 193.</p>
+<p>n w iw HfT^iarrafq VSUTW II «,» ||</p>
+<p>Hid, IV. 55.</p>
+<p>Some suppose that the word Teula “ shore,” is probably one of the components wrwrsr: I-------- TrikandasesTia, II. 1 to 11. I wnn of Utkala, but I have nowhere seen the conjecture developed.</p>
+<p>Others derive It is related in the Harivansa that Manu once offered a sacrifice to it from</p>
+<p>(V«r) and 5jrftr Mitra and Varuna, with a prayer for progeny, and the result was a beautiful</p>
+<p>|| Asiatic Researches IX. 72.</p>
+<p>% Honni Dionys. Lib.. XXVI. 26, 244, apud Wilford. maiden, I(la or Ila, who issued forth from the fire dressed in exquisite apparel, and adorned with a profusion of ornaments.</p>
+<p>A quarrel thereupon<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">3</a></sup> and when they mot the Ods in Orissa, named tjAuffi as a separate tribe of the Colos—“ the Od Coles.”</p>
+<p>This is a question, however, which docs not call for any lengthened discussion in this place.</p>
+<p>It is enough for our purpose here that Od is generally supposed to he a tribal designation, and, what is of greater importance, that this supposition is not a mere conjecture, but is fully borne out by tangible living evidence. In many parts of Orissa and particularly in the pargannali of KhurdA there exists to this day a race of agriculturists or chdsds who profess to be Hindus, and are in no way different in their physical characteristics from the general population, but who are shunned by all their neighbours as degraded beings, and obliged to live by themselves in separate communities, having their own separate Brahman priests, and peculiar customs, and social observances. Although chdsds by name, they are looked down upon as the lowest of the low,, even by the telis and other castes who, according to the PaurAnic gradation, should themselves he lower.</p>
+<p>These men, like the fallen Muslim population of Bengal, or the oppressed Bliumiyas of ClmtiA-Nagpur, consider themselves the real proprietors of the soil, and have a clear impression that the RajAs of Orissa were mere usurpers of a country which once belong­ ed to them; and SnralAdAsa, a mediaeval UriyA poet, supports their pretension in his translation of the MaliAbbfirata by describing Orissa as the kingdom of the Ods, Od rdshtra.* An equivalent term, Od Mandala, is also of common occurrence in old ballads.</p>
+<p>These Ods cultivate sugarcane, and carry burthens on bullocks, which no other Uriyas, particularly those - living south of the Brahma nf river, can do without losing their caste.</p>
+<p>Among the MAhintis and other Uriya tribes,, the Worden throw off their brass k/uirus or bracelets, as soon as they can afford to purchase ornaments of more precious metals, but the wives of these agriculturists, whether rich or poor, are all required to wear them as long as their husbands are living, in the same way as Bengali women wear an iron bracelet, or a bit of iron twined round with a piece of gold wire, during the life time of their husbands.</p>
+<p>On occasions of public feasts, I understand from Babu Chandrasekhara Banurji, for a long time Deputy Collector of Cuttack, these people observe peculiar customs unknown to their neigh­ bours.</p>
+<p>They spread a large mat made of the root of the lend or Ichaskhas, and heap thereon a quantity of a kind ' of baked rfco called durum. Everybody present, whether rich or poor, great or low, must sit around this heap, and eat a handful of it before partaking of any other food. Although Hindus by profession they have no caste distinction, and the four different tribes into which they are divided intermarry without offence.</p>
+<p>These tribes are severally known as, 1st dahi-Masd, owners of the curd-jar, or men who rear cattle and sell curds; 2nd, pendalcalasd, keepers of gruel jar, or men who live on sour gruel; 3rd, s'ukaralachhd, or swine-herds; and 4th, Benatiyd, or dwellers in khasklias bushes ; hut their common designation is Od or Od-chasa, and wo cannot but accept them as the remnants of the original inhabitants who gave ' their name to the province.</p>
+<p>1 lie prevalence of the Od race in KhurdA, and the prominent position which that district occupies in the history of Orissa, suggest the idea of its having been at one tune the capital of the Od dominion.</p>
+<p>But how far that dominion, extended, it is impossible now satisfactorily to determine. According to Sterling, “ the original seat of the Or or Odra tribe was limited by the Rishikulya river on the south, and the Kansbans on the north;” that is the delta of the Maliajiadi with a small area round about it. I cannot ascertain the authority on which he has given this boundary; but there is no reason to doubt that it is the most probable conjecture.</p>
+<p>This limit, however, was soon exceeded, and the dominion of the Odra RAjAs in its palmiest days extended very largely, both towards the north and the south, and to some extent also towards the west, though not so extensively.</p>
+<p>Traces are not wanting to shew that during the ascendancy of the GangAvansa princes, their kingdom embraced Gour on the one side, and the whole, or at least a pari, of KarnAta on the other; though the epithets “ lord of nine millions” and “ sovereign, of Gour and KarnAta” which their descendants invariably assumed were, of course, empty titles, very much like “ the king of France” in the coins and medals of George the Second and some of., his predecessors,f emblematic of some success in war, or temporary possession, hut expressive of no permanent sovereignty.</p>
+<p>Certain it is, however, that for a long time “ their dominion extended from a line drawn from Triveni Ghat above Hugh, through Bishenpur to the frontier of PAtkum on the north, and to the Godavari on the south; and from the Hugli river and the sea on the coast to a line carried from Singbhum to Sonepur, skirting Gangpur, Sambhalpur and its dependencies, through Bastar to Jayapur and the Goddvari.”f According to the Ain i Akbari, Orissa, two centuries ago, comprised the five “ sircars” or districts of Jelasir, Bhadrack, Cuttack, Kallendrapat and Rajmahindri.§ * * * §<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">4</a></sup><sup id="fnref:p10-2"><a class="footnote-ref" href="#fn:p10-2">5</a></sup> The first, however, included Midnapur, Mahakaunghat, and Narainpur, and the province of Orissa, therefore, may be said to have extended from Midnapur to R/ij-mahendri. According to Sterling, “ at the opening of Muhammad Taki Khan’s administra­ tion, A. I). 1726, who governed as the Naib or Deputy of the Nazim of the three provinces, the most authentic revenue records exhibit the Subah of Orissa as extending from a place called Radha Dowal, seven coss beyond the town of Midna­ pur, to Tikfrli Raghunathpur, one of the estates in or near the Mahendramali range of hills in Ganjam, a computed distance of 176 coss; and on the west from False Point to the Berniu] Pass, reckoned at coss eighty-five.”* Its northern limit was, however, never well settled; it advanced or receded according as the Muhammadan suMlidars of Bengal proved weak or powerful, and the success of border warfare told in favour of the Uriyas or their neighbours.</p>
+<p>A little before the tune when the East India Company assumed the Dewany of Bengal, Behar and Orissa, the northern boundary of the last named province was the south of the Rupanardyan River, and that was probably its extreme limit to the north; for it is up to that line that the Uriya dialect was always current, until pressed back to the bank of the Subamarekha when Midnapur was transferred to the Commissionership of Burdwan.</p>
+<p>Its southern boundary was, like­ wise, never permanently fixed, and oscillated between the Chilkd lake and the banks of the Godavari.</p>
+<p>But it seems never to have been reduced to shorter limits than the SubarnarekM River on the one side, and the Chilkii Lake on the other. “ Certain it is,” says Mr. Sutton, “ that within these limits, at the present day, the UriyA language is spoken in its greatest purity, and Uriya manners and customs, weights and measures, everywhere prevail; while to the north of these limits, the Bengali accent and terminations to some nouns and verbs are current, just as on the south of Ganjam, the Uriyas vary their pronunciation of certain words after the fashion of the Telingas or Telogus.”‘f‘ It is impossible now to determine when Orissa first came to be known to the Aryan Indians.</p>
+<p>Its name does not occur in the hymns of the Rig Yeda. But the province was not then altogether unknown.</p>
+<p>It then formed, as it did for centuries afterwards, a part of the great maritime province, including the Deltas of the Mahanadi and the</p>
+<p>Godavari, of Kalinga, the name of which occurs in connexion with the origin of the sage Kakshivat, who was the son of Dirghatamas by the wife of the king of Kalinga.J</p>
+<p>Panini is also silent about both Utkala and Odrades'a.</p>
+<p>In the Rurriiyana, as already shewn, the Odras, as a race, are mentioned, and the name of their country is likewise given as distinct from that-of the race.</p>
+<p>The Mahdbhdrata, in the same way, not only names the race, and in the SablM Parva describes a present of ivory given by one of its kings to the Pandus, but also alludes to the designation of his country.</p>
+<p>But it does not seem to have been, at the time, held in any great estimation; it was described as a wild place, and its people barbarians ignorant of the rituals of the Vedas.</p>
+<p>In the middle of the third century before Clirist, the country had risen to considerable importance; and As'oka, Emperor of India, deemed it desirable to publish edicts among its inhabitants, and to inscribe them on the scarps of its hills.§ But neither in his records, nor in the minor Pali inscriptions in the caves of Khandagiri is tliero any mention made of either Odra or Utkala.</p>
+<p>Buddhism, at that time, was on the ascendant in the place, and a great number of monasteries and temples were erected to supply the religious wants of the people.</p>
+<p>Tho country was, then and for some time previously, included under the generic &lt;v title of Kalinga or the coast country, the kings of winch were Buddhists, and caused several of the caves to be excavated.<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">6</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">7</a></sup><sup id="fnref:p11-3"><a class="footnote-ref" href="#fn:p11-3">8</a></sup><sup id="fnref:p11-4"><a class="footnote-ref" href="#fn:p11-4">9</a></sup> At that time, and probably from an earlier period in the history of India, the shores of the peninsula were divided into three parts; first the Malabar coast; 2nd, the Choramandala or the Coromandel coast; and 3rd, Kalinga or the Bengal coast. The last was again subdivided, according to Pliny, into three regions, vis:., Colingo, Modocolingo [Madhya-Kalinga) and Macco-colingo (Maga-lcalinga).</p>
+<p>The first extended from Ganjam or lower down to-the Granges, and was probably the locale of Mount Maieus and the Orites.*</p>
+<p>The second, says Pliny, is a very large island in the Ganges : it included no doubt the whole of the Gangetic estuary from the mouth of the Bhagirathi to that of the Padma, opposite Sandip.</p>
+<p>The last was'meant for the eastern coast from Sandip to Arracan, most probably the “ golden Chersonese” of the Grecian writers and the Suwanna-bhxmi of the Burmese. This sub-division of Kalinga has, however, long since become obsolete, arid the name itself has been confined .to the tract of country lying between Cuttack'and Madras—a tract Vhich, in MuKammadqn works and modern maps, is variously designated as the Northern Circars or Telingdnd. • Thus, we find it described in one of the Tantrasf as lying between Jaganmith and the Krishna river; and in the Raghuvansa it is said to have been situated to the south of Utkala. The Tantra, in question makes Telingdna begin from Jaganndth on the east, Jaganndthdtpiirvabhdgdt, which shows.that at least a considerable portion of Cuttack was at its time included within Kalinga, and the date of the work cannot be older than the seventh cen­ tury of the Christian era.</p>
+<p>Colebrooke places Kalinga on the banks of the Godavari, but says nothing as to how far it extended to the north 4 Arrian’s Periplus of the Erythrean Sea does not extend to beyond Cape Comorin, but m the Sequel to it, there is an account given of the navigation of the Bay of Bengal along the coast to Arracan.</p>
+<p>No mention is made in it of Utkala, Kalinga or Odra-des'a.</p>
+<p>It is said, however, that proceeding “ from Masalia,” modern Masulipatam, where a great quantity of the finest muslin is prepared, “ the course lies eastward, across a bay, to Dcssarenfe where the ivory is procured of that species called Bfisarb,” and then passing in a northerly direction by the country of a number of barbarous tribes “ the course turns again to the east, and sailing with the coast on the left, and the sea on the right, you arrive at the Ganges and the extremity of the continent towards the east called Khrusfe [or the Golden Chersonese].”§ The Dtis&amp;rSnh of this extract Dr. Vincent supposes, and very reasonably, to be no other than the coast of Orissa stretching from Masulipatam to Balasore, and it is remarkable that the article for which it is noted is the same for which the Mahabharata gives it credit, namely, ivory, which was the most acceptable present which the king of the Odras could take to the Prindu sovereign. || Ac­ cording to Wilford, however, the Dosarcne of Arrian was formed of “ ten forest cantons”—das ‘a aranya—comprising the modem district of Cliut ia Nagpur. He says “ Ptolemy considers the Cocila and Brahman! rivers as one, which he calls Adamas or diamond river, and to the Mahdnadi he gives the name oiDomron.</p>
+<p>He is, however, mistaken; the Malidnadi is the diamond river, and his Dosaron consists of the united streams of the Brahmanf and the Cocila.”f</p>
+<p>Professor Wilson goes further, and places it in the Chatisgarh district on the strength of a passage in the Meghaduta, which describes the wild tribe- of the Das'drnas as dwelling' to the north of the Vindhyan chain in the way of the Messenger cloud from. R&amp;mgiri to Kailas'a.** On the one hand,, this identification carries a country avowedly on the sea coast too far inland; on the other, if Dcsarcnfe be the Greek corruption i)as'arna of the Vishnu PurAna, the authority of the Meghaduta cannot be for a moment questioned. It is true that in geographical accuracy the Sequel is inferior to the first portion of the Periplus, and probably it was written from information received by Arrian from native mariners of Southern, or Western, India ; still it is difficult to believe that he was so far misled as to leave the Orissa coast, which was then in a highly flourishing condition, and had extensive intercourse with the people of Southern India, altogether out of view, and to notice a district which never rose to any great celebrity, and was over two hundred miles away from the coast.</p>
+<p>The difficulty, however, may be met by supposing that Arrian alluded to the river Do­ saron of Ptolemy—the MahAnadi—and not to the savage tribe named in the Vishnu PurAna. The commentators of the Meghaduta v derive Das'Arna from Das'a “ ten,” rina “ a citadel,” the district of ton citadels ; f t and of citadels or little gharis there is no "lack in the southern parts of Orissa.</p>
+<p>If we accept Wilford’s derivation of “ ten forests,” still it would not be necessary to proceed so far as Cliutia Nagpur in search of them.</p>
+<p>The Sundarban which flourishes from a little above KenArak to Balasore affords as extensive a range of forest land as any to be mot with in the wildest part of Sirgujah, and to it the name of Das'aranya . may be applied with every propriety. * * * §<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">10</a></sup> The “ ivory” mentioned in the extract is supposed by Dr. Vincent to refer to the horn of the rhinoceros.</p>
+<p>The words in the original are “ cX^mra. rov Xeyoiievov pumpy,” and the true import oi the sentence depends upon the woid Bosart. Now, if bos be taken for a bull or a bovine animal, and are a corruption of the Sanskrit arantja, the result will be the Arna-gao or gour, Bos gourus, the enormous horns of which would no doubt be an object of great curiosity and in every way worthy of notice in a book of travels, or of presentation to a sovereign in a distant country.</p>
+<p>Dr. Taylor supposes the Bdsarl- to mean the Bos indicus, or the buffalo ;* but as that animal was, in the time of the Mahabhdrata, as it is now, very common all over India, its horns could not have been of such value as to be an acceptable present to Yudhishthira.</p>
+<p>The range of the gour, on the other hand, was probably confined to the western parts of Orissa, extending little beyond Chutia N&amp;gpur, and its horns may therefore be supposed to have been a rarity at Delhi. It is possible, however, that the MaMbMrata alluded to real ivory, which was then, as it is now, abundant in Orissa, and Arrian referred to it, or to some product of an animal of elephantine proportions, but of bovine character.</p>
+<p>Rhinoceroses were abundant in northern India even down to the time of Baber Shah, and could not have been a rarity during the reign of the Pandus. Little is to be met with about Orissa in the Sanskrit literature of the first four or five centuries of the Christian era. In the Raghwa&amp;s'a, Kalid&amp;sa makes Raghu cross the Kapisa river by a bridge of elephants, and then proceed to Kalmga under the guidance of a king of the Odras.j- In the charming drama of the Ratnavalf, a work of a later age, we find a princess of Ceylon wrecked on the Orissa coast; but there is no description of the place given in it, and even doubts may be entertained as to whether the poet intended to allude to Orissa or to Kalinga further down. In the Vrihat SaAhita of Varahamihira, a work of the middle of the sixth century, repeated mention is made of Orissa in connexion with the effect of eclipses under particular conjunctions ; thus it is said “ the Panchalas, Kalingas, Surasenas, Kambojas, Odras, Kiratas, as well as men who follow the profession of arms, or work by fire (smiths), suffer from illness if an eclipse takes place when the sun or moon is in Aries.”t Again, “ an eclipse in the month of Chaitra causes distress to painters, writers, and singers, to men who live by their beauty, to Vaidic scholars, gold merchants, the Paundras, Odras, Kekayas, and Asmakas ; in that year the lord of the immortals distributes rain nneciually.”§</p>
+<p>Fa Ilian, the Chinese traveller of the 4th century, seems not to have visited Orissa.</p>
+<p>After his peregrination in Behar and Bengal, he started for Ceylon from Tamralipta on the mouth of the IMpaimrayana ; but Hiouen Thsang, two centuries after him, closely following his route, arrived at Tan-mo-li-ti, the Tamralipti of the Hindus and the Tamalites of classical writers, modern Tamluk, [| at a time when that town contained a dozen Buddhist convents and ten thousand monks.</p>
+<p>It had several memorial stupas, one of which was 200 feet high, and was said to have been built by Asdka.</p>
+<p>The district in which it was situated bore the same name, and measured about 250 miles in circumference. After a short sojourn there, he proposed to go to Ceylon. « Wishing to start, he met an Indian monk of the south, who gave him the following advice:</p>
+<p>‘ In going to the kingdom of the Lion (Sinhala) it is not necessary to undergo a long sea voyage during which the winds are contrary, the currents impetuous, and the Yo-tcha (Yakshas “ demons”) expose one to a thousand dangers.</p>
+<p>It would be better for him to start from a south-east point of Southern India : by that way he may arrive by water in the space of throe days.</p>
+<p>Even though you may be obliged to ascend mountains and traverse valleys, you will accomplish your trip in safety. At the same time you will have an opportunity of visiting the sacred monuments of Ou-tchd fOudra— OrissaJ and other kingdoms.’^</p>
+<p>“ The pilgrim, thereupon, proceeded to the south-west, and arrived at the kingdom of Ou-tchd (Ouda). There are a hundred monasteries containing nearly ten thousand monks, who study the law of the Great Translation.</p>
+<p>There are also many heretics who frequent the temples of the Devas, fDevalayasJ. The followers of error and of the truth live pell-mell.</p>
+<p>There may be seen<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">11</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">12</a></sup> ’ a dozen stupas built by the king Wou-yeou (As'oka) on which are oftentimes refulgent the most extraordinary prodigies.”* Hiouen Thsang’s biographer, Hoei-li, says;little of Orissa beyond Hiouen Thsang’s having there met a doctor of the Little Translation, named Pradjnagupta, who had written a treatise in 700 Verses on the doctrine he followed, and of his having refuted him in a treatise of 1000 verses which' he wrote for the purpose.</p>
+<p>But Hiouen Thsang himself, in his journal, the Siyuld (lib. x. p. .10), supplies the following description of -the province : “ Ou-tclia (Otida, Odra, Orissa, East India).</p>
+<p>This kingdom is seven'thousand lis (1150 miles) in circuit; the 'circumference of. the capital is 20 lis = 3J miles.</p>
+<p>The soil is rich and fertile, and the cereals are produced in abundance.</p>
+<p>In general, the fruits are much larger than those of other kingdoms; it is very difficult to enumerate all the rare plants and the remarkable flowers that one sees there.</p>
+<p>One sees at all times a sweet colour.</p>
+<p>The people are in their manner ferocious, of tall stature, and of black complexion. * Their language is pure and harmonious and differs altogether from that of central India.</p>
+<p>They devote themselves to the study of the Little Translation with .much aid indefatigable ardour according to the law of .Buddha.</p>
+<p>There are a hundred monasteries, and one may count nearly ten thousand mbnks, all of whom study the doctrine of the Great Translation (Mahfiyfina).</p>
+<p>There are fifty temples of the gods. Tlie-heretics live pell-mell with the orthodox.”f The authorities quoted above clearly shew that Orissa was well known to the Indian Aryans from a very early period, but only as the abode of a’primitive, non-Aryan, or a fallen, race. It bad no reputation for sanctity, and never was thought of as a holy place of pilgrimage.for the Hindus.- It was first selected by the Buddhists as a very promising field for their operations, for the aboriginal races of India doubtless offered to them, as they have since proved to others, better and more pliant subjects for proselytism than the Aryans, and As'oka gave it great importance by recording his edicts and building temples in different' part's of it.. The Kbundagiri rock-cut caves which were excavated about that time, hear unmistakable evidence of the ■ position which Buddhism’had attained in the country, and it would not be unreasonable to suppose that for some time after­ wards the hulk ofthe people professed the faith of S'akya Sinha. It would, from the above, follow that the people belonged to a non-Aryan race; but'the vernacular -character of the language of As/oka’s edicts would imply that the population for whom they wore designed, were of Aryan extraction.</p>
+<p>This difficulty may be explained away, either by supposing that at the time in question, Aryan colonists had so extensively mixed with the Ods as to give the whole an Aryan character, or that the ancient Pali was not the vernacular of Orissa. The last supposition seems the most probable, as the Pali of the edicts, though vernacular in appearance, is all but identically the same in Tirhut, Delhi, Guzerat, and Pesli&amp;war, the only difference noticeable being ’ confined to the spoiling of a few words, such as laja for raja, whilst it is impossible for the spoken language of such diverse and distant places, though proceeding from a common source, to retain its unity in the mouths of different nationalities and under dissimilar physical conditions. The Prakrits of the time of Vikramfiditya, which are nothing but advanced stages of the vernaculars which had resulted from the disintegration of the original Sanskrit, show very marked differences in spelling and construction, and the same may be expected in the Pali of different places.</p>
+<p>This difference being wanting the inference is that the edicts were designed and written out in tho language current in the court at Delhi, or at Pataliputra, and thence despatched for record in the different parts of As'oka’s dominion without reference to provincial peculiarities of speech, and that the variations in spelling occurred during their transition from paper or palm leaf to stone under the superintendence of local officers, and the manipulation of local artificers. In the middle of the seventh century, Hiouen Thsang found the Brdhmans on the ascendant, hut Buddhism still maintaining its ground,—tholfcretics and the men of the law living pell-mell. Buddhism must have, however, soon after yielded to its adversary, and retired altogether from the field. The belief is pi-etty common that a general persecution headed by Sankara Ach&amp;rya was the main cauSe of its disappearance, and that a long protracted war was carried on to effect that object. According to Chevalier Bunsen, ■ the Hindu priesthood “ rejected Buddhism, and entered on a sanguinary persecution of its adherents, issuing in a war of extprmination, such as wo only find repeated once in the annals of mankind, namely, in that deadly struggle of the Romish hierarchy which ended with the yet more cruel Thirty Years’ War.”j: The existence of a math' or monastery of S'ankara at Puri has given<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">13</a></sup> some colouring to this theory. There is nothing, however, in the records of the Buddhists and the Hindus to support it. olumes upon volumes have been read and analysed, but as yet without affording a single trace of anything like a protracted war between the two sects.</p>
+<p>The two lives extant of S'ankara are perfectly silent on the subject, and nowhere shew that that great Ved&amp;ntist and reformer ever used other than legitimate polemical weapons to overcome his opponents; and his character of a mendicant afforded him but scant opportunities to persecute rival sectaries.* It is worthy of note also that his biographers, who have entered into tedious details of his peregrinations in different parts of India, do not say that he ever visited Orissa. The fact is, that even as Buddhism rose mainly by working on the religious sentiment of the people, so did modern Hinduism. At a time when the rituals of the Yedic worship deluged the country with the blood of thousands of animals slaughtered in the name of God, the universal benevolence of S'dkya appealed to the feeling of the people with a force and directness of purpose, which proved irresistible. No man, who had seen a dozen heads of cattle killed by spikes driven into their chests, the usual mode of sacrifice at the time, could for a moment deny the superiority of a religion which preached mercy for all created beings, and absolutely prohibited slaughter of every kind.</p>
+<p>But the Brahmans were not slow in perceiving their weak points; they soon dropped the sacrifices of the Vedas; inculcated universal love and kindness, even in the very words of their rivals; and adopted a system of anthropomorphic theology which completely restored to them their hold on the mind of the masses. The theory of a gradual intellectual perfection, which formed the corner-stone of Buddhist philosophy, could not stand against a man-god endowed with supernatural attributes, and ever ready to attend to the call of his devotees; and faith and devotion offered to illiterate people far easier means of attaining salvation, than the cultivation of the intellectual powers to a high theoretical standard.</p>
+<p>The Brahmans went farther; they exalted the author of Buddhism by calling him an incarnation of the divinity; and, instead of exciting antagonism, gradually won the Buddhists over to their way of thinking by explaining: away their theology and their philosophy. Generally speaking, their policy was not to excite an odium theologicum, but to enlist the sympathy of the people in behalf of then- creed by advancing half way, and agreeing to a compromise. They admitted the sanctity of the shrines and holy places of the followers of Buddha, adopted their customs and religious observances to a large extent,f and preached in the language of their teachers; but all in a manner so as completely to undermine their system, and transform it into a different religion. Where it was impossible to appropriate a Buddhist temple to Hindu worship, rival temples were erected in its close neighbourhood, and services and ceremonials were so moulded and adapted as to leave nothing to the former to maintain its pre-eminence in the estimation of the people.£</p>
+<p>The Hindu temples of Orissa and their superior sanctity are evidently due to this policy, for it is from the seventh century that we find the province noticed in Hindu writings, not as the abode of outcasts and barbarians as the Mahdbhdrata made it, but as the chosen home of the gods.</p>
+<p>The Puranas, which underwent an extensive system of tampering and interpolation, and were brought to their present shape between the 5tli and the 10th centuries, bear evidence on this head.</p>
+<p>The Brahma Purdna devotes two chapters§ to the praises of</p>
+<p>Blmvanes'vara and Puri, which were selected by the gods S'iva and Vishnu for their residence. In the fourth book of the Padma Purdna, Puri is extolled as the abode of Vishnu, and the holiest place on the face of the earth. The first and the second Books of the STcanda P u rd n a ,relate the story of Rdja Indradyumna, who, at the close of the first or Satya Yuga, brought Jaganndtha to dwell amongst men on the Blue Hills of Puri (Nllachala).</p>
+<p>A subsequent volume of that work (Avanti Khanda) describes somtr of the principal spots in that town which claim peculiar pre-eminence. In reply to a query ofDurgd as to what place on earth was the most sacred, and the secret abode of Mahadeva, the Siva Pur ana**<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">14</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">15</a></sup><sup id="fnref:p15-3"><a class="footnote-ref" href="#fn:p15-3">16</a></sup> makes rhef lord deliver the following reply: “ 0 daughter of the king of, mountains, 0 Devi, you have much adored mo; I will, therefore, describe to you my Kshetra on the earth for yourN gratification.</p>
+<p>In the grand Utkala Kshetra, near the southern ocean, there lies a fine river that takes its source from the foot of the Vindhya mountain, and runs towards theeast. From it has proceeded a charming stream, by name Gandhavatf, which is the very same with the Ganga, and flows , • northwards here. • On it sport flocks of geese and karandavas (-wild ducks) amidst golden lotuses; and its waters destroy all sin, and unite with the southern ocean.</p>
+<p>On its bank stands a forest, 'sacred to me, which removes all kinds of sin.</p>
+<p>It is the holiest of all. holy places, and is known .by' the name of EkAmra.</p>
+<p>It is filled with grandeur, and the six seasons are ever present there.'. 0 PArvati, that is my K sh e tra it is as great even as KAilasqitself.” These and like, notices in the Purdnas prepared the way for'several independent works devoted exclusively to the Tlrtas, or sacred places of Orissa, and among them may be noticed the Kapila Safifrita, the Ekdmra Purdy a, the Purvtshottama MdMtpiya, the Ek&amp;mra Ghandrikd, the Tiptha-chintdmani, and the Purushottama Tattva.</p>
+<p>The first is by far the oldest, and its name occurs in some of the Puranas. It opens with a request from Satyajit to give him an account of the different holy places of Utkala, and the gods who dwell therein. Kapila, in reply, says, “ Among continents, that of Bharata, and among countries that of Utkala, are the noblest, and nowhere oh the face of the earth is there a country like unto it. Its holy places were, in a former age, described by the great sage Bliaradvaja for the edification of the sages assembled Bi&amp;ar the sacred wdters of Pushkara, and I shall relate to you what I have heard of it.” The work then describes successively the origin of the four sacred Kshetras of Orissa, viz., S'anlcha Kshetra, or Puri; 2, Arka Kshetra, or Kendrak ; 8, Virajit Kshetra, or Jdjapur ; 4, Padma Kshetra, or Bhuvanes'vara.</p>
+<p>Later authorities add a fifth, the Vindyaka Kshetra, or Darpana ; but it seems never to have risen to any importance, having nothing beyond an insignificant waterfall and a small temple dedicated to Ganes'a.</p>
+<p>The SanhitA evinces no marked sectarian tendency, and its praises of the four .sabred places are, on the whole, very fairly distributed; though the fact of its placing Bhuvanes'vara, the oldest, at the end, wqhld imply that its author at heart was a Vaishnava of Orissa.</p>
+<p>Generally it has very little to say beyond the efficiency^of the place as a. remover of all kinds of moral taint, having been expressly designed for the purpose by the gods.* The principal-river of thq'country, the Mahanadf, is said to be the Ganges herself in a new form, and a story is related of a sage, Sukdnti bydn'ame, whd induced that “ celestial stream” to produce a second edition of herself, stretching from the Vindhya to the sea. The' Ekdmra professes to be an Upa, or minor, Parana, and opens, in the usual PurAnic style, with an account of the prjmary and secondary creations, and then recounts in great detail a number of legends in connexion with the establishment of all the principal temples and sacred spots in Bhuvanes'vara. It'is avowedly a S'aiva work, and advocates throughout the superiority of faith in the Lingam over all other forms of worship.</p>
+<p>It comprises six thousand verses, divided into two parts and seventy sections. In extent the Purushottama Mahdtmya is somewhat shorter than the Ekdmra Purdna, but it claims to be a part of one of the great Piminas, the Skandai</p>
+<p>This pretension, however, is not admitted by the Nfirada PurAna, which divides the Skanda into seven parts, two of which contain chapters on the origin of Jagannat-ha, but none includes the whole or any great portion of . this work. ‘ It extends to 45 chapters, and is devoted exclusively to the praises of Puri and its principal places of pilgrimage. Of- Orissa generally it says very little beyond its being a well-known country in the BhAratavarslia,f a very.holy place on the shore of the-southern ocean,&#36; the noblest' and best of all, “ for there alone can man behold with wondering eyes Brahma in a material form,”§ and so forth. The Ehimr'a Chandrikd is a guide to pilgrims, containing directions for visiting the temples and court-yards, the holy pools and holier waters, of Bhuvanes'vara,- and recounting the religious'.advantages to be derived by bathing, prostrating, recounting, performing s'rAddha, and giving alms to the poor, in those places.</p>
+<p>It quotes largely from the Kapila SafihitA, the EkAmra PurAna, the RAmAyana, the Mahdbhdrata, and the Maha Purdnas generally; but it contains very little of legends and anecdotes, and is singularly devoid of interest. Almost the same prostrations, the same mantras, and'the same mummeries, have to be gone through everywhere, and chapter after chapter repeats the same directions with scarcely any difference of language.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">17</a></sup> The Tirtha-chintdmani of Vacliaspati Mis'ra is supposed to be a work of the 13th century.</p>
+<p>It contains brief descriptions of all the principal places of pilgrimage which a pious Hindu should make it a point to visit at least once in his life. Its account of Puri is elaborate, and the description of the car festival in it takes up over forty pages. The Purushottama Tattva of Raghunandana is a brief and very unsatisfactory abstract of the last. Its account of Puri extends to only two pages, and that of Bhavaneswara to half a page.</p>
+<p>The Tirtka-ydtrd-paddhati is much better in this respect, being uncommonly full in many respects; but it is wanting in originality, and, being anonymous, is not reliable. None of the authorities referred to contain anything like real history: they all profess to describe provinces, towns, vil­ lages, sacred spots, holy streams, and sin-removing fountains ; but they tell us nothing of their extent, their boundary, or their position—nothing regarding the people who lived in or by them, or of the sovereigns under whose sway they were.</p>
+<p>They tell the pious pilgrim all about the rewards which await him in a future existence, but nothing of what ho may expect in this. For chronology they seem to have had the most sovereign contempt.</p>
+<p>From beginning to end, there is not to be found in any one of them a single date. If they ever condescend to give any idea of time, it is only to refer their reader to the fabulous or mystic cycles of the Satya, Tretd and the Dvdpara ages,—to the days of Brahma, and the years of the Pitris and the Devas, but never to any current era. For the civil history of Orissa our best guide is the Madid Pdnji, or the annals of the temple of Jaganndtha. It begins with an enumeration of the kings of the Satya Yuga, or the age of purity, and brings down the record day by day and year by year to the present time, noticing every remarkable occurrence that has taken place in the province in connexion with the history of the idol, and of its chief adorers, the sovereigns of Khurda. Such a record for such a length of time, if authentic and reliable, would bo of the utmost importance; but unfortunately there is nothing to show that the annals were really taken in hand at any very extraordinarily early period, or regularly kept up from the time when it was first undertaken.</p>
+<p>Judging from the language (Uriyd) in which it is written, and its general character, we believe, it was first commenced about six centuries ago. That it has over since been regularly written up is questionable ; the political vicissitudes of Khurda during the last five hundred years tend to show that there must have been many and very long breaks.</p>
+<p>Wo are also loath to vouch for the strict accuracy of the large benefactions of the former Rajas of Orissa, and of then martial successes over sea and land as recorded in it. On the whole, however, it is a valuable document, and contains a pretty fair account ot the later rajas of Orissa. The Pdnjias, or almanac-makers of the province, have also then- chronicles of extraordinary events, and a few Vans'dvaUs in Sanskrit, giving the genealogies of royal dynasties; but as these have already been analysed by Stirling in his Essays on the history of Orissa,* and by Bhavdnfcharana Bandyopadhyaya in his history of Puri, we need only refer to them here.</p>
+<p>Of the Muhammadan historians of Orissa, the most important is Abul Fazl, in whose time the province was first an­ nexed to the Mughal empire. His Akbarndmah contains valuable notes on it, and in the reigns of Pratapanarasinha Deva and Mukunda, differs very considerably from the Vans'avalis of the PanjiAs ; and in many respects, particularly regarding dates and the doings of Muhammadan generals, his testimony is far more reliable.</p>
+<p>In the sequel to the Akbarndmah, the Ain i AJcbari, he also gives an epitome of the geography and history of Orissa, which contrasts very favorably with the works of the native authors.</p>
+<p>The Makhzan AfgUni, also called Tdrikh i KUn Jahdn Lodi, gives particulars regarding the reigns of Sulaimfin, who ' conquered Orissa in A. H. 975, Mud the pretender, Qutbi Lohani the zemindar, I'sa and his son Kliwajah Sulaiman, and others. In the Haft Iqlirn, the author, a Persian who visited the province at the beginning of the seventh century of the Hijarah, has recorded a few notes of his impressions, and the Tuzak-i-Jehdngiri has lists of all the governors of Orissa down to the time of the conquest of Khurda in A. H. 1027. Notices of the province are likewise to be met with in the Pddshdhndmah, the Shdh-jehdnndmah, the A'lamgirndmah, and lastly the Siyar ul Mutadkherin, and for the purpose of rectifying the errors and falsifications of the Puri chronicles, they are of great value.</p>
+<p>Of European authorities on Orissa and its principal monuments, it is not necessary to say anything here, but by way of bibliography, wo shall give a list of some of the more important works.</p>
+<p>1. An account, Greographical, Statistical and Historical of Orissa Proper, or Cuttack ; by A. Sterling, in the Asiatic Researches, XV. 163.</p>
+<p>The History of the Rajas of Orissa from the reign of Yudhisthira, translated from the Vans'avalis ; by A. Sterling, Journal, Asiatic Society, VI. 756. •</p>
+<p>Orissa and its Evangelization; by Amos Sutton, Derby, 1850.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">18</a></sup></p>
+<p>Orissa, the Garden of Superstition and Idolatry : including an account of British connexion with the Temple of Jagannatha; by William F ., B.&lt;dIaMrie, London, 1850.</p>
+<p>(This volume is made up of certain articles published in the Calcutta. Review, Nos. XVIII a n d * S p p</p>
+<p>Architadiire' 6f-"Orissa, in James Fergusson’s History of Architecture, London,. 1865.</p>
+<p>The Mdhd-book of Architecture of the same author.</p>
+<p>7. -Picturesque Illustrations of Ancient Architecture in Hindustan, by the same author, London, 1847. • 8F* Illustrations of the Rock-cut Temples of India, by the same author, London, 1845.</p>
+<p>9. Daniell’s Illustrations of the ancient Monuments of Hindustan, fol. plates.</p>
+<p>Rdclierches historiques et gdographiques, sur lVInde ;■ par J.‘ Bernoulli, Berlin, 1787.</p>
+<p>Monuments anciens et modernes de FHihdtittan; par L. Langles, Paris, 1821.</p>
+<p>E'claircissemens gdographitjues sur hi carte de 1’ Inde; par M. d’Anville, Paris, 1753.</p>
+<p>A Popular Account of the Manners and Customs of India; by the Rev. T. Acland, London, 1847. ‘</p>
+<p>(flddwin's Ayin Akbery, Calcutta, 1800.</p>
+<p>A Description of the Temple of Jagann&amp;tha and of the Rath-Jdtra, or Car festival; by F. Mansbach, in the Transactions of the Royal Asiatic Society of Great Britain, III. 253.</p>
+<p>The History of Puri with an account of Jagannath ; by Brij Kishore Ghose, Cuttack, 1848.</p>
+<p>Indian Report of the Orissa Baptist Mission for the year 1846.</p>
+<p>India’s Cries to British Humanity ;■ by J. Peggs, London, 1830. '</p>
+<p>Mackenzie MSS.</p>
+<p>Tenant’s Voyages. 21‘.; 'BfStfeniTcfiuibhlH’Collection of Travels.</p>
+<p>Anciennes Relations des Indes et de la Chine, Paris, 1718.</p>
+<p>Bernier’s letters from the East (Southey in the Curso of Kehama, Canto IV. works out the story of the'virgin given in this work).</p>
+<p>1 ffl</p>
+<p>Thornton’s Gazetteer of India, voce Orissa.</p>
+<p>Hamilton’s Gazetteer of Hindustan, voco Orissa. 20. , Rennell’s Map of Hindustan, London, 1788.</p>
+<p>Simpson and Kay’s India, Ancient and Modern, London, 1867.</p>
+<p>Kitto’s Journeys through Orissa, Journal Asiatic Society, VII. 53, 200, 660, 828, 1060, VIII. 367, 474, 606, 671.</p>
+<p>Mott’s Narrative of a Journey-through Oriffiaf in Asiatic Annual Register, I. 76. 30. .Ancient and Mediteval India; by Mrs. Manning, 2 vols. London, 1869.</p>
+<p>Prinsep’s Notices of Inscriptions from Orissa, Journal, Asiatic Society, VI. VII. • 32. - Colonel Phipp’s Account of Jagannatha, Asiatic Journal for March, 1824.</p>
+<p>Lassen’s Indische Alterthumskunde, Bonn.</p>
+<p>Julien’s Histoire de la Vie do Hiouen Thsang, Paris, 1853.</p>
+<p>Cunningham’s Ancient Geography of India, London, 1871. 36.. Hunter’s Orissa, 2 vols. London, 1872.</p>
+<p><em>Scan pages 7–18 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Antiquities_of_Orissa_Vol._I/nid=243357">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>Tho total number of Sanskrit works extant does not probably exceed</p>
+<p>where said, “ The history of Indian philosophy is the abridged history of fourteen thousand ; the rest are made up of Pali, Prdkrit, and M&amp;gadhi (Jain)</p>
+<p>the philosophy of the world.” o compositions.</p>
+<p>Dr. Fitz-Edward Hall estimates the number of Sanskrit</p>
+<p>&#36; The anciout literature of Egypt was once vast, but it has long since works extant at ten thousand.</p>
+<p>ceased to exist. f Victor Cousin, one of the greatest thinkers of the age, has some-</p>
+<p>[Skt.] Fragment on Mummies, Works, IV. 273, ed. 18.30.&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>Since the above was written, Dr. Hunter’s invaluable work on Orissa</p>
+<p>von Kalinga; N. W. von Tumralipta liegt tcolonou SoufaUna, der Lago</p>
+<p>naeh an der Suvarnarekha, doch kenne ich nieht Karan’a-Suvarn’a, goldene has thrown a flood of new light on the subject. With the solitary exception of E&amp;jasthto. in Tod’s “ Annals,” no province of India has had the benefit</p>
+<p>Von da S. O. OutcM, dessen Haupt-</p>
+<p>(Stadt) der Karan’a oder Schreiber.</p>
+<p>staclt Telditalo viel Seehandel trieb, auch naeh Ceylon, dann folgt kowngmfho of so able, so brilliant and so masterly an historian. f Orissa heisst im Sanskrit Odra; so schon Manu X, 45, wo das Volk,</p>
+<p>mit</p>
+<p>Hauptstadt am Meero; sodann S. W. eine Waldwildniss, endlich wio Paund’raka (s. oben S. 140) und Dravida zu den entarteten Krieger-</p>
+<p>Kalinga.</p>
+<p>Dieses Orcssa ist sehr klein.</p>
+<p>Indisehe Alterthumskunde, I, p. stammen gozahlt wird, ziun Zeichen, dass es denials nichts oder nut weniges</p>
+<p>186von Brahmaniseher Cultur angenommen hatte.</p>
+<p>Auch Audra, V. Fur. p.</p>
+<p>takes it to be the Hibiscus mutabilis, but on no reliable 192.</p>
+<p>O 'd’l-a ist eigentlich der nordlielie Theil.</p>
+<p>Gleiclibedentend ist Utica-</p>
+<p>authority. The mutabilis is not near so common in Orissa as the rosa la ; s. Trite,</p>
+<p>p. II. 11.</p>
+<p>Das Wort bedeutet auch Lasttrager und Vogel-</p>
+<p>sinensis.</p>
+<p>O 'd’l-a leite ich ab als Prakritfomi von Auttara, nordlich, von uttara,</p>
+<p>BenSal the Hn/thrina indica represents the pariijata. fanger. od'd'ara, od'ra.</p>
+<p>I3s ist vielleicht als Nordtheil Kalinga’s zu fasBen.</p>
+<p>Orissa</p>
+<p>il Colehrooke, on the authority of the Jatimala given in the Budraist entstanden aus O'drade'fa ( - dc’sha gesproehen), Orde’sha, woher die</p>
+<p>jiimala lantra, make^them degraded Brahmanas.</p>
+<p>Essays II. 179. Portugiessen Orixa, wir Orissa.</p>
+<p>Der alte Konig Meghavahana, nennt sieh</p>
+<p>fw«T: qrrjsjiarr irstt: [Skt.] i Oberherr von Kalinga, nieht von Od’ra, in der Inselirift in Khandgiri in</p>
+<p>[Skt.] flGTTWT Orissa, s. As. J. of B. VI, 1090. Hiuan Thsang, p. 3S9, unterseheidet Outcha,</p>
+<p>Manu, X v. 44.&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>Comparative Dictionary, &amp;c., 24.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>«f«inr eftrfM</p>
+<p>(«t?X) -9tra,</p>
+<p>&lt;rt3&gt;sreOT,</p>
+<p>fmr</p>
+<p>indebted to Mr. Blochmann for the following names of the different mehals. IffW fWT* f*ra riJW fE alrist CTfft. 3TW</p>
+<p>vtu</p>
+<p>Sibkab J alesab 1. BinsdiM, known as Suflchaur.—i. Pipit, (on the&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-2">
+<p>Georgius II. I). G. Mags. B bit. F e. et. H ib. Hex. Fid. def.</p>
+<p>Subamarekha).—3. Balishahi, (southof Hijli], — 4. Ballcohti [orBalkohi— J Asiatic Besearches, XV. p. 161.</p>
+<p>a corruption, it seems of Balikothi.]—5. Biripaddd, near Bandinandi on the [Skt.] Gladwin’s Ain i Akbari, II. 102.</p>
+<p>Subamarekha in Bbilauraoh&amp;ur.—G. Bhograi, has a strong fort.— 7. Burnt, or</p>
+<p>Jellasor contained 28 mclials, Bliadrak 7, Cuttack 21, Itallendrepat 27, and Bajmahendri, 16.</p>
+<p>I am</p>
+<p>Bugdi.</p>
+<p>In North Medaipiir; it borders on Hugh District.</p>
+<p>8. Bazar. 9. Bdbhanbhdm [or Bahmanbhum], in Mednlpdr, borders on the Hugli Distied.—3. Athgarh. Now a tributary bill state.—4, Purabdik'h. Now trict —10. Talliah, or Balliali (?), with, tie town of Jalesar. The first&#160;<a class="footnote-backref" href="#fnref:p10-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>Purabdiiai, iu Puri, S. E.—5. PachhlmdPc'h.</p>
+<p>Now Pachhimduai name has not yet been identified by me.—11. Tambulak, Tamluk.—12.</p>
+<p>Puri, S. E.—6. Bahar. Not identified.— 7 Basal Dewarmar ?</p>
+<p>8. Burang. Tar hid, near Jalesar.—13. Ddvmr slorbhum, vulgo Bdrah.—14. Batmd,</p>
+<p>Is this Stirling’s lloreng ? (p, 187) a misprint, R. for B. ?</p>
+<p>9. Bhijnagar&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>miles west of Balasore.—15. Bain, near the frontier [N. E.]_ of Orisa.</p>
+<p>Bhanjnagar ?— 10. Banju.</p>
+<p>Not identified.—11. Prasuttarn. This is Puri. Not identified.</p>
+<p>Mentioned in Stewart, pp. 99,100.—16. 1laipur.</p>
+<p>Now in</p>
+<p>—12. Clauh’skot.—-South of Puri.—13. Josh, or Jdjpdr.</p>
+<p>The [Skt.] have Parulia.—17. Sibang.</p>
+<p>Sigurd.</p>
+<p>lAf' josh.</p>
+<p>jashn = Jajnapur, [Skt.] ?__14.</p>
+<p>Now</p>
+<p>Mednipur District.—18.</p>
+<p>Still a</p>
+<p>Is this a mistake for parganah in Mednipur.—19. Kd&amp;ijora.</p>
+<p>Still in Mednipur.—20. Kimrak-</p>
+<p>Dak' hin .Dikii.</p>
+<p>15. Serdn. Now Seraen in Puri.—16. Shergarh, in Puri.— pur.</p>
+<p>Still in Mednipur.—21. Kedarkhand. Still a parganah in Mednipur.</p>
+<p>17- ICotdes.</p>
+<p>In Puri.—18. Kafak Bandras. Cuttack.—19. Khatrah. Not —22. Karat</p>
+<p>Still a parganah in Mednipur.—23. Gagndpur.</p>
+<p>Still a</p>
+<p>identified.—20. Mdnikpalm, S. of Chanbisko{. parganah in Mednipdr.—24. Krohi. Gladwin’s Kerowly. Not identified.—</p>
+<p>Sirka'r Kaldtoa D a.ndpa't. 25. Maljhattd.. Still a parganah in Mednipur.—-26. Mednipiir.—27. Ma-</p>
+<p>(Ho names specified.) hakanghaf, or Qutbpur.</p>
+<p>The 22m* name is not known.</p>
+<p>Qutbpur lies in&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-3">
+<p>Dandpat” being given, “ SirkSr” is superfluous. Parganah Shalipur.—28. JTdrdinpdr, or Khandar.</p>
+<p>Mednipur, South.</p>
+<p>Sibka'e RA'jMAHrsnEAU.</p>
+<p>Sirka'r Bhadbak.</p>
+<p>(No names specified.) 1. Barisd. Not identified.—2. JughjuH. A large place in the southern-</p>
+<p>The last two Sirkars belonged to “ Golkonda.” most corner of the Nilgiri State.—3. Haweli Bhadrak with fort Dhimm-&#160;<a class="footnote-backref" href="#fnref:p11-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-4">
+<p>As. Res. XV. p. 165. gar. Known.—4. Suhmo. A large Parganah east of Bhadrak.—5. K/dmdn.</p>
+<p>f Orissa and its Evangelization, p. 16.</p>
+<p>Vide passim, Lassen’s In- Still a parganah.</p>
+<p>It is called Kil’ah Kaima.—6. Kadso.</p>
+<p>Not identified.—</p>
+<p>dische Alterthwmkmde, Vol. I. p. 183 and Dr. Hunter’s Orissa, I. p. 171. Mazkurin, i. e., petty zamindaries, &amp;c.</p>
+<p>J Muller’s Sanskrit Literature, p. 57.</p>
+<p>III. —Sibka'r Katak.</p>
+<p>[Skt.] The inscriptions will be noticed in their proper places under the 1. Al.</p>
+<p>Now called Kil’ah A'l, “ Killa Aul.”—2. Askak</p>
+<p>Not identi-</p>
+<p>head of Khandagiri.&#160;<a class="footnote-backref" href="#fnref:p11-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>In India gente Oretum, mons est Maleus nomine.</p>
+<p>Pliny.</p>
+<p>Hist. Nat.</p>
+<p>[Skt.] Wilson’s Vishnu Purana, p. 180.</p>
+<p>IT As. Besearches, XIV. p. 405. t snrBTWUU WHUirugwjIifrnwrcl fiKV I</p>
+<p>*# Lo ! where awhile the Swans reluctant cower;</p>
+<p>'vnw,ii&lt;rcivw: I</p>
+<p>Das am i’s fields await the coming shower.</p>
+<p>Wilson’s Meghaduta, p. 30.</p>
+<p>Sahtisangama Tantra. E.-says II 179</p>
+<p>t t “The people of the ten forts subsequently multiplied to thirty-six, such [Skt.] Vincent’s Feriplus of the Erythrean Sea, II. p. 475.</p>
+<p>being the import of Chatisgurh, which seems to he the site of Das'arpa.” Wilson.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Journal As Soc. XVI, p. 10.</p>
+<p>Burdwan where there are still some remains of the Paundras in the bastard</p>
+<p>ijSKvfrxVUgfu: I</p>
+<p>Hindu Pans.</p>
+<p>The Tamraliptakas accordingly should occupy the whole of the</p>
+<p>^fvilfTfuu^r W ll</p>
+<p>Howra district and undeterminate portions of Hugli, Midnapur and Burdwan</p>
+<p>Eaghuvansa, IV. S. 38.</p>
+<p>districts.</p>
+<p>The dominion of the latter in the time of the Chinese traveller</p>
+<p>t 'nV O T ta * * * * n *</p>
+<p>ftrcnnnnrrfw I</p>
+<p>comprised an area “ a environ de quatorze A quinze cents li do tour.” “ Ce</p>
+<p>q u *mW</p>
+<p>tomvKto uvvn, „</p>
+<p>est</p>
+<p>sur une baii!’et *’onJ vapar ea? 0 par&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>'Kern’s Vrihat Saiihita p. 29.</p>
+<p>quantite des marchandises rares et pr^cieuses. C est pourquoi les habitants de</p>
+<p>cer°yaume sont en g6n“ral riches et °Pukn‘s ” In f erring' *°su&lt;:h a tract-</p>
+<p>bearings and distances must vary considerably according as the boundary of the</p>
+<p>urv</p>
+<p>province or its capital is intended.</p>
+<p>The capital, which, in the time of Hiouen</p>
+<p>Thsang, had a circumference of 10 lis, was situated on the sea shore—" sur les H The directions pven by Hiouen Thsang are not very precise ; but there</p>
+<p>and bearing in</p>
+<p>how land has accreted near the mouth is „o reason to doubt the identification of Tan-mo-li-ti with modern Tamluk</p>
+<p>it wollld not be presumptuous to suppose that Tamluk formerly The MaMbharala and the Puraqas describe the Tamraliptakas as an aboriginal</p>
+<p>sea.board.</p>
+<p>Indeed it may be with some plausibility questioned if tribe, living to the south o the Paundras and they on then turn lived to the</p>
+<p>Tamluk ^</p>
+<p>eloyon W r e d years ago. south of Chfimp&amp; or Bhagalpur, and Bhima encountered them in this order. This arrangement would make the Paundras occupy Birabhum and parts of</p>
+<p>If St. .Tulien’s Hiouen Thsang, p. 183.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>“ Lo Maifcro de la loi se dirigea au sud-ouest et arriva au royaume de Ou-</p>
+<p>y sont plus gros que dans les autres royaumes; il serait difficile d’enum^reitch’a (Ou&lt;}a). Il y a une centaine de couvents ou l’on cornpte environ dix mille</p>
+<p>les plantes rares et les fleurs renommdes qui y eroissent.</p>
+<p>On ressent en tout religieux qui etudient la loi du grand Vehicule; il y a aussi des hdretiques qui</p>
+<p>temps une douce, ehaleur; les habitants ont des mceurs feroces, une stature ■ frequentent les temples des Devas (Devalayas).</p>
+<p>le s partisans de l’errour et</p>
+<p>dlevfee et le teint noir.</p>
+<p>leur langue est pure et liarmonieuse • elle differe de</p>
+<p>On voit une dizaine de Stoupas batis par de la voritiS demeurent pele-mele.</p>
+<p>celle de 1’ Inde centrals. Ils so livrent a 1’ etude avec une ardeur infatigable et le roi Wou-yeou (A{oka) ou fclatent souvent des prodiges extraordinaires.”</p>
+<p>beaucoup d’ entre eux suivent la loi du Bouddha. 11 y a une centaine de couvents</p>
+<p>St. Julien’s Hiouen Thsang, p. 184.</p>
+<p>l’on compte environ dix mille religieux qui tous dtudient la doctrine du f Ou-tch’a (Ouda, Odra, Orissa, Inde orientale). Si-yu-ki, liv. X. fol. 10 “ Ce</p>
+<p>grand Vehicule (Mahaydna). Il y a eiuquante temples des dieux. Les herdtiques royaume a sept mille li de tour ; la circonfdrence de la capj tale est de viugt li. Le</p>
+<p>habitent pele-mele etc.</p>
+<p>St. Julien’s Hiouen’ Thsang, p. 425. sol est gras et fertile, et les grains viennent en abondance. En general, les fruits</p>
+<p>J God iq History, I. 327.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Professor Wilson is of opinion that “ it is a popular error to. ascribe to</p>
+<p>that S'ankara was not engaged actively in any personal conflict with the S'ankara, the work of persecution : he does not appear at all occupied in that</p>
+<p>followers of the Bauddha schism, we derive from them a very probable conjecture odious task, nor is he engaged in particular controversy with any of the</p>
+<p>as to the situation of the Bauddhas in the time at which M&amp;dhava flourished, Bauddhas : the more prominent objects of his opposition are the Mimdnsakas</p>
+<p>and as he places them no nearer than Kashmir and Khorasan, it appears likely as represented by Madana Mis'ra, with whom he holds a long and rather</p>
+<p>that some period prior to his date was the epoch at which the Bauddha faith acrimonious discussion, and theNaiyayikas, and S'&amp;nkhyas ; and the vulgar sects</p>
+<p>was compelled to retire from its native seat towards those northern regions in of Vaishnavas and S'aivas are alike the objects of his opposition ; he is especially</p>
+<p>which it still prevails.”</p>
+<p>Essays, III. 193. hostile to the latter, and particularly to the Ksipalikas, a class of S'aiva</p>
+<p>f “ The Brahmans rarely attempted to ignore or denounce the traditions of worshippers, who again are his most active enemies, and on one occasion</p>
+<p>any new people with whom they'came in contact; but rather they converted assail his existence.</p>
+<p>such materials into vehicles for the promulgation of their peculiar tenets.”&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>He comes in personal contact with the Bauddhas, indeed, according to</p>
+<p>Wheeler’s History of India, II, p. 419. our authority, in but two instances : the first is a short conference with an</p>
+<p>&#36; The adaptation of Christian theology and forms of worship by the</p>
+<p>Brahmas of Bengal offers an apt parallel in the present day. A'rhata, who advocates the Madhyamika doctrines, or those of a Bauddha sect, and which is held in the Balhika countiy, a region identified by name and</p>
+<p>[Skt.] The 13th of the first part, and the 1st of the second ; extracts from geographical position with the modern Balkh; and the second happens in</p>
+<p>these will be given further on. Kashmir, where amongst the many sects who oppose S'ankara’s access to the</p>
+<p>[Skt.] Patala Khanda, Chapter VII. temple of Sarasvati, a short time before his death, the Bauddhas make their</p>
+<p>*j[ Mahes'vara and Vaishnava Khandas.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-3">
+<p>Uttara Bhaga, chap. XXVI. appearance. Besides the positive conclusion presented by these circumstances wwrw 1 wcw wwfrri Wfisum t Kapila Sanhita, C. II. w firwn «&#160;<a class="footnote-backref" href="#fnref:p15-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>* * * * * m m m v K t r t m i</p>
+<p>Chapter VII. tarera# w * q .v w 'iw m w n ii</p>
+<p>n jw</p>
+<p>Chapter iv. m « it G s iw t sifPtmsmT sreiT sngrw w w w</p>
+<p>w j»n i</p>
+<p>t o Ps</p>
+<p>u Chapter XXI.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Asiatic Kesearches, XIV. and Journal As. Soc., VI.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="errata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ERRATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+</a>
+<a href="part-first.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PART FIRST">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PART FIRST
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,998 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-in-ernet-dli-2015-206753-text/vi-kalidasa.html">
+<link rel="prev" href="the-precursors-of-kalidasa-and-sudraka.html">
+<link rel="next" href="vii-candra-harsa-and-mahendravikramavarman.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. VI. Kalidasa - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-vi-kalidasa" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. VI. Kalidasa
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sanskrit Drama (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatic-elements-in-vedic-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Dramatic Elements in Vedic Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="post-vedic-literature-and-the-origin-of-the-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Post-Vedic Literature and the Origin of the Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-development-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Part II. The Development of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-bhasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. Bhasa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-precursors-of-kalidasa-and-sudraka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Precursors of Kalidasa and Sudraka
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. VI. Kalidasa
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vi-kalidasa.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. VI. Kalidasa
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-vi-kalidasa" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 VI. Kalidasa
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vii-candra-harsa-and-mahendravikramavarman.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. Candra, Harsa, and Mahendravikramavarman
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-bhavabhuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII. Bhavabhuti
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajasekhara-their-murari-predecessors-and-successors.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Rajasekhara, Their Murari, Predecessors and Successors
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-decline-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Decline of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="characteristics-and-the-achievement-of-the-sanskrit-drama.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Characteristics and the Achievement of the Sanskrit Drama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-the-theory-of-the-dramatic-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XIII. The Theory of the Dramatic Art
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-the-indian-theatre.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XIV. The Indian Theatre
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+English Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Sanskrit Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-vi-kalidasa" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 VI. Kalidasa
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-vi-kalidasa">Chapter 6: VI. Kalidasa<a class="headerlink" href="#chapter-6-vi-kalidasa" title="Permanent link">&para;</a></h1>
+<h2 id="61-vi-kalidasa">6.1 VI. Kalidasa<a class="headerlink" href="#61-vi-kalidasa" title="Permanent link">&para;</a></h2>
+<p>in the case of Shakespeare not is unfortunate, though as surprising, that we know practically nothing of the life and age of KalidSsa save what we can infer from his works and from the</p>
+<p>There are indeed stories ^ general history of Sanskrit literature. of his ignorance in youth, until he was given poetic power by the grace of Kali, whence his strange style of Kalidasa, slave of Kali, which is not one prima facie to be expected in the case of a poet who shows throughout his work the finest flower of Brahmanical worthless, and late and equally</p>
+<p>But tales are these culture. without value is the fiction that he was a contemporary of King the eleventh century a.d. Bhoja of Dhara in the first half of been tale which has to a value, however, attaches little deemed of greater value, the alleged death of Kalidasa in Ceylon courtesan, and there by the hand of a when on a visit friend Kumaradasa, discovery of his murder by identified his with the king of that name of the early part of the sixth century is very late, unsup-</p>
+<p>I showed tradition, as</p>
+<p>1901, ported by the earliest evidence, and totally without value.®</p>
+<p>The most prevalent tradition makes Kalidasa a contemporary of Vikramaditya, and treats him as one of the nine jewels of that</p>
+<p>Doubtless the king meant by the tradimonarch’s entourage. tion, which is late and of uncertain provenance, is the Vikramaditya whose name is associated with the era of 57 B.C. and who</p>
+<p>Whatever truth there is credited with a victory over the Qakas. may be in the legend, and in this regard we have nothing but is not the slightest reason to accept so early conjecture,® there it has now no serious supporter outside a date for Kalidasa, and</p>
+<p>Fergusson’s suggestion* that the era of<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">1</a></sup><sup id="fnref:p142-2"><a class="footnote-ref" href="#fn:p142-2">2</a></sup><sup id="fnref:p142-3"><a class="footnote-ref" href="#fn:p142-3">3</a></sup></p>
+<p>real victory over Hunas in a.d, 544, the 57 B.c. was based on a reckoning being antedated 600 years, Max Muller^ adopted the view that Kalidasa flourished about period, a suggestion that which was supported by the fact that Varahamihira, also a jewel, certainly belongs to that century, and others of the jewels might difficulty be assigned to the same period. without great it rested on Fergusson’s hypothesis has been theoiy in so far as definitely demolished by conclusive proof of the existence of the era, as that of the Malavas, before A.D. 544, but the date has</p>
+<p>Thus Dr. Hoernle ^ found been supported on other grounds. most probable that the victor who was meant by Vikrarnaditya in tradition was the king Yagodharman, conqueror of the Hunas, at one time supported by the same view was and</p>
+<p>Professor Pathak,® who laid stress on the fact that Kalidasa in his account of the Digvijaya, or tour of conquest of the earth, of the ancient prince Raghu</p>
+<p>Hunas, and the Raghtivanqa^ refers apparently locates them in Kashmir, because he mentions the saffron which grows only in Kashmir. An earlier date, to bring Kalidasa under the Guptas, has been favoured by other authorities, who have found that the reference to a conquest of the Hunas must be held to be allusion to a contemporary event.</p>
+<p>is attained on second thoughts</p>
+<p>This date by Professor Pathak,® who places the Hunas on the Oxus on this view, and his poem holds</p>
+<p>Kalidasa wrote that shortly after A.D. 450, the date of the first establishment of their empire in the Oxus valley, but before their first defeat by Skandagupta, which took place before A, D. 455, when they were in the still Oxus valley and were considered the most invincible warriors of</p>
+<p>On the other hand, Monmohan Chakravarti,® who conthe age. verted</p>
+<p>Professor</p>
+<p>Pathak the contemporaneity belief Kalidasa with the Guptas, places the date at between A. D. 480 and 490, on the theory that the Hunas were in Kalid^a’s time in Kashmir.</p>
+<p>The whole argument, however, appears fallacious Raghu is represented as conquering the Persians, and there is no<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">4</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">5</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">6</a></sup><sup id="fnref:p143-4"><a class="footnote-ref" href="#fn:p143-4">7</a></sup></p>
+<p>manifestly we have no contemporary ground for this allegation is natural in a Brahmaniserious historical reminiscences, but, as cal poet, a reference of the type of the epic which knows perfectly</p>
+<p>The exact identity of the Hunas of the epic is well the Hunas.</p>
+<p>; as the name had penetrated to the western world by immaterial is no the second century A.D.</p>
+<p>if not conceivable earlier, there reason for assuming that it could not have reached</p>
+<p>India long before the fifth or sixth centuries A. Other evidence is scanty.</p>
+<p>Mallinatha, as is notorious, finds in verse 14 of the Meghaduta a reference to a poet Nicula, a friend of Kalidasa, and an enemy Dignaga;</p>
+<p>latter would be the logician, and, assuming famous Buddhist his date that fifth century A.D.,we have an argument for placing Kalidasa in</p>
+<p>But the difficulties of this arguthe fifth or sixth century a.d. ment are insurmountable.</p>
+<p>is extremely</p>
+<p>In the place, first difficult to accept the alleged reference to Nicula, who is other-</p>
+<p>; why a Buddhist wise a mere name, and to Dignaga logician have attacked a poet does especially should not appear,</p>
+<p>Nor is the double every other record conflict lost.</p>
+<p>in Kalidasa’s manner such efforts are little in ettiendre at all harmony with Kalidasa’s age, while later they are precisely what is admitted, and are naturally seen by the commentators where not not really intended.</p>
+<p>that the allusion is significant noted by Vallabhadeva, and it first occurs in Daksinavarta that</p>
+<p>{^. A.D. 1200) and Mallinatha (fourteenth century), many Natha</p>
+<p>Even, latest date assignable to Kalidasa.</p>
+<p>after the centuries however, if the reference were real, the date of Dignaga can no fifth century A.D., or with longer be placed confidently in</p>
+<p>On the contrary, there is other authorities in the sixth century. a good deal of evidence which suggests that A.D. 400 is as late as he can properly be placed.^ little can any conclusion be derived from the allusion Vamana to a son of Candragupta in connexion with Vasubandhu, which has led to varied efforts at identification, based largely on it is far more</p>
+<p>But the fifth century as the date of Vasubandhu.<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">8</a></sup><sup id="fnref:p144-2"><a class="footnote-ref" href="#fn:p144-2">9</a></sup> probable that Vasubandhu dates from the early part of the fourth century, and nothing can be derived hence to aid in determining the period of Kalidasa.^ More solid evidence must be sought in the astronomical or astrological data which are found in Kalidasa,</p>
+<p>Professor Jacobi has seen in the equalization of the midday with the sixth KSla in the Vikramcrvagl a proof of Kalidasa’s having lived in the period immediately subsequent to the introduction from west of the system of reckoning for ordinary purposes the day by 14 Horas, Kala being evidently used as HorS.</p>
+<p>The passage has been interpreted by Huth as referring to a sixteenfold division, and the argument to be derived from is not established, but Huth, on the other hand, manifestly errs by making KalidSsa posterior to Aryabhata (A. D. 499) on the score that in the Ragkuvahga he refers to eclipses as caused by the shadow of the earth, the reference being plainly to the old doctrine of the spots on the moon.</p>
+<p>that Kalidasa is, however, probable in the Vikramorvagt refers to the figure lion zodiac, borrowed from the west, and is certain that he was familiar with the system of judicial astrology, which India owes to the west, for he alludes both in the Raghuvahga and the Kumdrasambhava planets, and above to the influence of the all uses technical terms like ucca and even jdmitray borrowed from Greece. A date not probably prior to A.D. 350 by such indicated passages.^ Similar evidence can be derived from Kalidasa’s Prakrit, which his Mahais plainly more advanced than that of Bhasa, while rastrl can be placed with reasonable assurance after that of the earlier Maharastrl lyric, which may have flourished in the third and the Aihole earlier than fourth centuries a.d.</p>
+<p>also where</p>
+<p>Ba^a than inscription celebrated,</p>
+<p>634, (a.d. 620), and above all than Vatsabhatti’s Mandasor Prafasti of</p>
+<p>It is, therefore, most probable that he flourished under A.D. 473. Candragupta II of UjjayinI, who ruled up to about A.D. 413 with the style of Vikramaditya, which is perhaps alluded to<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">10</a></sup></p>
+<p>title may the Kiimarasambhavd name</p>
+<p>Vikramorvagl, while well hint a compliment on the birth of young KumSragupta, his marked</p>
+<p>The Malavikagnimiira with and its son successor.^ insistence on the horse sacrifice of the drama seems to suggest a period in Kalidasa’s early activity when the memory of the first for long performed by an</p>
+<p>Indian king, that of horse sacrifice</p>
+<p>Moreover the poems Samudragupta, was fresh in men’s minds. of Kalidasa are essentially those of the Gupta period, when the Brahmanical and Indian tendencies of the dynasty were in full attack was for the time strength and the menace of foreign evanescent.</p>
+<p>Three Dramas of Kalidasa first dramatic is unquestionably the The Mdlavikagftimitra^ to excuse his in the prologue he seeks work* presumption of presenting a new play when tried favourites such as Bhasa, Saumilla, and the Kaviputras exist, and in the Vikramorvafi also he shows some diffidence, which has disappeared in</p>
+<p>The great merits of the poet are far less clearly the gdkuntald. exhibited here than in his other plays, but the identity of authorship is unquestionable, and was long ago proved by Weber against the doubts of Wilson. The play, performed at a spring festival, probably at UjjayinI, is a Nataka in five Acts, and depicts a love drama of the type seen already in Bhasa’s plays -on the theme of Udayana.</p>
+<p>is a Vidarbha princess, who is destined as the heroine Malavika however,</p>
+<p>MSdhavasena, of Agnimitra her brother, bride captured by his cousin Yajfiasena; she escapes and seeks Agnimitra, but en route to his capital in Vidi9a her escort is attacked<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">11</a></sup><sup id="fnref:p146-2"><a class="footnote-ref" href="#fn:p146-2">12</a></sup><sup id="fnref:p146-3"><a class="footnote-ref" href="#fn:p146-3">13</a></sup> by foresters, perhaps by order of the rival Vidarbha prince she</p>
+<p>VidifS, where again, however, and she escapes reaches finds refuge in the home of the queen Dharini, who has her trained in</p>
+<p>The king happens to see a picture in which the art of dancing.</p>
+<p>To arrange an intershe is depicted, and falls in love with her. view is not easy, but Gautama, his Vidusaka, provokes a quarrel between two masters of the dance, who have recourse to the king to decide the issue of superiority.</p>
+<p>turn refers the</p>
+<p>KaufikI, who the nun reality a matter partisan Malavika, who had been in her charge and that of her brother, who was killed when the escort was dispersed.</p>
+<p>She bids the</p>
+<p>Ganadasa each pupil; masters produce best brings out his singing and dancing Malavika, whose all, while her delight ravishes the king more than</p>
+<p>She beauty ever.</p>
+<p>is victorious. In Act whither comes changes park, scene MalavikS at the bidding of Dharini to make the A9oka blossom, belief, by the touch of her foot. according to the ancient king hidden with the Vidusaka behind a thicket watches her, but</p>
+<p>Iravati, the younger of Agnimitra*s queens, who is so also does</p>
+<p>The king suspicious and jealous of any rival in the king's love. overhears Malavika s conversation with her friend, and realizes</p>
+<p>; he comes forth and embraces her, but is shared that his love springs out of her hiding-place and insults the king. Iravati Dharini has Malavika confined to prevent any farther develop-</p>
+<p>The Vidusaka, however, proves equal to ment of the intrigue. the occasion with the aid of KaugikT</p>
+<p>; he declares himself bitten by a snake</p>
+<p>; the only remedy proves to require the use of a stone ring, which purpose, but queen's is accorded for that employed the more useful end of securing the release of for Malavika, and the meeting of the lovers, which Iravati, who has</p>
+<p>The king's excellent grounds for her vigilance, again disturbs.</p>
+<p>is fortunately mitigated by the necessity of his embarrassment princess VasulaksmI, whom going to the rescue of the little</p>
+<p>Act V cuts the knot by the advent a monkey has frightened.</p>
+<p>envoys come bearing the of two unexpected pieces of news;</p>
+<p>the prince of Vidarbha and conveying report of victory over captives ; two young girls introduced before the queen as singers recognize both Kau9ikl and their princess Malavika among the attendants, and silence on queen's</p>
+<p>Kau9iki her explains princess's identity by obedience to a prophecy.</p>
+<p>Further, Pusyamitra, Agnimitra s father, sends victory from tidings north ; the son of DharinI, Vasumitra, has defeated the Yavanas on the bank of the Indus, while guarding the sacrificial horse, which by ancient law is let loose to roam for a year unfettered before a king can perform rightfully the horse sacrifice, which marks him emperor.</p>
+<p>Dharini already owes</p>
+<p>Malavika guerdon for her service in causing the Afoka plant to blossom delighted by the news of her success, she gladly son’s gives Agnimitra authority to marry Malavika, Iravatl begs her pardon, and all ends in happiness. Pusyamitra, Agnimitra, and Vasumitra are clearly taken from the dynasty of the Qungas, formed by the first through deposition of the last Maurya in 178 B.C.^</p>
+<p>Contact with Yavanas in his time is recorded and the horse sacrifice is doubtless tradiit may reflect the sacrifice of Samudragupta, tional, but equally most of the early Gupta event striking histoiy, since asserted the imperial sway of the family.</p>
+<p>rest of the play is based on the normal model. The Vikramorvagl^ by many reckoned as the last work ^ drama of Kalidasa, seems rather to in the interval between fall the youthful Mdlavikdgnimitra and the mature perfection of the</p>
+<p>The theme is that of the love of Pururavas, a king, Qakuniald.</p>
+<p>or heavenly nymph. and</p>
+<p>Urva^i, an Apsaras, prologue, which has been unjustly suspected of being proof of the incomis followed by pleteness and therefore later date of the drama, screams of the nymphs from whom Urva^I on her return from torn away by a demon Kailasa has been</p>
+<p>; the king hastens to first to her friends, and her aid, recovers her, and restores her to the Gandharva king, but not before both have then fallen a servant of the queen desperately entr’acte love.</p>
+<p>cleverly from the Vidusaka secret of the change extracts</p>
+<p>The king which has come over the king, his love for Urva9l.</p>
+<p>the Vidusaka himself then appears conversation with ^ For the history, see CHI.</p>
+<p>i. 519 f.<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">14</a></sup></p>
+<p>love, to meet with scant sympathy; Urva5l and a declares his air, and UrvafI drops a friend appear in the letter written on birch bark breathing her love it and gives</p>
+<p>; the king reads it to the Vidusaka; Urva9l’s friend appears, and finally Urva^i herself, but after a brief exchange of love passages Urvaf!</p>
+<p>is recalled to in a drama produced by Bharata. play a part in heaven message, unluckily, falls into the queen’s hands, and she refuses to be appeased by Pururavas’s attempts to soothe her.</p>
+<p>In the</p>
+<p>II we learn from a conversation between enti*’acte before Act two pupils of Bharata that Urva9l was so deeply in love that she played badly her part in the piece on Laksmi’s wedding</p>
+<p>; asked whom she loved, she answered</p>
+<p>Pururavas instead of Purusottama, Visnu’s name, and Bharata cursed her</p>
+<p>; but Indra intervened and gave her leave to dwell on earth with her love until he had seen the face of her child.</p>
+<p>The Act that follows shows the king, anxious to please the queen, engaged with her in celebrating the festival of the moon’s union with RohinI ; Urva9i and her friend, in disguise and unseen by the king in a fairy mist, watch fills the nymph with anguish, though his courtesy which</p>
+<p>To her joy she her friend assures her that it is mere courtesy. finds that the queen has decided to be reconciled, and to permit the king the enjoyment of his beloved</p>
+<p>; pressed to stay with the king, she refuses, and Urva9l joins Pururavas, her friend leaving her, bidding Pururavas to care for her so that she may not miss her friends in the sky. The prelude to Act IV the nymphs tells us of misfortune who mourn by the sea her absence that, angry at her learn husband for some trivial cause, she had entered grove of Kumara, forbidden to women, and been turned into a creeper* distraction ^ the king seeks for her ; he deems the cloud a demon which has stolen her away, demands of the peacock, the cuckoo, the flamingo, the bee, the elephant, the boar, the antelope what has become of her ; he deems her transformed into the stream, whose waves are the movements of her eyebrows while the rows of birds in its waters are her girdle</p>
+<p>; he dances, sings, cries, faints in his madness, or deems the echo to be answering<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">15</a></sup> him. until a voice from heaven tells him of a magic stone, armed with which he grasps a creeper which in his embrace turns into Urva^T. From lyric height the drama declines in Act V.</p>
+<p>this king and his beloved are back in his capital ; the moon festival is being celebrated, but the magic stone is stolen by a vulture, which, however, falls pierced by the arrow of a youthful archer arrow bears the inscription, ‘the arrow of Ayus, son</p>
+<p>The king had known nothing of the Urva9l and Pururavas’. child, but, while he is amazed, a woman comes from a hermitage with a gallant boy, who, educated in the duties of his warrior caste, has by his slaying the bird violated the rule of the hermiis now returned tage and</p>
+<p>Urva^i, summoned, his mother. admits her parentage, but, while Pururavas is glad, she weeps to think of their severance, now inevitable, since he has seen his</p>
+<p>But, while Pururavas is ready to abandon the realm to the son. boy and retire to the forest grief, Narada comes with a message of good tidings is raging between the gods and</p>
+<p>; a battle the demons</p>
+<p>; Pururavas’s arms will be necessary, and in reward he may have Urva^i’s society for his life. The play has come down in two recensions, one preserved in and commented on by Bengali and Devanagarl manuscripts</p>
+<p>1656, and</p>
+<p>South Ranganatha</p>
+<p>Indian other manuscripts, commented on by Katayavcma, minister of the Reddi prince, Kumaragiri of Kondavidu about A.D. 1400. most important among many that differences fact series of Apabhran^a Act IV the northern manuscripts give a verses, with directions as to the mode of singing and accompanying them, which are ignored in the southern manuscripts. northern text calls the play a Trotaka, apparently from the dance which accompanied the verses, the southern a Nataka which it in against the authenticity of the arguments essentials that of the fact theorists, verses are partly silence the existence in Kalidasa’s time of Apabhrahga of the type found is sometimes a degree is more than that there dubious,^ discrepancy between the verses and the prose of the drama, and that in the many imitations of the scene {MalafiPtddhava, Act IX, Bdlaramayana, Act V, Prasannardghava, Act VI, and Mahand-<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">16</a></sup> taka^ Act IV) there are no similar verses.</p>
+<p>These reasons are on the whole conclusive, and the problematic fact that the Prakrit of the northern recension is better is not of importance. The Qakuntald ^ certainly represents the perfection of Kalidasa’s art, and may justly be assumed to belong to his latest period of work. The prologue with his usual skill leads us up to the picture of the king in swift pursuit of an antelope entering the outskirts warned of the sacred character of the spot, of the hermitage; the king alights from his chariot and decides to pay his respects to the holy man whose hermitage it is</p>
+<p>; he is absent, but ^akuntala,</p>
+<p>; pursued by a bee is there with her friends his foster-daughter, she calls for help</p>
+<p>; they reply that Duhsanta the king should aid as the hermitage is under his protection, and the king gallantly</p>
+<p>From the maidens he elicits the tale of comes forward to help.</p>
+<p>; she is daughter of Vi9vamitra and Menaka, (Jakuntala’s birth and is being reared not for the religious life but for marriage to some worthy and maiden king one.</p>
+<p>loves begins to reciprocate his affection, when the news that a wild elephant is menacing the hermitage takes him away.</p>
+<p>Act</p>
+<p>II reveals his Vidusaka groaning over the toils of the king’s hunting.</p>
+<p>But the king gives order for the hunt to end, not to please the Vidusaka but for (Jakuntala’s sake, and, while he recounts his feelings to unsympathetic receives with keen his friend, satisfaction request of the young hermits to protect the hermitage against</p>
+<p>The Vidusaka he gets rid of by sending the attacks of demons. him back to the capital to take part in a festival there, assuring him, in order to prevent domestic trouble, that his remarks about Qakuntala were not serious.</p>
+<p>entr’acte before Act III a young Brahmin praises the deeds of Duhsanta, and we learn that Qakuntala is unwell, and her maidens are troubled regarding her Slate, as she is the very life breath of Kanva.</p>
+<p>The Act itself depicts Qakuntala with her maidens ; she is deeply in love and writes a letter at their suggestion</p>
+<p>\: the king who has overheard all comes on the scene and a dialogue follows, in which both the king and the maiden express their feelings ; the scene is<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">17</a></sup> ended by of the nun GautamI arrival fetch away her</p>
+<p>The entr acte that follows tells us from the conversation charge. of Priyarhvada and Anasuya, Qakuntala’s dear friends, that the king after his marriage with Qakuntala has departed and seems to have forgotten her</p>
+<p>; while Kanva is about to return and know^ affair. A loud cry interrupts them nothing of the ijakuntala in her love-sickness has failed to pay due respect to the harsh ascetic Durvasas, who has come to visit the hermitage : he curses her, and all the entreaties of her friends succeed in no more than mitigating the harshness of his curse</p>
+<p>; she will be forgotten by her husband, not indeed for ever, but until she presents to him ring he gave her in token of their union.</p>
+<p>curse</p>
+<p>; the whole action of the play depends on it.</p>
+<p>The Act essential itself tells us that the difficulty regarding Kanva has been solved a voice from the sky has informed him at the moment of his return of the marriage and Qakuntala’s approaching maternity. He has</p>
+<p>Then to send her under escort to the king.</p>
+<p>decided follows a scene of intense pathos;</p>
+<p>the aged hermit unwillingly parts with his beloved foster-daughter, with words of advice for life, and Qakuntala her future is desolated to leave him, her friends, and all that she has loved at the hermitage. Act V shows us the king in his court, overwhelmed with the duties of office, for Kalidasa takes care to show us Duhsanta as</p>
+<p>News the great and good monarch.</p>
+<p>is brought that hermits with women desire an interview, while a song in which is heard the queen Hahsavati laments the king’s faithlessness to her king dispatches the Vidusaka to solace her, and receives in state</p>
+<p>They bring him his wife, but, under the malign the hermits. influence of the curse, he does not recognize her and cannot</p>
+<p>The hermits reprove him, and insist on leaving her, receive her.</p>
+<p>is by her refusing her the right to go with them, since her duty</p>
+<p>The king’s priest is willing to give her the safety husband’s side. of his house till the babe be born, but a figure of light in female shape appears and bears Qakuntala away, leaving the king still entr’acte which filled with wonder.</p>
+<p>In the unrecognizing, but mishandle policemen element contributed; follows vital a fisherman accused of theft of a royal ring found in a fish which</p>
+<p>Qakuntala had ring which caught</p>
+<p>Duhsanta’s has</p>
+<p>The Act that follows tells us of the dropped while bathing. recognition by the king of the wrong unwittingly done and</p>
+<p>; he seeks to console himself with hei grief at the loss of his wife portrait, when he is interrupted by a lady of the harem, and then by the minister, who obtains from him the decision of a law case involving the right of succession</p>
+<p>; the episode reminds the king</p>
+<p>From his despair the king is awakened by of his childlessness.</p>
+<p>the Vidusaka who has been roughly handled screams of by Matali, Indra’s charioteer, as an effective means of bringing the king back to the realization that there are duties superior to</p>
+<p>The gods need his aid for battle.</p>
+<p>In Act VII private feeling. Duhsanta is revealed victorious, and travelling with Matali in a divine car high through the air to Hemakuta, where dwells in the of supreme place bliss the seer Marica and</p>
+<p>Here his wife. the king sees a gallant boy playfully pulling about a young lion to the terror of two maidens who accompany him in the dress of the hermitage ; they ask the king to intervene with the child in the cub's interest, and the king feels a pang as he thinks of his</p>
+<p>To his amazement he learns that this is no hermit's sonlessness. son, but his own ; Qakuntala is revealed to him in the dress of an ascetic, and Marica crowns their happiness by making it clear to Qakuntala that her husband was guiltless of the sorrow inflicted upon her. A drama so popular has naturally enough failed to come down</p>
+<p>Four are normally distinguished, to us in a single recension.^ Bengali, Devanagarl, Ka9mlri, and South</p>
+<p>Indian, while a fifth may also be traced.</p>
+<p>reality, two main</p>
+<p>There are, however, in recensions, the Bengali, with 2,21 stanzas, as fixed by the commentators Qankara and Candra5ekhara, and the Devanagarl, with 194 stanzas, of Raghavabhatta ; the Ka9mlrl, which supplies an entr’acte to Act VII, is in the main an eclectic combination of these two representatives of North Indian texts, and the South</p>
+<p>Abhirama and Indian</p>
+<p>Devanagarl akin closely Katayavema among others have commented on it.</p>
+<p>The evidence stress on the more of superior merit is conflicting</p>
+<p>; Pischel ® laid correct Prakrit of the Bengali and the fact that some readings in ^ Konow, ID., pp. 67 f,;</p>
+<p>B. K. Thakore,</p>
+<p>Hari Chand, Kalidasa^ pp. 243 The Text of the kakmitdld (ipia) ; Windisch, Sansk, PhiL pp. 344 f.<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">18</a></sup> the Devanagarl are best explained</p>
+<p>Bengali glosses text, while Levi^ proved that Harsa and Rajagekhara knew the</p>
+<p>On the other hand, Weber ^ Bengali recension in some shape. contended priority of the Devanagarl;</p>
+<p>certainly some for the readings there are better, and some of the Bengali stanzas are</p>
+<p>Unless we adopt mere repetitions of others found in both texts. the not very plausible view of Bollensen that the Devanagarl version is the acting edition of the play revised for representation, we must hold that neither recension is of conclusive value it may merely argument from the Prakrit is not conclusive, for rest on the superior knowledge of the copyists from whom the Bengali original ultimately issued.^</p>
+<p>Kalidasas Dramatic Art The order of plays here adopted is in precise harmony with the development in a harmonious manner of Kalidasa’s dramatic</p>
+<p>The Mdlavikdgniniiira is essentially a work of youthful proart. mise and some achievement the theme is one less banal probably it became later when every Natika was in Kalidasa’s time than based on an analogous plot, and there is some skill in the manner</p>
+<p>; the Vidusaka’s strategems to in which the events are interlaced sight of his beloved are amusing, and, his master the secure though Agnimitra appears mainly as a love-sick hero, the reports kingly battles and victories reminds us adequately his</p>
+<p>The most effective characterizafunctions and high importance.</p>
+<p>and two</p>
+<p>DharinI queens, however, reserved for tion, Iravatl : the grace and dignity, and finally the magnanimity of for anger, are off effectively the former, despite just cause set against the passionate impetuosity of the latter, which leads her to constant eavesdropping, and to an outbreak against the king,</p>
+<p>The heroine is herself but and rank rights. forgetful his faintly presented, but her friend Kau9ikl, who has been driven is a noble series of misfortunes to enter the religious by a life,</p>
+<p>The erotic passages in Act III m the recension must</p>
+<p>Bengali<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">19</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">20</a></sup><sup id="fnref:p154-3"><a class="footnote-ref" href="#fn:p154-3">21</a></sup></p>
+<p>; she comforts and distracts the mind of DharinI figure</p>
+<p>; she an authority on the dance and on the cure for snake bite, and alone among the women she speaks Sanskrit</p>
+<p>The Vidusaka an essential element in the drama, and he plays rather the part of a friend and confidant of the king than his jester; without his aid Agnimitra would have languished vain skilled for his</p>
+<p>But on the other hand he contributes comparatively inamorata. little to the comic side of the drama.</p>
+<p>Vikramorvagt Kalidasa shows a marked advance In the</p>
+<p>We have no precise information of the source he imagination.</p>
+<p>in an obscure form followed</p>
+<p>; the story it occurs in the old, Rgveda^ and is degraded to sacrificial application in the Qatapatha Brdhmana;</p>
+<p>it is also found in a number of Puranas, and in the Matsya ^ there is a fairly close parallel to Kalidasa's version, for the motif of the nymph’s transformation into a creeper, instead of a swan, is already present, Pururavas’s mad search for her known as well as his rescue of her from a demon. The passionate and undisciplined love of Urvagi is happily displayed, but somewhat too far removed from normal life to charm</p>
+<p>; her magic power to watch her lover unseen and to overhear his conversation is as unnatural as the singular lack of maternal affection which induces her to abandon forthwith her child rather than lose her husband ; her love is selfish ; she forgets her duty of respect to the gods in her dramatic act, and her transformation is the direct</p>
+<p>The hero sinks to a diminuoutcome of a fit of insane jealousy.</p>
+<p>in the extreme as five stature beside her, and, effective his passionate</p>
+<p>Act and despair lack his self-restraint</p>
+<p>The minor characters are is obvious and distasteful. manliness handled with comparative lack of success the incident of the boy Ayus is forced, and the ending of the drama ineffective and</p>
+<p>The Vidusaka, however, introduces an element of comedy flat. in the stupidity by which he allows himself to be cheated out of the name and which permits</p>
+<p>Urva9i, clumsiness nymph’s letter to</p>
+<p>The latter, fall into the hands of the queen. Au9man, is a dignified and more attractive figure than the nymph ^ XXXV ; Vistm^ iv. 6 ; Bhagavata, ix. 14; Pischel and Geldner, Fed, Stud, i 243 ff. V. Schroeder, Myiterium und Mimus^ pp. 242 ff.</p>
+<p>A. Gawrodski {Les sources de quelques drames indiem^ comparing popular<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">22</a></sup> like Agnimitra in his scene with Iravatl, Pururavas cuts a sorry figure beside her, seeing how just cause she had to be vexed at his lack of faith and candour towards hen In the Qakuntald Kalidasa handles again with far more perfect art many of the incidents found</p>
+<p>He does in his earlier drama. not hesitate to repeat himself; we have first and third in the Acts the pretty idea of the king in concealment hearing the confidential talk of the heroine and her friends</p>
+<p>; the same motif is found in Act III of the Mdlavikdgfihnitra,</p>
+<p>Like Urva9T,Qakuntala, when she leaves the king, makes a pretext—her foot pricked by a thorn and her tunic caught by a branch—to delay her going in the same way both express their love by letters</p>
+<p>; the snatching by a bird of the magic stone in the Vikramorvaql is paralleled in Act VI</p>
+<p>; Ayus has a by Matali*s seizure the Vidusaka peacock to play with, as the little Bharata a lion, but in each case the comparison all to the good of the Qakiintald. same maturity is seen in the changes made in the narrative of the Mahdhhdrata</p>
+<p>The stoiy which the poet had before him. there is plain and simple ; the king arrives at the hermitage maiden recounts to him her ancestry without false shame proposes marriage she argues, and, on being satisfied of the legality of a secret union, agrees on the understanding that her</p>
+<p>The king shall be made heir apparent.</p>
+<p>goes away; son child grows up, until at the due season the mother, accompanied by hermits, takes him to court ; the hermits leave her, but she is undaunted when the king out of policy refuses to recognize her taunts him with her higher she threatens him with death and finally, a divine voice bids the king consecrate the child, birth; and he explains that his action was due solely in order to have it</p>
+<p>This simple made plain that the child was the rightful prince.</p>
+<p>; the shy heroine would not dream of telling tale is transformed</p>
+<p>; her maidens even are too modest to do more than her birth</p>
+<p>^akuntala's hint, and leave the experienced king to guess the rest,</p>
+<p>; her marriage and its dawning love is depicted with perfect skill absurd touches.</p>
+<p>king’s with sequel alluded delicate</p>
+<p>; a curse produces it, and for that curse conduct is now explained for she allowed her Qakuntala was not without responsibility,</p>
+<p>319 Q impossible;</p>
+<p>(GIL., priority denial</p>
+<p>Winternitz^s Gawro^ki, Les sources de quelqtus dramts tndtens, pp. 40, 91. love to make her forgetful of the essential duty of hospitality and reverence to the stranger and</p>
+<p>Before the king she saint. utters no threat but behaves with perfect dignity, stunned as she</p>
+<p>The king is by his repudiation of their love.</p>
+<p>is a worthy hero, whose devotion to his public duties and heroism are insisted on, and who deserves by reason of his unselfishness to be reunited</p>
+<p>His love for his son is charmingly depicted, and, with his wife. accepting as an Indian must do the validity of the curse,^ his conduct is not that he despises the lovely is irreproachable; maiden that he of virtue and her, but as’ a repulses pattern morality he cannot accept as his wife one of whom he knows</p>
+<p>Qakuntala s own love for him is purified by her suffernothing. ing, and, when she is no longer a finally united to him, she girl, but one who has suffered tribulation of spirit mere loving and gained in depth and beauty of nature.</p>
+<p>models other characters are presentation, skilful Kalidasa here shakes himself free from the error of presenting any other woman</p>
+<p>; Duhsanta in competition with Qakuntala much married, but though Hahsavatl deplores his faithlessness he does not meet her, and, when Vasumatl enters in Act VI, the is saved by the entiy of the minister to ask the king to effect</p>
+<p>The Vidusaka, who would have ruined decide a point of law.</p>
+<p>is cleverly dismissed on other business in Act II, the love idyll, while he serves the more useful end of introducing comic relief to rouse the king from his own terrifies him Matali playfully</p>
+<p>Kanva is a delightful figure, the ascetic, without child, sorrows, who lavishes on his adopted daughter all the wealth of his deep affection, and who sends her to her husband with words of tender pride and advice;</p>
+<p>brilliantly contrasted with fierce of Durvasas who curses Qakuntala is no more anger for what than a girlish fault, and the solemn majesty of Marica, who, though married, has abandoned earthly thoughts and enjoys the all happiness of release, while yet contemplating the affairs of the world and set them intervening order with purely dis-</p>
+<p>The companions interested of the heroine painted zeal.</p>
+<p>are with delicate taste;</p>
+<p>both are devoted body and soul their but Anasuya serious and mistress,</p>
+<p>Priyarhvada sensible; ^ The absurd silence as to Malavika’s origin in the Malavikagnimitra is rendered acceptable by belief in prophecy. talkative and gay.</p>
+<p>There is a contrast between the two hermits who take Qakuntala to the court</p>
+<p>; Qarhgarava shows the pride and rebukes king and hauteur severely his calling, is calm and restrained and admonishes him Qaradvata lieu. Equally successful is the delineation of the police officers, whose unjust and overbearing conduct to the fisherman represents the spirit of Indian police from the first appearance in history. supernatural, which is in excess in the Vikramorvaql^ is reduced to modest dimensions, and intervenes hardly at in the play, all until we come to the last Act, where the theory permits and even demands introduced, and should be that marvellous fit place for the reunion of two lovers celestial hermitage is a</p>
+<p>The episode of the ring whose loss severed by so hard a fate. prevents the immediate recognition of the heroine is effectively conceived and woven into the plot.</p>
+<p>the emotions of love, from the Kalidasa excels in depicting first suggestion in an innocent mind to the perfection of passion</p>
+<p>Act expert pathos of the hardly fourth less is a model of tender sorrow, and the loving kindness Qakuntala with which even the beloved one take farewell of their trees contrasts with the immediate harsh reception which awaits her</p>
+<p>Kalidasa here, as in the fourth Act of the at the royal court. Vikramorvagt and in the garden scenes of the Mdlavikagnimitra^ displays admirably his love for nature and his power of description of all the stock elements of Indian scenery, the mango, the Bimba fruit, the A9oka, the lotus, and his delicate appreciation</p>
+<p>In the last Act of the Qakuntala of the animal world of India. also we have the graceful picture of the appearance of the earth viewed in perspective from the celestial car of Matali. The humour of the Vidusaka is never coarse his fondness for cakes and sugar suggest themselves to him is admitted food when the hero admires the moon or is sick of love ; heroics he</p>
+<p>\: the king is summarily compared to a thief in his dislike despises latter who should imitate discovery;</p>
+<p>if caught, for</p>
+<p>Or again, explains that he was learning the art of wall breaking. he is in his contempt for the ladies of his harem like one sated of</p>
+<p>Malavika tamarind. sweet and dates desiring bitter</p>
+<p>; she is like a cuckoo caught by a cat when summarily treated is no more respectful Dharini places her in confinement, but he of himself, for, seized by Matali, he treats himself as a mouse</p>
+<p>Best of all is his description* in Act mortal fear of a cat.</p>
+<p>1 1 of the miseries brought on him by Duhsanta’s hunting</p>
+<p>; the Brahmins were no admirers of the sport, though they had to acquiesce in it in kings, and the Vidusaka’s picture is vivid in the extreme.</p>
+<p>range of Kalidasa’s technical knowledge is apparent of the dance and song to off his dramas; his skilled use set the Mdlavzkdgnivtiira contains an interesting exposition by the dancing master of the theory of the art and its importance</p>
+<p>; not is Malavika dancer, but Qakuntala shows only her skill</p>
+<p>The songs of the trees and of Hahsavati in movement in Act I. the same play enable him to add a fresh interest to the drama, and in the Vikramorvagi spectacular effects seem to have been aimed the Bengali recension song at, while is prominently introduced in Act IV of the Vikramorvagu Admirable as is Kalidasa’s work, it would be unjust to ignore in his dramas as in his epics he shows no interest the fact that</p>
+<p>The admiration of in the great problems of life and destiny. Goethe and the style of the Shakespeare of India accorded by Sir William translate</p>
+<p>^akuntald,</p>
+<p>Jones,'</p>
+<p>are first deserved, but must not blind us to the narrow range imposed on Kalidasa’s interests by his unfeigned devotion to the Brahmanical</p>
+<p>Assured, as he was, that all was governed by creed of his time. a just fate which man makes for himself by his own deeds, he was incapable of viewing the world as a tragic scene, of feeling any sympathy the hard of men, of the majority for lot appreciating the reign of injustice in the world.</p>
+<p>It was impossible for him to go beyond his narrow range; we may be grateful that, confined as he was, he accomplished a work of such enduring merit and appeal as</p>
+<p>Qakuntald^ which even universal ineffective guise of translations has won general recognition as a masterpiece.</p>
+<p>The Style</p>
+<p>Kalidasa represents the highest pitch of elegance attained in Sanskrit style of the elevated Kavya character ; he is master of the Vaidarbha style, the essentials of which are the absence of ^ Sec S. D. and A. B. Gajendzagadkar, Ab^^'iianafakunfala, pp. xxxvi ff.;</p>
+<p>below, chap. xii. compounds or the rare use of them, and harmony of sound as well as clearness, elevation, and force allied to beauty, such as is language by the conveyed use of speech and figures are Bhasa and the author of the thought.</p>
+<p>simple, Mrcchakatika, but with an elegance and refinement which are</p>
+<p>; A9vaghosa, we may be in these two not found writers sure, style, but the chief cause of its perfection must influenced his have been natural taste and constant reworking of what he had may fact which explain written, easily discrepancies</p>
+<p>But his skill in the Qakunbetween the recensions of his work. iald never leads him into the defect of taste which betrayed his successors into exhibiting their skill in the wrong place skilled as he is in description, and ready as he is to exhibit his power, in the fifth Act he refrains from inserting any of these ornamental action, however much honour stanzas which add nothing to the they may do to the skill of the poet.</p>
+<p>His language has also the what Bhavabhuti, the greatest merit of suggestiveness;</p>
+<p>of his is content to indicate by a length, he successors, expresses is admirably clear, and the propriety of his style is touch.</p>
+<p>; the language of the policeman and the fisher no less admirable is as delicately nuanced as that of the domestic priest who argues once style of the philosophical</p>
+<p>Sutras.</p>
+<p>best Prakrit which he ascribes to the maidens of his play has the supreme merit that it utterly eschews elaborate constructions and long compounds, such as Bhavabhuti places without thought of the utter incongruity in the mouths of simple girls. The rhetoricians^ extol the merits of Kalidasa in metaphor, and they repeatedly cite his skill in the use of figures of speech, sound and thought, which they divide and subdivide in endless</p>
+<p>He excels in vivid description {svabhdvokti) as when he variety. depicts the flight of the antelope which Duhsanta pursues to the hermitage grtvdbhangdbhirdmam muhur anupatati syandane baddhadrstih pagcdrdhena pravistali garapatanabhaydd bhuyasd purvakdyam darbhair ardhdvaltdhaih gramavivrtamukhabhrangibhih kirna-<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">23</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">24</a></sup> * His glance fixed chariot, ever and anon he leaps up, gracefully bending his neck</p>
+<p>; through fear of the arrow’s fall he draws ever his hinder part into the front of his body</p>
+<p>; he strews his path with the grass, half chewed, which drops from his mouth so much aloft he bounds opened in weariness that he runs rather in the air than on earth/</p>
+<p>Inferential knowledge illustrated by a brilliant stanza (dniam idam dgramapadam spkurati ca bdkuh kutah pkalam ihdsya atka vd bhavitavydndin dvdrdni bhavanti sarvaira.</p>
+<p>; yet my arm * This is the hermitage where all desires are stilled</p>
+<p>; how can here be found the fruit of such a presage ? throbs</p>
+<p>Nay, fate are ever open/ the doors of rdle of conscience human action is finely portrayed asamgayam ksatraparigrakaksamd : yad dryant asydabhildsi me manah saidm hi samdehapadesu vdstusu : pramdnam antahkaranapravrttayah. * Assuredly the maiden is meet for marriage to a warrior, since my noble mind is set upon her ; for with the good in matters of doubt the</p>
+<p>Of the final authority is the dictate of conscience/ departing Qakuntala after her rejection the king says itah pratyddegdt svajanam anugatttum vyavasiid iistheiy uccair vadati gurugisye gurusame niuhus ptmar drsiim bdspaprasarakalusdm arpitavatl mayi krure yat tat savisam iva galyani dahati mdm. * When</p>
+<p>I rejected her she sought to regain her companions, but the disciple, in his master’s stead, loudly bade her stay</p>
+<p>; then she turned on cruel me a glance dimmed by her falling tears, and that now burns me like a poisoned arrow/</p>
+<p>At his son’s touch he says : ^ anena kasydpi kuldhkurena:</p>
+<p>sprstasya gdtresu sukham mamaivam kdm nirvritim kurydd:</p>
+<p>tasya yasydyant ahgdt cetasi hrtinah prarudhah ? * When such joy is mine in the touch on my limbs of a scion of some other house, what gladness must not be his, from whose</p>
+<p>The punishment of the loins, happy man, this child is sprung?’ king for his disloyalty is severe prajagarat kkillbkiitas tasyah svapne samdgmnah baspas tu na dadaty enam draspith citragatam apt. ‘ My sleeplessness forbids the sight of her even in a dream</p>
+<p>On reunion the picture is very tears deny me her pictured form.’ different gapdd asi pratihata snirtirodharukse : bhartary apetatamasi prabhtita tavaiva it! darpanachdyd na niurchati malopahataprasade : gtiddke tale sulabhavakagd. ‘ Thou wert rejected by thy husband, cruel through the curse that robbed him of memory; now thy dominion is complete over mirror no dispelled; on him whose darkness the tarnished let it be cleaned and it easily appears.’ image forms There is pathos in Pururavas’s reproach to Urva9i tvayi nibaddkaraieh priyavadinah : praHayabhahgaparammtkhacetasak kattt aparddhalavam mama pagyasi: tyajasi manini ddsajanam yatak ?</p>
+<p>thee, my words ever of love; My delight was what ever in me that, O angry one, thou suspicion of fault dost thou see</p>
+<p>The metrical effect dost abandon thy slave?’</p>
+<p>is here, as usual, his beloved</p>
+<p>His vain efforts to attain extremely well planned. are depicted forcibly samaTthaye yat praihamam priyam praii : ksaitena tan m€ parivartate 'nyatka vilocans t kafomi na spangavtbhavitasahasd vinidfB ato priyah.</p>
+<p>to be my beloved in a moment assumes</p>
+<p>I deem ‘Whatever</p>
+<p>I will force my eyes to be sleepless, since I have another aspect. failed to touch her whom I adore.’</p>
+<p>There are no limits to the strength of his love idath tvaya rathaksobhad angenangam nipi4itam ekam krii gartre 'smin gesam angam bknvo bharah.<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">25</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">26</a></sup><sup id="fnref:p162-3"><a class="footnote-ref" href="#fn:p162-3">27</a></sup></p>
+<p>this body no member has value save that which, thanks to the movement of the chariot, she has touched all else is a mere</p>
+<p>Hyperbole ^ is permissible. burden to the earth/ samantamaulintaniranjitapadaplfham : ekdtapatram avaner tathd prabhutvam asydh sakhe caranayor aham adya kmtam: djndkaraivam adhigamya yathd krtdrthah.</p>
+<p>radiance shed on my ‘ Despite the footstool by the jewelled diadems of vassal princes, despite the subjection of the whole earth to my sway, not so much joy did</p>
+<p>I gain from attaining kingship as the satisfaction won from paying homage to the feet of that lady, O my friend.’</p>
+<p>The recovery of the nymph from her faint caused by the savage onslaught upon her is described in a happy series of similes dvirbhuie gagini tamasd ricyamdneva rdtrir naigasydrcir hutabhuja iva cchinnabhuyistkadhumd mohendntar varatanur iyam laksyaie mucyamdnd gahgd rodkahpatanakalusd gacchatlva prasddam.</p>
+<p>darkness when the moon ‘As the night, freed from has light of a fire in the evening when the smoke appeared, as the has nearly all gone, so appears this lady fair, recovering from her faint, and winnii g back her calmness, like the Ganges after her stream has been troubled by the falling of her banks.’ The Mdlavikdgnimitray true, has far fewer beauties of it contains many verses diction than the other two dramas, but the work which unmistakably of Kalidasa, though they are present much less than the maturity of his later style.</p>
+<p>is illustrated by the description figure of discrepancy {yisama) of the god of love whose bow, so innocent in seeming, can yet work such ill:® kva rtijd hrdayapramathini : kva ca te vigvasanlyam dyudham mrdufiksnatarmh yad ucyate:</p>
+<p>tad idam manmatka drgyate tvayi. ‘ How strange the difference between this pain that wrings the heart, and thy bow to all seeming so harmless.</p>
+<p>That which<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">28</a></sup> most sweet and most bitter at once is assuredly found thee, O God of Love/</p>
+<p>Agnimitra is ready enough with a pun, when Malavika, on being bidden to show fearlessly her love towards him, slyly reminds him that she has seen him as terrified as herself of the queen ddksinyam jidma bimbosthi baimbikdndin kulavratam tail me dirghdksi ye prdnds te tvadagduibandhandk. Politeness, O Bimba-lipped one, is the family tradition of the descendants of Bimbaka nevertheless, what life I have depends hope</p>
+<p>The excellent Kaugiki of thy entirely favour/ consoles and comforts Dharinl with her approval of her acts pratipaksendpi pativi sevante bharirvatsaldk sddhvyak anyasaritdm api jalaih samudragdk prdpayanty udadhim. " Even to the extent of admitting a rival, noble ladies, who love their spouses, honour their husbands</p>
+<p>; the great rivers bear to the waters of many ocean the tributary stream/</p>
+<p>There is an amusing directness and homeliness utterance on in the king’s learning of the true quality of Malavika presyabhdve7ia ndmeyam devlgabdaksamd sati sndnlyavastrakriyayd patrornam vopayujyate, ‘ This lady, fit to bear the title of queen, has been treated as a maid-servant, even as one might use a garment of woven silk for</p>
+<p>But</p>
+<p>Kalidasa shows a bathing cloth/ himself equal expression of more manly sentiments as well</p>
+<p>; the nun thus tells to save Malavika when the in the of her brother's effort fall foresters attack them imam parlpstiv dtirjdte pardbhibhavakdtardm bhartrpriyah priyair bhariur durnyam asubhir gatah. ‘ Eager in this misfortune to protect her, terrified by the enemy's onslaught, he paid with his dear life his debt of affection to the lord whom he</p>
+<p>The king's is manly:</p>
+<p>loved/ bhagavaii reply tanutyajdm tatrabhavdn lokaydtrd:</p>
+<p>saphaR-^ tdrgl gocyaih</p>
+<p>‘ O lady, such is the fate of brave men ; thou krtabhartrpin4ak. must not mourn for him who showed himself thus worthy of his<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">29</a></sup></p>
+<p>The Language and the Metres In Kalid^a we find the normal state of the</p>
+<p>Prakrits in the later drama, ^aurasenl for the prose speeches, and Mahar^trl for</p>
+<p>The police officers and the fisher in the ^akuntala the verses.^ use Magadhi, but the king's brother-in-law, who is in charge of is a faint echo of the (pakara, speaks, as we have the police and the drama, neither Qakarl nor Magadhi nor Daksinatya but simply</p>
+<p>By this time, of course, we may assume that Prakrit Qaurasenl. for the drama had been stereotyped by the authority of Vararuci’s Prakrit grammar, and that differed considerably from</p>
+<p>; there would be clear proof if the Apabhranja the spoken dialect verses of the Vikramorvagl could safely be ascribed to Kalidasa. The Maharastri unquestionably owes its vogue to the outburst of its traces in the anthology of lyric in that dialect, which has left Hala and later texts, and which about the period of Kalidasa invaded the epic.®</p>
+<p>; here and there deviations from Kalidasa's Sanskrit is classical the norm are found, but in most instances the expressions are capable of defence on some rule or other, while in others we may remember the fact of the epic tradition which is strong in Bhasa.</p>
+<p>of Kalidasa show the Malavikagnimitra metres restricted variety ; the Arya (35) and the Qoka (17) are the only</p>
+<p>In the Vikramorvafi the Arya (29) and metres often occurring.</p>
+<p>equal favour, while the Vasanta-</p>
+<p>(30) are almost</p>
+<p>(Jloka tilaka (12) and the Qardulavikridita (11) make a distinct advance</p>
+<p>In the ^akuntald the Arya (38) and Qoka (36) in importance. preserve their relative positions, while the Vasantatilaka (30) and use, a striking advance frequency of ^ardulavikridita proof of Kalidasa's growing power of using elaborate metrical</p>
+<p>The Upajati types increase to other metres forms.</p>
+<p>; common to used in the drama are none of frequent occurrence all the dramas are Aparavaktra,® Aupacchandasika,^ and Vaitaliya,</p>
+<p>MalinI, Van- Drutavilambita, Puspitagra, Prthvi, Mandakranta, ^astha, ^ardulavikrldita, ^ikharini, and HarinI</p>
+<p>; the Mdlavikdg-<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">30</a></sup><sup id="fnref:p165-2"><a class="footnote-ref" href="#fn:p165-2">31</a></sup> nimitra and the ^akuntala share also Praharsini, Rucira,^ (^alinl, and Sragdhara</p>
+<p>; tlje latter adds the Rathoddhata,^ the Vikranior-</p>
+<p>The earliest play has one irregular Prakrit vagi a Manjubhasinl.® verse, the second two Aryas, and 29 of varied form of the types measured by feet or morae, and the last seven ArySs and two</p>
+<p>The predominance of the Arya Vaitallyas.</p>
+<p>is interesting, for it is essentially a Prakrit metre, whence it seems to have secured admission into Sanskrit verse. Not unnaturally, efforts^ have been made on the score of metre to ascertain the dates of the plays inter se, and in relation to the rest of the acknowledged work of Kalidasa.</p>
+<p>The result achieved by Dr. Huth would place the works in the order Raghuvanga, Megkaduia,</p>
+<p>Qakuntald, Kumdrasambhava,</p>
+<p>Mdlavikagnimitra^</p>
+<p>But the and Vikramorvagi.</p>
+<p>criteria are quite inadequate Megkaduia has but one metre, the Mandakranta, which occurs in the other poems and plays that any comparison is so seldom upon by Dr. Huth impossible,® and the points are relied they assume such minimal importance as that the doctrines poem which contains the fewest abnormal caesuras is the more metrically perfect and therefore the later, while the poem which has the largest number of abnormal forms of the Qloka metre is artistically the more perfect and so later. A detailed investigation of the different forms of abnormal caesuras reveals the most perplexing counter-indications of relative date, and the essential impression produced by the investigations is that Kalidasa was a finished metrist, who did not seriously alter his metrical forms at any period of his career as reveJiled in his poems, and that there is no possibility of deducing any satisfactory conclusions from</p>
+<p>The fact that the evidence would place the metrical evidence.</p>
+<p>meditative Raghuvanga^ which within mature and bears age, before the Meghaunmistakable proofs of the author’s old duta and long before the Kumarasambhava, both redolent of love<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">32</a></sup><sup id="fnref:p166-2"><a class="footnote-ref" href="#fn:p166-2">33</a></sup></p>
+<p><em>Scan pages 142–166 of the <a href="https://archive.org/details/in.ernet.dli.2015.206753">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p142-1">
+<p>But, based on India.</p>
+<p>- [Skt.] 1901, pp. 578 ff.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-2">
+<p>Hillebrandt, KSlidasa (1921), pp. 7 ^"&#160;<a class="footnote-backref" href="#fnref:p142-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-3">
+<p>[Skt.] xii (1880), 268 f. s e. g. Konow, [Skt.] 1916. pp. 812 ff.&#160;<a class="footnote-backref" href="#fnref:p142-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>India (1883), pp. 281&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>jiiAS. 1909, pp. 89 ff.&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>[Skt.] xix. 39 ff. ^ Mtghadfita (ed. a&gt;, pp.</p>
+<p>In v. 67 he reads Vahknt « Oxus, for Sindhu;</p>
+<p>vii see Haianchandra Chakladar, Vdisyayana, p. 23.&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-4">
+<p>[Skt.] 1903, pp. 183</p>
+<p>f, ; 1904, pp. 158 f.&#160;<a class="footnote-backref" href="#fnref:p143-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>Huth, Bit Zeii des Kdlid&amp;sa^ pp. 39 ff.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-2">
+<p>Thomas's suggestion (Hiilebrandt, p. 12) of a reference to the Sarasvata school in the same passage only adds to the improbability of the reference. ^ Keith, Indian Logic^ p. 38. 27w in the f.; Hoemle, 264; Haraprasad, [Skt.] ^ Pathafc, I A. xl. 170 (1905), 253; [Skt.] ii. 3S f. ; 391&#160;<a class="footnote-backref" href="#fnref:p144-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>Jacobi, [Skt.] xxx. 303</p>
+<p>Preuss. Akad, d</p>
+<p>Monaisher.</p>
+<p>d. kgL</p>
+<p>1873,</p>
+<p>f Hath, 0/. at, pp. 32</p>
+<p>if., 49 ff.</p>
+<p>pp. 554&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>Bloch, [Skt.] Ixii. 671</p>
+<p>ff.; Liebich, IF. xxxi.</p>
+<p>Keith, [Skt.] 1909, pp. 433</p>
+<p>i WinterniU, GIL. iU. 43 f. 198 ff.i Konow, ID., pp. 59&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-2">
+<p>Ed. F. Bollensen, Leipzig, 1879; trs. A. Weber, Berlin, 1856; V. Henry, Pans,</p>
+<p>The existence of a variant recension is shown iSSo; C. H. Tawney, London, 1891.</p>
+<p>it in comm, on DR*</p>
+<p>iii. 18 from the manuscript by the divergence of a citation from</p>
+<p>is younger is suggested, not proved, by the lesser</p>
+<p>lyric&#160;<a class="footnote-backref" href="#fnref:p146-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-3">
+<p>That the Meghaduta</p>
+<p>The Emarnkara,</p>
+<p>however</p>
+<p>doubtless</p>
+<p>earlier; power shown</p>
+<p>(Huth,</p>
+<p>^ 9 * 3 » PP* 4 [Skt.]</p>
+<p>is demonstrated by me in [Skt.] ipiaj PP» its authenticity The relation of the Kumdrasambhava and Ragkuvahga to the two later dramas is uncertain.&#160;<a class="footnote-backref" href="#fnref:p146-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>Ed. F.</p>
+<p>S. P. Pandit, Bombay, 1901; M. R. Kale,</p>
+<p>Bollensen,</p>
+<p>Leipzig,</p>
+<p>1846; Bombay,</p>
+<p>i88o</p>
+<p>Cowell,</p>
+<p>Hertford,</p>
+<p>1851;</p>
+<p>Leipzig,</p>
+<p>1898;</p>
+<p>Fritze,</p>
+<p>trs.</p>
+<p>The</p>
+<p>Pischel, Mmaisber</p>
+<p>Lobedanz,</p>
+<p>Bengali</p>
+<p>recension</p>
+<p>Leipzig,</p>
+<ol>
+<li>d. kgL Preuss. Akad. d, W. 1875, pp. 609</li>
+</ol>
+<p>Cf. Huth, op, ciL^ pp. 63&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>The prototype here is clearly Kama’s search for Sita ; Rdntayana^</p>
+<p>The</p>
+<p>iii. 60. Sndhimmmddmi^ dtcd by</p>
+<p>Gawroiiski</p>
+<p>qttelqtm drames</p>
+<p>sources</p>
+<p>indiens^</p>
+<p>3^) draws probably from the same source.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>Jacobi, Bhavisattakaka, p. 58; Bloch, Var(xruci und Hemacandra, pp. 15 f.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>Bengali</p>
+<p>recension, R.</p>
+<p>Kiel, 1877;</p>
+<p>Pischel,</p>
+<p>Williams,</p>
+<p>Hertford^ 1876, and M, R. Kale, Bombay, 1908, represent the Devanagari version, and so mainly S Ray, Calcntta, 1908; C. Cappeller, Leipzig, 1909.</p>
+<p>There are South Indian edd., Madras,</p>
+<p>1S83.</p>
+<p>See</p>
+<p>Burkhard, Die Ka^mtrer *857,</p>
+<p>also</p>
+<p>Cakuntald-Handschrift.</p>
+<p>Vienna, 1884.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>De Kdliddsae (^dkuniaH recensimihus (1870)</p>
+<p>; Die Recensionen der Cdkimialii (5875).&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>TI.</p>
+<p>ii. 37.</p>
+<p>cf. Thakore, p. 13^ or a condemnation. judged by Indian taste;</p>
+<p>Cf. Biihler, Kashmir Report, pp. Ixxxv&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>IS. xiv. 35 ff., 161</p>
+<p>in different</p>
+<p>classes</p>
+<p>correctness</p>
+<p>the variation in</p>
+<p>above,</p>
+<p>as to</p>
+<p>p. 121, of [Skt.]&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-3">
+<p>For a warm eulogy, see V. Henry, Les liitiratures dc PInde^ pp. 305&#160;<a class="footnote-backref" href="#fnref:p154-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>ff)</p>
+<p>suggests</p>
+<p>legend, Sudhandvaddnay No. 30 of the Dwydvaddna,&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>vartmd pagyodagraplutcitvdd viyctti bcihutciTCini stokuat UTvydM pvdydtu</p>
+<p>On his&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>See Hari Chand, Kalidasa et Vart poitigtie de Vlnde (i9i7)&gt; PP- &lt;58 ff. suggestiveness, cf. Ekdvali^ P* 5^* (^akuntalaj i. 15* Ibid,^ i. 20. ^ Ihid^j tL 9. Ibid,y vii. 19.&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>im., vi. 22.</p>
+<p>^ Ibid., iv. 68.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Vikramorvo!^, iv. 55. ; for the text see Hurl Chand, KSlidSsa, p. 231.&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-3">
+<p>Ibid., hi. II&#160;<a class="footnote-backref" href="#fnref:p162-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>Vihramwva^^ iii. 19. Tht parallelism, is, of course, complete in Sanskrit, but inexpressible directly in Engli^. ^ MdJavikagnimUra,</p>
+<p>iii. 2. master's salt/ Ibid^i V. 19. Ibid,^ iv. 14.&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Ibid*, V. 13.</p>
+<p>Jhid,^ V. Cf. Hillebrandt, Mudrd*&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>Traces of Cacraseni in verses appear in the (^akuttiald^</p>
+<p>; ON, 1905, p. 440. raksmth P-</p>
+<p>On Hala and Kalidasa, cf. Weber’s ed., p. xxiv. Cf. Pravaiasena’s Sttvbandha,</p>
+<p>I wwww — ww — j mm.</p>
+<p>bts.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-2">
+<p>164 18 Hs ; normal type ww — ww— w— w and youth, is sufficient to establish its total unlrustworthiness. J mm J SJt mmm&#160;<a class="footnote-backref" href="#fnref:p165-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>Huih, Op, cU,, Tabic.</p>
+<p>HiUebranclt {^Kdliddsa, p. 157) points out the complexity of the position.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-2">
+<p>H. A. Shah {JCatUilya and Kalidasa (1920), p. 5 ), argues that Ragkuvah^a, ix. 53 shows a more advanc^ view of hunting as a useful sport when regulated i^Arika^dstray</p>
+<p>propriety of the passage</p>
+<p>of the</p>
+<p>But the dramatic</p>
+<p>than the</p>
+<p>gakunlala. 329)</p>
+<p>Whether Kalidasa knew precisely our (gakuntald renders the contention uncertain. Arthafdsim is also uncertain.&#160;<a class="footnote-backref" href="#fnref:p166-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-precursors-of-kalidasa-and-sudraka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. The Precursors of Kalidasa and Sudraka">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. The Precursors of Kalidasa and Sudraka
+</div>
+</div>
+</a>
+<a href="vii-candra-harsa-and-mahendravikramavarman.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. VII. Candra, Harsa, and Mahendravikramavarman">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. VII. Candra, Harsa, and Mahendravikramavarman
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

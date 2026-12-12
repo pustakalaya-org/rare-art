@@ -1,0 +1,1056 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-in-ernet-dli-2015-57877-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu Architecture In India And Abroad (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-architecture-in-india-and-abroad.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU ARCHITECTURE IN INDIA AND ABROAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>is synonymous with</p>
+<p>Silpa and or more precisely, with</p>
+<p>Kala, Silpa-kald and subject-matter primarily the the</p>
+<p>Silpa-idstras. The is, however, list of sixty-four arts traditional referred to in at literature. The mythological group classes of our least three other the Harivathia and includes the</p>
+<p>Srlmad-bhdgavata, the</p>
+<p>Vtshnu-purdna. The Buddhist-Jain group is represented by the Laliia-vistara and the Utlarddhydyana-sutra. And the erotic group consists of the Kdma-sutra of VatsySyana and others. The mythological group makes mention of arts in connexion with the various kinds of knowledge acquired</p>
+<p>Krishna and Balarama.</p>
+<p>In the text of the</p>
+<p>Srlmad-bhdgavata^ however, only the number, not the specification of the arts, is given.</p>
+<p>arts were learnt in so many, that that the sixty-four is stated sixty-four, days.^ But of its numerous commentators, some supply both the number and the specification, while others only the number.* The commentators Vira-raghavacharya and Vijaya-dhvaja-tirtha, who make mention only of the traditional number of arts as sixty-four, do not disclose the source of their information. Vi^vanatha-chakravartin also does not specify the sixty-four arts, but he mentions the<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">1</a></sup> INTRODUCTION and</p>
+<p>VallabhichSrya</p>
+<p>Sridhara-svgmin source. Saiva-tantra his also, who give a account of the derive detailed sixty-four arts, their information from the same source. The Saiva-tantra, however, is not the name of a book, but it should be noted, is a branch of mystic literature which can hardly be identified for the verification of the names and details of</p>
+<p>Sukadeva, another other the arts. commentator, who also quotes the sixty-four arts, specifies toto his authority named Vidyasahgraha-nihandha, which, as its title from is a mere compilation from some other indicates,</p>
+<p>Lastly, sources.</p>
+<p>who Jiva-gosvamin, describes the sixty-four arts in also detail, have appears from derived information the</p>
+<p>Vishnu-purana his and the Harivanda, which is a supplement to the Mahabhdrata. Thus, as quoted by Jiva-gosvamin, the Vishnu-purana^ and the Harivamia^ the sixty-four arts, and admit, indirectly though, a familiarity with in sixty-four days. The</p>
+<p>(arts) were state that the sixty-four learnt further, adds that it must be wonderful former,</p>
+<p>[adbhuta)</p>
+<p>learn while the explains sixty-four arts sixty-four days, latter this saying that Krishna and BalarSma had wonder by extraordinary</p>
+<p>. The impracticability of learning sixty-four arts memories {trutidhara) in no more than sixty-four days did not strike any of the commentathey were tors of the Srimad-bhagavata, presumably either because knowledge demanded from with not all familiar the extensive and the wide field of study required for each of the sixty-four arts.</p>
+<p>—(§uka-deva).</p>
+<p>^rmi RT^ jhnOt</p>
+<p>—(Jiva-gosvamin)</p>
+<p>ftnrr ^</p>
+<p>«(5SJt.KT.</p>
+<p>iiT«rr ftlftrari</p>
+<p>—(Vallabhacharya). or because they might have had no doubt about the superhuman ability of Krishna and Balarama, which has been admitted on many other the</p>
+<p>Srlmad-bhdgavata</p>
+<p>But though occasions itself. equally mythological in character, this point has both struck the Vishnu-purdna and</p>
+<p>Hanvam^p. wherein explanatory the note the former it was purposely added* In wonderful stated that and Balarama</p>
+<p>Krishna learn sixty-four for arts {adbkuta)</p>
+<p>latter they are to have while the been sixty-four days, stated gifted with the power of remembering things by hearing only once is more the Hanvamia</p>
+<p>The explanation expressly (irutidhara)</p>
+<p>where</p>
+<p>Srimad-bhdgavata, stated that they admitted the retained everything by simply listening only once.^ all these explanations one cannot help thinking But in spite of at the time of the Srimad-bhdgavata, as well as in the different that jimes of its commentaries, there was no practical knowledge of all the authors of otherwise, the these because, treatises sixty-four arts could not have passed over the point so light-heartedly</p>
+<p>; further, other literature such an indifference is not met with.</p>
+<p>In the times of the Vnhnu-purdna and the however, the</p>
+<p>Harivarhia, state things</p>
+<p>The were have been then living objects different arts seems they were then more real, more practical at any rate people had more familiarity with them. The heretic group refers to the arts in connexion with the schooling of Bodhi-sattva and of Mahavira.</p>
+<p>is stated in the Lalita-vistara^ figures and</p>
+<p>‘ Whatever current in the regions, are</p>
+<p>Sdstras all that writings and calculations, all roots, all arts in their immensity current on earth were learnt by him in many millions of ages</p>
+<p>{kalpas).'<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">2</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">3</a></sup> INTRODUCTION seventy-two arts, constantly applying himself to them, he was in the full bloom of youth, he had a fine figure and good looks.</p>
+<p>His father procured him a beautiful and beloved sweetheart, Rupini, with whom like a Dvikundaka god.’ he amused himself in his pleasant palace, In the Buddhist and the Jain periods a far better knowledge of these arts are thus evinced. In the Lalita-vistara it distinctly stated that ‘ all arts were current on the earth in their immensity [aprameya) and they were learnt in millions of years (bahukalpa-kolyah) That youth and beauty conditions for the are essential cultivabeen</p>
+<p>Therein tion of arts has admitted the also</p>
+<p>Lalita-vistara.</p>
+<p>‘ when duly grown</p>
+<p>Prince had up, he was that the stated school under a hundred thousand auspicious arrangtaken to the</p>
+<p>. Now</p>
+<p>Vi^vamitra, ments.</p>
+<p>the school-master, feeling the beauty and glory of the Bodhi-sattva to be insufferable, fell prostrate the ground.’^ In the Uttaradl^ayana-sutra the number of arts is limited to seventytext. The context arej not specified anywhere in the two, but they also demands a different reading for the expression nt-i-kovi-e,^ in a similar context by the expression suggested hahu-kalpa-kotyah (many millions of years) in the Lalita-vistara, in order to give a sense of the time or the close application of the mind required in learning arts. But what is really important the seventy-two is the fact that all the necessary circumstances under which the arts can be almost cultivated are more perfectly clear in this text.</p>
+<p>‘ the</p>
+<p>It is stated that student of arts must be in the full bloom of his youth and must have a fine figure [surupa) and good looks {priyadarlana) himself; he must</p>
+<p>(priyd) wife, who be united with a charming</p>
+<p>[rupavati) and beloved to keep him should be the beauty personified</p>
+<p>(rupini)</p>
+<p>constantly amused and refreshed</p>
+<p>; and lastly, he must have a beautiful palace in.’ In other words, a student of arts should be (prdsada)</p>
+<p>live all beautiful things both internally and externally surrounded with he should live ip an atmosphere of beauty and youth all his sense organs must be m a state to appreciate and enjoy ; the eyes to see pretty things, the ears to hear pleasant sounds, the nose to smell fragrance, the tongue to taste sweet things, the skin to touch delicately<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">4</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">5</a></sup></p>
+<p>PINE ARTS soft objects, and, above all, the mind to think, to feel, and to will the beauties of arts. Youth and beauty as an essential condition for the cultivation and development of arts reached a fuller recognition and a more elaborate erotic group treatment the of literature. In the</p>
+<p>Kdma-idstra youth and beauty is the main theme. Whatever is discussed therein of young is nothing but a reference the natural inclinations hearts of cultured meu and women in their aesthetic mood. Kdma, in the mind can only of youth in an sensual arise desires, atmosphere of beauty. A seed cannot germinate in the desert, nor can an artistic idea grow up in the fossilised heart of an old person.</p>
+<p>fact has been fully recognized in the mythological and This the Buddhist-Jain groups of literature also, for, in spite of their spirit it was necessary train Krishna and being avowedly religious, Balarama on the one hand and Bodhisattva and Mahavira on the other in artistic and other matters, not in their advanced age but in their youth and in an atmosphere of beauty. This point can be abundantly developed by a reference to the extant arts of all nations and sects. But before proceeding countries, all all it would with convenient further illustrations briefly to first examine the traditional list of arts. In the Kdma-sutra of Vatsyayana ^ connexion the are with sixty-four arts specified the accomplishments to be acquired by men and women</p>
+<p>Gita—Vocal including from composition music, everything scientific manner and comprising four singing, all five main topics.^ tTrTT =4</p>
+<p>4Is4*^, ail4iri|4iT4l^ f^?rPTT WFOT,</p>
+<p>—“(Yaiodhara on Kdma-sutra),</p>
+<p>&lt;ihR|IHT fTq</p>
+<p>5^14?</p>
+<p>’ftrT</p>
+<p>—(Jiva-gosvamin on</p>
+<p>Srimad-hhdgavata)</p>
+<p>4i»i«h^&lt;.if&lt;;*lw»iHI qfi</p>
+<p>*ft?r &lt;IHfiWI &lt;nd4&gt;I&lt;«l TTirH^. mdHr4Tf4&lt;4d l M4-KI timMmdMMr gqtl+w</p>
+<p>— (Vallabhacharya on</p>
+<p>Srimad-bhdgavata), INtRODUGTlON</p>
+<p>Instrumental music, which also admits four or five varieties.^ 3. Nntjia—Dancing, which includes many more things than the ordinary connotations of the term.® 4. Ndtya—Dramatic and including acting. VatsySlscenic art, this much yana in the as Ndtakdkhydyika-dariana^ reads later list which means both seeing dramatic representation and reading stories the ten kinds of drama and in prose and verse. This deals with numerous other details which are essentially artistic in matter, spirit and form.</p>
+<p>Alekhya—Painting, which includes six essential parts, namely, varieties of beauty, proportions, representation of sentimental grace, resemblance, colours, reliefs.®</p>
+<p>Viieshaka-chchhedya—Tattooing, specially referring to a kind of paint on the face which is stated to be liked very much by fashionable young ladies</p>
+<p>{vildsini).</p>
+<p>Tandula-kusuma-bah-vikdra—Obviously this refers to three sepaartistic arrangements of rice-meal, flowers, rate things, namely, the and dishes. All the commentators^ seem to have missed the point.</p>
+<p>— (Yaiodhara on</p>
+<p>Kdma-siitra)</p>
+<p>tdH+^ui</p>
+<p>— (Yasodhara on Kama^sittra)</p>
+<p>iwruirf^ ^i=i&gt;tTd'«i4^'ddn</p>
+<p>— (Yasodhara on Kamazs Atra).</p>
+<p>—(Jiva-gosvamin)</p>
+<p>3iRrf5(^&gt;i^ui ^fefinpnT</p>
+<p>— (Vallabhacharya)</p>
+<p>I—(Ya^odliara).</p>
+<p>f^^?l?Hlc|uT4r5T^ They have curiously divided the phrase thus</p>
+<p>Tandula-bali-vikara and</p>
+<p>Kusuma-vikara, and explain the former referring oflFerings to deities and the latter to making garlands also for worship. The context makes such interpretation untenable. These are essentially artistic matters and have nothing to do even with the worship of the god of love, as the commentator of the Kdma-sutra thinks, as is nowhere mentioned alternative. Besides, worship of a deity list. The avowedly directly or indirectly in the religious learnings</p>
+<p>Upanishads, Dhama etc., which are confined to the</p>
+<p>Vedas,</p>
+<p>Sdstras, the mythological group. Moreare separately taught, as stated in topics make such an interthe foregoing and over, the following unconnected.</p>
+<p>easily understandable that an pretation quite accomplished young lady must cultivate these arts as arts and not as religion.</p>
+<p>Pushpdstdrana—Making beds of flowers.</p>
+<p>It, of course, refers gardening, which is separately mentioned later on.^</p>
+<p>Dasana-vasandnga-rdga^—This also refers to three separate arts, namely, teeth, dyeing of cloth, and colouring staining of the the of the body by means of powder, etc.</p>
+<p>10 Mam-bhumika-karman-The art of setting jewels on the (marble) floor for use particularly in summer, as stated by Yasodhara.®</p>
+<p>Sayana-rachand—The art of bed-making. According to Jivagosvamin,^ and probably Vallabhacharya,® it refers to the making of bedsteads and couches, etc., which is an item of architecture mentioned on. According separate later to Yai^odhara, art is necessary for digesting the food and for enjoyment.® this ^ Yatodhara guesses an alternative sense also viz, making garlands with flowers which</p>
+<p>IS separately mentioned later on.</p>
+<p>Vallabhacharya passes it over, calling it as</p>
+<p>Jiva-gosvamin gpves the real sense<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">6</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">7</a></sup> iKTRODUCTtON</p>
+<p>Udaka-vadya—Playing known instrument jalavarying quantities of water to containing laranga,^ or china-cups regulate the tune and produce harmonic notes like musical glasses, the sounds of which or an instrument</p>
+<p>(invented by Franklin)</p>
+<p>are placed on a frame-work that from produced bell-shaped glasses revolves on its centre, while the rims are touched by the moistened finger.</p>
+<p>Udaka-ghdta—The making called fountains, jalaart stambha-vidyd by Jiva-gosvamin.^</p>
+<p>Chitra~yoga—Pictorial i.e. various kinds of painting.^ arts,</p>
+<p>Mdlya-grathana-vikalpa—The arts of making garlands.^</p>
+<p>Sikhardpt^ayojana—The putting on ornaments art flowers) on the hair and top of the head.®</p>
+<p>Nepathya-prayoga—Scenic representations, the art consisting in putting on clothes and ornaments</p>
+<p>This the elaborates for stage.</p>
+<p>art mentioned in the preceding item. According to Vallabhathe charya this also includes the construction of the stage itself. ^ According like ^he or a drum. Vallabhacharya</p>
+<p>Ya^odhara muraja docs not think of it seriously when he says,<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">8</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">9</a></sup><sup id="fnref:p61-3"><a class="footnote-ref" href="#fn:p61-3">10</a></sup><sup id="fnref:p61-4"><a class="footnote-ref" href="#fn:p61-4">11</a></sup><sup id="fnref:p61-5"><a class="footnote-ref" href="#fn:p61-5">12</a></sup></p>
+<p>18. Karna-patra-bkanga—Painting the cheeks before the ear with sandal and other pastes. Yasodhara thinks it to be a part of scenic representation. No doubt it is a special kind of toileting.</p>
+<p>19. Gandha-yukti—Perfumery, or the art of making perfumes.^</p>
+<p>20. Bhushana-yojana—The art of putting on ornaments on the parts of the body. Yasodhara interprets it as the display of various jewellery on purposes and under the person stage for classifies two heads, Samyojya and Asamyojya.^</p>
+<p>Aindra-jala—The</p>
+<p>Vallabhaof jugglery;</p>
+<p>according art it does not admit of a rational explanation and has twenty charya varieties which are, however, not specified.</p>
+<p>22. Kauchumdra-yoga—The</p>
+<p>Kuchumara, taught the arts</p>
+<p>Aupanishadddkikara. According to the commentators author of the</p>
+<p>Kuchumara some need not unspecified tricks ® these refer necessarily mean the author of that name when bearing arts</p>
+<p>’ * means the</p>
+<p>The term</p>
+<p>‘ kucha name known.</p>
+<p>are generally his it is just possible that the art may refer ‘ female breast</p>
+<p>; hence the nursing or decoration of the female breast.® 23. Hasta-ldghava—Prestidigitation. The art is well known this is extensively practised as an amusement in fashionable societies and considered to be an accomplishment for a young person.</p>
+<p>Vtchttra-idka-pupa-bhakskya-vikdra-kriyd—The cookery, the cakes, and cooking various kinds of vegetables,</p>
+<p>(all other) art of eatables. The vegetables comprise ten different things, namely, root,<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">13</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">14</a></sup> INTRODUCTION</p>
+<p>(as of a bamboo), forepart, trunk, skin, offshoot, shoot fruit, leaf, flower, and thorn. Cakes, including bread, are also of various kinds, but they arc not specified. The eatables are divided into four classes, namely, bhakshya or charvya, things to be eaten by chewing, bhojya or choshya, things to be eaten by sucking, lehya, or things to be licked, and to be drunk.</p>
+<p>peya, or things The peyas are divided into two classes, namely, cooked (with fire)</p>
+<p>of two</p>
+<p>The called yusha and uncooked admits and former known as soup and decoction. The two latter also has varieties the asandhdnaknta and sandhdnaknta. The samdhdnacalled varieties are made by fermented those which such are distilling, krita or spirituous liquors, and are divided drdvita and adrdvita</p>
+<p>\: the into former is made by mixing water, sugar, and tamarind, and is known is made of liquified</p>
+<p>; and the as drink or spirituous liquor latter herbs mixed with palmyra fruit and plantain flower (m'lchd),^ and called rasa, i.e. essence or juice.</p>
+<p>Pdnaka-rasa-rdgdsava-yojana—Preparation of beverages.</p>
+<p>Yasodhara and</p>
+<p>Vallabhacharya implies cording both dsava spirituous liquor and indicates intoxication of three kinds, namely, high. The term to imply three ordinary, and mild, rdga is stated things, namely, those to be licked, powders and liquids tasting salt, tamarind, pungent and slightly sweet.® Yasodhara thinks* this, and the preceding item, may be included under one heading, namely, cookery. But a number of most usearts are referred to here which are even at the present time pracful</p>
+<p>It should be noted that the stages of development tised separately.</p>
+<p>—(Quoted from some unknown author by Yaiodhara.) ^ Plantain grows out of this, which looks like the cauliflower or cabbag^e.</p>
+<p>—(Yasodhara quotes from some unknown work.)</p>
+<p>in%5T tnvT» i fetT&gt;spPT</p>
+<p>^TPPrf^ftaiT,</p>
+<p>FINE arts and perfection in the art of making foods and beverages are the surest indication of the state of culture and civilization as well as of the economic condition of nations and communities.</p>
+<p>Suchi-vdya-karman—Tailoring and</p>
+<p>According weaving. Ya^odhara tailoring is of three kinds, namely, slvana or sewing of coat, etc., utana or darning of torn cloth, etc., and virachana or making etc. Weaving implies manufacture of bed sheets, of cloth or the whole textile industry, including making of yarn, which is separately mentioned later on</p>
+<p>{see no,</p>
+<p>Sutra-krldd—The thread and with art playing rope. According to Yasodhara in showing by sleight of the play consists hand a piece of thread in perfect condition after tearing it to pieces or burning it to ashes, and would imply a kind of magic. According to Jiva-gosvamin the play consists in moving dolls, etc., like living beings, with the help of a thread, and also walking on rope and unafter having been bound up with a binding</p>
+<p>This oneself rope. would imply acrobatism in addition to magic.</p>
+<p>Vlna-damaruka-vadya—-Playing and drum.^ small lute These are included in the instrumental music, but they are specially as Yosodhara says, first, because stringed instrumental mentioned, music and lute music are very important, secondly, because they at the commencement, and, lastly, are difficult to learn especially because on these instruments the words (letters) played can be heard distinctly pronounced.</p>
+<p>Prahelikd —^oXniion of riddles, charades, etc.</p>
+<p>Pratimdld—Modelling making images, sculpturing. This interpretation is very definitely asserted by Jiva-gosvamin and Vallabhacharya,^</p>
+<p>But</p>
+<p>Yasodhara interprets entirely this different way and a kind that says refers versification but that is separately beginning with a particular letter of a verse, * mentioned under a different heading</p>
+<p>{see no. 56). ^ Set above, item no. 2.</p>
+<p>I — (Jiva-gosvamin)</p>
+<p>I —(Vallabhacharya). S JiW unknown some ttr work)</p>
+<p>&lt;1331 srfdtUftRr iNTRODUCnaoM</p>
+<p>Sculpture as an important art is well recognized and elaborately treated in a branch of literature like most of these arts.</p>
+<p>31. Durvachaka-yoga—Mimicry, the imitative art resemblance in one animal to another or to some inanimate object in sound or sense, as stated by Ya^odhara.^</p>
+<p>Pustaka-vachana—Elocution, i.e. the art of effective speaking, more especially of public speaking, regarding solely the utterance or delivery. This interpretation is supported by both Jiva-gosvSmin and Vallabhacharya.® But Ya^odhara recitation refers this particular.*</p>
+<p>Ndtakdkhydyikd’dariana—Tableaux what are vivants,</p>
+<p>‘ living pictures.’ The art consists in exhibiting a motionless called etc., by representation of a well-known character, painting, scene, or more living persons in costume. That one different from dramatic performance is clear and needs no explanation. 34. Kdvya-samasyd-purana—Solution of verbal puzzles which are of literature known in a elaborately discussed</p>
+<p>Alarhkdraclass idstra.</p>
+<p>Pattikd{petikd)-vetra-vdna-vikalpa—The of making bows art etc., with thread. According to Yaso- (? sofa, basket), sticks, canes, also includes the making of cane chairs, cane beds, dhara art this etc.*</p>
+<p>Tarku-karaman ®—Making twist with a spindle or a distaff this refers to the art of spinning. Weaving is separately mentioned {see no.</p>
+<p>sTThtr</p>
+<p>Vallabhacharya says that it refers to</p>
+<p>Jiva-gosvamin adopts the ordinary sense<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">15</a></sup></p>
+<p>Takshana—Carpentry, i.e. the art of wood-carving in making seats, beds, doors, etc.^</p>
+<p>VSstu-vidya—Architecture, parts of which are the different vardhaki and assigned sthapati, sutra-grdhin, takshaka.^ refers to the art of building and includes everything built or constructed, from the palace to the bird’s nest and from the image of a god</p>
+<p>‘ denotes that of an insect.*</p>
+<p>Thus, in the first place, the construction of all kinds of buildings, religious, residential and military, and their auxiliary members and component mouldings.</p>
+<p>Secondly, implies town-planning, laying out gardens, constructing market-places, making roads, bridges, gates, digging wells, tanks, trenches, drains, sewers, moats, erecting enclosure-walls, embankments, dams, flights of steps ladder,</p>
+<p>Thirdly, for it denotes railings, hills, etc.</p>
+<p>of house such furniture, bedsteads, couches, articles tables, chairs, thrones, fans, wardrobes, clocks, baskets, conveyances, cages, making of garments includes and also the nests, mills, etc. ornaments, etc.</p>
+<p>It discusses, as preliminary matters, selection of site, soil,* planning, designing, finding out cardinal points for testing of orientation of buildings, dialling, and astronomical and astrological calculations.’ Architecture also implies sculpture, like many of the other arts, and deals with the carving of phalli, idols of deities, statues of sages, fish and insects. images of animals, birds,</p>
+<p>Suvarna-rupya-ratna-pankshd^—Testing gold, and silver jewels. 40. Dhdtu-vdda—Metallurgy, art of setting, the purifying, and mixing up of the metals such stone, and quickearth('*), silver.®<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">16</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">17</a></sup><sup id="fnref:p66-3"><a class="footnote-ref" href="#fn:p66-3">18</a></sup> INTRODUCTION</p>
+<p>{rSgaka~ranjana )—Art of colouring precious</p>
+<p>41. Mari'Tdga-jMm stones.</p>
+<p>Akara-jndna—Mining, or the art of ascertaining the existence of mines from external appearances.^</p>
+<p>Vrkshdyurveda~yoga—The art of gardening, which, according curing, and to Yaiodhara, includes planting, nursing, artistically private house gardens.® Vallabhacharya refers arranging trees in the fruit gardens.® it particularly</p>
+<p>Meska-kukkuta-ldvaka-yudha-vidhi—Ram-fighting, cock-fightaccording to Ya^dhara ing, quail-fighting. Such things are shown, in the performance of a circus party.'*</p>
+<p>Suka-sdrikd-praldpana—Teaching of speak.</p>
+<p>parrots, etc., to The art consists sort of singing and</p>
+<p>(good) news in a delivering through the birds.®</p>
+<p>Utsddana {-ne samvdhane cha kauiala)—Massage or shampooing, i.e. rubbing the limbs with unguents, pomades, etc., both with hands and feet as Ya^odhara says.®</p>
+<p>Keia-mdrjana-kauiala’—Coiffure hair-dressing. 48. Akskara-mushtikd-kathana—Guessing unseen lel;ters and things stated by Jiva-gosvamin and in a closed</p>
+<p>Vallabhaheld fist, as charya. But, according to Ya^odhara, the consists in guessing art like the revealing of the hidden and things held in a closed fist, meanings of two suggested composition admits poetic varieties, namely, sdbhdsa (suggestive) and nirdbhdsa</p>
+<p>(unsuggestive),<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">19</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">20</a></sup> the object being twofold, namely, to guess hidden things and to make concise composition.^</p>
+<p>Mlechchhita-mkalpa—Use of secret code language or modifying ordinary language so as to make it not ordinarily intelligible, as stated by Ya^odhara.®</p>
+<p>Deia-bhdshd-vijhdna—Knowledge languages of different countries.® 51. Pushpa'^akatikd-nirmita-jndna*—Making flower carriages. 52. Nimitta-jndna—The art of reading omens from the crowing of crows, etc., as stated by Vallabhacharya.®</p>
+<p>Tantra-mdirikd—The art of making monograms, logographs,</p>
+<p>Ya^odhara attributes this to Vi^va-karman and calls and diagrams. it ghatand-iastra (science of accidents).®<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">21</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">22</a></sup><sup id="fnref:p68-3"><a class="footnote-ref" href="#fn:p68-3">23</a></sup> INTRODUCTION art of composing enigmatic poetry.</p>
+<p>54. Dhdrana-matnka}—The to a kind of science of rememto Ya^odhara According refers bering.®</p>
+<p>55. Sampdthya—According to YaSodhara to a kind refers reading which is practised for the sake of music and debate.*</p>
+<p>56. Mdnasi kdvya-kriyd—Extempore and mental composition of</p>
+<p>The filling up of stanzas of art comprises the poetry. versified in someone versification of thoughts which a portion is told, the and composing mind, beginning with certain given verses else’s letters, etc.</p>
+<p>57. Abhtdhdna-kola—I.exicography.</p>
+<p>The art consists getting together all the synonyms of a term.</p>
+<p>58. Chhando-jmna—Knowledge of metres. The art consists to Ya^odhara composing metrical verses. But according refers to character-reading, especially of man by young ladies.*</p>
+<p>Kriydvikalpa—Derivation and conjugation of verbs in various</p>
+<p>It refers to grammar and poetics, as Yaiodhara says. ways.</p>
+<p>Chhalitaka-yoga—Tricks.</p>
+<p>According</p>
+<p>YaSodhara the art consists in assuming by one the form of somebody else in order to deceive someone, as Surpanakha and Kichaka did.*</p>
+<p>Vastra-gopana—Changing the appearance of fabrics, such as making cotton cloth appear like silk. But according to Ya^odhara the art consists rather in concealing by cloth the very existence of putting on certain private the body, parts torn piece in such a manner that perfect, and wearing a long cloth it looks piece of cloth in skilful folding so that it appears small.® ^ Vallabhacharya and Sridhara-svamin read this along with the preceding one under the same heading.</p>
+<p>II ^ qgTrr, qsfir</p>
+<p>K!T&gt;?rr?T ^</p>
+<p>44d'iiw&lt;i itf first ^TTw f^’IT Tl’R' ^</p>
+<p>—(Quotations from some unnamed work.)</p>
+<p>’RIFT</p>
+<p>Dyuta-ViSesha—The art of various gamblings. 63. Aksha-krx^d—Playing with dice, mentioned as a special game by Yasodhara. Jiva-gosvamin refers this to an unspecified game in which a distant object is drawn in.^ 64. Bala-kri^anaka—^The art of making dolls for children. cording to a modern translator (Mitra)</p>
+<p>it refers to juvenile sports.</p>
+<p>Vainayiki-jndna—The art of etiquette, as YaSodhara says.*</p>
+<p>Vtjayiki-jndna—Art of warfare , including archery, etc. According to Yasodhara, it admits of two varieties, divine and human.^</p>
+<p>Vydydmiki-jndna*—-The of physical art including exercises, hunting and other sports, as stated by Yosodhara.® From this list it is clear that under some headings more than one is discussed, that some subjects should better be discussed subject under one heading, and that the order is not logical. In fact, the number of arts as sixty-four is a fictitious one. Neither Vatsyayana, nor all the commentators of the Kdma-sutra, nor those of the Srlmadbhdga-vata, nor the author of the Lalita-vistara have been able to make up the number. Some of the commentators admit this.® In the Uttarddhyana-sutra the number given, as pointed out above, is seventy-two, which are specified. Yaiodhara however, that the declares not, sixty-four are the basic arts, which may be subdivided into five hundred and eighteen.’ These classified under basic arts are different groups in an unspecified text (of the Kdma-sutra) . Of these, twenty-</p>
+<p>; twenty refer to gambling, of four are stated to be the useful arts®<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">24</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">25</a></sup> INTRODUCTION fifteen deal with theoretical things * and five with practical which cohabitation* and four objects®; and sixteen are concerned with</p>
+<p>The with with subsidiary matters connected cohabitation.^ last twenty are entirely private matters and are never meant for public a museum to be exhibited they are too for fine discussion;</p>
+<p>of the sort although indecent paintings are noticed fine arts, temples at Puri, Kanarak, Benares and elsewhere</p>
+<p>; they are stated to be practised in private.* So far as the main list it should be noticed, only is concerned, the last twenty may be considered as exclusively feminine arts, the others from vocal music down to physical exercise being equally practised both by males and females. Even cookery, which includes the scientific preparation of all kinds of dishes and beverages, is a proper subject for the theoretical and practical study for man and woman alike. In fact, dietary is a section of the medical science. Anfact to which attention should be drawn is that barely one-other fourth of the whole list can be called fine arts, which are meant only for mere culture or amusement, really useful and while are others productive arts both materially and culturally. This point is beauti-</p>
+<p>‘ Even an ordinary fully illustrated by Vatsyayana in his Kdma-sutra dancing girl possessing beauty and youth when trained in these arts rises to the status of a courtesan, is welcomed in respectable society, and is respected by kings and learned people. She becomes an object of notice and is desired by everybody. As regards princesses and daughters of high officials, they can keep captivated their husbands possessing a thousand other wives. And when they become widows and deprived of their wealth they can honourably earn their livelihood even in another country. A man who is a skilful artist can command hearing and pleasant companion everywhere.</p>
+<p>proves Even being a stranger he can captivate the heart of young ladies m no time.</p>
+<p>Prosperity follows him in all places and at all times.’^ Lastly, none of these arts can be properly cultivated by a person, community, or nation who is not endowed with a sense of beauty and youth. In this matter age is no sure test of youth. The Great Buddha could renounce the world while yet a young man and in the midst of worldly prosperity because he had grown oldish in heart and had no interest for youth and beauty. Almost at the same age Chaitanya also renounced the world, but he was never deprived of a sense of beauty and youth, and the result has been the origin of Sankirtana, a kind of very exciting mass music, as well as the estab-</p>
+<p>Vaishmvism, where many of the of Nava’dvtpa, and later lishment arts developed under different garbs with a tinge of religion. erotic and hand,</p>
+<p>Rabindranath the other poets others write like highly erotic poems and love stories in their sixties and seventies, because, in spite of their age, they have kept alive an interest for beauty and youth in their heart. In fact, beauty and youth need not always be dependent upon a well-proportioned figure or any particular complexion or upon a particular age.<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">26</a></sup> INTRODUCTION of the deep springs of life. Youth means a temperamental predominance of courage over timidity, of the appetite for adventure over in a man of fifty more than in a boy the love of ease. This often exists of twenty. Nobody grows old by merely living a number of years. People grow old only by their ideals. Years wrinkle the deserting</p>
+<p>; but to give up enthusiasm wrinkles the soul.</p>
+<p>Worry, doubt, skin self-distrust, fear and despair—these are the long long years that bow the heart and turn the greening spirit back to doubt. Whether sixty or sixteen, there is in every human being’s heart the lure of wonder, the sweet amazement stars and at the starlike things and at the thoughts, in undaunted challenge of events, the unfailing, child-like appetite for what next, and the joy of the game of living. You are as young as your faith as old as your doubt</p>
+<p>; as young as your self-old as your fear; as young as your hope; as old as confidence; as your despair. ‘ In the ceiitral place of your heart there is an evergreen tree, its flourishes, you are young. When name is Love. So long as dies, you are old. In the central place of your heart there is a wireless station, so long as it receives messages of beauty, hope, cheer, grandeur, courage and power from the earth, from men and from the inso long are you young. When the wires are down, and finite, all the central place of your heart is covered with snows ofcynicism and the vice of pessimism, then you are grown old, even at twenty.’</p>
+<p>are an emb^iment of what Youth and beauty called the love. And love life which the is the source of sensual real all activities and however, impossible without a</p>
+<p>Life arts.</p>
+<p>all body. Hence beauty and youth can be realized only with reference to an idol, an image, or a symbol.</p>
+<p>Buddhism at its origin was a religion of renunciation. Buddha his young himself was newly-born baby not attracted wife, boy, old parents, and an extensive kingdom and other royal prosperities. Buddhism itself required no idol to worship and needed no temple. Hence Buddhism has given rise, in architecture, for to heaps of stone known as stupa. These instance, topes, the real representative structures, both of the Buddhists and the Jains, were of solid masonry for the preservation of relics and never intended to be artistic. No doubt they are found surrounded with beautiful stone railings and decorated with artistic gateways but were these obviously incongruous with the original tumulus and must have been sfo later additions. They formed no essential parts of the main structure, just like the other accessories, such as stone umbrellas, elaborately carved pillars, and abundant statuary, usually in the form of reliefs, representing scenes connected with their religions. They show the conversion of Buddhism and Jainism to idolatry and point to the from whence arts made period</p>
+<p>Buddhist and the the Jain their appearance,</p>
+<p>Muhammadanism grew up</p>
+<p>Arabian in the not a desert. religion of renunciation, but is non-idolatrous</p>
+<p>; hence there is no need for a temple prayer could be said anywhere. Consequently the mosque does not represent any symbolic idea.</p>
+<p>It has been rightly stated that the Muhammadans</p>
+<p>‘ designed giants and their like Hindu workmen</p>
+<p>; but from the giant killed finished like jewellers by Jack, right through the whole genus, giants have hitherto been</p>
+<p>. immense</p>
+<p>There is no room any noted strength.’^ for for</p>
+<p>Worship is congregational, but there is no need for music, sculpture to be a disturbance rather than an which is considered incentive to the worshippers in concentrating the mind upon one object.</p>
+<p>Priests are householders, but the God of daily worship is impersonal. Thus rather one of obedience. The is not religion of love, sensual love, however, embodies in itself beauty and youth without which no</p>
+<p>Hence Muhammadanism could not give rise fine art can grow. many that the Muslims have is, however, a fact later fine arts on developed many arts, but that is due to their war-like spirit, their militarism, and not to their religion. The wonderful Taj Mahal is a secular monument of love for a beautiful wife. The great forts at settlements. The Agra, Delhi, and other places were but military famous Mughal paintings have no religious tinge about them. The Quran is composed in prose and is not a book of poetical hymns like fact, both Arabic and</p>
+<p>Persian poetry</p>
+<p>Vedas. In the Bible or the predominantly secular.</p>
+<p>the other hand, of love.</p>
+<p>Christ religion Christianity, himself was born of extreme love of youth for beauty, and gave up fundamentally life under highly romantic circumstances. his a religion which cannot be practised in the absence of an idol, an every church, together image, or a symbol.</p>
+<p>Christ idolized with the cross, which was the deadly weapon upon which he was ^ General A. Cunningham, Archaelogtcal Survey Reports, Vol. IV, pp. 5&amp;-57. INTRODUCTION crucified. Idol-worship needs a temple. Hence the Christian form is impracticable without the church or a chapel. Like of worship Muhammadanism, it is also congregational, but, unlike the former, it</p>
+<p>; the church is performed with music in an atmosphere of beauty neatly arranged and the worshippers keep a fashionable dress for the or Church they can Sunday householders day.</p>
+<p>are priests</p>
+<p>Its all things, they can amuse themselves in all possible ways, even eat in hunting, gambling, drinking and dancing.</p>
+<p>In other words,</p>
+<p>; beauty and youth reign supreme full of life and vigour Thus the Christian churches of almost all ages and in all countries executed. The and</p>
+<p>Grecian were lovingly conceived beautifully gods and goddesses were vigorously carved and were always given appearance. Young boys a youthful and</p>
+<p>(and beautiful girls) pretty uniform are required to sing psalms from the Bible in chorus. In painting, the romantic incidents connected with Christ played a</p>
+<p>English, German, Russian, great part. Greek,</p>
+<p>Latin, French, all literature of the followers of Christ full of their mythological lyric, drama, all are based mainly on the theme</p>
+<p>Poetry, allusions. of beauty and youth. Vigorous and lively music is necessary everywhere church, the the in the for a for funeral, battle-field, the dancing</p>
+<p>Cookery or dinner-party, perfumery, for hall, etc. jugglery or mimicry, weaving or tailonfig, bull-fighting or hunting, life. The in every art of the Christian world there is evinced a real theme in all these arts is that of beauty and youth</p>
+<p>Hinduism combines in itself, at different stages of its development, the renunciation and respect for life of Buddhism, the stern discipline and brotherhood of Muhammadanism, and the love and life of Christianity. The inactive God beyond the conception of mind is impersonal, but the active God of worship and word is idolized to</p>
+<p>In the early Vedic stage God an extreme.</p>
+<p>is personified in natural</p>
+<p>; then He is given a human body till at last He is conphenomena ceived as having a thousand heads, a thousand eyes, a thousand arms, and so on.</p>
+<p>Thus we</p>
+<p>Brahma the Pauranic age sec with is furnished four heads, and</p>
+<p>Siva other deities with the goddess three eyes, Durga with hands</p>
+<p>Sakti, the personified energy, ten holding various attributes, and the goddess of learning with musical instrument.</p>
+<p>the df^dnas, of various descriptions deities, their and all characteristic features qualifications are elaborately to. In these descriptions one feature, which referred is practically common all the gods and goddesses, is that they are conceived at the height of their beauty. This is applicable not to the goddess of love or wealth, but also only to the goddess of fury or terror. Temples had already been erected when God was fully idolized. But the priest who renounced the world, or went to the forest in his old age accompanied by his old wife alone, needed neither temple nor idol ; he went on meditating on the impersonal God. The greater majority of priests, however, remain householders, enjoying life in all possible ways in an atmosphere of beauty and youth. Even in the early Vedic stage a worshipper had to be accompanied by, what half. No religious observance would called in English, his better his wife. Rama had to be be complete unless one is accompanied by accompanied by a golden image of Sita for the performance of his suzerainty. And celebration of his horse-sacrihce all possible phases and aspects of the conception of God were idolized. Thus and my- Hinduism has given to an pantheon unparalleled rise thology. There is the god for creation, god for preservation, god for destruction. There the god of death, the god of love» there is the god of war. There is a god for the fisherman, a god for there weaver, a god trader, a god for the hunter. All the for the this statuary symbolizes the self-expression of youth as beautiful the handmaid body can conceive. Sculpture being artist of architecture such a variety of deities necessarily needed equally diversified types of temples, of which, though the ancient remains all branches are not too numerous, there are convincing proofs</p>
+<p>Buildings have been of our literature, especially in the Vdstu-idstras. distinguished as male, female, and neuter;</p>
+<p>as round, oval, rectanas running to gular, quadrangular, octagonal and of other shapes</p>
+<p>; as having ninety-eight, forty-five, twenty, and ten seventeen storeys</p>
+<p>; as being high like the Himalayas</p>
+<p>; white like the swan, etc.^ types</p>
+<p>‘ it will undoubtedly be conceded by those In the words of Fergusson, who are familiar with the for certain qualities, the subject that,</p>
+<p>; and that they display an exuber- Indian buildings are unrivalled ance of fancy, a lavishness of labour, and an elaboration of detail to be found nowhere else.’ What remains to be added to this general<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">27</a></sup> INTRODUCTION characteristic is that Hindu architecture, much like sculpture, good, bad, or indifferent, was always inspired by a sensual love and executed and youth. in an atmosphere of beauty</p>
+<p>Vedas, which are the fundamental scriptures of Hinduism, The first-class poetic productions, full of life, have been recognized the Hindu mind could not think but in vigour and beauty. Thus poetry. Excepting the commentaries and explanatory notes as presented by the Brdkmanas, the Sutras, and one or two other branches of literature, poetry has been the vehicle of expression everywhere astronomy, including law-books, sciences, lexicons, political else, mathematics, medicine, sculpture, painting, architecture, singing, dancing, even histories, not to speak of epic works, lyrics and dramas. Poetry can be woven only by the hand of youth in an atmosphere of beauty, whatsoever might be its nature, whatsoever might be its subject-matter and whatsoever might be its leading sentiment, either of pathetic or furious, heroic or terrible, love or laughter, expressing resignation. Human disgust or wonder, filial affection or spiritual love has always been a theme of Hindu poetry. Poetry and music became almost identical at a very early stage one of the scriptures called a book of chants. Without music the Hindu necessary wedding, impossible for for life christening a child, for initiation, for amusement and for mourning, at death, for war and at birth and for peace. All music is but a beautiful expression of a heart full of youthful enthusiasm. Although the arts like architecture, sculpture, poet;ry and music had their origin in the religion of the Christians and the Hindus with the form of worship, which is based on connexion love, these arts, along with the others of the above list, became later entirely secular, and developed in various ways. In the Kdma-sutra the arts have nothing to do with religion. Their object is neither salvation (moksha) nor ritualistic observances (dharma), but merely the gratification of material desires and sensual love. Cookery perfumery, dancing or singing, powdering, jugglery painting or physical to earn money or to exercise, g2irdeuirg or weaving is undertaken</p>
+<p>This been enjoy noticed above, has oneself.</p>
+<p>repeatedly fiict, pointed out by the commentator Ya^odhara.</p>
+<p>In fact, material desires and sensual love can be nourished only by those who consider themselves ever young and immortal ; in other words, no artistic matter can be cultivated by those who are in the grasp of death and decay.</p>
+<p>JlNt; ART* or nations deprived of a sense of beauty and youth Countries to many for some or other reason could not give fine arts.</p>
+<p>rise full bloom her youth and While beauty</p>
+<p>Africa, the for instance, could think of erecting monumental pyramids and dream of devisiug means to preserve the perishable dead bodies in the form of mummies life and love have been taken out of her,</p>
+<p>; but since expression in any way. The been no effort or has there artistic shows and longer former Grecian vigour, statuary its life beauty and youth. The famous</p>
+<p>Borobudur buildings colossal were built but once. The weavers of Bengal, who once manufactured the finest muslin in the world, could no longer be induced to produce even khddi. So far as Hindu India of the past is concerned all the five hundred and eighteen arts, of which a mere mention is made, might not have been equally developed, but many of them, in the neighbourhood undoubtedly reach the status of a of a few hundred, did fully</p>
+<p>Silpa-idstra. The science and can each claim a developed revival our art consciousness. The unwould of the revive</p>
+<p>Silpa-idstras treasures and of our unfolding of their worth earthing artistic beauty may and awaken and back and bring love life instinct which our precious youthful inheritance. that artistic flowers can grow only fruits and Biggest best the healthiest young plants on a fertile soil. In this volume an endeavour has been made<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">28</a></sup> Xin Pogt PLATE ^lOHBNJO-DARO SOlJT^-KAST, LOOKING SECTION, NOftTUBRN VlBWy GbNKRAL</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0079.jpg" alt="Page 79 of the scan: a picture, a plate or a page with little text." loading="lazy" width="705" height="1056">
+<figcaption><strong>Scan page 79.</strong> Page 79 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 54–79 of the <a href="https://archive.org/details/in.ernet.dli.2015.57877">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p54-1">
+<p>cT*rT —{Srimad-bhdgavata, Part x. Chap. XLV, vertes 33-35.)</p>
+<p>—(Vlra-raghavicharya) — (Vijaya-dhvaja-tjrtha)</p>
+<p>[Skt.] trM 5fi*l'd5?Tf'&gt;&lt;:'T&gt;wl.</p>
+<p>—(Viivanatha-Chakravartin).</p>
+<p>‘find, tfWift</p>
+<p>cl [Skt.] ^Tcici’VItoi</p>
+<p>—(Sridhara-sv&amp;miiu)&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>He (Mahavira) studied the</p>
+<p>it is stated that the Uttarddhyayana-sutra^</p>
+<p>i and&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>See above,</p>
+<p>notes</p>
+<p>i, note</p>
+<p>5R’rTf'&gt;i ’trfH [Skt.] ^</p>
+<p>—(Chap. X,</p>
+<p>142, cd. Rajendra Lai Mitra).</p>
+<p>1, p.</p>
+<p>^v3T3ft tr [Skt.]</p>
+<p>fHiKy'ir</p>
+<p>^ II—(Chap. XXI,</p>
+<p>trarg&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Lalita-vistara, G^ap. X, Trans. (R. L. Mitra), p. i8i.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>an acquired It has been ve^ curiously</p>
+<p>knowledge of</p>
+<p>translated as</p>
+<p>the</p>
+<p>Vol. XIV, p. world ”</p>
+<p>io8), which can hardly be the rendering of</p>
+<p>(Jacobi, its Sanskrit equivalent Nltikovida.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Cunously, Vallabhahcarya</p>
+<p>here when he says</p>
+<p>detects a sexual sense&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>According to Jiva-gosvamin</p>
+<p>as shown by</p>
+<p>this should be done,</p>
+<p>the</p>
+<p>architect Maya m</p>
+<p>for the Pandavas (for details,</p>
+<p>building a wonderful hall</p>
+<p>see infra, p. 247</p>
+<p>ist Ed and the writer’s Indian Architecture,</p>
+<p>, pp. 166, 167, note 4). This</p>
+<p>is fully elaborated in connexion with</p>
+<p>(vide</p>
+<p>itfrei^.&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>as sounds are naturally produced on water</p>
+<p>this music can</p>
+<p>bt produced</p>
+<p>in a tank Jiva-gosvainin thinks that</p>
+<p>also&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>Vallabhacharya makes</p>
+<p>it a childish play with water</p>
+<p>Yaiodhara also thinks it to be a play with water&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-3">
+<p>water-play.’ and includes the preceding one</p>
+<p>also under a general heading of</p>
+<p>12) under one heading. fact Sridhara-svamin has included the two items (nos.&#160;<a class="footnote-backref" href="#fnref:p61-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-4">
+<p>Practically</p>
+<p>the commentators have found it difficult to explain this.</p>
+<p>Jiva-</p>
+<p>all gosvamin is vague when he interprets it as the means to see the various wonderful things Vallabhacharya</p>
+<p>thinks</p>
+<p>garlanding</p>
+<p>the</p>
+<p>flowers Yaiodhara, following him, sees sexuality everywhere and says that this supplements the act of</p>
+<p>a separate item {see below)</p>
+<p>^ HTi&lt;</p>
+<p>'nTf^( ^ Jiva-gosvamm</p>
+<p>over</p>
+<p>seven</p>
+<p>items</p>
+<p>passes</p>
+<p>these</p>
+<p>as too easy</p>
+<p>understand. Both Vallabhacharya and Yasodhara make</p>
+<p>to mean the making</p>
+<p>it unnecessarily of flowers-garlands for the head, which is mentioned m the next item.&#160;<a class="footnote-backref" href="#fnref:p61-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-5">
+<p>The skill consists here in artistically weanng and not making these ornaments.&#160;<a class="footnote-backref" href="#fnref:p61-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Vallabhacharya</p>
+<p>suggests</p>
+<p>alternative</p>
+<p>interpretation</p>
+<p>also fR5?4RTI</p>
+<p>— (Jiva-gosvamin)</p>
+<p>—(Vallabhacharya)</p>
+<p>—(Yasodhara)* ^ The reading&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>kuckdmara^</p>
+<p>but when</p>
+<p>is not, however,</p>
+<p>available,</p>
+<p>the</p>
+<p>authors of the other</p>
+<p>are not clear about the</p>
+<p>sense, an emendation</p>
+<p>reading</p>
+<p>{kuchumara) in the reading docs not seem</p>
+<p>unjustified. ^ It will be pointed out later on that some of these arts arc meant for the females, some for males, and the rest for both males and females.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Vallabhacharya reads it</p>
+<p>PatrikS-c/utra-vachana-mkalpa, and refers to</p>
+<p>differently, ram-fighting, etc., which u however included under a separate heading {see no. 44). ^ Both</p>
+<p>and</p>
+<p>Sridhara-svamin</p>
+<p>VallabhiUdiarya</p>
+<p>misread</p>
+<p>Tarka-karman</p>
+<p>In Vatsyayana’s</p>
+<p>Kema-sutra</p>
+<p>is read</p>
+<p>as Taksha^karmam (debating).</p>
+<p>(carpenter’s</p>
+<p>commmentator Yatodhara interprets</p>
+<p>and</p>
+<p>the works)</p>
+<p>it as (making</p>
+<p>of balls with inferior materitds).</p>
+<p>But carpentry</p>
+<p>is expressly mentioned in the next item.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Yaiodhara</p>
+<p>that b not</p>
+<p>but</p>
+<p>vardhaki-karman,</p>
+<p>says</p>
+<p>that</p>
+<p>refers</p>
+<p>correct</p>
+<p>different v/orks to do (a&lt; under the next because takshaka and</p>
+<p>have got</p>
+<p>vardkakt heading Vastu-mdyd).</p>
+<p>ist Ed,&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>and</p>
+<p>25, and ^ See</p>
+<p>Indian</p>
+<p>the</p>
+<p>writer’s</p>
+<p>Architecture,</p>
+<p>tnfra, Dictionary of Hindu Architecture, ist Ed., pp.</p>
+<p>709-712,</p>
+<p>of Hindu</p>
+<p>ist Ed., Preface, p. viii, and</p>
+<p>the writer’s</p>
+<p>Dictionary</p>
+<p>Architecture,</p>
+<p>ist Ed., pp. Indian Architecture,&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-3">
+<p>Thb refers,to practical geology. Mining b separately mentioned</p>
+<p>(r« no. [Skt.] commentators have</p>
+<p>not included suaarna which</p>
+<p>however,</p>
+<p>found</p>
+<p>It should be noted that the four items beginning with this a text of the Kdma-sutra.</p>
+<p>one fall under</p>
+<p>category.</p>
+<p>’tie'll</p>
+<p>(Yaiodhara prefers the reading [Skt.] in place of TH.&#160;<a class="footnote-backref" href="#fnref:p66-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Vatsyayana does not include this</p>
+<p>His commentator Ya^odhara says that this IS found in some other</p>
+<p>texts.</p>
+<p>— (Ya^odhara).</p>
+<p>— (YaJodhara).&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>[Skt.]</p>
+<p>qKPajT</p>
+<p>'TT5TWTT</p>
+<p>faf^rsf For the purpose of the Kama-iasira such an erotic art has obviously a great use</p>
+<p>—(YaJodhara).&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>[Skt.]</p>
+<p>fjRnmrr ^</p>
+<p>Rnrrar nstt</p>
+<p>tTT</p>
+<p>rmt</p>
+<p>pTTr*mTT</p>
+<p>aiTT Yaiodhara illustrates this by quoting verses from the Chandra-prabhd-vijc^a-kdvya of Ravigupta.</p>
+<p>—(Ya^odhara).&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>Vatsyayana divides</p>
+<p>this under two headings</p>
+<p>His commentator, Ya^odhara,</p>
+<p>Pushpa-idkaiikd and</p>
+<p>(2) mrmtta-jMna simply says that</p>
+<p>5^ttPt</p>
+<p>5r»ftwr JIva-gosvamin reads it as Puskpa-^akattkd-mmiHa-jfidnam^ but fails to explain it Sridhara-svamin reads</p>
+<p>it as</p>
+<p>ctt ^</p>
+<p>fRirr</p>
+<p>ttar</p>
+<p>30^ [Skt.] tbrJlk</p>
+<p>f?lfHTtt1TfrfJTfcr</p>
+<p>(itrsfl^sTt) tnrwm (i)&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-3">
+<p>tiMnwr ftjffwi it-fiiwii</p>
+<p>f«isqT&gt;4&gt;nwH&#160;<a class="footnote-backref" href="#fnref:p68-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>^ As a matter of fact this and the former item should come under one heading.</p>
+<p>cPT</p>
+<p>’TPJ'afl&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>Both iSridhara-svamin and Suka-deva read</p>
+<p>it as</p>
+<p>Vattaliki.</p>
+<p>I—(Jlva-gosvamm)-</p>
+<p>ai^lT</p>
+<p>I— (Vallabhacharya).</p>
+<p>f^prMsr., —311^ i ^ firsfNr HPi'gri , [Skt.] fimfunr, +&lt;'jrRHn, j; , 41'iragqpT, [Skt.] 'jTf&lt;+rfrtRuim ^rropni;, ^jtj — (Vatsyayana, Chap. III).&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Youth is not a time of life</p>
+<p>It is not a matter</p>
+<p>; it is a state of mind. of ripe cheeks, red lips and supple knees ; it is a temper of the</p>
+<p>will, a quality ofthe imagination, a vigour of the emotions.</p>
+<p>It is the freshness</p>
+<p>sFRnaff?</p>
+<p>TT5rr</p>
+<p>srp^jfhnsf^iniw</p>
+<p>cm TfiTfipthT ^</p>
+<p>am^cfts^ diO«ii</p>
+<p>—(Kdma-sutra, Chap. III).&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>the writer’s Dictionary of Hindu ^Ste</p>
+<p>infra, pp. 18&amp;-196</p>
+<p>Arcfutectun,</p>
+<p>ist pp. 830, 831, and the Encyclopaedia of Hindu Aiehitectun, under Prdsida,&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>to be quite certain of</p>
+<p>as Hindu</p>
+<p>Abroad our</p>
+<p>and</p>
+<p>India</p>
+<p>data,’</p>
+<p>far</p>
+<p>architecture concerned, and</p>
+<p>monumental</p>
+<p>with</p>
+<p>place</p>
+<p>the</p>
+<p>records</p>
+<p>faithful interpretation before the learned world exactly as they now exist.’&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTER I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

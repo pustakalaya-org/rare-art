@@ -1,0 +1,817 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-2723374-text/chapter-five.html">
+<link rel="prev" href="chapter-four.html">
+<link rel="next" href="vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Chapter Five - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-chapter-five" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Fine Art in India & Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-fine-art-in-india-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF FINE ART IN INDIA & CEYLON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-its-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INDIA AND ITS ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter Three
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-five.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-five" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Chapter Five
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Seven
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter Nine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter Twelve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter Thirteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fifteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-five" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Chapter Five
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-chapter-five">Chapter 5: Chapter Five<a class="headerlink" href="#chapter-5-chapter-five" title="Permanent link">&para;</a></h1>
+<h2 id="51-chapter-five">5.1 Chapter Five<a class="headerlink" href="#51-chapter-five" title="Permanent link">&para;</a></h2>
+<p>Part I. TH E H E L L E N IST IC SC U LP TU R E OF GANDH ARA Discovery -YF Indian art as a whole may complain of undeserved depreciation and of Indo- I neglect, one branch of it, the Hellenistic sculpture of the regions on the north-western frontier, anciently known as Gandhara, has received its full e enicart. share of attention in Europe and been the subject of voluminous discussion. The existence of an Indo-Hellenic school of sculpture was not recognized generally until 1870, when the late Dr. Leitner brought to England a con­ siderable collection of specimens, to which he gave the name of Graeco- Buddhist. But so far back as 1833 Dr. Gerard had disinterred the first known example, a circular relief of Buddha, from the chamber of a ruined stupa near Kabul.^</p>
+<p>In 1836 James Prinsep published his account of the so-called ‘Silenus’ discovered by Colonel Stacy at Mathura, which has been already discussed; and in 1848 Cunningham examined the ruins of Jarnalgarhi to the north-east of Peshawar. His observations, however, were not published until many years later. The first description of a selection of the Jarnalgarhi sculp­ tures was that printed by Sir E. C. Bayley in the Journal of the Asiatic Society of Bengal for 1852,2 with illustrations so miserably rude that they gave little notion of the aesthetic value of the objects described. The sculptures thus imperfectly illustrated, having been subsequently brought to England, translated as ‘Bactria’.</p>
+<p>The pilgrim really</p>
+<p>This material correction and Mr. Watters’s cornpraised two monasteries in the Deccan as ments on the current ‘identification’ of the pil- ‘having all the artistic elegance of a great mangrim’s monasteries with the Amaravati stupa have sion and all the beauty of natural scenery’. The been overlooked in the revision of Fergusson’s assumption made by Dr. Burgess and other book. ‘ It is hard’, Mr. Watters observes, ‘to authors that the account of two monasteries given understand how any one could propose to by Hiuen Tsiang should be applied to tire identify a large monastery among hills and of Amaravati is far from being established. Thus streams, and having spacious chambers and great disappears the basis for Fergusson’s argument corridors,with a building which is only a remarkthat the school of Amaravati should be conable tope situated on a plain.’ The error con­ sidered the offspring of the marriage of the art curred in by Julien, Fergusson, and Dr. Burgess of the North—-that is to say, Bactria as reprewill not readily disappear from books on Indian sented by Gandhara—with that of interior India art and antiquities. as represented by Sanchi and Bharhut (Fergus-<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">1</a></sup></p>
+<p>[led in the fire at the Crystal Palace which also destroyed Major Gill’s copies of the Ajanta frescoes. Thus it happened that, as already observed, Dr. Leitner is entitled to the credit of having first convinced the learned world of the fact that during the early centuries of the Christian era North- Western India was the home of a school of Plellenistic sculpture of consider­ able artistic merit. The fact was so novel and surprising that one distinguished antiquary, European Mr. W. Vaux, F.R .S., was bold enough to dispute it, and to declare his interest.in inability to perceive any manifest traces of Greek art on the sculptures prosubject, cured by Dr. Leitner and other collectors in the neighbourhood of Peshawar. In a short time, however, evidence accumulated so rapidly that no possibility of doubt remained, and Professor Curtins was able to announce that the dis­ coveries opened ‘a new page in the history of Greek art’. That is the explana­ tion of the keen interest taken in them by European scholars, who are eager to follow out in its most minute details the story of Greek art, on which that of modern Europe is based, while they usually remain indifferent, or even contemptuous, towards manifestations of artistic power in the nations of the East developed independently of the Hellenic tradition. During the last forty years thousands of Indo-Hellenic sculptures have Abundance come to light, while considerable numbers, including most of the choicest examples, specimens, have been catalogued, described, and photographed. The num­ ber, indeed, is so great that it is difficult to make a small selection thoroughly representative. Most of the examples chosen to illustrate this chapter have been selected in virtue of their conspicuous aesthetic merits, and may be regarded as evidence of the highest attainment of a school of artists working on Indian soil, and applying more or less modified Greek methods of com­ position and technique to Indian subjects. A few of the figures mark the gradual disappearance of the Hellenic tradition and the progressive Indianization of the treatment.^ The country from which comes this wonderful wealth of semi-foreign The Gansculpture may be described in general terms as the North-Western Frontier.</p>
+<p>^^rei- It includes the modern District of Peshawar, the valley of the Kabul river^<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">2</a></sup> Swat, Buner, and other tribal territories, as well as the western portion of the Punjab between the Indus and the Jhelum. The kingdom of which Peshawar (Purushapura) was the capital having been known in ancient times as Gandhara, the sculptures are usually described by that territorial name, although Graeco-Buddhist finds in Khotan and in the vicinity of Kabul render this title rather meaningless. The richest sites as yet explored are those crowded together in the Yusufzai country to the north and north-east of Peshawar, comprising Jarnalgarhi, Sahri-Bahlol, Takht-i-Bhai, and many more which it would be tedious to enumerate. Some of the best sculptures come from Swat, but the hostility of the tribes prevents systematic exploration of the antiquities beyond the British frontier. Even within the frontier most of the exploration done until recently has Arrangework of amateurs, conducted in a haphazard fashion, without the passible! formation or preservation of adequate detailed record. Consequently, many buildings have been utterly destroyed, and the value of the large collections of sculptures found by many public institutions and private persons is seriously impaired by the lack of information concerning the provenance of the specimens. I^,.Foucher, the most learned and authoritative commentator on the sculptures, declares that it is impossible in the present state of know­ ledge to arrange them in chronological order. As a general rule, no doubt, the most Greek may be considered the oldest, and the most Indianized the latest, but the practical application of this principle presents many difficulties. Arrangement by localities is equally impracticable, because nobody knows where many of the best examples were found, and also because there is no distinct evidence of local variations in style. The general style over the whole region is fairly uniform. The result is that the only practicable arrangement is one by subjects. In this chapter it will not be possible to illustrate more than a few of the multifarious subjects treated by the artists, and students who wish to examine the whole field must be referred to special treatises. It is hoped, however, that the specimens reproduced will suffice to enable the reader to judge of the aesthetic qualities of the sculptures, and to place them in their due relation to Greek art on the one hand and to indigenous Indian art on the other, subject to a certain amount of vagueness in the chronology of the school. Whenever the date of Kanishka, the celebrated king of Gandhara, shall be Chronology. / determined, that of the best period of the Hellenistic sculpture will also be known. Many of them undoubtedly are contemporary with him, though some are earlier and others later. Without going into complicated anti­ quarian discussions, it may suffice to say here that none of the sculptures are later than a .d . 6 o o , few, if any, later than a .d . 400, and that in all prob­ ability extremely few are earlier than the Christian era. The culmination of<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">3</a></sup> PLATE 2 8 . Modified Corinthian capitals from Gandhara art of the school may be dated from about a,H. 50 to A.p, 150 or 200. It is quite safe to affirm that the works of good quality belong to the first three centuries p the Christian era. Thus the best productions of the Gandhara Iniio-Hellenistic school nearly synchronize with the art of the Flavian and Antonine periods in Western Asia and Europe, and in India with the reliefs on the great rail at Amaravati in the Deccan, as well as with many sculptures at Mathura on the Jumna, both of which will be discussed in the next chapter. Without exception, all the sculptures come from Buddhist sites and were All the executed in the service of the Buddhist religion, so far as is known. No trace sculptures of works of the pure Gandharan school dedicated to either Jainism or Brahmanical Hinduism has been discovered. Moreover, the subjects treated are not only Buddhist but purely Indian.</p>
+<p>Buddha may appear in the guise of Apollo, the god Brahma in that of St. Peter, or a door-keeper in that of Pallas Athene, but however Greek may be the form, the personages and incidents are all Indian, and centre round the person of Buddha, whose image dominates the compositions. Herein lies the most obvious, and at the same time, perhaps, the most Dominance important difference between the ancient schools of interior India at Sanch’, Bharhut, or Bodh Gaya, and the school of Gandhara, and the contemporary art of Mathura and Amaravati. In Gandhara art, as M. Foucher observes, Buddha is everywhere; and whatever be the form which he assumes, as Prince Charming, emaciated ascetic, or ideal monk, or by whatever name he may be called, whether it be Siddhartha, Sramana Gautama, or Buddha Sakyamuni, he dominates almost every composition, so that the preparation of a full list of the sculptors’ subjects is equivalent to writing an illustrated life of the Master. The early schools of Indian art, as we have seen, were content to indicate his supposed presence by mere symbols, and did not pre-surne to imagine his bodily likeness. The material of the sculptures is usually a blue clay-slate, described as Material, ‘horn-blende-schist’. The stone was finished with fine plaster, like the rock sculptures of iVjanta and many other localities in India and Ceylon, and the effect was heightened by the free use of colour and gilding, traces of which are still nearly always discernible. drapery, and the hair is woven into row s o f curls. T h e bodies are som etim es p a i n t s with red lead, and rarely covered w ith leaf-go ld ; they appear to have been interred in apartm ents, o f w hich fragm ents are also fo u n d .’ ^ A period of work in stucco and clay seems to have succeeded the best period of work in schist. The latter work at Taxila is all stucco and clay.^ Moulds were used for the wholesale reduplication of these heads. Buddhists consider the multiplication of sacred images an act of merit, and the practice of making the bodies cheaply with clay enabled the pious donor to accumulate a credit balance of numerous good works without undue expense. Mr. J. P. Rawlins, who was stationed for a considerable time in the Hazara District, now in the North-Western Frontier Province, informs me that in that country he has seen numbers of perfect plaster casts, ‘for the most part only of heads, of all sizes and descriptions, fastened to the walls in appropriate groupings or singly. Many of them seem to be portraits of living people at the time, full of expression, and with many and varied head-dresses.’ My informant believed the practice to have ‘come down from Greek times’. The age of the heads actually seen by Mr. Rawlins does not appear, but, whatever it may be, the practice referred to by him proves that the ancient stucco and . terra-cotta heads might have been used to fix on walls as well as on clay images. When objects of this class were exhibited before the Asiatic Society of Bengal, Sir J. B. Phear remarked that similar heads from the neighbour­ hood of Peshawar preserved in the Indian Museum, Calcutta, ‘ obviously had been attached to m asonry, and no doubt form ed part o f a subject worked out in high relief upon the frieze o f som e building. It w as also rem arkable that every one o f them was unsym m etrical, i.e. com pressed or flattened either on the right side or on the left side. T h e purpose o f this m ust have been to adapt them to being seen with the greater artistic effect from a particular point o f v ie w ; and it indicated considerable advance in knowledge o f the peculiar conditions necessary for the success o f sculptural ornam ent.’ 3 The British Museum possesses about forty such detached heads, mostly Examples. from the Peshawar District, purchased in i86i, fifteen of which have been published by Dr. Burgess. Two of those are here reproduced (Plates 38 A and b ). Terra-cotta heads, somewhat similar in character, have been found in excavations at Sahet-Mahet in Oudh, supposed to be the site of Sravasti.** No trace of the existence of Greek architecture in either India proper or No Greek borderland has ever been found, that is to say, no building yet examined architecture was designed on a Greek plan, or with an elevation exhibiting one or other of the Greek orders, Doris, Ionic, or Corinthian. But the Indo-Hellenic<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">4</a></sup></p>
+<p>freely used certain debased Greek architectural forms—columns, pilasters, and capitals—for decorative purposes, much in the same way as English architects of a century ago often applied a Greek pediment to the front of an English dwelling-house. The Ionic column has been found in two temples on the site of Taxila, associated in one case with coins of Azes I, who is supposed to have reigned between 90 and 40 B.C.* Growse noted the occurrence of a ‘niche supported by columns with Ionic capitals’ on a frag­ ment of sculpture at Mathura,^ and Simpson found the plaster fragment of a capital with corner volutes of the Romano-Ionic kind in the Ahinposh stupa near Jalalabad in the valley of the Kabul river .3 More recently two^ more quasi-ionic capitals have been discovered, one at Patna and the other at Sarnath, but they are really only variants of the Indian bracket-capital The Kashmir columns are often denominated ‘Doric’, but there is no real correspondence. The abundance of modified Corinthian columns, pilasters, and capitals in Indothe art of Gandhara contrasts strongly with the total lack of Doric and the extreme rarity of Ionic forms. Most of the Gandharan friezes exhibit representations of columns or pilasters with capitals more or less related to those of the Corinthian order, and which may be fairly called Indo-Corinthian. The shafts, whether round or square, are never fluted, and resemble those of the second or third century after Christ at Palmyra and Baalbec. The bases of structural pillars have been found at Jamalgarhi, and show that the shaft might be either cylindrical or square. The conviction of the architects that the form of column used concerned merely the decoration of a fa9ade is well illustrated by the often-published slab from Muhammad Nari, on which Persepolitan columns are mixed up with Indo-Corinthian pilasters (Plate 27). h The Indo-Corinthian capitals vary widely in detail, but all may be described agreeing generally with the luxuriant cosmopolitan style in vogue through­ out the Roman Empire during the early centuries of the Christian era. Six good specimens, believed to be from Jamalgarhi, are grouped together in ' Plate 28. The introduction of figures of Buddha in two cases may be illus­ trated from Graeco-Roman art of the time of Augustus, and again, two centuries later, at the Baths of Caracalla. The shell canopy is found in the art of both Alexandria and Asia Minor. Even the modillions of cornices are sometimes made in the form of miniature Corinthian pilasters.s All capitals of the Indo-Corinthian class seem to be post-Christian, and their introduction appears to have been associated with the Kushan conquest of Kabul and the Punjab during the first century of the Christian era.<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">5</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">6</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">7</a></sup></p>
+<p>The figure sculptures, as distinguished from detached heads and from of figure merely decorative motives, may be grouped m two classes, as detached statues groups, often completely or nearly completely in the round, and sculpture.</p>
+<p>relief pictures illustrating sacred stories in successive scenes. The reliefs, commonly spoken of as ‘bas-reliefs’, are, as a matter of fact, more often in high relief.</p>
+<p>The statues and small groups represent Buddhas, Bodhisattvas, or saints Infinite variety of on the way to become Buddhas, besides minor deities of the populous Budpantheon. The stone pictures, like the later painted pictures at Ajanta, subjects.</p>
+<p>deal with the infinite variety of subjects presented by the scriptures, legends, and traditions of the developed system of Buddhism, known as the Mahay ana, or ‘Great Vehicle’. That system practically deified Gautama the Buddha, as well as other Buddhas, and surrounded them with a crowd of attendant deities, including Indra or Sakra, Brahma, and other members of the Brahmanical heavenly host, besides a multitude of attendant sprites, male and female, of diverse kinds and varying rank, in addition to human worshippers.</p>
+<p>All the elements making up this motley retinue appear in the reliefs, and offer infinite opportunities for the exercise of fancy by the artists, who'did not feel bound by strict rules, such as those of the Silpa-sasttas, Although the accessible sculptures amount to only a small fraction of those which once existed, or even of those known to exist, they are thousands in number, and so varied in subject and treatment that several bulky volumes would be re­ quired for their adequate description and illustration. In this work it is not possible to give more than a small selection, representative so far as practicable.</p>
+<p>The Gandhara sculptures suggest problems and speculations of many Historical interest of j^inds. Regarded as an authentic expression of an obviously literary religious mre^s' tradition, they control and illustrate the testimony of the Buddhist scriptures, throwing much fresh light upon the beliefs and practices of the early followers of the Great Vehicle. Viewed as a collection of sacred effigies they serve as a guide to the iconography of Buddhism, an aspect of the study specially attractive to Dr. Burgess and M. Foucher, which must be almost ignored in this volume.</p>
+<p>Considered as pictures of human life, they present as in a mirror a vivid image of almost every phase of the life of Northern India, lay and clerical, during several centuries. The artists cause to pass before our eyes landscapes, towns, domestic interiors, streets, fields, trees, and animals, with unlimited realistic detail. All the material objects of the civilization of the timesfurniture, vehicles, arms, tools, and the rest, arc depicted as they were used by the ancients, and numberless illustrations of the manners and custorns of the times bring clearly before our imagination the way in which those ancients passed their days. Every class of the population from prince to pariah is Seated Buddha, Jkriin Museum<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">8</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">9</a></sup> vv§^/resented, and, in short, no subject of human interest was regarded as Just as the sculptures and paintings of the Catacombs and the writings of Developthe early Christian Fathers prove that no trustworthy tradition concerning ment of the person of Jesus survived in the Church, and that artists for several centuries felt themselves at liberty to give free scope to their fancy in delineating His image, even so, during the first two or three centuries of the Christian era, Buddhist sculptors had not arrived at any settled convention as to the correct way of representing the effigy of Gautama the Buddha, whose real appearance in the flesh had been utterly forgotten. A long course of experi­ ment was needed before Buddhist orthodoxy, guided by the later sculptors of the Gandhara school, settled down to the monotonous and insipid con­ ventionality of the figures of Buddha now manufactured by the thousand, and adopted, with rare exceptions, in all Buddhist lands. Ultimately, the con­ ception of the Indian ascetic as worked out in Mathura, Amaravati, and Gandhara became dominant, and passed through Khotan to the Far East. A Buddha with long hair and moustaches, although not unknown even now Buddha with in Japan, would seem strange and improper to most modern Buddhists. It moustaches, is, indeed, essentially un-Indian. In Gandhara such a presentation of the Master long continued to be legitimate, and the legend of the cutting of his locks when he dismissed the charioteer, although known, was usually ignored in sculpture. The remarkable figure, which recurs frequently in variant forms at the The Thun- Buddha’s side, requires explanation. His characteristic attribute is the ^erboitthunderbolt (Sanskrit vajra, Tibetan dorje) held in his left hand. The older writers on Buddhism wrongly identified the Thunderbolt-Bearer as Devadatta, the heresiarch enemy of Gautama Buddha; or as Mara, the Buddhist Satan; or as the god Sakra, the Indra of Brahmanical mythology. Dr. Vogel has developed a fourth theory, ingenious but not proved, that he should be regarded as a personification of Dharma, the Law. The best-supported hypothesis is that which treats him as a Yaksha, or attendant sprite, insepar­ able from the person of the Buddha. Probably the sculptors intended that he should be considered invisible to spectators, in accordance with a well-understood convention. The figure occurs on one relief of the Mathura school, a fragment of a stele found to the south of the city of Mathura {Catal. Archaeol. Mtiseum, Mathura^ No. H. 5, p. 127). A seated Buddha in the Berlin Museum (Plate 29) is one of the finest<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">10</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">11</a></sup> examples of the early Buddha type, with coiled hair, moustaches,,and the robe falling over the feet. One of the most elaborate and beautiful products of Gandhara art is the The visit of Indra. j-ehef panel from Loriyan Tangai in Swat (3 feet 10 inches x 2 feet 8 inches), representing the visit of the god Sakra (Indra) to Buddha while seated in a cave near Bodh Gaya (Plate 30 a ). Here the central figure has a sweet, calm dignity, while the numerous subordinate figures and the scenery are rendered with much grace and beauty. The device of exhibiting wild beasts looking out from their dens as a conventional indication that the scene is laid in a wild mountain country is common in early Indian art, and occurs more than once in sculptures of Gupta age. The meaning of the composition is explained by Griinwedel: ‘The Swat sculpture represents the visit of Sakra and his retinue, with the Gaiidharva harper Panchasika, to the Buddha while he was living in the Indrasatlaguha, a cave near Bodh-Gaya. The entrance of the cave is surrounded by flames to represent the glory of the Teacher, "resplendent with a halo of many colours, extending to a fathom’s length all round his person.” Above and below, the birds, beasts, and trees indicate the isolation of the place. Indra appears as a royal personage on the right, doing reverence to the ascetic, with his parasol-bearer close behind, and the Uevas [minor deities] of his train beyond on both sides. His peculiar crown or heaifidress is very similar to what we find also in the Matliura sculpture. The figure of the Gandharva musician on the other side has been much damaged by the fracture of the stone, but his harp is still visible.’^ Four various representations of Buddha are shown in Plate 32. In Fig. A Sundry Buddhas, the Master is depicted with flames issuing from his head and the water of life from his feet. This represents the fire and water mimde{Yamaka-Pratiharva) mentioned in Jataka, No. 4^3’^ ^ remarkable parallel occurs in the combs of Rome, where we find similar representations of the water of ufe streaming from the feet of Christ.^ Pig. B shows Buddha seated under a tree. Fig. C is a good specimen of Buddha seated on the ‘diamond throne , closely resembling the Berlin figure seated on a |lion throne’ («»te, Plate 29). The remaining figure D is interesting as a distinctly more Indian Buddha type, on a ‘lotus throne’, and with the soles of the feet turned up m yogi fashion. The right shoulder is bared. This represents the latter part of the Great Miracle at Sravasti v/hen the Buddha multiplied his person in the air and was heard preaching on all s<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">12</a></sup></p>
+<p>Lahore Museum, excavated from the ruins of a monastery at Sikri in 1889, which is the most notable known example of the treatment of a repul­ sive subject. It depicts the Master as he sat at Bodh-Gaya making the vain attempt to attain by the severest austerity that supreme knowledge which did not come to him, according to the story, until he abandoned the practice of self-torture (Plate 30 b).* The subject is sometimes treated by Chinese and Japanese artists in another fashion, as may be seen in the South Kensington Museum and the Musee Guimet. The Brahmanical parallel is Bhringi, an attendant of Siva, who ‘was a model ascetic, and fasted so continuously that he became not only emaciated, but a living skeleton. He is so represented in the sculptures of the caves of Elephanta near Bombay.’ ^ We cannot linger over the Buddha figures, or attempt to follow the personal Bodhisattvas. histoi-y of Gautama from his conception and infancy to the funeral pyre and the distribution of his relics, as depicted in a long series of reliefs; but must pass on to another class of images, formerly described as ‘kings’ or ‘royal personages’, but now recognized as Bodhisattvas, or saints destined to become Buddhas. All considerable collections include specimens, and many have been published. An image in the Lahore Museum (No. 0239), with finely sculptured drapery, is a beautiful work, and typical of its class (Plate 31 a ). The small relief on the pedestal follows the tradition of the Early School in the interior by abstaining from all attempt to image the dead Master, his presence being symbolized by the empty seat. A larger statuette found near Peshawar, and generally regarded as the most Kuvera. striking piece in the large collection of sculptures in the Central Museum, Lahore, represents a royal personage seated in European fashion on a throne, with his left foot on a footstool and his left hand grasping a spear, his attitude being obviously reminiscent of that of the Zeus of Phidias (Plate 33). This notable figure, at one time believed to be the portrait of an Indo-Scythian monarch, is now recognized as Kuvera or Vaisravana, god of riches and king of the Yakshas, who played a very important part in Indian Buddhism, and will be met with again in medieval times. The image is free from the tinge of effeminacy which mars some of the best finished works of the school, and must always command admiration for its virility and dignity Excavations at Sahri-Bahlol yielded another figure of the throned Kuvera Kuvera and</p>
+<p>Hariti.<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">13</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">14</a></sup></p>
+<p>with the goddess Hariti as his consort seated beside him (Plate 31 b), which is one of the most delicately modelled works of the Gandhara school, and is presumably of early date. Hariti, in one of her aspects, was the protector of children from the dangers of epidemics. A standing figure from Sikri (Plate</p>
+<p>31 c) presents her in the same aspect of her character, but posed in quite another fashion. The clever and unusual treatment of the drapery may be noted.</p>
+<p>One of the most interesting statuettes is the well-known image of Pallas</p>
+<p>Pallas Athene. Athene in the Lahore Museum (Plate 34 a ). The goddess is represented standing, facing front, wearing Greek costume, chiton and himation, and holding a spear across her body. Both hands have been lost. Probably the right hand grasping the spear was raised to her head, as was the right hand in the Pallas type of the coins of Azes I (.? first century b.c.), while the left hand held the aegis. The late Dr. Bloch seems to have been right in inter­ preting the image as that of a foreign female guard set over the women’s apartments of a palace, and forming part of a court scene.'</p>
+<p>A panel from the Dames collection, now in Berlin (Plate 34 c), is an un- Panels from CoUectfon* Common variant of the ‘Woman and Tree’ motive, which will be discussed later. The panel seems to be part of a larger composition, and is apparently of tolerably early date, although the figure is very Indian. Plate 34 D , also from the Dames collection, is not equal in merit to the preceding, the drapery being treated in a more formal and commonplace manner. A man stands under a tree playing the vina^ or lyre which, however, does not correspond to the Indian kind of to-day. I ’hese three figures apparently formed parts of a frieze or larger composition. The trees, necessarily treated conventionally in order to bring them within the limits of the panels, have a fine decorative effect.</p>
+<p>One Hellenistic group, known from at least five or six specimens, is of Adaptation of the Rape special interest as being demonstrably adapted from a masterpiece of Leo-</p>
+<p>^ famous Attic artist of the fourth century before Christ (372-330 B.C.).</p>
+<p>m e X</p>
+<p>His bronze work, praised by Pliny [d. a .d . 79), but long since lost, inspired many later copyists, who translated the theme into marble, with variations.</p>
+<p>One of the marble copies, or imitations, is in the British Museum, another at Thessalonica, a third at Venice, and the fourth and finest is in the Museo</p>
+<p>Pio dementi no at the Vatican. The subject is the carrying off of the beautiful boy Ganymede by an eagle, represented sometimes as the messenger of Zeus, and sometimes as the god himself transformed. In the Vatican copy the<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">15</a></sup> P L A T E 33. Kuvera; Lahore Museum<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">16</a></sup></p>
+<p>is shown as supported by the trunk of a tree in the background, with wings expanded and neck stretched upwards, grasping with tender firmness the nude youth, whose feet have just ceased to touch the receding earth. His robe, disclosing the nude figure, is so disposed, as to protect his back from injury caused by the bird’s talons. A dog, seated below, howls piteously for his vanishing master, as described by Virgil.* Nobody can look at Plate 34 b, reproducing the best of the Buddhist adaptations, obtained from the monas­ tery at Sanghao in the Yusufzai country, and compare it with the Vatican copy of the Attic artist’s composition, without perceiving that the composi­ tion is essentially the same as that of Leochares, made familiar to the Hellen­ istic world in marble replicas. All the Buddhist adaptations omit the dog, and so agree with the groups preserved at Venice, Thessalonica, and in the British (Museum, while in the pose of the eagle and the introduction of the trunk of the tree they resemble the Vatican example. The subject, although retaining the essentials of the Greek myth, has been thoroughly Indianized, both in general treatment and by the substitution of a heavily draped female for the nude boy. The notion once held that the woman should be regarded as Maya, the mother of Buddha, is erroneous. The better opinion is that the group was intended to represent to Indian minds the carrying off of a female Naga, or snake sprite, by a monstrous Garuda, the implacable enemy of the snake tribe. As in all the Gandhara sculptures, the subject is absolutely Indian, no matter how foreign the presentation of it may be in outward form.^ three attendants balance the gods on the other side. The figures are thoroughly naturalistic men and women, cleverly modelled, and ingeniously arranged so as not to interfere one with the other. The draperies are treated with freedom and variety. On the whole, I am disposed to regard this group as the finest of the more complex stone pictures produced by the school of Gandhara. The Story of the ‘ Great Renunciation’ of domestic joys and the splendours The ‘Great by the young Gautama or Siddhartha when he went forth • from his father’s palace to take up the career of an ascetic, as told in both the books and the sculptures, comprises many incidents, which were treated in art with much freedom and variety of detail. Here I select for reproduction a rare representation of the groom Chandaka leading out the horse Kanthaka ready saddled for his master’s use (Plate 38c). The modelling of the horse is better than that of the animal in Indian sculpture generally, which often fails with the. horse, while almost always successful with the elephant. This minor accident is intended to serve as a symbol of the whole story. Plate 38 D represents the worship, by shaven monks, of the trisul symbol, Symbol worship, signifying Buddha, the Law, and the Church. It closely resembles the repre­ sentation of the adoration of the labarum in the Catacombs.^ The well-known unique relief representing a group of figures with de- Demon moniac faces attended by three soldiers (Plate 37) has puzzled the inter­ preters, who usually assume the demons to be a part of the host by which Buddha was assailed in the Temptation. It was Dr. Leitner who remarked that the so-called demons are simply monks wearing masks for a ‘devil d_ance , such as those now worn by Tibetan Lamas. The equipment of the soldiers has been described sometimes as Greek and sometimes as Roman. But it is neither. The men evidently belong to the Himalayan region, and wear the dress and armour used in that region about the time of Kanishka, say A.D. 100. The arrangement of the scales of the armour, probably made of leather, with the curved ends uppermost, is explained by Sir Aurel Stein’s discoveries of similar scales at Dandan-Uiliq in Khotan, and by a suit of Tibetan mail preserved in the British Museum. The Khotan scales date from the seventh or eighth century, but there is no difficulty in believing that the fashion of armour may have remained unchanged for ages.^ An iinperfect frieze in the British Museum, about 1 6 inches long by 6 Frieze of</p>
+<p>(Plate 38 e ) , which puzzled Dr. Burgess, has been convincingly C itie s! interpreted by M. P'oucher as a representation of marine deities in a quasi- Greek fashion. The character of the personages as tritons or marine deities<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">17</a></sup> P L A T E 36 . The Xativity of Buddha, from Yusufzai (L. Dames, Berlin) PLATE 3 7 . Procession of maskers and soldiers<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">18</a></sup></p>
+<p>kind is established by the paddles which they carry and their kilts of fins cut in the shape of vine-leaves. The object borne in the right hand of the figure the second from the right end appears to be a dolphin, indicating that the holder was intended for Poseidon. The figure on the extreme left is in the familar pose of Herakles. The Corinthian pillar on the right is in the Style of Palmyrene work of the second or third century. The modelling of the forms would deserve praise but for the disfiguring exaggeration of the abdominal muscles. The bearded faces resemble that of an unmistakable triton, also in the British Museum, who has a fin and a curly tail (Foucher, Fig. 123).^ The general impression produced by study of the Gandhara sculptures is Apartness that they form a class standing to a considerable extent apart from the main current of the evolution of art within the limits of India. M. P'oucher has succeeded, I think, in demonstrating that the Gandhara school has no direct filial relations with the earlier art of Maurya and Sunga times, notwithstanding the appearance in both of certain elements common to the Hellenistic art of Western Asia. The artists of the north-west, who were masters of the technique of Asia Minor, had no need to copy tritons, centaurs, and so forth, from the works of their humbler predecessors in the interior. The true view I seems to be that, whatever may be the sources and extent of foreign influence I on the work of early Indian sculptors, the rapid development of the Gandhara I school during the first century of the Christian era was the direct lesult of I a fresh importation into the frontier regions, by accomplished artists introduced from outside, of Hellenistic ideas expressed in the forms then curient throughout the Roman Empire. According to Cunningham such importation of artists and ideas appears Association to have been closely associated with and dependent on the extension of the foreign Indo-Scythian and Kushan empires, as they gradually advanced their borders from the Oxus to the Ganges, and possibly as far as the Nar­ bada. Unfortunately, as already observed, the chronology of those times is uncertain; and until the chronological question, summed up as the problem of the date of Kanishka, shall be definitely solved, the exact relations of the art of Gandhara with that of the Graeco-Roman world and India proper can­ not be elucidated with all the precision desirable.</p>
+<p>The appearance in sculpture of that specially Graeco-Roman form co- Origin of the Gan- jncides with the introduction of the Kushan gold coinage, agreeing in weight with the Roman aureus, though somewhat debased in standard.^</p>
+<p>All the</p>
+<p>' evidence leads to the inference that the rapid development and extension of the distinct Gandhara school, with its characteristic Indo-Corinthian capitals, were effected under the patronage of the great Kushan kings, who may even have imported foreign artists. Such foreign artists, accredited by royal authority and the fashion of the court, would have been readily accepted as teachers by the local Indian sculptors, who, after their accustomed manner, would have proceeded to adapt the new methods to their own purposes, sometimes, perhaps, bettering the instructions of their masters.^</p>
+<p>The popularization of the Persian style of painting in India under Akbar Parallel case of Indo- in the sixteenth century, and the immediate development of a prolific Indo- Persian p^j-gi^n school, surpassing its prototype in certain respects, while inferior in almost exact parallel to the events which happened, as I painting, believe, in the kingdom of Gandhara during the first century of the Christian era. The parallel fails in so far that the Persian style of painting, being con­ genial to Indian taste, readily admitted of certain modifications which may be reasonably regarded as improvements, whereas the ultimate models of the Gandhara sculptors having been the masterpieces of Attic and Ionic art, alien in spirit to the art of India, were usually susceptible of modification by</p>
+<p>Indian craftsmen only in the direction of degradation.</p>
+<p>It is obvious that the foreign elements in the art of Gandhara tended to Indianization as a diminish as time went on, and that, generally speaking, the sculptures with clearly marked Greek character should' be considered early, and those test of age.</p>
+<p>most Indianized as comparatively late. But, as already pointed out, this criterion affords no infallible test of age. Some of the best finished works in Hellenistic style may have been executed by clever Indian imitators long after the introduction of the style, just as among the Mughal paintings we find close imitations of Persian models side by side and contemporary with paintings profoundly Indianized.</p>
+<p>Many European critics, convinced of the unapproachable excellence of the Decadence or improve- f^igi^est type of Greek art, the model of the less excellent Hellenistic art, see in the process of Indianization a decadence. But the critics of the ‘nationalist’</p>
+<p>school are persuaded that this view is erroneous, and that the process of</p>
+<p>Indianization is in itself an artistic improvement. Mr. Havell, in general agreement with Dr. Coomaraswamy, teaches that the earliest Gandhara sculptors v.^ere no better than mechanical craftsmen, hirelings following more or less impure Hellenistic traditions, engaged by the frontier kings in the<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">19</a></sup> ^''^In^imfacture of inferior objects of handicraft, which are mere ‘soulless pup­ pets, debased types of the Greek and Roman pantheon posing uncomfortably in the attitudes of Indian asceticisni’, and tarred with, the vices of com­ mercialism, insincerity, and want of spirituality, most conspicuous in the earliest examples. The indictment continues: ‘T h e insincerity and w ant o f spirituality typical of nearly all the art o f G andhara are, as I have said, m ost conspicuous in the earliest exam ples, or those w hich are attributed to the first century o f our era, w hen the Rom an influence w as strongest. T w o centuries later, in the sculptures o f the L oriyan T an gai M onastery, w hich Professor G riinw edel describes as belonging to the best period o f Gandhara,'^ the art has becom e more Indian, more national, and m ore spiritual, but it has not yet achieved the true ideal o f Indian art. Since, how ever, it is Indian influence, Indian thought, w hich has so far perfected the style, it is surely incorrect to say that the ideal o f Indian B uddhist art has been created b y foreigners.</p>
+<p>Foreign hands m ay have held the tools, but the influences w hich have dominated the art have been throughout Indian. . . . T h e perfected ideal o f Indian art is as far in advance o f the G andharan type as the art of the Parthenon surpasses the art o f G andhara. N either artistically nor technically is it possible to place the best Gandharan sculpture in the sam e plane w ith that o f Borobodur, Elephanta, or Ellora, or even w ith the best m odern N epalese m etal-work, such as the B uddha in Plate V I. The critic then proceeds to liken Gandharan art to ‘cheap, modern Italian Alleged plaster work’, and to extol the later medieval sculpture and bronzes as exhibit- faults, ing ‘quiet restrained dignity, calm conviction, and effacement of physical detail. .. the embodiment of a great national tradition, a synthesis of Eastern philosophy and religious art’. We are further told that the Brahmanical art of the eighth and ninth centuries expresses ‘the true Indian conception of divinity in a superhuman, spiritualized body’, or, as elsewhere phrased, ‘the idea of a purified, transcendental body formed by the practice of Dhyana [meditation] and</p>
+<p>[ascetic restraint]’. So Dr.Coomaraswamy declares that ‘just as through all Indian schools o f thought there runs like a golden thread the fundam ental idealism o f the Upanishads— the Vedanta— so in all Indian art there is a unity that underlies all its bewildering variety. T h is unifying principle is here also Idealism , and this m ust o f necessity have been so, for the synthesis o f Indian thought is one, not m any’ .^ The substance of these criticisms seems to mean that all high-class Indian The spirit sculpture must be an expression of Brahmanical metaphysics, nothing else being truly Indian or national. But the Gandhara artists, who certainly did not worry about a ‘superhuman, transcendental body’, or take any interest in the Upanishads, agreed in those respects with the artists of all the early BuddhivSt schools, who were, nevertheless, just as Indian and national as any ninth-centuiy Brahman could be. Although the technique of Gandhara<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">20</a></sup></p>
+<p>differed widely from that of Bharhut, Sanchi, and the rest, all the early</p>
+<p>Buddhist schools alike, that of Gandhara included, were animated by the</p>
+<p>Buddhist kindly humanistic spirit, as different as possible from the Tantric notions dominating medieval art, both Brahmanical and Buddhist, but equally Indian. We are not entitled to denounce Gandharan art as ‘lacking in spirituality’, and so forth, merely because it does not express the ideas of</p>
+<p>Ellora and Elephanta. As a matter of fact, many of the good Gandhara sculptures may be fairly held to express with admirable feeling and sincerity the ideal of a saintly Indian man, and to be not lacking in ‘restrained dignity’.</p>
+<p>For instance, the beautiful Bodhisattva (Plate 31 a ) is very far from being a</p>
+<p>‘soulless puppet’; the I.ahore Museum Kuvera (Plate 33) has a good share of</p>
+<p>‘restrained dignity’; and many of the Buddhas are quite equal to any of the</p>
+<p>Javanese or Ceylonese images. Much credit is given by the new school of critics to the achievements of medieval sculptors in the representation of gesture and strenuous action; but, without depreciating their work, it is per­ missible to insist on the similar merits of the Gandharan heads and Atlantes.</p>
+<p>Political conditions seem to have been responsible to a great extent for the Restricted influence of failure of the art of the north-western frontier to penetrate deeply into the Gandharan interior. The Ku.shan empire apparently broke up in the time of Vasudeva I, successor of Huvishka, and was followed probably by a time of unrecorded art m n la.</p>
+<p>anarchy. The next empire, that of the Guptas, who completed the conquest of the Gangetic valley about the middle of the fourth century, did not include the Punjab, and so was separated from Gandhara by foreign territory.</p>
+<p>But outside India the Gandhara school achieved a grand success by Gandhara the parent becoming the parent of the Buddhist art of Eastern or Chinese Turkistan,</p>
+<p>China, Korea, and Japan. The stages of the transmission of the Far East! Style to the Far East have been clearly disclosed by the abundant discoveries of sculptures and paintings in the manner of Gandhara throughout Chinese</p>
+<p>Turkistan, both to the north and south of the Taklamakan (Gobi) Desert.</p>
+<p>Through China the imported forms of Buddhist art passed to Korea, and thence to Japan. Pious pilgrims, like F'a-hian and Hiuen Tsiang, played a large part in determining the course of Buddhist art in China by bringing back from the Indian Holy Land multitudes of images and pictures which became the authoritative models for Chinese monastic artists. The Indian influence, it must be clearly understood, affected the art of China and Japan only in its application to Buddhist uses. In other departments Chinese art, and its daughter in Japan, developed independently of Indian teaching.</p>
+<p>The pursuit of the eastern ramifications of Indian Buddhist art lies beyond the scope of this work, but a slight sketch in outline of the process by which the Gandhara style became the basis of the art devoted to the service of</p>
+<p>Buddhism in the Far East is an almost indispensable supplement to an ac­ count of the Gandhara school, and may be presented in few words.</p>
+<p>mmimications between China and the western countries were first The proopened up during the time of the Early Han Dynasty (226 b .c . to a .d . 25)^ by means of the mission of Chang-Kien, who was sent as envoy to the Oxus BudXist region, and died about 114 b .c . That mission resulted in the establishment arteastof regular intercourse between China and the Scythian powers, but did not wards, involve contact with India. In the year a .d . 8 the official relations of the Chinese government with the western states came to an end, and when the first liaii dynasty ceased to exist in a .d . 25 Chinese influence in those countries had vanished. But in a .d . 73 a great general named Pan-chao reduced the Iving of Khotan to subjection, and from that date continued his victorious career until his death in a .d . 102, when the power of China attained its greatest western extension. In the last decade of the first century Pan-chao inflicted a severe defeat on the Kushan king of Kabul somewhere beyond the Pamirs in the Yarkand or Kashgar country. Most probably that king was Kanishka. After Pan-chao’s death the Kushan king retrieved his defeat and occupied Khotan, at some time between a .d . 102 and 123. To that Indo-Scythian conquest of Khotan I would attribute the rapid spread of Indian languages, scripts, religion, and art in Chinese Turkistan, as disclosed by the discoveries of recent years. Kanishka’s defeat of the Chinese and conquest of Khotan afford an adequate explanation of the archaeological facts.2 Probably the Indo-Scythian occupation of Khotan did not last very long, but no documentary evidence on the subject has yet been discovered. During the third century Buddhism effected considerable progress in China, and from the beginning of the fifth century to the eighth a constant stream of learned pilgrims devoted themselves to the task of saturating Chinese Buddhism with Indian ideas and Indian art. Early in the seventh century Bajna and his son, Wei-tschii I-song, distinguished painters from Khotan, visited the Chinese court, and founded an Indo-Chinese school of painting, China transmitted the Indian forms of Buddhist art to Korea, whence they passed to Japan. That is the outline of the facts.^ During all the centuries mentioned there is no indication of a reflex action of Chinese on Indian art, the supposed Chinese influence on the Ajanta paintings a little before or after A .D . 600 being very doubtful. The fact that the prevalent existing forms of Buddhist art in the Far East originated in Gandhara has been fully proved in detail by Professor Griinwedel and other authors, whose finding on that point is generally accepted.<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">21</a></sup></p>
+<p>The isolation of India, so apparent on the map, has never been absolute, T h e channels pjgj. inhabitants from the most remote ages have always been exposed to the foreign ideas conveyed by one or all of three ways—by sea, through of foreign</p>
+<p>^he north-eastern frontier, or through the more open passes of mtiuence.</p>
+<p>the north-west. The only foreign art which could influence India from the north-east being that of China, which certainly produced no considerable effect on Indian art prior to the Muhammadan conquest, the ingress of foreign artistic ideas through the north-eastern passes may be left out of account.</p>
+<p>Long before the dawn of history traders from distant lands had brought their wares to the ports of India, and in all probability introduced the alphabet and art of writing. But in those ancient days the sea, although open to the passage of adventurous merchants, was not the bond of union between distant lands which it has become in these latter times for a great naval power, and the influence exercised upon the art of the interior by small bodies of traders at the ports must have been comparatively trifling. The constant invasions and immigrations from the continent of Asia through the north­ western passes had more effect and one prehistoric immigration, or series of immigrations, which brought the Vedic Aryans, ultimately settled the future of all India for all time by laying the foundations of the complex, exclusive, religious, and social system known as Hinduism. When history opens in the sixth century B .C ., Northern India, at all events, was already largely Hinduized, and in the third century, when the earliest extant monu­ ments came into existence, the Hindu system stood firmly established. In attempting to estimate the nature and extent of foreign influence on Indian art, as conveyed by sea and through the north-western passes, we must assume the existence of Hinduism as an accomplished fact, and acknowledge that nothing positive is known about Hindu art before the age of Asoka.</p>
+<p>In his days the dominant foreign influence may be designated Persian, Early Persian traceable clearly in his monolithic columns, in the pillars of structural buildinfluence. jj^gg^ ^.nd in architectural decoration. Capitals, crowned by recumbent b u lls or other animals, are found at Bharhut, Sanchi and elsewhere, in the Gandhara reliefs, and at Eran in Central India, even as late as the fifth century of the Christian era, but these do not very exactly correspond with the true</p>
+<p>Achaemenian type. The capitals of the monolithic columns, likewise withtfieir seated and standing animals, although distinctly reminiscent of Persia, differ<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">22</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">23</a></sup></p>
+<p>from Persian models, and are artistically far superior to anything pro­ duced in Achaemenian times. Sir John Marshall, as already observed, can hardly be right in ascribing the beautiful design and execution of the Sarnath capital {ante, Plate 2) and its fellows to Asiatic Greeks in the service of Asoka.* We are thus led to consider the second foreign element in the most ancient The schools of Indian art, that is to say, the Greek element, expressed in Asiatic Hellenjstic Hellenistic forms. In Asoka’s age the chief schools of Greek sculpture were ® in Asia Minor at Pergamum, Ephesus, and other places, not in Greece, and the Hellenistic forms of Greek art had become largely modified by Asiatic and African traditions, reaching back to the ancient days of Assyria and Egypt. It is consequently difficult to disentangle the distinctively Greek element in early Indian art. The acanthus leaves, palmettos, centaurs, tritons, and the rest, ail common factors in Hellenistic art, are as much Asiatic as Greek. The art of the Asokan monoliths is essentially foreign, with nothing Indian except details, and the fundamentally alien character of its style is proved by the feebleness of later attempts to copy it. I think that the brilliant work typified by the Sarnath capital may have been designed in its main lines by foreign artists acting under the orders of Asoka, while all the details were left to the taste of the Indian workmen, much in the same way as long afterwards the Kutb Minar was designed by a Muhammadan architect and built by Hindu masons, under the orders of the Sultan Altamsh.^ Our knowledge of the fine art of Asoka’s reign (273-232 b .c .) is restricted Postto the monolithic columns almost exclusively. The other sculptures of the Asokan Early Period probably are all, or nearly all, of later date. They present a great tjaiiy fndian. contrast, being essentially Indian, with nothing foreign except d(itails, and they presuppose the existence of a long previous evolution of native art probably embodied in impermanent materials, and consequently not repre­ sented by actual remains. Are we to regard these sculptures, and especially the reliefs of Bharhut, Sanchi, and Bodh Gaya, as purely Indian in origin and inspiration, or as clever adaptations of foreign models? The sudden apparition simultaneously of stone architecture, stone sculpture, and stone inscriptions during the reign of Asoka, when considered in connexion with the intimate relations known to have existed between the Maurya empire and the Hellenistic kingdoms of Asia, Africa, and Europe, raises a reasonable presumption that the novelties thus introduced into the ancient framework of Indian civilization must have been suggested from outside. That presumption is strengthened by the<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">24</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">25</a></sup> foreign style of the monolithic columns, which undoubtedly were a novelty brought into being by the command of an enlightened despot in close tcmch with the outer world. It must be remembered, however, that Early Indian architecture was essential wooden. No sudden transition can be traced dating from Asoka’s age. The small, square Gupta shrines are the earliest stone structures in India proper. Although I do not now feel justified in expressing as confidently as 1 once Probable theory of the Alexandrian origin of Indian bas-relief sculpture tn Alexandrian disposed to believe that such reliefs would never have been suggestion ®^ T eS'. executed if works essentially similar had not previously existed m the Hellen­ istic countries, and especially at Alexandria.^ The Indian reliefs certainly are not modelled on those of Persia, which are utterly distinct in character; and it seems unlikely that the Indians should have suddenly invented the full­ blown art of stone bas-relief out of their own heads without any foreign sug­ gestion. The Alexandrian reliefs were available as indications how stone reliefs should be executed, and the clever Indian artists and cmftsmen, once they had seized on the main idea, would have had no difficulty in transmuting it into purely Indian forms, just as the Hindu play-writer, mentioned by Weber, transformed the Midsummer Nighfs Dream into a piece thoroughly Indian in character, showing no trace of its English source.^ Complicated relief pictures, like those of Bharhut and Sanchi, placed in exposed position^ could not have been satisfactorily executed in wood or ivory; but the trained wood and ivory carvers, who existed in India from time immemorial, could easily have applied their skill to making stone pictures as soon as the novel material had become the fashion. Carvers in wood and stone often are the same people and use tools substantially identical. The truth seems to be that the Indians illustrated the Jatakas with Indian scenes just as the Alex­ andrians illustrated pastoral poems with Greek scenes, and that the Indians got from abroad the idea of so doing. But the theory must be admitted to be incapable of decisive proof, although to my mind it appears to be highly probable. The subject-matter and treatment of the post-Asokan reliefs are certainly on the whole Indian, and such obviously foreign details as they exhibit are accessory rather than integral. M. Foucher, however, may be right when he discerns in the Sanchi sculp- Indirect</p>
+<p>^^lore subtle indications of Hellenistic influence in certain examples of evidence bold fore-shortening, in clever presentations of the three-quarter face figure,<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">26</a></sup></p>
+<p>the Greek art if it was accessible to them. The exact channel of this foreign influence is not historically or geographically clear. And its extent is debatable if it existed at all. A great deal must be allowed for natural, purely native development, when discussing such improvement of skill as is visible in the East and West gates of Sanchi when compared with the North and South. But whatever was borrowed the Indian craftsmen made their own, so that their work as a whole is unmistakably Indian in character and original in substance. I proceed to discuss in some detail certain motives of ancient Indian sculp­ ture which seem to be of foreign origin, and in some cases lend support to the theory of specially Alexandrian influence. The first to be considered is that which may be conveniently designated The the ‘Woman and Tree’ (Plate 39). The form which may be regarded as normal represents a woman standing under a vine or other tree, with her legs motive in crossed, the left arm twined round a stem, and the right hand raised to her sculpture, head. Many variations, however, occur. Occasionally, the left hand is raised above the head, as in an example from Mathura, in which also the right arm is not twined round a stem. Sometimes the legs are not crossed. The woman, in some cases, is more or less clothed, but frequently, and especially at Mathura, is unmistakably and aggressively naked. Very often, but not always, she stands on a dwarf, animal, or monster (Plate 16 c). The attitude is well calculated to display the charms of the female form, and, as M. Foucher observes, is frequently described in Sanskrit poetry, so that it may be regarded as ‘la pose plastique par excellence’ of India.^ The dates of Sanskrit literature are so uncertain that it is quite possible that the descriptions may have been suggested by the statuary. It seems to me highly probable that the plastic rendering was a foreign introduction. Dates seem to forbid the suggestion that Western art might have borrowed it from India. The earliest Indian example known to me is the Bharhut draped figure of The motive the Yakshi Chanda, who is represented in what I call the normal manner. That may be dated about 200 B.c.^ The pose is in exact keeping with her character as a primitive godling. The lady also appears on the Sanchi gate­ ways, and in Gandharan art over and over again with many variations. I can­ not find her at Amaravati, but at Mathura she is specially characteristic of the local art, both Jain and Buddhist, and is often represented with lascivious suggestiveness in a manner to which the Mathura school was too much inclined. Slightly modified she becomes Maya, the mother of Buddha, in the Nativity scene (Plate 36). The latest example that I can quote is a Brahmanical sculpture of the period at Vijayanagar Tadpatri in the Anantapur District, dating from the sixteenth century. Thus, it is established that in Indian sculpture the motive had an history of more than 1,700 years. In Greek art it occurs in the fourth century b .c ., a century or two before its The motive appearance in India at Bharhut. The Hellenistic artists transported the in Greek art. motive to Egypt, where, by reason of contact with native Egyptian sensual notions, its treatment acquired a lascivious tinge, agreeing strangely with the Mathura presentation, the nude figure, however, in Egypt being often male instead of female. M. Strzygowski gives the name of Copto-Alexandrian to the mixed or mongrel art produced by the intermingling of Hellenic and Coptic ideas. The art of Gandhara does not share with that of Mathura the reproach of lasciviousness. It deserves credit, as M. Foucher points out, for its ‘irreprochable tenue’ in dealing with the relations of the sexes qn^g most Striking illustration of the close resemblance between the The Aachen Bacchus, jyiathura presentation of the Woman and Tree motive and the Copto- Alexandrian form is found in an unexpected place, the cathedral of Aachen or Aix-la-Chapelle in Rhenish Prussia. Six remarkable ivory panels on the sides of the cathedral pulpit have been examined in a special disquisition by M. Strzygowski, who has proved to my satisfaction that the Aachen ivories are of Egyptian origin, and should be considered as examples of the Copto- Alexandrian school. They may have reached their resting-place by way of either Ravenna and Milan or Marseilles.^ Two figures, one on the right and one on the left of the pulpit, identical save in certain minor details, are known conventionally as ‘Bacchus’, h-ach represents a nude young man facing, standing with the right leg straight and the left leg crossed over it. The body is supported by the left arm, which is tw'ined round the stem of a vine overtopping and surrounding the youth with its foliage. His right hand is raised to the crown of his head (Plate 39 a). The pose is precisely the same as that of the Woman and Tree motive in Indian art, and the resemblance between the Mathura and Aachen figures is so close that, in my judgement, it cannot be accidental. Both must have a common origin, which should be sought in Syria or Asia Minor, from which Egyptian Hellenistic art drew its inspiration. The motive was variously treated in Egypt, and, at least in one case, a woman takes the place of the youth. There is no difficulty in believing in the transference of Alexandrian ideas to India either before or after the Christian era. From Asoka’s time for several centuries intercourse between the ports of E ^pt and India was continuous. The cupids, birds, and beasts interspersed in the foliage of the<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">27</a></sup> Aachen ivory are also often found in India. Compare, for instance, the Garhwa pillar (Plate 45 b ) and various Mathura sculptures. The female figure in the Woman and Tree design used to be described as The a ‘dancing-girl’. But, whether nude or clothed, she is never represented as woman not dancing, and Dr. Vogel certainly appears to be right in maintaining that she should be interpreted, not as a dancing-girl, but as a Yakshi, or female sprite.’' The Yakshas and Yakshis played in ancient popular Indian Buddhism a prominent part comparable with that played'by the Nats in modern Burmese Buddhism. Other motives must be discussed more briefly. At Amaravati and in Gan- The Rider dhara a favourite subject is the departure of Gautama Buddha as Prince motive. Siddhartha from Kapilavastu on horseback. Generally the horse is shown in profile, but occasionally is represented as emerging from a gateway, and facing the spectator, fore-shortened. This latter form of the design especially seems to be connected with the Rider motive as seen in the Barberini ivory diptych in the Louvre, of the fourth century, and in one of the Aachen panels, the origin of both being traced back by Strzygowski to the Egyptian repre­ sentations of Horus triumphing over the powers of evil represented by a crocodile. The Indian sculptures usually show earth-spirits, or Yakshas, male or The earthfemale, holding up the horse’s hoofs. As Griinwedel and Strzygowski point spirits, out, the sculptures illustrate the Buddhist legend that the earth-goddess dis­ played half her form while she spoke to the departing hero, and also are a reminiscence or translation of the Greek motive of Gaia rising from the ground, familiar to Hellenic art from the fourth century b .c . Similar earth-spirits are seen in the Barberini diptych.^ The Rider motive is used on the uprights of the Sanchi gateways, and there is a large Kushan Horse and Rider in the Mathura Museum. The use of a long undulating stem, band, garland, or roll to break up a long Undulating frieze into sections was familiar to Indian sculptors from early days. As seen garland or on the Bharhut coping, the device used is a lotus stem with jack fruits attached. The stem is not carried by anybody. This design seems to be purely Indian. But the later forms of the motive must be compared to the garland carried by amor ini, Erotes, or cupids, which was constantly used in the later Hellen­ istic and Graeco-Roman art. In Gandhara an imbricated roll, quite in the Graeco-Roman fashion, carried by boys, equivalent to cupids or Erotes is substituted for the Indian lotus stem. At Mathura and Sarnath we find a<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">28</a></sup> smooth roll carried by men, not boys (Plate 40 b), and at Amaravati a bulky tinsel roll with Indian decoration, also carried by men (Plate 23 b).* The hippocamps, tritons, centaurs, and other weird creatures, which cer- Pergamene were borrowed from Western art, occur, as we have seen in Chapter II, influence. at Bodh Gaya and other places in the sculptures of the Early Period. It does not much matter whether we call them Hellenistic or Western Asiatic. Forms more or less similar recur at Mathura and Amaravati and in Gandhara. The strongly-marked muscles of some of the Gandhara figures and the snake-tailed monsters suggest the notion that the sculptors of the north-west felt the influence of the vigorous Pergamene school. The Atlantes of Jamalgarhi especially seem to be reminiscent of Pergamum; from the Buddhist point of view they may be regarded as Yakshas. A few of these Western Asiatic Hellenistic forms are shown together in Plate 41. Atlantes occur in later Hindu art in the form of dwarfs, usually four-armed. Certain architectural details represented in ancient sculptures, in addition Some archiwell-known Corinthian and Ionic capitals, may be mentioned as being common to Indian and Western Asiatic Hellenistic art. The fluted spiral column, frequently met with on the sarcophagi of Asia Minor and in later Roman work, does not seem to occur at Amaravati or in Gandhara, but is found at Mathura in sculptures which are difficult to date, but which seem to be post-Kushan.2 Subsequently it was freely used in the cave-temples of Western India. The scallop shell of ‘shell-niche’ canopy, often seen on Asiatic sarcophagi and in Egyptian art, occurs in India, so far as I am aware, only in the details of the Corinthian capitals at Jamalgarhi. M. Strzygowski holds that the form probably originated in Mesopotamia, and that it was ultimately developed into the characteristic Muhammadan mihrab? But that suggestion seems to be of doubtful validity. The rectangular incised panel frequently found on pilasters in Gandhara reliefs is specially characteristic of tile Roman architecture of Palmyra (a .d . 105-273).'* Much of the Gandhara art resembles that of Palmyra and Baalbec more closely than that of any other specific locality. The buildings at Baalbec date from the second century. It is, of course, unnecessary to point out in detail the numerous echoes of Greek art in the Gandhara sculptures. I have confined myself to noticing certain points of particular interest. The introduction of the vine into Indian bas-reliefs used to be considered T h e vine. as in itself evidence of copying from Hellenistic models. But that view is<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">29</a></sup><sup id="fnref:p128-2"><a class="footnote-ref" href="#fn:p128-2">30</a></sup><sup id="fnref:p128-3"><a class="footnote-ref" href="#fn:p128-3">31</a></sup> ^^ ^^ 0 ^enable. The vine is still largely grown in India proper, and until the recent Afghan conquest was freely cultivated in Kafiristan. Sir George Watt believes that the plant is indigenous on the lower Himalayan ranges, and is even inclined to think that its cultivation may have been diffused into Europe from that region. However that may be, it is certain that Indian artists had ample opportunities of studying the forms of vine-growth at first hand, and were under no necessity to seek foreign models. In certain cases, however, Indian sculptors chose to treat the vine motive Different after the European or West Asiatic manner.* The best example of such treat- style of ment is the well-known frieze from the Upper Monastery at Nathu, Yusufzai, t*‘^^tment. which is almost a replica of a similar work at Palmyra, executed in the third century after Christ (Wood, Palmyra, Plate 41). The design (Plate 40 c) consists of a vine stem knotted into five circles forming small panels, the first of which, to the left, contains leaves only; the second is occupied by a boy or ‘genius’ plucking grapes; the third exhibits a boy playing with a goat; the fourth displays a crudely executed goat nibbling the vine; and the fifth represents another boy plucking grapes. Plate 42 A reproduces a Mathura sculpture treating the vine after the Indian manner, and admirably executed. The motive consisting of a vine or other conventionalized plant springing Plant forms, from a vase is common to Egyptian and ancient Indian art. M. Strzygowski gives three Egyptian examples in the essay cited above. The motive is found everywhere at Bharhut, Sanchi, and Amaravati, and is the basis of the later vase-and-foliage capital. The Indian treatment of indigenous animals in both sculpture and painting Animal is as original and artistic as that of plant motives.</p>
+<p>motives. ‘Y o u have o n ly’. S ir G eo rge W a tt w rites, ‘to look at the plants and anim als em ployed in the m ost ancient designs to feel the strong Indian current o f thought there con ­ ventionalized, w h ich m ust have involved centuries o f evolution. T h e treatm ent o f the elephant, m onkey, and serpent is Indian, and in no w a y G reek . N o G reeks (as few En glishm en to -d ay) could give the life touches o f those anim als seen on all the oldest sculptures and frescoes.’^ Those observations are perfectly true, and in all discussions of the foreign elements in Indian art we must remember that in certain respects Indian artists were not only free from obligation to the Greeks, but actually superior to them. The illustrations in this work bear abundant testimony to the Indian power of delineating indigenous living forms, both vegetable and animal. The Gandhara treatment of the elephant is inferior to that of the same subject by the artists of the interior, who were more familiar with that wonderful beast, which is not easy to model or draw well. The general result of examination of the foreign influences upon Indian Substantial pre-Muhammadan art, whether sculpture, painting, or architecture, is to »ngmahty of</p>
+<p>Indian art.<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">32</a></sup><sup id="fnref:p129-2"><a class="footnote-ref" href="#fn:p129-2">33</a></sup></p>
+<p>support the opinions of those who maintain the substantial originality of</p>
+<p>Indian art. It may be true that the general use of stone for architecture and sculpture was suggested by foreign example, and that the notion of making story-telling pictures in stone came from Alexandria; but, even if both those hypotheses be accepted, the substantial originality of the Indian works is not materially affected. The principal forms of Indian architecture, so far as appears, were developed in India, and it is impossible to connect them with</p>
+<p>Western forms. '{They have, as M. Le Bon observes, a character of ‘frappante originalite’. The actually proved borrowings by India are confined to details, such as Persepolitan columns and capitals, and a multitude of decorative elements, some of which continued in use for many centuries. /</p>
+<p>M. Le Bon is well supported by facts in his opinion that India, Incompatibility of contact assez prolonge avec la civilisation grecque, ne lui a em prunte, et TreekldeaL pouvait lui em prunter aucun de ses arts. L e s d eu x races etaient trop differentes, leurs pensees trop dissem blables, leurs g^nies artistiques trop incom patibles pour q u ’elles aient pu s ’influencer. . . . L e g6nie hindou est tellem ent special que, quel que soit I’objet dont les necessites lui im posent I’im itation, I’aspect de cet objet se trans­ form e im m ediaternent pour devenir h in do u .’</p>
+<p>T h e sam e author contin u es:— ‘ C ette im puissance de I’art grec h influencer I’ln d e a quelque chose de frappant, et il faut bien</p>
+<p>I’attribuer a cette incom patibilite que nous avons signal^e entre le genie des d eu x races, et non a une sorte d ’incapacite native de I’ln d e k s ’assim iler u n art etran ger.’ ^</p>
+<p>The readiness of India to assimilate suitable foreign material is shown by her proved willingness to borrow freely from Persia in ancient times and again after the Muhammadan conquest. ^</p>
+<p>Whatever influence Greece had exercised on Indian art was practically ex- The end of Greek hausted by A.D. 400. After that date the traces of Hellenistic ideas are too worth mentioning. The medieval Brahmanical and Buddhist influence.</p>
+<p>schools have nothing in common with Greek art, and the strange artistic forms introduced by the Muhammadan conquerors at the beginning of the thirteenth century were equally alien to Hellenic feeling. From the fifth century the art of India, whether Hindu or Muslim, must stand or fall on its own merits, without reference to Hellenic standards. The medieval</p>
+<p>Hindu revival and the advance of Islam, in large part synchronous, both involved a revolt against Hellenic ideas and a reversion to ancient Asiatic modes—a ‘renaissance aux depens des influences helleniques’.^<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">34</a></sup></p>
+<p>zt- axvici E[Eseun;i{0 tuojj ‘jubjcI puc ase ^ 3 PLATE 43. Kanishka’s casket. Cir. a .d . ioo<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">35</a></sup></p>
+<p>Chapter Six</p>
+<p>TH E GUPTA PERIOD r-F^H E displacement of the Arsacid by the Sassanian dynasty of Persia in Revolutions</p>
+<p>A.D. 226, the approximately simultaneous downfall of the Andhra kings -n^third A who had ruled the Deccan for four-and-a-half centuries, and the dis- ' appearance of the Kushan or Indo-Scythian sovereigns of Northern India about the same time, unquestionably must have resulted in violent political and social disturbances on Indian soil during the third century. But hardly any record, archaeological or literary, has survived of that stormy interlude. The rise in a .d . 320 of the Imperial Gupta dynasty, with its capital at Pataliputra (Patna), the ancient seat of empire, marks the beginning of a new epoch. Under a succession of able and long-lived monarchs the Gupta dominions rapidly increased, until in the first quarter of the fifth century they comprised in modern terms Central and Western Bengal, Bihar, the United Provinces of Agra and Oudh, part of the Central Provinces, and the whole of Malwa and Gujarat, with the peninsula of Surashtra or Kathiawar. We know from the contemporary testimony of the Chinese pilgrim P a-hien that the compact empire thus formed was then well governed by Chandragupta II, surnamed Vikramaditya. During the last quarter of the fifth century the Gupta empire was shattered Hun inby the inrush of swarms of fierce Huns and allied nomad tribes from Central Asia. The short-lived Hun power was broken in India by a decisive victory gained by native princes about a .d . 528, but a long time elapsed before new political combinations of any stability could be formed. In the seventh century a great king named Harsha (606-47) reduced India north of the Narbada to obedience, while the Deccan submitted to his able contemporary Pulakesin II Chalukya, and the far south was governed by a powerful Pallava king. The Chalukya fell before the Pallava in 642, and five or six years later Harsha died childless, leaving the empire which he had won a prey to anarchy. During the seventh and eighth centuries the foreign settlers had become Limits of Hinduized, tribes developing into castes. When the ninth century opens w'e find a new distribution of power among kingdoms mostly governed by so-called Rajputs, in many cases the descendants of chieftains belonging to the foreign tribes of Hunas, Gurjaras, and the like. The Huna or Hun invasions with the subsequent readjustments mark the division between the history of Ancient and that of Medieval India. All students of Indian literature now recognize the fact that during the reigns of Chandragupta II and his next two successors, from about a .d . 375 to 490, every branch of Hindu literature, science, and art was vigorously cultivated under the stimulus of liberal royal patronage; and there is general agreement that Kalidasa, the greatest of Indian poets, graced the Gupta court and produced his masterpieces in the later years of the fifth century.^ The plastic and pictorial arts shared in the good fortune of literature and science.</p>
+<p>painting we have the frescoes of Ajanta and jBagh, and also those of Sigiriya in Ceylon. In coinage a marked improvement took place during the reigns of the earlier Gupta kings .2 Until quite recently the merits of Gupta sculpture were not generally or Gupta sculpture, fj-^ely recognized. Owing to the destruction wrought by iconoclast Muslim armies and kings who overran and held in strength almost every part of the Gupta empire, few remains of the period exist above ground, except in outof-the-way localities, and our present knowledge of Gupta art is largely the result of excavation. Sarnath, especially, has proved to be a rich treasurehouse of Gupta, as well as of Kushan and earlier art.3 The ravages of the Huns did not wholly stop the practice of the arts of civilization, and one of the surprises of recent exploration has been the discovery of many large Bud­ dhist monasteries at Sarnath and other places in Hindustan dating from the fifth and sixth centuries. The sculpture ot the period is mainly Buddhist and Brahmanical, the Jain works being few and of little artistic interest.</p>
+<p>certain coins of high artistic quality, as judged by an Indian ^G u ?a works^ standard, no work of art yet discovered can be referred to the reign of Samudragupta ( a .d . c . 335-75), the victorious general, and accomplished poet and inusician, who has recorded his achievements on Asoka’s pillar at Allahabad. The earliest known Gupta remains date from the beginning of the fifth century.</p>
+<p>the fifth century were built the earliest stone buildings that have arc I ec urc. survived. They are chiefly tiny shrines situated in out-of-the-way places. Cunningham treated those little edifices as examples of the ‘Gupta style’, and enumerated seven characteristics of that style, namely,</p>
+<p>(1) flat roofs, without steeples of any kind;</p>
+<p>(2) prolongation of the head of the doorway beyond the jambs;</p>
+<p>(3) statues of the personified Ganges and Jumna guarding the entrance;</p>
+<p>(4 ) pillars with a massive square capital, surmounted by two lions back to back, often with a tree between them;</p>
+<p>(5) bosses over the capitals, and peculiar friezes;</p>
+<p>(6) continuation of the architrave of the portico as a moulding round the building; and</p>
+<p>(7) deviation of the plan from the cardinal points.<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">36</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0093.jpg" alt="Page 93 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 93.</strong> Page 93 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0094.jpg" alt="Page 94 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 94.</strong> Page 94 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0099.jpg" alt="Page 99 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 99.</strong> Page 99 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0107.jpg" alt="Page 107 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 107.</strong> Page 107 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0112.jpg" alt="Page 112 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 112.</strong> Page 112 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0125.jpg" alt="Page 125 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 125.</strong> Page 125 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0131.jpg" alt="Page 131 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 131.</strong> Page 131 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0133.jpg" alt="Page 133 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 133.</strong> Page 133 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0134.jpg" alt="Page 134 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 134.</strong> Page 134 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 88–136 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Fine_Art_in_India_&amp;_Ceylon/nid=2723374">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p88-1">
+<p>K. i of Indian Museum; Anderson, Catal, son, Hist. Ind. and E. Arch., reprint of 1899, p.</p>
+<p>Part I, p. 261. 103; new ed. by Burgess (1910), vol. i, p. 123).</p>
+<p>approach to the subject by means of a ‘Instead of the ta-tea, a “ great mansion” , here,</p>
+<p>postulated Hellenic artistic tradition progresthe B text, used by Julien, has ta hsia, which</p>
+<p>sively Indianized is by no means scientific. is a Chinese name for the country called Bactria.</p>
+<p>period of initial Indianization, during which the But this is evidently a slip of the pen, and the</p>
+<p>wholebodyof the Indian canon was appropriated, proper reading is that of the other texts winch</p>
+<p>must necessarily have preceded this so-called means a “ great mansion” ’ (Watters, On Yuan</p>
+<p>decline. Chwang’s Travels in India (1905), vol. ii, p. 218). A. Lotus forms, Amaravati B. Lotus and niakara, Amaravati C. A poml, Amai'avati PLATE-: 25 A . Court scene. Medallion ; Amaravati B. linthroncment of relics. Medallion ; Amaravati [Skt.] TE 26&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Certain facts may be brought together which</p>
+<p>Mathura sculptures in Gandhara style bear connect the sculptures at several localities with</p>
+<p>Kushan inscriptions. For reasons stated already the Kushan kings: (i) coins of Kanishka in</p>
+<p>I now take the most probable date of the acfoundation deposit of Sanghao monastery (Cole,</p>
+<p>cession of Kanishka to be a.d . 78. With re-second Report, p. cxx); (2) coin of Huvishka with</p>
+<p>gard to these coin-finds and the chronologj' that a panel of best style at Takht-i-Bhai (y. jR. .(4. S.,</p>
+<p>has been built upon them, it must be realized 1899 p, 4 p ) ; (3) seven coins of Vasudeva with</p>
+<p>that they actually only provide a lower limit Jamalgarhi sculptures (Cunningham, jRcporf.v,v.</p>
+<p>for the dating of Gandharan art. The coins of ^94); (4) coin of Huvishka in good condition at</p>
+<p>several reigns and even dynasties are often to- Ahmposh stupa, along with coins of Sabina, &amp;c.</p>
+<p>gether. {Proc. A . S . B., 1879, p. 209); (5) some of the&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>J.AT}'. ‘Z [Skt.] Huddha^ occ.; rclKd Irom AIuhainmi.Kl Xai'i&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Ariana Antiqua, p. 113.</p>
+<p>PI. [Skt.] For other Gandhara stucco heads ^ Marshall, Taxila Guide, p. 108.</p>
+<p>from Sahri Bahlol see Ann. Rep. A . S., India, ^ Proc. A. S. B., 1870, p, 217.</p>
+<p>1906-7, p, 107, Fig. 2 and PI. X X X V. ^ y. A. S. B., Part I, vol, Ixi (1892), extra No.,&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Cunningham, A . S. Rep., vol. ii, p. 129; vol. v,&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Hist, Ind. and E . Archil., 2nd ed. (1910), vol. i, pp.69,72, i&lt;)0',vo.xw,-p.(),'Pi. Vli:EarlyH ist.</p>
+<p>p. 207, note and woodcut. of India, 2nd ed., p. 227.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>The purely Indian architecture of the earliest ^ Mathura, A District Memoir,</p>
+<p>td., p. i^ i.</p>
+<p>cave-temples makes great use of beam-ends, ^ Proc, A . S .B ., 1879, p. 209, PI, X I.</p>
+<p>here decorated in the Corinthian manner.&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>r fe X - [Skt.]</p>
+<p>^^&gt;4 'fe^S i A . ^ isit of Indra to Buddha in Indrasaila Cave&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>• Liautama as emaciated ascetic</p>
+<p>[Skt.] TE 3 0&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>attitude may be criticized on two grounds:</p>
+<p>inordinately clumsy in portraying many of the</p>
+<p>,G^i^dhara, the birth-place of this</p>
+<p>most ordinary eastern subjects— their lotuses</p>
+<p>India proper; the North-</p>
+<p>are often almost unrecognizable, as also are their&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>[Skt.] has always been a land of mixed races and</p>
+<p>trees, traditions: secondly, the Gandharan artists are It is impossible to omit notice of the remarkable sculpture, 2 feet 8 ^ inches The Emaciated high, representing the Emaciated Buddha, or, more accurately, Bodhisattva, Buddha. ^ Buddhist A rt, p. 142 ^ The Tndianized’ fy ie ^ Roller, Les Catacombes de Rome (1881), vol. ii, Great Miracle reliefs and the fact that the sub-p. 201, PI. L X X X V II, Figs. 2 , 3 , 4.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>See Rhys-Davids, Buddhist Birth Stories, p.</p>
+<p>Gupta times, suggests a closer reliance ot t^an- 105; Spence Hardy, Manual, p. 3 3 1 ; Foucher,</p>
+<p>dhara upon India for inspiration than is usually Beginnings of Buddhist A rt, p. 153.</p>
+<p>acknowledged. A . Bodhisattva, Lahore Museum B. Kuvera and H ariti; from Sahri-Bahlol C. Hariti; from Sikri PLATE 31 A . T h e first miracle at Sravasti B. Buddha seated under tree C . Buddha seated D . "I'he Cireat M iracle at Sravasti [Skt.] TE 3 2&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Lahore Museum Guide, PI. V ; Seiiart, ‘Notes</p>
+<p>^ Found at Tahkal on the old road from Peslyad ’Epigraphie Indienne,’ iii, PI. II {Journal A s.,</p>
+<p>war to the Khyber Pass. A cast is in the Indian 1890).</p>
+<p>Section of the Victoria and Albert Museum,&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>Monier Williams,</p>
+<p>South Kensington. J . A . S . B ., Part I, vol.</p>
+<p>Thought and Life in /wfiffa, p. 4 4 1. ‘A fttwm'or sage— perhaps</p>
+<p>Iviii (1889), p. 122, PI. V III j Lahore Museum [sic]—very lean, with a long beard, and an offer-</p>
+<p>Guide, PL I I I ; Vogel, ‘Note sur une Statue du ing in his left hand’ (Burgess, The Rock Temples</p>
+<p>Gandhara conservee au Musee de Lahore’</p>
+<p>(B . E , F . E . O ., Avril-Juin, 1903). of Elephanta or Gharapuri,Boxsh2iy [Skt.] . 2 f),&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>A cast, is in the Indian Section of the Victoria</p>
+<p>J . A. S . B., Part I, vol. Iviii (1889), p. 121, PI. and Albert Museum, South Kensington. For</p>
+<p>VII; and Lahore Museum Guide, B. VI. For the coin of Azes referred to see Gardner, B. M.</p>
+<p>Bloch’s remark see No. 1195 in Indian Museum Catal., Coins of Greek and Scythic Kings, PI.</p>
+<p>List of Negatives. X V III, 4. The statuette has been published in&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>A. Pallas Athene; Lahore Museum</p>
+<p>B. Garuda and the Nagini,</p>
+<p>from Sanghao C. W oman and tree, from</p>
+<p>Man playing lyre Yusufzai fL . Dames,</p>
+<p>{vino), from Yusufzai</p>
+<p>Berlin)</p>
+<p>[Skt.] Dames, Berlin)</p>
+<p>P L A T E 3 4&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>Roller, Les Catacombes de Rome, PI. L X X X V II.</p>
+<p>may be as old as the second or third century, and = Stein, Ancient Khotan, pp. 252,4 11 , PI. II, and</p>
+<p>approximately contemporary with the Gandhara Addenda, p. xvi. The stucco relief statue of a</p>
+<p>relief, warrior in similar scale armour shown in Plate II A. Boys armed as soldiers B. }lindu ascetic C. Buddha attended by Vajrapani, from Yiisufzai, Dames Collection, Berlin P L A T E 3 5&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>B. Head of old man</p>
+<p>A. Head of Bodhisattva C. Gautama riding away; Lahore Museum</p>
+<p>li. Frieze of marine deities: B. M.</p>
+<p>PLATE 38&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>For details see Cunningham, Corns of Mediaeval</p>
+<p>does not take into consideration the part played India, p. 16.</p>
+<p>t*}' Parthian and Sassanian Persia, intervening ^ This explanation of the rise of Gandhara art</p>
+<p>between East and West.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Now in the Indian Museum, Calcutta, See 3 The Ainu of Indian Art (Essex House Press), Plate 30 A.</p>
+<ol>
+<li>^ Indian Sculpture and Painting, pp. 45-50. 3292</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Chinese dynastic dates are given according to</p>
+<p>sischen Kunst (Milnchen and Leipzig, 1896), Tchang, le Pt:re Mathias— Synchronismes chinois</p>
+<p>p. 83. For art of Gandhara style in Turkistan, (Chang-hai, 1905).</p>
+<p>see Stein’s works, and the German publica- ^ SdQ Ox. Hist. Ind,,p. 1 28 for V. Smith’s theory</p>
+<p>tions giving the results of the first German ex­ on this point.</p>
+<p>pedition to Turfan, as enumerated by Dr. v. I^e ^ Hirth, F., Ueber fremde Einflusse in der chine-</p>
+<p>Coq in J . R. A . S., 1909, p. 301.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>1-8 8 ). This view does not accord&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>Suggested indications of Babylonian influence include the earliest Indian astronomy, the know-</p>
+<p>ethnological facts. A ny Babylonian influence ledge of iron, urn-burial, and the marriage-mart</p>
+<p>that left its mark on the land and its people must at Taxila. See Kennedy, ‘T h e Early Commerce</p>
+<p>have been pre-Sumerian, of India with Babylon’ [ J . R . A . S ., 1898, pp.&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>See y. R. A . S., 1907, p. 997, PI. I l l; ibid.,</p>
+<p>ont paru sidirectement empruntts i la Perseque 1908, p. 1092, PI. IV, 6.</p>
+<p>leur importation ne s’explique gu^re autrement&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>iVI. Foucher, writing of the Sanchi reliefs, ob-</p>
+<p>que par une immigration d’artisans iraniens’. serves that ‘quantite de motifs decoratifs nous</p>
+<p>{La Porte Orientale du Stupa de Sdnchi, p. 34.)&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>and in the harmonious balancing of groups. It is, indeed, inconceivable that the Indian sculptors of Asoka’s time should have failed to learn something ^ Imp. Gaz. (1908), vol. ii, p. 105; Hastings,</p>
+<p>that remained of the original was the order of the Encycl. of Religion and Ethics, s.v.'Amzravzti’.</p>
+<p>contents and the substance of the examples. =&gt; hid Ant., vol. xxx (1901), p. 287, note 59,</p>
+<p>All the rest was Indian.</p>
+<p>Ih e Japanese treat Weber relates a similar transformation in a</p>
+<p>European plays and tales m the same way. Sanskrit adaptation of Euclid’s Elements. ‘AH ^ L'Art grdco-bouddhiqtie du Gandhara, p. 229. ^ Stupa of Bharhut, PI. X X II: Griimvedel- A sculpture in the Mathura Museum exhibits a Burgess, Buddhist Art, Fig. 16. male figure in the same pose.&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>L ’Art grdco-bouddhique du Gandhara, p. 248.</p>
+<p>Strzygowski, J., ‘Hellenistische und koptische The ‘orgy’ relief (ibid., Fig. 130 : Gandhara</p>
+<p>in PdexmdxW {Bull, de la Soc. ArchM. Sculptures, PI. X X II. 7) is the only one open to</p>
+<p>d'Alexandrie (Wien, Vienne), 1902). a charge of impudicity. C. Part of jamb of N.s;opiira, Fatipatri, Anaiitapiir 1 )istrict PLATE 39 From Lower Alonastery, Nathii, Yusufzai B. Part of a frieze from Mathura, Kushan Dynasty C. Frieze from Upper Monastery, Nathu, Yusufzai [Skt.] 40&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>Ann. Rep. A . S ., India, 1906-7, p. 146.</p>
+<p>= J . I. A . I., vol. viii {1898), PI. X X II, Fig. i, ^Griinwedel-Burgess, pp. 98-103, Figs. 50-4,</p>
+<p>where the spirits are female. See also The Gandhara Sculptures, PI. X X , Fig. i 3292&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>Anderson, CataL I. M ., Part I, p. 2 4 1 ; G riin-&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-2">
+<p>Jain Stupa of Mathura, PI. X L V I I I , 3. wedel-Burgess, p. 148, Figs. 99, 10 0 ; Foucher,</p>
+<p>^ J . Hellenic Studies, 1907, p. 114 , Fig. i i. L 'A r t greco-bouddhique du Gandhara, p. 239,&#160;<a class="footnote-backref" href="#fnref:p128-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-3">
+<p>In Gandhara this ‘panel’ is a misunderstood Figs. ii 6 ^ -i8 ;y .^ . S .ii.,P a r t I,vo L lviii(i889),</p>
+<p>conventional rendering of the octagonal railingp. 158, citing a Roman parallel.</p>
+<p>pillar. Q,oAnn^ox, Ancient India, Ing. 22,&#160;<a class="footnote-backref" href="#fnref:p128-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>Letter dated 6 Nov. 1909.&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-2">
+<p>Les Monuments de I'lnde, pp. 12 -15.&#160;<a class="footnote-backref" href="#fnref:p129-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>Br^hier, L , ‘Les Origines de I’Ait musulman’</p>
+<p>p. 108, Fig. 12); V. A. Smith {J. A . S , B., Part I, {La Revue des Iddes, No. 75, Mars 1910, p. 190).</p>
+<p>vol. Iviii, p. 160); Foucher, L'A rt grdco-houd- Simpson (jf. Roy. Inst. Brit. Architects, 1894,</p>
+<p>dkique du Gandhara, p. 240, Fig. 290). A and'B^ Atlantes from Jamalgarhi C. ‘Gigantomacliia’ from Garland from Sarnath Jamalgarhi PLATE 4 1 EJnqiEj; [Skt.] sssnjoq 'fl EjnqjEj: ‘punoiy i[r&gt;[UBX[ uuuj quirf-jooff -y&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>PLATE 44. Seated Buddha, Sarnath&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>For the history in detail see Early Hist. India,</p>
+<p>^ Greek influence has been suggested in the 2nd ed., chaps, xi-xiii.</p>
+<p>drama of Kalidasa. Vincent Smith finds Euro- Marshall, J . R. A. S,, i&lt;)oy, p. 1000. How-</p>
+<p>pean influence in the Gupta coins, but owns to ever, the supply of sculpture of the actual Gupta</p>
+<p>a lack of proof. The Gupta coinage may best fifth century is small when compared with the</p>
+<p>be taken as an orderly development of the numisbulk of medieval sculpture.</p>
+<p>matic art of the Kushans.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-four.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Chapter Four">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. Chapter Four
+</div>
+</div>
+</a>
+<a href="vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

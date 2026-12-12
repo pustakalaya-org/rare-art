@@ -1,0 +1,807 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-2723374-text/chapter-fifteen.html">
+<link rel="prev" href="chapter-thirteen.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. Chapter Fifteen - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-chapter-fifteen" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Fine Art in India & Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-fine-art-in-india-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF FINE ART IN INDIA & CEYLON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-its-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INDIA AND ITS ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter Three
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-five.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Seven
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter Nine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ten.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter Twelve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter Thirteen
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-fifteen.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-chapter-fifteen" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 Chapter Fifteen
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-chapter-fifteen" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 Chapter Fifteen
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-chapter-fifteen">Chapter 13: Chapter Fifteen<a class="headerlink" href="#chapter-13-chapter-fifteen" title="Permanent link">&para;</a></h1>
+<h2 id="131-chapter-fifteen">13.1 Chapter Fifteen<a class="headerlink" href="#131-chapter-fifteen" title="Permanent link">&para;</a></h2>
+<p>P A IN T IN G</p>
+<p>Part L</p>
+<p>TH E GUJARATI SCHOOL r " f ^ H E Study of Indian painting has of late been greatly advanced by the work of Goetz, Mehta, and Percy Brown. Plowever, a great deal remains to be done, before an acceptable classification of the various schools is arrived at. Dr. Coomaraswamy was among the first investigators of Indian painting. It is therefore only right to outline his pioneer views at the head of this chapter. To him, above all else, Indian miniature-painting is divided into two, the foreign Muhammadan school which rose under Persian tuition during the reigns of the Mughal emperors, and in contradistinction, an ancient, indigenous, wholly Indian school, which he designates ‘Rajput’, and treats of as persisting ‘in Rajputana and the Plimalayas . . . up to the end of the eighteenth century, comparatively little affected by the Persian and European influences which enter so largely into the art of the Mughal Court’.* ‘ . . . Rajput painting’, he writes, ‘has none of the characteristics of a new art. It is, on the contrary, related to the classic art of Ajanta, as the Hindu language and literature are related to the older Prakrits and to Sanskrit. . . . The Rajput paintings, indeed, show a remarkable combination of folk idioms with ancient hieratic design.’ ^ Mughal art, on the other hand, is a purely miniature art, unrelated to the ancient Indian frescoes. It is courtly not popular, secular not religious, material not spiritual. Several objections may be made to this radical division. For one thing. Modern it is perfectly evident that both schools share a common technique, seemingly derived from Persian painting. Furthermore, a closer study of ‘Rajput Paint­ ing’, shows it also to be a ‘courtly’ art, associated with the capitals of various ruling dynasties. It is also evident that on the one hand, the Hindu Krishna and Ragmala subjects of the ‘Rajput’ schools are often embodied in purely ‘Mughal’ renderings, although they are of course comnaoner in Hindu Jaipur and Garwhal than in Delhi; on the other hand, it is equally evident that magnificent examples of ‘Rajput’ portraiture exist, fulfilling the same demand as ‘ Mughal’ portraiture. Lastly, Goetz’ study of costume and, still more conclusively, various dated examples of ‘Rajput’ paintings, prove with­ out a shadow of doubt that the bulk of ‘Rajput’ painting is posterior to, rather than contemporary with the great ‘ Mughal’ work of the court artists of Akbar and Jahangir. This criticism of Coomaraswamy’s primary classification is reinforced by Jain paintings.<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">1</a></sup> a study of the few examples of pre-Mughal Indian miniature-paintings known to us. These are mostly illustrations to Jain palm-leaf manuscripts, and the school has therefore become generally known as ‘Jain’.^ This is unfortunate for the art was not confined to religious subjects. It appears likely that many purely secular examples exist, such as is the MS. of Vasanta Vilasa described and illustrated by Mehta.^ This was written during the reign of Ahmad Shah Kutb-ud-din of Gujarat in a .d . 14 51; only two older examples of the school are known. The MS. in question is written on a long roll of prepared cotton, 35 feet 6 inches long and just over 9 inches wide. The colours are laid on flat and there is a preponderance of red and yellow, the body-ground being yellow. Features are usually rendered half-face, but occasionally side-face, the long almond-shaped eye of the Indian canon of beauty being greatly exaggerated. Trees are portrayed formally as lozenges containing branch and foliage; this treatment is usual in Indian art but is not found in the frescoes at Ajanta and Ellora, where foliage, blossom, and fruit are luxuriously reproduced. Flere, except in the case of banana trees and mangoes, the treatment is strictly formal in a rather slovenly way; only here and there does any attempt at design lighten the arid con­ vention. The figure-drawing is weak, but fortunately the costume with its detail of jewellery and floating scarf and waist-cloth is faithfully and delight­ fully set down. On the whole one is impressed by the candour of this naive art, the purpose of which is frankly book-illustration, as indeed was the primary purpose of the masters whose work still glows on the dark walls of Ajanta and Ellora. Indian costume as shown in these paintings is proven conservative. The Indian wear the waist-cloth [dhoti), long or short, with a scarf for the shoulders. costume, Jewelled head-dresses of various kinds are worn, but more commonly the hair was dressed with flowers. The pyjama and the women’s veil do not appear. It is evident that the costume of fifteenth-century Gujarat must be treated of as being akin to that of Ajanta, not of Delhi and Agra. The subsequent change speaks clearly of a far deeper penetration of Mughal influence than has hitherto been allowed for. As has been said the bulk of the known, illustrated M SS. of this school are Examples Jain. Of these the earliest appears to be the Kalpa Sutra in the Patan library dated in the year a .d . 1237. Two representative M SS. are the Kalpa Sutras respectively in the India Olfice Library (a .d . 1427), and the British Museum (a .d . 1464). The M SS. in the Boston Museum, illustrated in volume iv of the Catalogue of the Indian Collections, form perhaps the best group for com­ parative study. There are also several excellent examples in the Ghose<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">2</a></sup> ^ ^ l e c t i o n in Calcutta, including one dated in a.d. 1480. The two illustrations are from a M S. in the British Museum.</p>
+<p>Since all these fifteenth-century paintings seem to belong to Gujarat, Origin of ‘Gujarati’ would be a preferable title to ‘Jain’. As a local school they are the School, closely comparable with the few examples of medieval Nepalese paintings in existence.</p>
+<p>Part I I.</p>
+<p>M U G H A L P A I N T I N G</p>
+<p>It is undeniable that Indian miniature-painting is largely derived from Islam Persia, although the essential ‘Indianess’ of the work is also undeniable. Persian painting is divided chronologically into three periods, the Mongol, the Timurid, and the Safavid. As a branch of Islamic art, it exists as the result of a direct breach of the Law, for it is written that whosoever makes a representation of a figure, human or animal, shall give it his soul at the Day of Judgement and so come to perdition. Until the collapse of the Caliphate of Baghdad it seems that the Law was upheld, for no illuminated Arab manuscripts are known to exist before the end of the thirteenth century. It seems that Islamic painting came into existence under the somewhat hetero­ dox Aiyubite sultans, whose coins bear on the reverse the head of the Byzantine Christ.^ The most important early MS. is the Schafer Makamat of H ariri(Bibliotheque Nationaie: Arabe, No. 5847), made in the year a.d. 1237. In these pictures one sees a vital pictorial sense struggling to embody itself in foreign and decadent forms. Byzantine influence is obvious, the nimbus, vestments, drapery, and the architectural setting being borrowed en bloc. One is also reminded of the art of the Persian potters and of the older tradition that lies at the root of Sassanian art.. . . Islamic art was created in a land that had witnessed the rise, modification, and decay of many schools of art. Assyrian and Greek influences are blended in the colonnades of the Apadana of Xerxes, and East and West, Bactria and India, Sassanian and Chinese met in the markets of the Taklamakan trade-routes, long before the coming of the Mongols released Persian art from its religious bonds. As has been said, foreign influence is paramount in these early pictures, but the drawing is full of interest, and when displaying familiar things, horses and horsemen, and their furniture and arms, has a native vigour of its own.</p>
+<p>Abbasids Arab painting flourished in the great cities of the T h e M ongol ligris valley, Baghdad, Wasit, and Basrah. Its development and very exis- invasion, tence was cut short with everything else that represented the Caliphate at its greatest, in the year a.d. 1258, the date of the Mongol invasion. The flood of destruction passed away and good arose out of evil. Under Mongol rule China was in direct contact with Persia. Byzantine influence and whatever remnants of decadent classicism that still lingered on, died away before a steady current of influence from the East. It has been pointed out that Hiilagu had Christian wives and that the Mongols favoured Christianity m the face of Islam. It has also been stressed that Central Asia and especially the Tarim Basin was a polyglot meeting-place of foreign cultures, western, Chinese, and Indian. However, from the point of view of Persian painting, Chinese art was the dominant art of the period. China was the source of Persian technique and inspiration, not only indirectly by the importation of Chinese wares, but, it is said, directly by the introduction of Chinese crafts­ men, potters and embroiderers, as well as painters. So arose in the Mongol cities of Maraghan, Sultania, and Tabriz, a well established art destined to a long and illustrious history.^ The Mongol period (1258-1335) drew to its turbulent close, and out of T h e house of Tm iur. chaos emerged the house of Timur under whom civilization and art awoke to new life in the cities of the Oxus, Bokhara, and Samarqand. Of this house came Babar, the founder of the Mughal Empire of India. In Timurid Persia architecture flourished. Shah Rukh of Herat, son of Timur, himself a poet, maintained court-painters, one of whom journeyed to China with an embassy. At the end of the fifteenth century Sultan Husain Mirza gathered at his court the most famous artists of his time, among them Bihzad, the painter. After the death of Husain Mirza in 1506 Bihzad was employed at the h e Safavids, court of the Safavid Shah Ismail. Under the new dynasty Persian painting entered upon its period of romanticism. Timurid clarity and restraint were cast aside and design and colour are lavishly conceived. At its best under Shah Abbas at the end of the sixteenth, century, this period inevitably led to decadence. The history of Mughal painting begins with the name of Mir Sayyid Ali. M ughal</p>
+<p>Babar set out upon the conquest of India, a land, however, painting, of wEich he did not conceive highly. Five years later he was dead. In 1546 Plumayun, his son, was deprived of his empire by the Afghan, Sher Shah, and until his final victory in 1555 existed as a landless refugee. One year of this period was spent at the Safavid court at Tabriz, w^here Shah Tahmasp now ruled. Bihzad was dead, but the work of a young painter, Mir Sayyid Ali, was already attracting attention. His father, Mir Mansur of Badakshan, who was also a painter, was a contemporary of Bihzad’s. Another painter of growing reputation also attracted the notice of the exiled emperor; this was Abdus Samad. In 1550 both these artists joined Humayun’s court at Kabul. It was here Am ir pStin^ that Mir Sayyid Ali was commissioned to supervise the illustration of the</p>
+<p>0f Amir Hamzah {Dastan-i-Amir Tlamzah) in twelve volumes of a hundred folios each. Sixty of these illustrations painted, in tempera colours<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">3</a></sup> x^ ^ ^ rep ared cotton cloth are in Vienna, and twenty-five of them in the Indian Museum, South Kensington. They must probably be attributed to the artists of the imperial court working under Mir Sayyid Ali, rather than to that painter himself. After Humayun’s death Mir Sayyid Ali continued to work at the court of Akbar, and also performed the pilgrimage to Mecca. The style of these early Mughal paintings is, of course, largely Safavid, but it is evident that modification and developments have already taken place. It is said that Bihzad added skill in portraiture to the art of painting; por­ traiture is further developed in Mughal painting. Also a greater use is made of relief and the range of colours is larger and more striking. There is some­ thing, too, about the use of flower and foliage that is un-Persian and wholly Indian. A certain simplicity and breadth of design dominates the wealth of detail; the microscopic rendering of costume and accoutrements, textile hangings and architectural details is doubly delightful in so much as it is never obtrusive. Such paintings on prepared fabric are common in India. It appears that paper itself was rare, or at any rate that large sheets were hard to obtain. Summing up the technique and quality of early Mughal painting, it may Early be said that it was an offshoot of the Safavid school, the handiwork of artists M ughal trained in the school of Bihzad.’' However, as has been said, the local character of the detail as shown in the portrayal of the Indian countryside and of its flowers and foliage is proof of complete acclimatization, promising vigorous development. Akbar succeeded to the insecure throne of his father when still a boy with Painting this distinction: that whereas Babar and Humayun were rulers in a foreign under Akbar. land, he was native born. The culture of his court did not merely reflect at a distance the splendour of Bukhara and Samarqand. The building of Fatehpur Sikri in 1569 heralded a new era of Indian rule. And after the architects, masons, and sculptors had done their work, painters were called in to decorate the walls of the public halls and private apartments. The art of these paintings, as far as may be judged from what rtrnains of them, was closely allied to that of the Mughal miniatures, the colours being applied upon a ground of white pigment laid directly upon the sandstone. Some of the paintings are purely Persian in style: others are Indian, It is evi­ dent that many artists were employed, each working in his own style. As the result of this co-operation under royal patronage, a school of court-painters was set up under the Emperor’s direct control, the Persian artists, Mir Sayyid Ali and Abdus Samad being, of course, prominent. The latter rose to be master of the mint at Fatehpur, and afterwards Divan or Controller of the Revenues of Multan.’^ *<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">4</a></sup> The wall-paintings of Fatehpur are fully described in E. W. Smith’s book, W all-</p>
+<p>MugJial Architecture of Fatehpur-Sikriy from which Plate 151 is taken. paintings, The treatment is flat, no shading being made use of. One scene in which winged figures play a part is called ‘The Annunciation’ by the local guides. Chinese motives such as dragon-clouds appear as an inheritance from the parent Persian school. That the arts of painting and sculpture were closely united is proved by many of the bas-relief panels where flowering trees and animal forms are represented in a very naturalistic manner.’' It has been said that Mughal miniature-painting are wall-paintings in little, a statement which tends to be confusing, since neither branch of Mughal painting has anything in common with the ancient Indian schools of painting of Ajanta and Gujarat, except certain inclinations to bright colouring and fine linedrawing which seem temperamentally inherent in Indian artists. Ill Persia and India, as in China, calligraphy was regarded as a fine art Calligraphy. worthy of the most serious study, and masters of it enjoyed fame throughout Asia like that of great painters in Europe. They were careful to sign and date their works, which were eagerly collected by connoisseurs. Abul Fazl gives a list of calligraphic experts, among whom in Akbar’s time the most eminent was Muhammad Husain of Kashmir, who survived the emperor for six years. Many of the albums in the London collections containing ‘miniatures’ include hundreds of specimens of beautiful writing in various styles and of different periods, which often seem to have been more valued than the drawings and paintings associated with them. Abul Fazl enumerates eight calligraphical systems as current during the sixteenth century in Iran (Persia), Turan (Turkistan), India, and Turkey, distinguished one from the other by differ­ ences in the relative proportion of straight and curved lines, ranging from the Kufic with five-sixths of straight lines to the Nastalik, Akbar’s favourite script, with nothing but curved strokes. The forms of the Arabic alphabet used for writing Persian, although not distinctly reminiscent of pictorial hieroglyphs, as the Chinese characters are, lend themselves readily to artistic treatment, and even Europeans may understand to some extent the high technical skill of the masters of the calligraphic art, and admire the beauty of their productions. But full enjoyment and appreciation are possible only to persons familiar with the character from infancy and sensitive to all the q u ality o f the p ain tin g ; C h in ese painters are, first o f all, d rau gh tsm en and calligraphists . . . T h e different legends all carry out the leading idea o f the com m on origin an d essential u n ity o f w ritin g and painting, and this u n ity is con stan tly insisted upon b y C h in ese critics o f the tw o arts.’ i</p>
+<p>The same idea dominated the Persian artists and their Indian imitators at Akbar s court. Abul Fazl, accordingly, devotes Ain 34 of his Institutes of Akbar to the discussion of the ‘Arts of Writing and Painting’, passing naturally from the account of calligraphic systems summarized above to the invaluable notice of the early history of Indo-Persian painting, which forms our only source of knowledge of the subject other than the information to be gleaned laboriously by minute study in detail of individual works. M. Pluart sums up the close relations between calligraphy and Asiatic painting in the phrase: ‘En Orient la miniature n’est que la servante de la calligraphic.’ The phrase, however, is not applicable to the ancient Hindu schools of painting, which, except in so far as they may have been influenced by Chinese and Persian ideas, were independent of the scribe’s art. None of the many varieties of the square Brahmi or Sanskrit script ever tempted the calligraphist to regard his manuscript as a picture, nor did anybody dream of collecting specimens of writing in that script merely for the sake of their beauty. The rapidity with which the teaching of Abdus Samad and his Musalman Daswanth colleagues was assimilated and then modified by scores of Hindu artists of various castes is in itself sufficient proof that the foreign teachers must have found trained indigenous scholars with whom to work. Men accustomed to draw and paint could easily learn new methods and a foreign style, but not even the despotic power of Akbar would, have been able to create a numerous school of Hindu artists out of nothing. This inference, inevitable from a general survey of the facts, is established with certainty by the positive testimony of Abul Fazl that Daswanth, who disputed with Basawan the first place among the Hindu painters of Akbar’s court, had ‘devoted his whole life to the art, and used, from love to his pro­ fession, to draw and paint figures even on walls’. He was the son of a poor man, a member of the Kahar or palanquin-bearer caste; and when such a man, in spite of all social disadvantages, could become a professional artist, many others more favourably situated must have done the same. Daswanth’s genius was rescued from obscurity by the royal favour. ‘One day,’ writes the courtly historian, ‘the eye of His Majesty fell on him; his talent was dis­ covered, and he himself handed over to the Khajah (scil Abdus Samad). In a short time he surpassed all painters and became the first master of the age. Unfortunately the light of his talents was dimmed by the shadow of madness; he committed suicide. He has left many masterpieces.’ Abul Fazl goes on to *<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">5</a></sup> say that the work of Basawan is so excellent that many connoisseurs preferred him to Daswanth.</p>
+<p>has been said the Koran, following the Semitic principle formulated Disregard of ^of^mage”</p>
+<p>Mosaic Second Commandment, absolutely forbids Muslims to make ‘ the likeness of anything in heaven or on earth; and the prohibition has been and is strictly obeyed, with rare exceptions, in all countries and at all times, so far as the decoration of mosques and other buildings devoted to religious purposes is concerned.^ In book illustrations, however, such liberty is com­ monly assumed. The Persians, adherents of the Shia sect of Islam, always have been especially lax in their open disregard of the Koranic prohibition. The Mughal emperors of India looked to Iran for the graces of civilization, and it was natural that Akbar should desire to add the charms of Persian pictorial art to the amenities of his court. Regarding himself as Head of the Church and pontiff of a new religion, he cared little about the Prophet, and at a private party was heard by his Boswell to observe: ‘ T h e re are. m an y that hate painting, b u t such m en I dislike.</p>
+<p>It appears to m e as if a painter had quite p ecu liar m eans o f recognizing G o d ; fo r a painter in sketching anything that has life, and in devising its lim bs one after the other, m u st com e to feel that he cannot bestow individuality upon his w o rk , and is thus forced to think o f G o d, the G iv e r o f life, and w ill thus increase in k n o w led ge.’ He found no difficulty in gratifying his taste. Liberal pay and abundant Akbar’s patronage^ honour drew crowds of artists, both foreigners and Indians, Muslims, and Hindus, to his magnificent court, where the more distinguished were enrolled as mansabdars^ or members of the official nobility, and assigned ample salaries. His system of government making no distinction between civil and military employ, or rather giving military titles to all official rank, the successful artists ranked as army officers of good standing, while their assistants and allies, gilders, binders, and the like, were enrolled either as members of the imperial bodyguard {ahadi), or as private soldiers, with pay ranging from fifteen to thirty rupees a month, sufficient for comfortable subsistence. The industry of all grades was stimulated by weekly inspections, at which His Majesty generously rewarded merit. Imperial libraries of large extent were formed at Agra, Delhi, and other Im penal I raries. pja^^es. Stored with all that was best in Asiatic literature, both originals and Persian translations, the volumes being enshrined in the richest bindings, and adorned with miniatures regardless of expense. For example, the Razmnamah, or Persian abridged translation of the Mahabhorata, with preface dated A .D . 1588, now at Jaipur, is said to have cost<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">6</a></sup> ri.ATR 151. Wall-painting: eight men in a boat; in Akbar’s bedroom, Fatelipur Sikri<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">7</a></sup> ^^^^^0,000 sterling; and Colonel Hanna estimates that his copy of the Ramayana, now at Washington, must have cost quite half that sum.^ The Akbarnamah, from which 117 large paintings are preserved at South Kensington, was a similar work, and Abul Fazl mentions many others.^ According to the Spanish priest. Father Sebastian Manrique, who was at Agra in 1641, the imperial library at that city contained 24,000 volumes, valued by him at the astounding figure of 6,463,731 rupees, or £^20,000 sterling, an average per volume of almost 270 rupees, equivalent then to about ^^30.^ The libraries thus formed were maintained and increased by Jahangir, Destruction Shahjahan, and Aurangzeb (1605-1707); and even the weak successors of the 0/ the last Great Mogul were not indifferent to the delights of choice books and dainty pictures.'^ But the political convulsions of the eighteenth and nine­ teenth centuries destroyed the imperial libraries, with most of the similar collections formed by subordinate potentates like the Rohilla chief and the Naw^ab-Vazir of Oudh.s Fragments of these wonderful accumulations are now scattered over the world in private and public collections, and although constituting but a small fraction of the great mass once in existence, supply ample material for the history of Indo-Persian calligraphy and the sister art of the miniaturist. Many of these paintings have had adventurous histories. When Shahjahan began to grow old, his four sons, each eager to secure for himself the succession to the throne, engaged in bitter, internecine strife, Aurangzeb, the third son, a master of craft and guile, won the prize, im­ prisoned his father, and assumed power in 1658. Dara Shikoh, his eldest brother, doubly hateful as a rival and a heretic, was pursued to the death with unrelenting rigour. Driven into the deserts of Sind, he was foully betrayed, and, to augment his affliction, before reaching the house of his betrayer,<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">8</a></sup><sup id="fnref:p371-2"><a class="footnote-ref" href="#fn:p371-2">9</a></sup><sup id="fnref:p371-3"><a class="footnote-ref" href="#fn:p371-3">10</a></sup><sup id="fnref:p371-4"><a class="footnote-ref" href="#fn:p371-4">11</a></sup><sup id="fnref:p371-5"><a class="footnote-ref" href="#fn:p371-5">12</a></sup> whom he loved most, and who had accompanied him always during his m isfortunei^-L^ He learnt that she had died of heat and thirst, not being able to find a drop of water in the. country to assuage her thirst. Th e Prince was so affected by the news that he fell as though he were dead.’ ^ The memory of this sad tale is recalled by a beautiful little album now preserved in the India Office Library, which bears the unhappy princess autograph inscription written across a splash of gold smeared over the deli­ cately decorated fly-leaf: ‘This album was presented to his nearest and dearest friend, the Lady Nadirah Begam, by Prince Muhammad Dara Shikoh, son of the Emperor Shahjahan, in the year 1051 ( = a .d . 1641--2).’ The illustration of manuscripts was only one form of Indo-Persian art, Album s. and that, as M. Blochet truly observes, w^as not always the most successful. The highest achievements of the Indian draughtsmen and colourists were often attained in separate pictures of varying sizes, which were frequently bound in albums, like that given by Dara Shikoh to his beloved wife. The British Museum collection includes many such albums, some of which, such as Hafiz Rahmat’s volume, constitute historical portrait galleries of the deep­ est interest. The fashion set by the court of Delhi and followed by all the feudatory courts and many individual nobles, was passed on to the wealthy English ‘Nabobs’ in the latter part of the eighteenth century, who gladly seized opportunities of procuring specimens and bringing them home. Cer­ tain pictures in B.M . M S. Add. 18801 were much admired by Sir Joshua Reynolds in July 1777. Occasional memoranda of prices give some notion of the pecuniary value Prices. of such pictures. One of those specially noticed by Sir Joshua—a large sketch of Shahjahan holding court—is marked Rupees 200, equivalent in those days to at least ^'25 sterling. In the Johnson Collection at the India Office formed by Warren Hastings’s banker, Richard Johnson, a drawing of Nawab Shayista Khan, a great noble of Aurangzeb’s time (vol. xxii, fol. 5), is priced Rupees 170, and in another volume a number of more ordinary small portraits are priced at 25 rupees each. During the nineteenth century the taste for the work of the school was lost by both Europeans and Indians, and very few persons seemed to care what happened to the pictures, which were then pro­ curable for nominal sums. Interest in them has now been revived, chiefly by reason of Mr. Havell’s efforts and the publications of French scholars. According to Badaoni, Akbar’s hostile critic, the courtiers’ taste for illu­ minated brooks had been stimulated in his time by a certain amount of com­ pulsion, and it was natural that, during the ‘great anarchy’ of the Maratha period, when the influence of the Delhi court sank to nothing, the amount of liberal patronage by the minor native courts should diminish. Neverthe­ less, even during those stormy times much meritorious portrait work was<sup id="fnref:p372-1"><a class="footnote-ref" href="#fn:p372-1">13</a></sup></p>
+<p>u m &gt; T M iU ' A ^^^^5]^duced, and some good portraiture was executed as late as the nineteenth century. When Bernier was writing to Colbert in 1669, early in the reign of Aurang- Position zeb, who had the Puritan dislike for art, the position of artists had become pf artists much less favourable than that enjoyed by them in the days of Akbar, Jahangir, and Shahjahan. The observant French physician, a thoroughly trustworthy witness, described as follows the relations between artists and their patrons, or rather taskmasters, as seen by him: ‘Can it excite wonder that under these circumstances {of general misery the arts do not flourish here as they would do under better government, or as they flourish in our happier France ? No artist can be expected to give his mind to his calling in the midst of a people who are either wretchedly poor, or who, if rich, assume an appearance of poverty, and who regard not the beauty and excellence, but the cheapness of an article; a people whose grandees pay for a work of art considerably under its value, and accord­ ing to their own caprice, and who do not hesitate to punish an importunate artist or tradesman with the korrah, that long and terrible whip hanging at every Omrah’s [nobleman’s] gate. Is it not enough to damp the ardour of any artist when he feels that he can never hope to attain to any distinction ? . . . The arts in the Indies would long ago have lost their beauty and delicacy if the monarch and principal Omrahs did not keep in their pay a number of artists who work in their houses, teach the children, and are stimulated to exertion by the hope of reward and the fear of the korrah. The pro­ tection afforded by powerful patrons to rich merchants and tradesmen who pay the workmen rather higher wages tends also to preserve the arts. I say “ rather higherwages” , for it should not be inferred from the goodness of the manufactures that the workman is held in esteem, or arrives at a state of independence. Nothing but sheer necessity of blows from a cudgel keeps him employed.’ In a subsequent passage the author describes the workshops attached to great houses: ‘In one hall embroiderers are busily employed, superintended by a master. In an­ other you see the goldsmiths, in a third, painters, h c ’'^ Bernier’s description of the servile position of artists, while applicable specially to the experts in the industrial arts, must have been generally true also for that of the professors of the fine art of painting. A tyrannicaFOmrah’ and his henchmen would not have drawn nice distinctions between the artist who painted the miniatures and the embroiderers or carvers who executed the binding of a sumptuous manuscript. Indeed the binding is sometimes as much a work of art as the pictures are.^ Excepting the modern Delhi miniatures on ivory, the frescoes, the early Technique, paintings on cotton, and a few pictures on vellum, the Indo-Persian paintings<sup id="fnref:p376-1"><a class="footnote-ref" href="#fn:p376-1">14</a></sup><sup id="fnref:p376-2"><a class="footnote-ref" href="#fn:p376-2">15</a></sup> are all executed on paper.^ I do not know any Indian examples of paintii^ on silk in the Chinese manner. The Indo-Persian, like other Asiatic artists, conceived every object as being bounded by firm lines, and consequently, his first step was the drawing of an outline. For the illustration of ordinary Persian books, according to M. Blochet, the outline drawn directly on the page in red or black chalk was filled in with colours at once. For more costly and elaborate volumes the process was more complicated, the illustrations being executed upon a separate sheet subsequently applied to the blank space left in the manuscript. That sheet was first covered with a layer of very fine plaster, mixed in a solution of gum arabic. The outline was then drawn upon the perfectly smooth surface thus obtained, and opaque bodycolours, mixed with water, were laid on in successive layers, just as in oilpainting, but with the difference that mistakes could not be rectified. Jewels and ornaments were indicated by needle prickings in sheets of gold-leaf, or even by the insertion of pearls or diamond chips</p>
+<p>The work was all done by the Indian artists with fine squirrel-hair brushes, the most delicate strokes being executed with a brush of a single hair, an instrument requiring the utmost correctness of eye and steadiness of hand. The collections in London contain many examples of unfinished drawings and paintings, which, if examined critically by experts, would reveal fully the Indian methods of work, and show how far they agreed with or differed from the Persian methods described by M. Blochet. It must be pointed out that portraits often exist in duplicate and triplicate. The blue was ordinarily obtained from powdered lapis lazuli, imported Pigments. from Badakshan, but indigo blues appear in early book illustrations of Hindu subjects. The reds used were cinnabar, vermilion, or cochineal.^ The yellow was chrome, and other colours were made up by mixing these. Gold was freely used in the form of gold-leaf, and also as a wash of which the Indians had the s e c r e t T h e Persians applied an admirably transparent varnish made of sandarac and linseed-oil, mixed as a paste and dissolved in either petroleum or highly rectified spirits of wine.® Probably the Indians used all the Persian appliances with some additions and modifications, but the ascertainment of full details would require special expert study and hardly repay the trouble.^ The practice of beginning a picture by laying down a firmly drawn outline Collabora-<sup id="fnref:p377-1"><a class="footnote-ref" href="#fn:p377-1">16</a></sup><sup id="fnref:p377-2"><a class="footnote-ref" href="#fn:p377-2">17</a></sup><sup id="fnref:p377-3"><a class="footnote-ref" href="#fn:p377-3">18</a></sup><sup id="fnref:p377-4"><a class="footnote-ref" href="#fn:p377-4">19</a></sup> Ja h a n g ir as P rin ce Sa lim , an o n ym ou s. (F o l. 1 8 o f D a ra S h ik o h ’s album )<sup id="fnref:p379-1"><a class="footnote-ref" href="#fn:p379-1">20</a></sup> P L A T E 157. Wild duck,'anonymous. (Fol. l o , Dara Shikoh’s album)</p>
+<p>^ curious division of labour, the outline often being drawn by one man and the painting done by another. For example, in the Clarke M S. of the Akbarnamah at South Kensington the picture (No.</p>
+<p>of the execution of Adham Khan was drawn by Miskin and painted by Shankar. Sometimes three artists collaborated in one work, and I have noticed one instance in which the collaborators numbered four, namely, the audience scene (d?) in the Clarke MS. The outlines in that picture were drawn by Miskin, the painting was done by Sarwan, the faces {chihra-nand) by an artist whose name is indistinct, and the figures (surat) by Madho. It is not clear how such a complicated arrangement was worked. The method, whether only two artists or four collaborated, necessarily tended to reduce their art to the level of a skilled mechanical craft; and, as a matter of fact, the mechanical nature of much of the fine Indo-Persian work is its greatest defect.^ The early Indo-Persian book illustrations, such as those in the Clarke MS. T h e early of the Akbarnamah, are wrought in excessively brilliant colours, chiefly red, yellow, and blue. As has been said they are avowed imitations or, rather, developments of Persian work. In Persia, at the close of the fifteenth century, the character of Timurid art Change of began to change, passing into the more delicate and sentimental style of the Safavid period in the sixteenth century. During the seventeenth century the ^ refined Safavid style, with its lowered scale of colour, became familiar in India, where further local modifications were effected under the influence of Hindu tradition. The Indian artists ‘had a truer feeling for colour and more sober tonality’ than their Persian teachers, according to M. Blochet, who is disposed to think that the Indians sometimes carried the policy of softening colour to an undue extreme. They were wonderfully successful in their grisaille drawings of a single colour, frequently a pale sepia, with delicate gradations of tint, very pleasing to my eye. At the same time they developed a mastery over individual characteristic portraiture never equalled, I think, by the Persians. The best Indian work dates from the first half of the seven­ teenth century, but good portraits are to be found executed as late as the early years of the nineteenth century. During Akbar’s reign (1556-1605) and a portion of Jahangir’s (1605-27) Indi^ the standing portrait figures are usually represented in profile in a formal,<sup id="fnref:p381-1"><a class="footnote-ref" href="#fn:p381-1">21</a></sup> conventional manner, with the right hand holding up a flower or jewel, m cH the feet placed one in front of the other. Gradually this stiff formalism was dropped, and men and women were drawn in natural attitudes. The more ancient Indo-Persian works, like their Persian models, follow unreservedly a style marked by the total lack of roundness, depth of tone, and aerial per­ spective, every object being represented as absolutely flat. During the later years of Jahangir’s reign and subsequently, this flat style was modified by the Indian artists, who frequently introduced slight line shading with admirable effect, so contriving to give their figures a sufficient degree of roundness with wonderfully few strokes. The change adds much to the attractiveness of seventeenth-century Indian work in European eyes, and was due to foreign influence. But chiaroscuro was imported to the detriment of colouring and line drawing. Delicacy and subtlety are bought at the cost of strength and vitality. Highly developed skill in portraiture seems to have swamped the sense of design and decoration. Foreign influence is also particularly notice­ able in the treatment of clouds and foliage: such influence is often of a late eighteenth-century kind. This improvement, if it may be so called, was the result of European Christian subjects, influence, which certainly became a potent factor in Persian and Indian art at that time. Most of the albums show it plainly. For instance, Dara Shukoh’s album includes two wood engravings (fol. 4216,43), one of S. Caterina di Siena, dated 1585, and the other of S. Margarita of about the same period, while the picture on folio 74 exhibits a lady and gentleman in European costume. Biblical subjects were frequently treated by the artists, and were specially favoured by the royal family, who used them for palace decorations at both Fatehpur-Sikri and Lahore. I'h e treatment at times seems very quaint, as when we see the Good Shepherd depicted in the form of a stout middle-aged man with a black beard, wearing a Muslim’s robe and a twisted turban of gold brocade. A Good Shepherd in vol. xvi, fol. i of the Johnson Collection is signed by Ustad Miskin, probably to be identified with Muhammad Miskin, the author of a lady’s portrait in vol. xxi, fol. i of the same collection, and with Miskin, Akbar’s artist, who signed some of the pictures in the Clarke M S. of the Akharnamah.</p>
+<p>Many other biblical subjects will be found in the collec­ tions, and it must be confessed that the pictures are not usually equal to those devoted to topics more congenial to the artists. One subject, frequently treated with variations, has been mistakenly identi- T h e so-</p>
+<p>Christian, and dubbed Angels ministering to Christ, although all the called minist^Lg Compositions dealing with it are purely Muslim. The main motive is the to Christ, miraculous supply of food to a hermit saint dwelling in the wilderness by angels, who vary in number in different replicas, and are generally, if not always, provided with wings in the conventional fashion borrowed by Chris­ tian art from the Greek figure of Victory. Most of the pictures show a second</p>
+<p>" iSl<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">22</a></sup> N^.fflj^ure, a discontented darvish sitting sulking in a comer or at the mouth of a cave. As is proved in several instances by the labels, the principal figure</p>
+<p>Ibrahim, son of Adharn, who resigned the kingdom or ijalkh, and withdrew as a hermit into the wilderness already haunted by a damsh, whose food had been provided regularly by the angels. When the ex-kmg appeared on the scene, the angels, while continuing to supply their old client the darvish with a single daily dish as a bare subsistence, liberally brought tm dishes to the retired monarch, in recognition of the sacrifice made by him. The darvish naturally was annoyed, and whenever he is introduced into the picture his feelings are indicated by the artist.^</p>
+<p>Many of the attempts to combine the methods of the West with those of the East are decided failures, as similar attempts in China have failed, but some few attain a high level of executive excellence.</p>
+<p>The origin of such influence is not far to seek. The Persian kings admired Persian art European art, and deliberately sought to introduce its methods into their ®t'^dents in country. During the residence of Sir Robert Sherley at the Persian court, sometime about a .d . 1606, Shah Abbas I (1587-1629) sent to Rome a party ot students, one of whom became a Christian and published a book under t e name of Don John of Persia. Shah Abbas II (1642-67) repeated the ex­ periment and dispatched a second party. One of these, by name Muhammad aman, also was converted, and returned to Persia as a Christian under the name of Paolo Zaman. Haying been obliged to quit his native land, he ob-</p>
+<p>India the protection of Shahjahan, who granted him, with other exiled Persians, allowances as a mansabdar in Kashmir. Early in Aurangzeb’s reign all the Persian refugee mansabdars were summoned to. court for the verification of their grants, and on that occasion, about a .d . 1660, Manucci made the acquaintance of Muhammad or Paolo Zaman, who avowed his Christian profession, while continuing to live in the ordinary Musalmaii manner. The three Europeanized pictures in B.M. Or. 2265 evidently are from his brush. To this day the painters and illuminators of Isfahan, the earlier, and</p>
+<p>Persia, cherish as their ideal the ambition to ‘paint like Raphael , and pride themselves on their descent from certain of the students sem long ago to Rome who survived to return to the home of their fa t h e r s to weld Asiatic ideals and methods with those of Europe, M odem although responsible for some pretty pictures, was not a permanent success combination</p>
+<p>Lastern<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">23</a></sup> in either Persia or India. It is now being renewed by the clever Bengali artists of Abanindro Nath Tagore’s school in a different form, and with con­ siderable ability, but I fear, without much prospect of producing any really important results. The Indo-Persian or Mughal school of drawing and painting having lived Enormous output, in considerable vigour from about A . D . 1 5 7 0 to 1 8 2 0 or 1 8 3 0 —a period, roughly speaking, of two centuries and a half—and not being quite dead even now, naturally produced an enormous output. The extant works, notwith­ standing all the mishaps to which Indian art has been exposed, still can be numbered by thousands. Almost at the very beginning of the operations of the school, about the year 1 5 9 0 , when Abul Fazl, the minister of Akbar, ‘ wrote his memorable description of his sovereign’s administration, a hundred artists were reckoned to be masters of their craft, while tolerable practitioners were past counting. During the reigns of Akbar’s son and grandson, in the first half of the seventeenth century, when the new form of art grafted upon the stock of ancient Indian tradition attained its highest development, the number of proficients must have increased. Although the long-continued political and social agony which accompanied the decline and fall of the Mughal empire necessarily limited the opportunities for the practice of art and diminished its rewards, art did not die; a synthesis between Hindu tradi­ tion and Persian technique produced a new variety of Indian pictorial art possessing high merits. It is plain, therefore, that even when the eighteenth-century mythological painting is placed on one side for separate treatment, the mass of material to be dealt with by the historian is enormous, and that it is not possible within reasonable limits to do more than select a small number of typical examples. Many, perhaps most, of the extant Indo-Persian compositions are anony- 100-200 artists rnous, but hundreds are signed, and it would not be difficult to compile a list recor e.</p>
+<p>names of from one hundred to two hundred artists. Abul Fazl’s list of those considered by him to be the most eminent numbers seventeen persons, all of whom, with possibly one exception, are represented by extant works. In one manuscript, the Waqiat-i-Babariy or history of Babar, written and illustrated about a.d. 1600, towards the close of Akbar’s reign (B.M. Or. 3714), I noted the names of twenty-two artists, and probably overlooked several. Unfortunately, a great many of the names thus freely recorded are mere names, nothing being known concerning the men who bore them, so that the perusal of nominal lists offers little of interest. Perhaps the most fruitful general observation arising from such perusal is Hindu "dmninatr predominance of Hindu names. For instance, in the Waqiat-i~ above mentioned, out of twenty-two names, nineteen are Hindu, and ominate. only three Muslim. Similarly, in Abul Fazl’s catalogue of seventeen artists, only four are Muhammadan, while thirteen are Hindu. g S M ie four Muhammadans named are:—(i) Mir Sayyid Ali, the illustrator M uham - of the story of Amir Hamzah, whose work probably is represented by the two large pictures in B.M , Or. 3600 {ante, p. 468); (2) Khwajah Abdus Samad p^^l’s {ante, p. 452); (3) Farrukh the Qalmak (Calmuck); and (4) Miskin {ante, list, p. 464). Farrukh certainly deserves high praise. He contributed good work to the Clarke M S. of the Akbarnamah, and was the author of a reniarkable painting in three scenes occupying a full page on the reverse of folio 13 of B.M . Or. 3714.</p>
+<p>Miskin, who drew the outlines of two pictures (ib, m) in the Clarke M S., seems to be identical with the Ustad {scil. ‘ Master’) Miskin who painted the Good Shepherd in the Johnson Collection and the Muham­ mad Miskin, author of a lady’s portrait in the same collection (L V III, 15). Both those works are early in style. The thirteen Hindu names in Abul Fazl’s list are:—(5) Daswanth; (6) H indu Basawan; (7) Kesu (Kesava); (8) Lai; (9) Mukund; (10) Madho; (ii) Jagan[nath]; (12) Mahesh; (13) Khemkaran; (14) Tara; (15) Sanwlan; (16) Haribans; and (17) Ram. The signatures of all the seventeen artists named by Abul Fazl appear in the Clarke M S., except Haribans, No. 16; and re­ appear in the Jaipur Razmnamah, excepting Nos. i, 2, and 16. I do not remember seeing any picture signed by Haribans. There were two Madhos, the Elder {Kalan) and the Younger {Khurd). Kesu (Kesava) and some other artists are similarly duplicated in the signatures. Abul Fazl probably referred to the elder persons bearing the names. In the Razmnamah I have noted twenty-eight names, of whom twenty or twenty-one are Hindu. The sad story of Daswanth has been told already. Good specimens of D aswanth. his work as draughtsman are to be seen in Plates X II and X V of Col. Hendley’s reproduction of the Jaipur Razmnamah, both of which were drawn in outline by him, and coloured respectively by Madho the Elder and Kanha. The subjects are Flindu legends, treated in the Persian manner, but with differences. The principal figures are distinctively Indian in feature and form, and even in the minor figures, where the chubby cheeks characteristic of the Persian style are preserved, the bodies are much less elongated than in Persian pictures. The scheme of colour too is lowered in brilliancy, and indigo blue is introduced for the bodies of deities. Basawan, whom some critics preferred to Daswanth, is represented by Basawan. Plate X X I of the Razmnamah, illustrating the story of the Raja who married the daughter of the King of Frogs. The lady, divesting herself of her fine clothes, returned to the water and resumed her froggy form, whereupon the angry husband proceeded to kill all the frogs he could find, until the lady was restored to him. The prevailing colour is green in various shades. The birds, frogs, trees, and flowers are drawn and painted with the utmost delicacy, but the general effect is marred by the intrusion of blocks of manu­ script. The perspective convention is the same as that of the ancient bas-reliefs. If the spectator imagines that all the persons, trees, &amp;c. are on hinges and can be raised to their feet, they will then all fall into their proper relative positions. The artist saw with his mind’s eye all the figures standing up, but in order to paint them, conceived them all to be laid down on one side. The subject seems to be regarded and viewed from above, all the parts being equally bathed in light, which is not represented as coming from any particular direction. Consequently, there are no shadows, and there is hardly any shading. Strong sunlight is indicated by a wash of gold behind the big tree. The drawing is by Basawan, the colouring by Bhawani. I am inclined to ^ prefer Basawan to Daswanth.</p>
+<p>I'he two Kesus, or Kesavas, like Daswanth, were members of the lowly Kesu, &amp; c. Kahar or palanquin-bearer caste. The elder (Kesava-dasa) dedicated a col­ lection of pictures, including copies and imitations of Christian works, to Akbar in a .d . 1588 (Sam. 1646).^ The Indo-Persian artists excelled in the delineation of animals, both quad­ Animals. rupeds and birds, and a delightful album might be composed of their pictures of animal life. The celebrated artist Mansur, who enjoyed the special favour of Jahangir, and was honoured by him with a title of nobility, began his career in Akbar’s reign. Two hunting scenes (,”7 and 7%) in the Clarke MS. of the Akbarnamah are his work. The Waqiat~i~Babari, B.M. Or. 3714, contains a series of eight exquisite little miniatures from his brush (Persian, Nos. 1 10-17, on folios 387-9). Mansur, however, excelled as an animal and bird painter. His work is further represented in the India section of the Victoria and Albert Museum by Nos. 21, 22, and 23 of the Wantage Bequest, paintings of a pheasant, a turkey-cock, and a blue-throated barbet. Mr. Havell has repro­ duced successfully a beautiful white crane by Mansur in the Calcutta Art Gallery [hidian Sculpture and Painting, Plate LX I). In Dara Shikoh’s album {ante, p. 457) only three pictures (folios 25, 27, Date of Shi£l?^ and 21 b) are dated—the dates being a .h . 1014 = a .d . 1605-6; a .h . 1018 =</p>
+<p>1609-10; and A .H . 1043 = A .D . 1633-4. The first of those years was that album. in which the sceptre passed from the hands of Akbar to those of Jahangir; the third falls in the reign of Shahjahan. Six of the paintings (folios 17 6 , 18,</p>
+<p>33 b, 35 b, and 45 b) seem to include portraits of Jahangir (Prince Salim) in his youth and early manhood. The collection, as a whole, therefore, may be ascribed to the time of Jahangir and the earlier part of Shahjahan’s reign, or in other words, to the first forty years of the seventeenth century. The only signed composition is that on folio 21 b, dated 1633-4, which uham m ad K han, {^ears the name of Muhammad Khan. The picture is characteristic of Jahangir’s bibulous court.</p>
+<p>It represents a young man clad in a bright yellow robe and large green turban, kneeling before a vase of flowers and a golden dish containing four earthenware jars, and engaged in pouring red<sup id="fnref:p387-1"><a class="footnote-ref" href="#fn:p387-1">24</a></sup> P L A TE 1 5 8 . Rajasthani School. L ate 17th century. British M useum<sup id="fnref:p389-1"><a class="footnote-ref" href="#fn:p389-1">25</a></sup> P LA TE l6 o . Pahari (Kangra) School. Late i8th century. V . and A . M useum PLA'I I‘ l 6 l . Paliari (Kangra) School. J.atc 18th century. V . and A. ^lusetim from a jewelled goglet into a cup held in his left hand. No shading is birds in this album, exquisitely drawn and coloured, are worthy of Beautiful Mansur and may possibly be from his brush. I admire particularly the birds, picture on folio 8 of a long-legged, brown bird standing by the side of a pool rringed with grass, flowers, and bamboos in tolerably good perspective. The Wue sky, unfortunately, is rather crude. Another remarkable bird study is that on folio 10 represpting admirably a wild duck standing by the side of a pool the foot of a hillock. The ‘^unlight on the face of the hillock is boldly indicated by a wash of gold, with surprisingly fine effect. No Chinese work could surpass the picture of the turkey-cock, ordered specially by Jahangir, and now m the Calcutta Art Gallery, reproduced by Mr. Havell in Plate L X II oi Indian Sculpture and Painting.^</p>
+<p>The works of the Indo-Persian draughtsmen and painters furnish a gallery Historical 01 historical portraits, lifelike and perfectly authentic, which enable the portraits, historian to realize the personal appearance of all the Mughal emperors and ot almost every public man of note in India for more than two centuries.^ It niay be doubted if any other country in the world possesses a better series of portraits of the men who made history. Pictures of this class are so numerous, and so many of such excellence, that it is difficult to make a repre­ sentative selection.</p>
+<p>Akbar are too many for specification in detail. One (B.M. Portraits of Add i88oi, fol. lo) shows him standing with Prince Salim (Jahangir) as a child beside him; and another (B.M. Add. 22470, fol. 4) exhibits him as the en roned monarch hearing a woman’s petition. The principal courtiers in is latter scene are all represented by careful likenesses with the names attached m minute script. Volume Ivii of the Johnson Collection in the India ^ ^ ''^ L ib rary, presented in 1816 by Dr. Buchanan (Hamilton), contains ntty-three rather rough sketches of princes and nobles, including Akbar’s nends, Abul Fazl, Birbal, and Raja Man Singh. Volume Iviii of the same collection IS mostly filled with similar sketches of better quality and some unfinished portraits. No. 18, a finished work by Miskin, may be the earliest m the set. All critics, presumably, would admit that Indo-Persian art attained its high-in reign est achievements during the reign of the magnificent Shahjahan ( a .d . 1627- ofShahjahan. 50), when the land enjoyed comparative peace, and a luxurious court offered iberal encouragement to all artists capable of ministering to its pleasure.</p>
+<p>erce scenes of bloodshed in which the earlier artists delighted were Beveri^^T**^^ transl. Rogers and nesses of Nurjahan and other ladies. T h e rigid<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">26</a></sup> replaced by pageants of peaceful courtly splendour, the old aggressive colour­ ing was toned down or dispensed with, and a general refinement of style and execution was cultivated. In the portraits of men and favourite animals a little shading executed by a few delicate strokes was dexterously introduced, sufficient to suggest solidity and roundness, and yet managed with such reserve that the Asiatic reliance on the power of line was not interfered with. The compositions of this period comprise a variety of subjects and are the Some of the artists, work of many artists. The names of a few whose productions have attracted my special attention may be mentioned:—Chitarman, alias Kalyan Das; Anupchhatar; Rai Anup (possibly the same person), court painter to Prince Dara Shikoh; Manohar; Muhammad Nadir of Samarkand; Mir Hashim; and Muhammad Fakirullah Khan. One of the richest albums in the British Museum is the manuscript Add. Pictures selected by 18801, inscribed with a note stating that the volume was dedicated as a pious Re^noldT in A.H. 1072 =A.D. 1661-2. Sir Joshua Reynolds examined the col-</p>
+<p>1777, expressed his particular admiration for the following eyno six works: No. 20. Pencil sketch of an officer of Shahjahan, by Chitarman, who was also called Kalyan Das; No. 21. Similar sketch of Azam Khan Koka, by Muhammad Nadir of Samarkand; No. 27. Similar sketch of Asaf Khan, anonymous; No. 28. Large anonymous sketch of Shahjahan holding court, surrounded by nobles whose portraits are named. The price is marked as 200 rupees, equivalent at that time to 3^25 or more; No. 30. Sketch of head of Hakim Masih-uz-zaman, a noble who had lived in Akbar’s time, by Mir Hashim, very small and very good; and No. 40. Three portraits. The principal one is a sketch of Sher Muham­ mad Nawal, by Muhammad Nadir of Samarkand. The minor ones are small coloured miniatures of Jahangir and Shahjahan by the same artist. No. 41. A delicate little head of Mirza Nauzar, a noble of Shahjahan’s court, by Mir Hashim, is worthy to rank with Sir Joshua’s selections. Turning to animals, we find in the Johnson Collection (vol. iii, fol. i) a Charger by portrait of Dilpasand, or ‘Heart’s Delight’, a favourite charger of Manohar. Dara Shikoh, by an artist named Manohar. An equestrian portrait of the same prince mounted on another charger is also notable (ibid., vol. iv, fol. 9) and of unusually large size, about ii inches by 9. The tiny cat sitting up, in vol. liii, Fol. 5, of the same collection, is excellent. Cats. This is not the only example of pictures of cats. One appears at the feet of the Emperor Farrukhsiyar in volume No. 5 of Exhibition Case B in the King’s Library, British Museum, and a few others occur in other compositions. Perfectly drawn elephants are numerous. Indian artists, whether sculptors Elephants.</p>
+<p>Mcu<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">27</a></sup> h&#36;g^&gt;^ainters, rarely failed to produce good representations of the huge quadruped, the nature of which they understood thoroughly. Volume Ixvii in the Johnson Collection is specially devoted to elephants, several of which are admirable. One of the best is that on folio y, by Nadir-uz-zaman (Abul Hasan).^ Another fine picture is that on folio 15. The main subject is a magnificent elephant standing in a palace courtyard, with other elephants, a^ bullock, &amp;c., as accessories. The drawing is grisaille in a brownish sepia tint, no other colour being used, except that the golden ornaments of the elephant are yellow.</p>
+<p>The many charming pictures treating of miscellaneous subjects including M iscelillustrations of popular stories, offer a wide field for description and selection, ^^neous far too large to be treated exhaustively.</p>
+<p>’ subjects.</p>
+<p>A favourite subject was the story of Baz Bahadur, king of Malwa, and his Baz Bahadur lady-love. Princess Rupmati, who are represented in several pictures as riding snd Rupmati. together by torchlight. A good example in the Calcutta Art Gallery has been reproduced in Plate LX IV of Mr. Havell’s Indian Sculpture and Painting; another, from the Hercules Read s rich collection, is of special value because of the label indicating the subject; and a third is on folio 22 of B.M. Add. 21928. Other romances frequently illustrated are the tales of Laila and Majnun, Khusru and Shirin, and Kamrup and Kamta. Mr. Havell has rightly drawn attention to the skill with which the Indian Contrast artists treated the contrast between the pitchy darkness of night and the flare between of artificial light. Several pictures are extant which exhibit this contrast in W and scenes of hunting by night, flaming torches being used to dazzle and hypnotize the deer. Colonel Hanna’s Collection, now in Washington, includes two such scenes, Nos. 42 and 102, of which the latter excited the warm admiration of the late Sir Frederick Burton. A more modern specimen in the Calcutta Art Gallery is reproduced in Mr. Havell’s Plate LXV. The same motive, which also attracted Rembrandt, inspires the pictures representing a lady standing on a balcony watching the effect of fireworks over the dark waters of the Jumna. Sometimes she is shown in the act of dis­ charging a squib herself.^ In folio 4 of vol. xv of the Johnson Collection, the lady, clad in bright scarlet and standing against a background of inky dark­ ness, produces a very impressive effect. A picture by Muhammad Fakirullah Khan (folio 7 of the same volume) depicting the nocturnal pursuit of a warrior IS equally successful in bringing out the opposition of light and darkness. (Xher compositions exhibiting people grouped round a camp-fire aim at like</p>
+<p>Many artists took great delight in depicting holy men and ascetics of all Pictures of</p>
+<p>Musulman and Hindu, singly or in groups. Two of the most exquisite holy men.</p>
+<p>works dealing with this class of subject, and no doubt executed in the reign of Shahjahan, are the companion pictures, folios 11b and 12, Dara Shikoh’s album, representing an old fakir in two positions, holding a book in the one case, and a rosary in the other. The outline of the figure is drawn with less than the usual sharpness, and shading with fine lines is employed sufficiently to give an impression of roundness. In the old man’s beard the delicacy and accuracy with which individual hairs are drawn displays a wonderful mastery over that most difficult instrument, the single-hair brush. The colouring is subdued, and the perspective fairly correct.</p>
+<p>Another drawing in the same volume, in similar style, and probably by the The reader Koran^ same artist, is that on folio 60. The subject is the reading by a young mullah</p>
+<p>■ (Muhammadan teacher) from a Koran resting on a stand. Two of his com­ panions are listening attentively, while the third, in the foreground, is en­ gaged in pouring water over the toes of his left foot held up in his hand. The drawing of the difficult position of this figure is extremely clever.</p>
+<p>Most of the albums contain examples of gorgeous court scenes elaborated Court scenes.</p>
+<p>with infinite patience and minuteness of detail, harmoniously coloured, and often enriched with gold. It would be next to impossible to reproduce the most splendid of these pictures in colours with success, and I think it better not to make the attempt. The composition being the weak point in these works, photographs do them an injustice. Colonel Hanna possessed two of the richest specimens in existence. Nos. i and 2 in his volume marked Persian</p>
+<p>Drawings. No. 2 is the largest Indo-Persian picture known to me, excepting the early illustrations of the Story oj Amir Hamzah, the measurements being</p>
+<p>23 inches by ly j inches. The subject is a review of cavalry on the bank of the</p>
+<p>Jumna by Shahjahan mounted on an elephant. The portraits of the principal chiefs and officers in the crowd have their names attached. ShSiihan^ manuscript B.M. Add. 20734, an official present given by the titular</p>
+<p>• Emperor of Delhi in 1815, contains nine pictures in the most highly finished style, of which two may be specified. One representing the infant Shahjahan</p>
+<p>(Prince Khurram) lying in his mother’s lap, surrounded by admiring atten­ dants, is wrought with colouring so rich and decorative details so elaborate that an attempt to copy it would certainly fail. Another picture, extending across two pages (fol. 689, 690), and depicting Shahjahan seated on the pea­ cock throne in all his glory, while Asaf Khan offers a present of costly pearls, gives a vivid notion of the extravagant magnificence of the Mughal court in its prime.</p>
+<p>Volumes ix, X , xi of the Johnson Collection may be noticed as being The ladies.</p>
+<p>specially devoted to the ladies, some of whom are represented half nude in the bath or at their toilet. The pictures in volume xi are particularly good, PLATE 163. Lady and sunlight effect, by Rao Gobind Singh</p>
+<p>(Johnson Collection, vol. xxi, fol. 8)<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">28</a></sup><sup id="fnref:p398-2"><a class="footnote-ref" href="#fn:p398-2">29</a></sup></p>
+<p>most noticeable being a charming portrait of a lady wearing a high conical head-dress, and admirably shaded. From an inferior replica (B.M. Add. i i 747&gt; learn that the lady s name or title was Malkah Zamaniya</p>
+<p>Passing on to the reigns of Aurangzeb (1658-1707) and his decadent sue- Later art. cessors during the eighteenth century, we find the artists still numerous and specimens of their work abundant. Although Aurangzeb was too zealous a puritan to care for art himself, the fashion set by his predecessors had not died out, and princes and nobles still kept court painters. Portraiture con­ tinued to be practised with great success, although the execution rarely attains the perfection of the first half of the seventeenth century. The art of this period and subsequent periods can only be justly treated of as the product of artists who gained a living at minor courts, Plindu or Muham­ madan, and whose style and choice of subjects are modified by the local dernand. Certain of these local styles, spoken of collectively as ‘Rajput’, are distinct, but much of the later work remains true to the decadent Mughal tradition.</p>
+<p>R A JP U T P A I N T I N G To Dr.^ Coomaraswamy must be given the credit of the primary study and ‘ Rajput ’ classification of non-Mughal Indian paintings. He begins his survey ^ with a quotation from Abul Fazl who says of the Hindu painters at the Mughal court that ‘their pictures surpass our conception of things. Few, indeed, in the world are equal to them.’ As has been said, his classification is based upon a dual conception of two schools of Indian painting, Mughal and Rajput, which are ‘utterly diverse’ in temper, the Rajput school dating from the fifteenth and sixteenth centuries and therefore preceding the Mughal school. He acknowledges that in latter days the schools tended to converge and blend, but at all times the subject-matter was different. With regard to his early dating of Rajput painting, he supports his views by a direct com­ parison with Ajanta and Sigiriya. The well-known ‘Death of Bishma’ is there­ fore unmistakably . . . reminiscent of the great Buddhist Parinirvanas It is evident that much of his argument is based on the subject-matter. Rajput painting is Hindu, popular, spiritual. . . . Mughal painting is Muhammadan, primary fact that is overlooked is that the technique of the two schools is identical, and Persian in origin. D i. Coornaraswamy s classification of Rajput painting is a geographical Clavssification. one, which invites chronological inexactitude. There is a Rajasthani (low- ^ d ) school and a Pahart (Himalayan) school. Though these subdivisions are absolutely acceptable in themselves, it must be acknowledged that there are numerous local schools and certain period differences to be distinguished.</p>
+<p>y speaking, the Kangra paintings with their flowing line and western­ ized drawing of foliage and landscape are typical of the Pahari schools, while<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">30</a></sup></p>
+<p>the Jaipur paintings with their concentration on jewellery treated in reli^ and formal drapery are typical of the Rajasthani schools. Both of these lesser schools show Mughal, if not foreign influence, especially with regard to their architectural settings. Certain Rajasthani paintings, however, exist which are clearly earlier than the eighteenth and nineteenth century Kangra and Jaipur work. Most of these are Ragini subjects, but their technique and the details of costume and architecture will not allow of them being dated pre-seventeenth century. Origin of</p>
+<p>These Rajput paintings seem to have been the work of the court painters Rajput of the petty Rajput courts of the seventeenth and eighteenth centuries. As parent Mughal school, portraits are plentiful, especially of the Jaipur, painting.</p>
+<p>Bijapur, and Hyderabad schools, and a survey of them would provide ac­ curate chronological data. Nineteenth century work is plentiful, being chiefly of the copyist order. The colouring tends to be crude and the drawing slovenly. Moreover, certain painters are still at work, turning out the old subjects usually on old paper—to the great confusion of students.</p>
+<p>Apart from the work of the court painters, much work exists which is the Bazaar painting, product of ‘bazaar schools’. Of these the Calcutta brush drawings in colour of the Patua caste are especially notable for their vigorous line. At Trichinopoly also there flourished a bazaar-school during the last century, working in tempera colours on paper or talc. It may be taken for granted that most of the large cities have produced ‘bazaar-work’ of a kind, very little of which has been preserved. The subjects depicted in this type of work are usually purely iconographical.</p>
+<p>h e M o d e r n S c h o o l s Pictures at</p>
+<p>At the Delhi Exhibition of 1902-3 many examples were shown of the oilexhibkfon^ paintings and water-colours produced in considerable quantities of late years ex I lio n . jL^y trained in European methods, chiefly at the Government Schools of Art in Calcutta, Bombay, Madras, and Lahore. In Sir George Watt’s book</p>
+<p>Mr. Percy Brown, late Principal of the Calcutta School of Art, criticizes the Delhi exhibits as follows:—<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">31</a></sup><sup id="fnref:p400-2"><a class="footnote-ref" href="#fn:p400-2">32</a></sup> M a rb le b u ild in g, &amp; c ., b y M u h a m m a d Fak iru llah K h a n (Jo h n so n C o llectio n , v o L x v ii, fob 3 )</p>
+<p>most prominent representative of the Europeanized school of Indian Raja R aviartists was the late Raja Ravi-varma of Travancore, a connexion of the varma. Maharaja of that State. His works, which are extremely numerous, achieved wide popularity, and have been freely vulgarized by oleographs and other cheap modes of reproduction. The Raja practised both portrait and land­ scape painting, and four of the portraits in the Banqueting Hall, Madras, are from his brush.^ He was assisted by his relative. Raja Raja-varma, and other members of his family. He had received instruction from Theodore Jensen and other European artists who visited Southern India, as well as from Alagri Naidu, a native of Madura, in the Madras Presidency, who was patronized by Swati Tirumal, Maharaja of Travancore from 1829 to 1847, and was considered in his day to be the best painter in India after the European fashion. Ravi-varma had a formidable rival in Ramaswamy Naidu, a member of the clan of Naiks at Madura, who was considered to excel in portrait painting. Stimulated by the active encouragement of the royal family of Travancore, the Gaikwar of Baroda, and other wealthy patrons, Ravi-varma turned his attention to the illustration of the Hindu legends and epics. In his own country his works in that kind are regarded as masterpieces Criticism of and adequate expressions of Indian feeling. At the hands of recent critics Ravi-varm a’s in Europe they have met with a different reception.</p>
+<p>works. ‘The art’, writes Mr. Havel!, ‘which truly reflects the fictitious culture of Indian universities and the teaching of Anglo-Indian art schools, is exhibited in the paintings of Ravi-varma, who is the fashionable painter of modern India for those Indians who do not ignore Indian art altogether.,... Certain it is that his pictures invariably manifest a most painful lack of the poetic faculty in illustrating the most imaginative Indian poetiy and allegory; and this cardinal sin is not to be atoned for by any kind of technical skill in the execution.’ 2 Dr. Coomaraswamy, a fellow mystic, is still more severe, and declares that ‘theatrical conceptions, want of imagination, and lack of Indian feeling in the treat­ ment of sacred and epic Indian subjects are Ravi-varma’s fatal faults. , . . His pictures are such as any European student could paint, after perusal of the necessary literature and a superficial study of Indian life.’ ^ In a more recent publication the same author gives his opinion with greater brevity and somewhat less severity to the effect that ‘the late Raja Ravi-varrna was the best known of these painters in a purely European style, but neither he nor any other workers of the pseudo-European school attained to excellence. His work at the best reached a second-rate standard.’<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">33</a></sup> Probably this last quoted judgement is not far wrong.' The Bengali ‘T h e w ork o f the m odern school o f Indian painters in C alcu tta’ , D r. Coom arasw am y Nationalist w rites, ‘is a phase of the N ational reawakening. W hereas the am bition o f the nine- School. teenth-century reform ers had been to make In dia like E n glan d , that o f the later workers has been to bring back or create a state o f society in w h ich the ideals expressed and im plied in Indian culture shall be m ore nearly realized.’ This new movement on the art side has been enthusiastically supported by Mr. E. B. Havell, late Principal of the Calcutta School of Art, who felt keenly the futility of training Bengali students on purely foreign methods, alien to their nature, and sought to turn their attention to the productions of the Indo-Persian and eighteenth-century Hindu schools as being more expressive of Indian ideals. With some difficulty Mr. Havell persuaded the authorities to let him have his way, and replace a collection of poor European works by a choice selection of Indian paintings. He found in Mr. Abanindro Nath Tagore, now Vice-Principal of the School of Art, a willing coadjutor, and a painter of considerable power. Mr. Havell recognized in his colleague a real artist ‘who has come to pick up the broken threads of Indian pictorial tradition’, and credited him with ‘giving us a true interpretation of Indian spirituality, and an insight into that higher world, the fairy land of Eastern poetry and romance, which Eastern thought has suggested’.^ The critic proceeds to say that ‘ if neither M r . T ago re nor his pupils have yet altogether attained to the splendid technique o f the old In dian painters, they have certainly revived the spirit o f Indian art, and besides, as every true artist w ill, invested their w ork w ith a charm distinc­ tively their ow n. F o r their work is an indication o f that h appy blending o f Eastern and W estern thought, from the full realization o f w h ich hum anity has so m uch to gain. These rather large claims are founded on a series of small works described in the Studio as ‘water-colour drawings’, and very far indeed^from having ‘attained to the splendid technique of the old Indian painters’, which they do not attempt to rival. The more sober criticism of Dr. Coomaraswamy is more closely in accordance with the facts.<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">34</a></sup> PLATE 165. The exiled Yaksha, by Abanindro Nath Tagore</p>
+<p>Japanese influence. T h e work is full of refinement and subtlety in colour, and of a deep love of all things In d ian ; but, contrasted with the Ajanta and M u gh al and Rajput paintings w hich have in part inspired it, it is frequently lacking in strength. T h e work should be considered as a promise rather than a fulfilment. So regarded, it has very great significance for the future o f Indian A r t.’ ‘ M r. R oger F ry holds a poor opinion of the work o f the m odern artists. ‘ Su ch pictures as that of “ T h e Siddhas o f the U p p er A ir ’’,’ he observes, ‘ show that, however anxiously these artists strive to adopt the formulae of their ancestors, the spirit that comes to expression is that o f the Am erican magazine illustrator.</p>
+<p>N othing, indeed, could provide a stronger proof of the profound corruption w hich contact with European ideas has created in Oriental taste than these well-intentioned but regrettable draw ings.’^ The leader of the school, Mr. Abanindro Nath Tagore, began as a painter in oils, after the European fashion, but soon abandoned the oils medium, and devoted himself to the ‘water-colour drawings’. Many works by him and his pupils have been exhibited at meetings of Societies in London, and repro­ duced in Mr. Havell’s book or in periodicals. One specimen, therefore, may suffice—the picture of the ‘Exiled Yaksha’, or demigod, an illustration of a passage in Kalidasa’s poem, the Meghaduta, or ‘Cloud Messenger’, by Mr. Tagore. Another good picture is ‘The Flight of Lakshman Sen’ by the late Mr. Surendra Nath Gangooly (Mr. Havell’s PI. LXXV III). Other pupils of Mr. Tagore deserving mention are Nanda Lai Bose, Ishwari Parshad, a descendant of hereditary painters at Patna, Gogonendra Nath Tagore, brother of Abanindro Nath, Asit Kumar Haidar, and Hakim Muhammad Khan.3 All well-wishers to India will join in the hope that the promise shown by The future, this new Bengali school may lead to something more important than the works hitherto produced. Probably all critics will agree that nothing of high worth can be created by men who merely seek to imitate foreign models. If modern India is to evolve a new art of her own it must have its roots in the Indian past and appeal to Indian sentiment. ‘L ’art dans I’Inde sera indien, ou il ne sera pas’'^: but ‘to be, or not to be, that is the question’ which at present no man can answer.<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">35</a></sup></p>
+<p>SHORT BIBLIOGRAPHY G E N E R A L L . D. Barnett, The Antiquifies o f In dia. Medici Society, 19 13 : ‘Handbooks to Ancient Civilizations. six G .Iiiv d w o o d , The Industrial A rts o f India. 1880. Cam bridge H istory o f In d ia : Vol. i, Ancietit In d ia. Edited by E. J. Rapson. Cambridge University</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0369.jpg" alt="Page 369 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 369.</strong> Page 369 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0370.jpg" alt="Page 370 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 370.</strong> Page 370 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0373.jpg" alt="Page 373 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 373.</strong> Page 373 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0374.jpg" alt="Page 374 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 374.</strong> Page 374 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0378.jpg" alt="Page 378 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 378.</strong> Page 378 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0379.jpg" alt="Page 379 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 379.</strong> Page 379 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0380.jpg" alt="Page 380 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 380.</strong> Page 380 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0388.jpg" alt="Page 388 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 388.</strong> Page 388 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0389.jpg" alt="Page 389 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 389.</strong> Page 389 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0390.jpg" alt="Page 390 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 390.</strong> Page 390 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0391.jpg" alt="Page 391 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 391.</strong> Page 391 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0394.jpg" alt="Page 394 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 394.</strong> Page 394 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0397.jpg" alt="Page 397 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 397.</strong> Page 397 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0398.jpg" alt="Page 398 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 398.</strong> Page 398 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0401.jpg" alt="Page 401 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 401.</strong> Page 401 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0402.jpg" alt="Page 402 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 402.</strong> Page 402 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0405.jpg" alt="Page 405 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 405.</strong> Page 405 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 359–407 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Fine_Art_in_India_&amp;_Ceylon/nid=2723374">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p359-1">
+<p>Museum of Fine Arts Bulletin, Boston, xvi. 49.</p>
+<p>^ Burlington Mag., 1912, p. 315.&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-1">
+<p>See Coomaraswamy’s pioneer work on Jain</p>
+<p>also his ‘Jaina A rt’, Jour. Ind. A rt., vol. xvi, Painting, Part IV of the catalogue of the In-</p>
+<p>p. 82. dian Collection, Museum of Fine Arts, Boston:</p>
+<p>^ loc. cit., p. 15. fcrsW'fc^' r [Skt.] 149. Illustration from the Akbarnama, painted by Rasawan and Chatar; 8id)ject—Akbar in an elephant fight on a boat bridge across the Jheluni; Victoria and Albert Museum, Indian Section, South Kensington i i i. Illustration o f the Dar ahnamah', b y Bihzad and A b d u s Sainad PLATE 150. ( l ) .M .O r .4 6 i 5 )&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>For minor influences in Persian painting,</p>
+<p>a few motives does not postulate the survival of especially Manichean, see Arnold, Some Su r-</p>
+<p>stylistic influence. vivals. in Persian Painting.</p>
+<p>But the survival of&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>Percy Brown, Indian Painting, p. 56. ^ H is son attained the dignity of Arnir-ul-Um ara under Jahangir. associated ideas.* ‘A m o n g the general characteristics o f Chinese painting the m ost striking, and the Close connexion of one w hich has prevailed m ost strongly throughout its long historical evolution, is the calligraphy ^ panels from the Turkish 256) a list of Indian calligraphists in the eighnaintine Sultana’s house in the Indian Museum, South teenth century, and also mentions Jawahir Kensington. Raqam ,Aurangzeb’slibrarian, who died in 1683. ^ l l i e technicalities of the art are explained by T h e Department of Design, &amp;c., at South Huart in Les Calligraphes et les Miniaturistes de Kensington, possesses specimens of the work rOrient Musulman, Paris, 1908, He gives (p. of Roshan Raqam, one of the artists named.&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>Bushel], Chinese A rt, ii. 207.&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>T w o exceptional cases are cited by M igeon.</p>
+<p>walls two paintings, one of A li, son-in-law of T h e Khalif Abd-uI-M alik ( a .d . 6 8 5-70 5) erected</p>
+<p>the Prophet, and another, perhaps representing a mosque at Jerusalem decorated with images of</p>
+<p>Fatima veiled {M anuel d'art mumlrhan, tome ii, the Prophet and paintings of heaven and hell,</p>
+<p>pp. i, 56). T h e Jum ai M osque at Isfahan exhibits on the&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>PLATE 1 5 2 . Picture ot a Plane I ’ree.</p>
+<p>[aV. A.D. j 6 i oJ.</p>
+<p>Johnson Collection, vol. i, fol. 30 ‘received by a foot messenger the sad intelligence of the death of that one of his wives&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>Vol. iv of Hendley, Memorials o f the Jeypore</p>
+<p>present. M ir M uham m ad, the artist from whom Exhibition, 18 8 3, 4to, is solely devoted to repro-</p>
+<p>M anucci obtained the portraits of the Imperial ductions from the Razmnamah, of which two</p>
+<p>fam ily which he brought to Venice before 1 7 1 2, are in colour.</p>
+<p>was in the service of Shah A lam (Irvine, Storia ^ T h e</p>
+<p>usually regarded as a separate</p>
+<p>do Mogor, vol. i, pp. liii-lvi). work, was really part of the Akbarnamah, or&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-2">
+<p>B .M . M S . A dd . 22470 belonged to Hafiz ‘History of Akbar*.</p>
+<p>Rahmat of Rohilkhand, and came into the pos-&#160;<a class="footnote-backref" href="#fnref:p371-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-3">
+<p>M anrique, Itinerario de las missiones que hizo el</p>
+<p>session of an English officer after Hastings’s padre F . Sebastian Manrique, Roma, 1649, p. 4 17.</p>
+<p>Rohilla war, in the course of which the Bareilly See ante, chap, xii, p. 4 17 . Som e of M anrique’s</p>
+<p>library was plundered. Asaf-ud-daulah, N aw abobservations are summarized in English in M u r-</p>
+<p>Vazir of Oudh, secured most of the books for ray. Historical Account o f Discoveries and Travels</p>
+<p>Lucknow , where they were again plundered and</p>
+<p>1820 , vol. ii,p p . 9 6 -119 , and again, more</p>
+<p>scattered in 18 58.</p>
+<p>B .M . M S . Add. 18 579 was briefly, in Oaten, European Travellers in India,</p>
+<p>illustrated for the last king of Bijapur in the 1909, pp. 9 7 -10 2.</p>
+<p>D eccan, whose capital was sacked by Aurangzeb&#160;<a class="footnote-backref" href="#fnref:p371-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-4">
+<p>For instance, the splendid B .M . M S . A d d.</p>
+<p>in 1686. M ost princes probably owned libraries&#160;<a class="footnote-backref" href="#fnref:p371-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-5">
+<p>734 {Bers. CataL, p. 259) was given to an</p>
+<p>of considerable value. See paragraphs on Rajput English officer by Akbar II in 18 15 as an official</p>
+<p>p.ainting.&#160;<a class="footnote-backref" href="#fnref:p371-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-1">
+<p>Tavernier, Travels, transl. V . Ball, i. 350. PLATE I =53. Faqirs resting under trees. [c'zV. A.n, 1650]. Collection of Baron M aurice Rothschild, Paris life P L A T E 1 5 4 . Sketch portrait of the Em peror Jahangir, [dr. A.l). 1625]. Collection of M . Cartier, Paris , ,iA 4 PLATE 1 5 5. Portraits of Sher Muhammad Nawal, Jahangir, and Shahjahan, by Muhammad Nadir of Samarkand. (B .M . Add. 1 8801, No. 40)&#160;<a class="footnote-backref" href="#fnref:p372-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-1">
+<p>Bernier, Travels, transl. Constable, pp. 228,</p>
+<p>examples of rich early bindings in the M useum 258.</p>
+<p>collection.</p>
+<p>See Indian A r t at Delhi, p. 203,&#160;<a class="footnote-backref" href="#fnref:p376-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-2">
+<p>B .M . M S . A d d . 18 57 9 , a copy of the A n w ar-</p>
+<p>several papers in J . I. A , /., and M igeon, M anuel i-S u h a iliin a beautiful minute script, has a hand-</p>
+<p>dIart musuhnan, tome ii, p. 59. some stamped gilt binding, and there are other&#160;<a class="footnote-backref" href="#fnref:p376-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-1">
+<p>Col. Hanna’s Collection, now at W ashington,</p>
+<p>^ Before the discovery of cochineal in 1 5 1 8, U . S . A ., included three examples on vellum,</p>
+<p>kermes, a pigment obtained from Coccus Indicus, namely. N o . 28, Jahangir standing on globe;</p>
+<p>an insect found in Persia, m ust have been used N o . 52 , a Sultan of T u rk ey; and N o . 86, Babar.</p>
+<p>{Burlington M agazine, vol. iv, p. 144).</p>
+<p>Other ^ Blochet, ‘M usalm an M S S . and M iniatures as</p>
+<p>authorities call the species Coccus ilicis. illustrated in the Recent Exhibition at Paris,’&#160;<a class="footnote-backref" href="#fnref:p377-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-2">
+<p>Recipe in Ozias H um phrey M S S . in B .M ., Burlington M agazine, vol. ii, June to A u g. 19 0 3.</p>
+<p>N o . 159 6 2, first leaf.</p>
+<p>See also M oor, Hindu&#160;<a class="footnote-backref" href="#fnref:p377-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-3">
+<p>C . Stanley Clarke’s introduction to the Wantage</p>
+<p>Pantheon (ed. 18 10 ), p. 63 n. Paintings (Victoria and Albert M useum ).&#160;<a class="footnote-backref" href="#fnref:p377-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-4">
+<p>Blochet, Burlington M agazine, voi. ii, ut supra.&#160;<a class="footnote-backref" href="#fnref:p377-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-1">
+<p>S i t ^ *</p>
+<p>f e i ;^ S ''ji&#160;<a class="footnote-backref" href="#fnref:p379-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p381-1">
+<p>T h e word</p>
+<p>or torraA, primarily means</p>
+<p>tures unintelligible.</p>
+<p>‘Painting’ or ‘colouring’, ‘foundation’ ; e.g. tarh afgandan, ‘to lay a founda-</p>
+<p>as distinguished from ‘ outline’, is expressed by tion,’ tarh-kash, a ‘plan-drawer’ (Steingass, Pers.</p>
+<p>either the Arabic word J* c , a‘mal, ‘execution’, Diet.). T h e transition to the meaning ‘outline’</p>
+<p>or the Persian term rang-amesi, ‘colouring’, was easy, and the word always has that meaning</p>
+<p>W hen a'm al stands alone, it implies execution in the signatures to the Indo-Persian drawings,</p>
+<p>of the picture by a single artist. T h e term rangas M . Blochet rightly perceived. Blochmann’s</p>
+<p>amezi, to signify ‘colouring’, is preferred m the erroneous rendering ‘back-grounding’ in his</p>
+<p>Jaipur Razmnamah. translation of the A in -i-A kbari made the signa-&#160;<a class="footnote-backref" href="#fnref:p381-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>fSf- x'.’v ''iip'I</p>
+<p>hr. ■ - V</p>
+<p>f fI</p>
+<p>sfr</p>
+<p>';'' rifh&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>[Skt.] a 7 *</p>
+<p>artists when he was visiting Persia in 18 74-6 . It ^nd Western ? range Story of the Persian missions to</p>
+<p>is said that Muhammad Zaman, who was conjij ^ IS piece</p>
+<p>togetl^i from Irvine, Storia do</p>
+<p>verted, had been sent abroad to learn how to</p>
+<p>and Sir C Purdon Clarke’s article</p>
+<p>confute the Christian missionaries.</p>
+<p>The advaI</p>
+<p>^ Persia’, J . Ind. A rt,</p>
+<p>venturous lives of the Sherley (Shirley) brothers 97)&gt;PP-2 5 ,2 6 , Pis. X L I I - X L V I . T h e niTtii</p>
+<p>may be read in the Diet, of Nat, Biography. author of that article heard the tradition of the 3292&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-1">
+<p>‘Assess. 9278, 9360’ in Royal Library, Berlin; cited by W eber, Ind. A n t., vi. 3 5 3.&#160;<a class="footnote-backref" href="#fnref:p387-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-1">
+<p>P L A T E 1 5 9 . Pahari Sch o o l. 18th century. G h o se Collection&#160;<a class="footnote-backref" href="#fnref:p389-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>Thpv</p>
+<p>seclusion of females prescribed by M uslim usage men Knf T</p>
+<p>perfectly authentic for the</p>
+<p>seems to preclude the possibility of real portraits ^ M a n u c c i’s doubts about the</p>
+<p>of ladies of rank, authenticity of the numerous supposed like-&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>/ vV W' effects. Nadir-uz-zaman was the official title of Abul hammad Afzal, with a Persian verse on the back, Hasan, a favourite artist of Jahangir. He seems dated a .h . 1069 = a .d . 1658 -9, commendatory to have continued to work in the following reign, of the painter. Another of his works is in volume U r. Coomarasvvamy possesses a good picture xi of the Johnson Collection, ot girls discharging fireworks, signed by M u -&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>.if*.A- Ar.,&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-2">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p398-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Burlington Magazine, M arch 19 12 , quoting Blochmann’s Ain-i-Akbari, i. 107,&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>U n til its introduction from Eu rope, there w as no oil painting o f any kind practised throughout the country, but the num ber o f pictures executed in the m edium shown in the Exhibition reveals the fact that oil picture painting as a branch o f study, as w ell as a means o f livelihood, is being taken up seriously b y a rapidly increasing class. Som e o f the w ork displayed in the Eastern H all o f the Exhibition was rem arkably g o o d ; in the life studies the m odelling and feeling o f living flesh being w ell reproduced, and one or tw o landscapes showed an atm osphere and a consideration for com position w hich is bfc] w orthy o f rem ark. M u ch , how ever, o f the w ork show n was o f a very ordinary character, the draw ing being decidedly defective, and the technique and colouring in m ost cases cru d e.’ ‘&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-2">
+<p>Indian A rt at Delhi, p. 457.&#160;<a class="footnote-backref" href="#fnref:p400-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>The four portraits are those of the Duke of</p>
+<p>H all,</p>
+<p>M adras</p>
+<p>(Governm ent</p>
+<p>Press,</p>
+<p>Madras, Buckingham and Chandos, Sir Arthur Havelock,</p>
+<p>1903), p. 132). and the Ladies M ary and Caroline Grenville</p>
+<p>^ Indian Sculpture and Painting, p. 2 5 1. (Col. H , D . Love, R .E ., Descriptive List of</p>
+<p>^ Modern Review (Allahabad), vol. ii, p. 10 7. Pictures hi Government House and the Banqueting ‘T h e subjects chosen b y the Calcutta painters’ , he observes, ‘are taken from Indian history, rom ance, and ep ic, and from the m ythology and religious literature and legends, as w ell as from the life of the people around them. T h e ir significance lies in their distinctive “ Indianness” . T h e y are, how ever, b y no m eans free from Eu ropean&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>Thirty-five of Ravi-varm a’s pictures are repro-</p>
+<p>The prints are too rough for ^ reproduction, duced in an illustrated collection of Hindi</p>
+<p>courteously permitted by the editor. A list of poems, antitXtd K avita Kalap (Allahabad, 1909),</p>
+<p>Ravi-varm a’s works and an enthusiastic appreedited by M r. Mahavira Prasada Dirvedi, and</p>
+<p>ciation of his art will be found in V . Nazam shown to me by D r. Grierson. That book also</p>
+<p>Aiya, Travancore Manual, yol. iii, p. 26 3, a comcontains prints of pictures in a similar style by</p>
+<p>pilation which is a rich mine of information. Braj Bhushan Rai Chaudhri, Babu Vamapad</p>
+<p>^ Indian Sadpture and Painting, pp. 256 , 257. Bandhopadhvaya, and Sriyut M . V . Durandhar.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>Catalogue of the Indian Court, Festival of</p>
+<p>Review (Allahabad), M ay, 190 7; Havell, Indian Empire, 1 9 1 1 , p. 106.</p>
+<p>Sculpture arid Painting, Vis. I jX X lH -h X X Y l ll. ^ Quart. Rev., 1910, p. 237. •</p>
+<p>■* M . le comte Goblet d’Alviella, Ce que U nde ^ See Studio for 1902, 1905, 1908; Modern</p>
+<p>&lt;/otV d /a Grere (Paris, 1897), p. 94. Press, 1922. A K Coomarasw&amp;my, A H istory o f India an d Indonesian A r t. Goldston, 1927. Vincent Smith, O xford H istory o f India. Edited by S. M . Edwardes. Clarendon Press, 1923. Sir G. Watt, Indian A r t at D elhi. 1904. A R C H IT E C T U R E A N D S C U L P T U R E J. Burgess, Archaeological S u rve y o f India Reports, Vols. i-v. For Cave Temples, &amp;c. K. de B. Codrington, Ancient In d ia (Benn, 1926) ; M ed ieva l India. Sir A . Cunningham, Archaeological S u rve y o f India Reports, Vols. i—xxiii. ------- , The Stu pa at Bharhut. London, 1879. ------- , Bhilsa Topes. London, 1854. tv/t J. Fergusson and J. Burgess, A H istory o f Indian and Eastern Architecture. Murray, 1910. A Foucher, H A r t G rico-Bouddhique du G handhdra. Paris, 1905 ------- , Rtude sur ITconographie bouddhique de ITnde. Paris, 1905. O. C. Gangoly, South Indian Bronzes. Calcutta, 1914. G. Jouveau-Dubreuil, Iconographie du S u d de lin d e . Paris, 1914* Archaeological Survey of India Reports and M em oirs. Sir J. H. Marshall, G uide to San chi. Calcutta, 1918. ------^ , G uide to T axila . Calcutta, 1918. Sir A . Stein, Serin dia. Clarendon Press, 1921. P A IN T IN G P. Brown, Indian Painting. Oxford University Press, 1918. A. K. Coomaraswamy, Indian D raw ings. London, 1910 and 1912. R ajput Painting. Oxford University Press, 1916. V . G o lou b ew , Peintures bouddhiques aux h id e s; in Annales du M u s h Gurnet, x l. P an s. J. Griffiths, The Paintings . . . o f A jan ta. London, 1896-7. E. Kuhnel and H, Goetz, Indische Buchtnalereien. N . C. Mehta, Studies in Indian Painting. Bombay, 1927.&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-thirteen.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. Chapter Thirteen">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. Chapter Thirteen
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

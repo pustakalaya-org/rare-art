@@ -1,0 +1,677 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-243140-text/hic-et-ubique.html">
+<link rel="prev" href="lord-ripon.html">
+<link rel="next" href="back-on-the-ladder.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. HIC ET UBIQUE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-hic-et-ubique" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. HIC ET UBIQUE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian & Home Memories (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-and-home-memories.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN AND HOME MEMORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-threshold.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ON THE THRESHOLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-days-of-my-youth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE DAYS OF MY YOUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="two-golden-years.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TWO GOLDEN YEARS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-at-last.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INDIA AT LAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="influences-of-the-sixties.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. INFLUENCES OF THE SIXTIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="my-first-station.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MY FIRST STATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-strong-magistrate.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A STRONG MAGISTRATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="all-in-the-day-s-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ALL IN THE DAY'S WORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. IN CALCUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-ladder.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ON THE LADDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consule-templo.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CONSULE TEMPLO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arms-and-the-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ARMS AND THE MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-furlough.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON FURLOUGH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-chittagong.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. OLD CHITTAGONG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lord-lytton.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LORD LYTTON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lord-ripon.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LORD RIPON
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. HIC ET UBIQUE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="hic-et-ubique.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. HIC ET UBIQUE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-hic-et-ubique" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 HIC ET UBIQUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="back-on-the-ladder.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. BACK ON THE LADDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="men-i-have-known.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MEN I HAVE KNOWN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-earthquake.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. A GREAT EARTHQUAKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="up-and-down-the-frontier.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. UP AND DOWN THE FRONTIER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incedo-per-ignes.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. INCEDO PER IGNES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unmuzzled.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. UNMUZZLED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-the-house.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. IN THE HOUSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="niagara-and-after.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. NIAGARA AND AFTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-hic-et-ubique" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 HIC ET UBIQUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-hic-et-ubique">Chapter 17: HIC ET UBIQUE<a class="headerlink" href="#chapter-17-hic-et-ubique" title="Permanent link">&para;</a></h1>
+<h2 id="171-hic-et-ubique">17.1 HIC ET UBIQUE<a class="headerlink" href="#171-hic-et-ubique" title="Permanent link">&para;</a></h2>
+<p>MacDonnell and I were not always in accord in our views, but we had a real regard for one another, and never has there been an interruption in our friendship from the early days of our sendee to the present time.</p>
+<p>It was my own doing that I did not get back into the Bengal Secretariat in i88z.</p>
+<p>After that had chance for many years, and was passed over by more than one of my juniors on various occasions.</p>
+<p>The reason of this calls for explanation.</p>
+<p>I never made any concealment of my opinions, every one knew that I identified myself with Lord Ripon’s policy, and I was already described as a white Baboo. Sir Rivers Thompson, who was Lieutenant-Governor for five years from the spring of 1882, was the principal opponent of Lord Ripon’s policy.</p>
+<p>I could not expect promotion in his time.</p>
+<p>I had left Chittagong with some malaria in my system.</p>
+<p>For the first time in my service I got brief but sharp attacks of ague, followed by high fever and nausea.</p>
+<p>Sometimes these would recur every afternoon, but they never affected me so seriously as to prevent my going to work next morning.</p>
+<p>The peculiarity of the form of ague was the suddenness of the attack and its severity while it Listed.</p>
+<p>I was at this time a manager of the Bengal Civil Fund, then under the control of the Civil Service, and once while I was actually addressing a meeting of subscribers in the Town Hall I collapsed and had to be carried out of the room.</p>
+<p>A couple of years later, in England, when I was feeling poorly, but had no anticipation of an attack, I was mddenly taken ill with agne in the same way while having my hair cut at Douglas’s, and would have fallen without assistance.</p>
+<p>It was an unpleasant type of malarial fever which clung to me for years, and for the sake of my health a&gt; wall as on private grounds I v w glad to be able to get 5«l «njy Three months’ privilege leave home in 1882, to be followed by eight months’ furlough in 1883.</p>
+<p>In 1882 I came home with a return railway ticket between Suez and Alexandria.</p>
+<p>On July the 7th I left London for Brindisi, expecting to travel through Egypt again by the railway route.</p>
+<p>On arrival at Brindisi we heard of the British ultimatum that, if the Egyptians continued their work on the fortifica­ tions of Alexandria, the British fleet would open fire on them.</p>
+<p>I never dreamed that this threat would become a reality—for was not Mr. Gladstone Prime Minister?— but nevertheless I was on deck at night as we neared Alexandria and, on gazing towards the city, saw the whole of the horizon lit up with a great blaze of flame.</p>
+<p>The bombardment had taken place on the 1 Tth ; incendiaries had set fire to the town that night, and we arrived a little after midnight of the 12th.</p>
+<p>We were directed to anchor outside the fleet, and await orders.</p>
+<p>There we remained for two or three days, when the excitement and suspense were at last relieved by a cable from London, and the old Pekin was the first steamer to proceed through the Canal after hostilities had been declared.</p>
+<p>One thing I remember very well, and that is that I was the only passenger who expressed indignation at the bombardment. There was a general uneasiness 1&lt; ;,t Arabi should take steps to block the passage of the &lt; anal, or possibly attack the steamer.</p>
+<p>A supply of arms was served out among some of the passengers, who patrolled the deck for the two nights we wrere at anchor in the Canal.</p>
+<p>Occasional caravans of camels were a source of more than ordinary interest, for might they not denote the flanking attack of an avenging army?</p>
+<p>But we got through to Suez without incident.</p>
+<p>There one cr two men-of-war were at anchor, and burning with anxiety for news. smart lieutenant put out in a steam-launch and came up in fine style to the Pekin's ladder, but he jumped too soon and fell into the sea, from which he was fished out by a quartermaster.</p>
+<p>I am bound to say that no young fellow in this humiliating predicament could have stepped on deck with a better grace.</p>
+<p>The next year when I went home we travelled again by the railway from Suez to Alexandria, and I witnessed the terrible damage which had been done to the great square by the bombardment and the fire ; but two years after that, in 1885, when I again traversed the same route, no trace remained.</p>
+<p>It was during my furlough in 1883 that I became entangled in the attractive meshes of chess.</p>
+<p>There was an International Tournament then going on in London, of which my uncle, James Innes Minchin, was the principal promoter.</p>
+<p>My uncle was a re­ markable man.</p>
+<p>After retirement from the Madras Civil Service, in which he had served with distinction, lie dev -red himself in an extraordinary degree to the study of classical and Italian literature, and he would read any &gt; Aeek or Latin or Italian book with the same facility and pleasure as an English one. translated Dante into terza rima.</p>
+<p>With no preten­ sions to scholarship, he had acquired a profound knowledge of the classics.</p>
+<p>His leisure he devoted to chess, and wa for many years honorary secretary of the St. George’s Chess Club, of which i was a member.</p>
+<p>Under his auspices I attended the tourna­ ment almost every day, and made the acquaintance of the leading players, among whom Sleinitz and Zukcrtort were the chief.</p>
+<p>It was a certainty from the beginning that one or other of these would win the first prize, and as a matter of fact in the final result Zukcrtort was first and Steinilz second</p>
+<p>How well 1 remember Steinitz !— short, squat, and •.tout, with tin k red hair and beard, and rejoicing in a nose unusually small for one of the Semitic race. He sruokecl and sipped claret and water or gin and water— scrupulously iced notwithstandin . the coldnc. of the weather— all the time he played</p>
+<p>He rarely rose from his seat during a game, in this respect being a contrast to most of the othei players, and especially to Zukertort, whose excitable nature in­ duced him to walk about and follow more or less all the other games in progress in addition to his own.</p>
+<p>He thought out his moves with his arms folded on the table before him, and did not stroke his beard or twirl his moustache.</p>
+<p>Nor is there any failure in my memory of Zukertort, whose figure was the very opposite to that of Steinitz.</p>
+<p>He was short and thin, with a brown beard, over which, while thinking, his fingers were perpetually moving ; the nervous twitch that he gave his head was peculiar to himself ; his countenance indicated great intelligence and deter­ mination.</p>
+<p>Tchigorin and Noa were young and sallow, with black beards.</p>
+<p>Rosenthal, the French champion, and Winawer, from Poland, were seedy-looking little men.</p>
+<p>Mackenzie was a fine, manly fellow who would have been distinguished in almost any company. Sellman was stone deaf.</p>
+<p>I recall how Zukertort once confided to me that dominoes was the game at which he really played best, and not chess ; that he considered himself to be the best player in the world at dominoes, and that Rosenthal came next; and also how Bird assured me that the quality of chess play was steadily improving, and that he himself played a far stronger game than he had done when he met Morphy twenty-five years before</p>
+<p>It was in this year also that I became a member</p>
+<p>1 know not how many delectable of the M.C.C. hours I have spent in watching cricket from the pavilion at Lord's and tennis from the dedans. took a few lessons at tennis from that grand player Geofge Lambert, who was, I am convinced, as good as Peter Latham at his best.</p>
+<p>Tennis, be it said, is a game for the immortals;</p>
+<p>and my ideal of a young Greek god at play will always be Alfred Lyttelton, whose “ superb groan ” alone betrayed the signs of human frailty when he forgot himself so far as to fail at an easy stroke.</p>
+<p>From 1883 and for many years onwards I was associated with my friends Sir Henry Harrison and Robert Steel in the organisation and encouragement of chess matches in Calcutta.</p>
+<p>We used to get up a Christmas tournament every year, at which the best players in Upper India would compete ; and Harrison and I would have a chess symposium on Sunday afternoons, at which Calcutta players would drop in all the year round.</p>
+<p>Steel was a jute merchant, a man of exceptional ability, who was mure than once president of the Bengal Chamber of Commerce, and served on the Viceroy’s Legislative Council.</p>
+<p>Robert Steel, George Yule, and James Mackay (now Lord Inchcape) were the ablest men of business whom I knew in India.</p>
+<p>Steel was quite first-rate at chess and at other games of skill.</p>
+<p>He was a great patron of Steimtz, who dedicated to him in 1899 his “ whole work on chess,” of which only one volume, or Part I. of the “ Modem Chess Instructor,” ever appeared.</p>
+<p>The Indian game of chess differs considerably from the game as we are accustomed to play it.</p>
+<p>The pawn is only allowed to advance one square, and this condition, which practically bars all gambits, tends to lead to a close style of game.</p>
+<p>The pawn, when it is moved to the eighth square, is converted into the piece to which the square belongs ; it be­ comes a bishop if on bishop’s eighth, a rook if on rook’s eighth, and so on.</p>
+<p>The rules of castling are different;</p>
+<p>and it the king remains alone on the board, with all pieces and pawns taken, he becomes “ Fakcer,” and the game is drawn.</p>
+<p>There are other differences ; but as a fact all the good Indian players I have met know and prefer the European game.</p>
+<p>"hey are most skilful players, and the greatest master in chess would hesitate about the odds he gave to them.</p>
+<p>They were the equals of Steel and Harrison, and therefore not below the level of the most accomplished amateurs of the day.</p>
+<p>I record the names of five : Meera Buksh, a stalwart, grey-bearded Mahomedan from the Punjab; Rughoonundun Chobey and Mahadeb Chobey, up-country Brahmins from the sacred city of Muttra; and Ishwar Chunder Gossain and Dwarkanath Banerjee, Brahmins of Calcutta.</p>
+<p>Only the last of these was acquainted with English.</p>
+<p>There were many other players in our chess circle, but they did not attain unto the first five.</p>
+<p>I lived on terms of brotherly affection with Sir Henry Harrison for ten years until his death in 189a. He had been a mathematical Student at Christ Church, was president of the Union at Oxford, where he also won for himself a reputation at cricket and rackets, and came out to Bengal in i860.</p>
+<p>As Dis­ trict officer of Midnapore he left behind him a great record, and I succeeded him as Secretary to the Board of Revenue.</p>
+<p>He was then appointed to be Chairman of the Calcutta Corporation and Commis­ sioner of Police, and held those offices for nine years. As Chairman of the Municipality he achieved the distinction, which no one attained before him, of not only advancing important reforms, but of gaining the confidence of the popular representatives of the city, and of thereby carrying out those reforms, not in spite of the opinion of the majority of Muni­ cipal Commisionr rs or m opposition to their wishes, but in cordial co-operation with them and with their active support.</p>
+<p>It is an easy matter for the civic administrators of a great metropolis to enforce their schemes of im­ provement when they are untrammelled by the attitude of the ratepayers and can move this way or that independently of public criticism and pre­ judice.</p>
+<p>The possession of this administrative faculty is a common gift.</p>
+<p>But it involves higher qualifica­ tions to take in hand progressive measures and gradually but yet firmly persuade those whom they affect of their wisdom and necessity, and so accom­ plish die end in view through the instrumentality of the people and with their assistance.</p>
+<p>Such a gift is rare.</p>
+<p>1 have seen Sir Henry Harrison during a stormy debate, with the thermometer over 1 oo°, harassed and worried and wearied, bearing almost the whole burden of the attack on his shoulders but always unruffled in temper, always courteous and kindly, never over­ bearing, and ultimately leading to victory what seemed almost a forlorn hope by virtue of his earnest persuasiveness and transparent sincerity.</p>
+<p>His elo­ quence demands from me more than a passing notice. Of extraordinary readiness and fluency of speech, he possessed debating power in a marked degree, and as f listened to him with admiration, I could not but regret that he was not afforded the opportunity of displaying his talent in a wider sphere.</p>
+<p>Rarely, if ever, have I known a Government official who was more kind and devoted to die people of the country, and more genuinely sympathetic with the aspirations of the educated classes.</p>
+<p>His mind was cast in the largest and most liberal mould. due course he was appointed.</p>
+<p>m em b er of the Board of Revem. a</p>
+<p>Though his abilities would justly have entitled him to the highest promotion open to the Civil Service he accepted this appointment as the close of his active career.</p>
+<p>He continued to take in the civic life of the metropolis, and there was naturally no more prominent citizen in Calcutta. But he devoted himself mainly, as he was bound to do, to his revenue work.</p>
+<p>In the discharge of his duties he proceeded to Chittagong in the sultry month of May,</p>
+<p>1892, and there succumbed, with his daughter, to an attack of cholera.</p>
+<p>The memory of his name is perpetuated by the municipal repre­ sentatives of Calcutta in more than one memorial of a permanent character.</p>
+<p>The Harrison Road, which crosses Calcutta from east to west, was called after him, and a bust, which I had the pleasure to unveil, was placed in his honour in the Town Hall.</p>
+<p>Early in 1884 I was employed on the preparation of a memorandum on the land tenures of Bengal which was required for the information of members of the Government of India while the Bengal Tenancy Act was on the anvil.</p>
+<p>I may say that I got credit for this from those who were most competent to judge, but I suppose it was not reprinted, for when I left India eighteen years later I could not get a copy of it for love or money.</p>
+<p>In the spring of this year I was posted again to Chittagong to act as Commissioner for three months. This was not an eventful time, and I was principally engaged in re­ porting on the Tenancy Act and on local, self-govern­ ment proposals and on frontier matters.</p>
+<p>My old friend Colonel Lewin had then retired from frontier work.</p>
+<p>He was a handsome fellow, black-haired and swarthy, with a genius for dealing with ignorant and savage people, and I found the name of Tom Lewin a talisman for the settlement of their disputes,</p>
+<p>On my return to Calcutta I was unexpectedly in­ volved in an embittered controversy affecting the municipal government the metropolis.</p>
+<p>Sir Richard Temple’s constitution of the municipality orr^a representative basis had always been distasteful to the European residents of the city, though their dislike had not found formal expression.</p>
+<p>But no"' the anti-Ripon organisation diverted its energies in this direction, and a skilfully engineered agitation, ostensibly aimed at the sanitary condition of Calcutta, threatened a vital blow at the very existence of local self-government in the city.</p>
+<p>The result of more than one memorial, numerously and influentially signed, addressed to a Lieutenant-Governor who had no reluctance to support the movement of his friends, was that Sir Rivers Thompson accepted the opinion of the memorialists that “ the Commissioners as a body are not qualified to judge of the special sanitary measures most immediately required or to realise the responsibility under which they lie as regards the present condition of the unhealthy portions of the city ; that no good can be expected from further admonitions addressed by the Government to the Commissioners ; but that the only hope of real im­ provement lies in the appointment of a select body of experts outside the municipality who would be capable of forming an opinion, at once scientific and independent, on the requirements of the case and the best practical manner of meeting them, and whose recommendations might be immediately carried out by orders of the Government.”</p>
+<p>He appointed a Sanitary Commission for Calcutta, with an able officer, who was made a High Court Judge at the conclusion of its inquiries, as president, and ’ he Sanitary Com­ missioner of Bengal as a member.</p>
+<p>The selection of the third member was vested by law in the Muni­ cipal Commissioners, and they appointed me.</p>
+<p>1 look back with satisfaction to the part I played in this controversy.</p>
+<p>The work of the Comstiissipn 1 arduous, and the report submitted was a valuable one.</p>
+<p>But I vindicated very thoroughly and at every Xx^^pr5rtunity the importance of the principles which were at stake, and the net result was that the statutory powers of the Government to supersede the functions of the members of the corporation were never exer­ cised.</p>
+<p>I incurred much odium among the promoters of the agitation, and the Anglo-Indian Press de­ nounced me in unmeasured terms for having, among other things, displayed all the qualifications of “ a wheezy Old Bailey practitioner.” On the other hand, I was on the height of a wave of popularity in the Indian Press, and the Municipal Commissioners of the city went so far as to propose to place my bust in the Town Hall.</p>
+<p>For obvious reasons the offer was respectfully declined.</p>
+<p>But I was easily induced to put myself up as a candidate for the Chowringliee Ward of the Corporation, where I was elected with­ out opposition, and I remained an active member of the Town Council for several years.</p>
+<p>It was at this time also, as far as I remember, that I was appointed by the Government of India to be a Fellow of the Calcutta University.</p>
+<p>I served on tire Syndicate of that body and took as keen a share in university discussion as I did in civic affairs.</p>
+<p>The year 1885 was an important landmark in my career.</p>
+<p>Under the liberal leave rules of the Civil Service I availed myself of another furlough tor six months.</p>
+<p>In 1883 I had already delivered a public address to a London audience, in which I vindicated the policy of Lord Ripon’s Government. This was published in the form of a pamphlet entitled “ England end India.”</p>
+<p>I devoted my holiday in 1885 to the development of the ideas there fore­ shadowed, and in November published a book, “ New India, or India in Transition,” which has since passed through many editions, and has been translated into all the principal vernacular languages of India.</p>
+<p>This work made a considerable stir at the time of its publication, and was most highly spoken of by such diverse authorities as the Times newspaper and Mr. John Bright.</p>
+<p>It was, if I may be allowed to say so, a bold forecast, singularly justified by the event, of the future that attends the Indian races and of the great Indian movement upon which, after the lapse of a quarter of a century, public attention has been fixed, but to which at that time men s eyes were blind.</p>
+<p>The book was dedicated by permission to Lord Ripon, who examined the proof-sheets as they passed through the press.</p>
+<p>He invited me to stay with him at Studley Royal, and I have the most pleasant recollections of his kindly hospitality and of his delightful relations with the neighbouring peasantry. With what natural pride he descanted on the beauties of the undulating park, on the glories of Fountains Abbey, and on the traditions of Friar Tuck and the gallant Robin flood 1</p>
+<p>There were children’s games in the garden into which he entered with the utmost zest, himself joining in the children’s races.</p>
+<p>One race I remember in which he ran hopping on one leg against a little lass who flew along her besi, and his lordship lost.</p>
+<p>These were associations with a retired Viceroy more precious than any gilded memories of official courtesy.</p>
+<p>For many7 years, and indeed until my retirement from India, Lord Ripon maintained a regular correspondence with me and his active interest in events there , and especially in the, progress and development of local self-govern­ ment, with respect to which f am afraid 1 could not give him much comfort, was unabated to the n *.</p>
+<p>CH APTER XVIII</p>
+<p>BACK ON THE LADDER O f course I was roughly handled in the Anglo- Indian Press on my return to India, but I was used to that by this time and unaffected by it.</p>
+<p>I had thrown away the scabbard and was a marked man. But this is true, that not even my bitterest opponent was ever found to say that my individual opinions or personal predilections had ii any way impaired my sense of official responsibility.</p>
+<p>Nor do I believe that my official position at the time was sensibly damaged by the publication of “ New India.”</p>
+<p>The air had been cleared by that utterance, and my influence in one direction at least, as an interpreter between the official world and the Indian public, had been immensely strengthened by it.</p>
+<p>In point of fact I think I was rather a favourite of Lord Dufferin, who had succeeded Lord Ripon as Viceroy</p>
+<p>He liked to have me behind his shoulder at public functions or at garden parties, so that I could quietly whisper into his ear who people were and tell him something about them ; and it was sure to follow that every scrap of information would be utilised to the best advantage.</p>
+<p>There was no one, and he knee it, who had a larger acquaintance or had mingled as freely as I had with members of the Indian community.</p>
+<p>Lord Dufferin consulted me about various matters in private correspondence, and</p>
+<p>19S when he retired he sent me a very nice letter of farewell with his photograph, which, like all othei treasures I had with me, was destined to be destroyed in the Assam earthquake.</p>
+<p>I was appointed to be Honorary Secretary in Bengal to the Countess of Dufferin’s Fund for Supplying Female Medical Aid to the Women of India, and in that capacity knew Lady Dufferin very well.</p>
+<p>She impressed me with her masterful character and business qualities, and the magnificent foundation on which that hund was established and has since prospered was entirely due to her energies.</p>
+<p>Her example set a fine spirit among Calcutta ladies, who devoted themselves to carrying out her work and when she left India presented hei with a handsome keepsake and an address full of womanly feeling which I had drafted for them.</p>
+<p>The second gathering of the Indian National Congress met in the Town Hall of Calcutta at the close of</p>
+<p>1886.</p>
+<p>Mr. Dadabhai Naoroji was its President, and as there was no official ban against attending the Congress at that time, I was present at its meetings as a spectator.</p>
+<p>Sir Charles Elliott, who was then President of a Committee for inquiring into public expenditure, accompanied me once, and Lord Dufferin, with his customary courtesy, invited the delegates to a garden party at Government House.</p>
+<p>Never, I suppose, was a more interesting and picturesque assemblage collected there, 110111 all parts</p>
+<p>India, from</p>
+<p>Lahore and Sind Travancore.</p>
+<p>In connection with this Congress I received a letter from Lord Ripon, dated the 20th of May 18 . 7, from which I m ake an extract</p>
+<p>“ I read your account of the meeting of tin National Congress at Calcutta and of the lessons to be drawn from it with great interest.</p>
+<p>I fully share your opinion as to the importance of tfie question of tlieirA-organisation of the Legislative Councils.</p>
+<p>But to obtain any attention to that or any other Indian quest ion from the people of this country at the present time is simply impossible.</p>
+<p>Men’s thoughts, so much at least of them as they are able to give to politics, are totally absorbed now upon Irish affairs, and they have not five minutes to give to any other matter whatsoever, let alone the affairs of India, about which at the best of times they understand and care so little.</p>
+<p>“ This is, of course, a very unsatisfactory and in some respects dangerous state of things.</p>
+<p>Under it Indian discontent will grow, and with that growing discontent the demand for changes will strengthen and enlarge until it may become very difficult to deal with.</p>
+<p>“ I am not at all insensible to the many difficulties connected with the introduction of a representative element into the Indian Legislative Councils. recognise them as great, greater perhaps than many persons who have not seen the inside working of the machine of Indian Government would suppose. But they are not at all the dangers which the Anglo- Indian party foretell, and they are much more likely to be satisfactorily overcome by a timely dealing with the question than by its postponement.</p>
+<p>But the only hope of its being dealt with in time is that the Viceroy may take it up.</p>
+<p>He might, probably would, be able to settle it ; no one else in the present state of things can.</p>
+<p>' The condition of affairs here is miserable.</p>
+<p>The narrow, retrograde, hopeless policy of the Govern­ ment about Ireland, if policy it deserves to he called at all, can only lead to renewed failure, iin reased complications, and growing exasperation. It is very disheartening. The very same, spirit against which I had to fight in India is rampant here, and,</p>
+<p><em>Scan pages 193–206 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_&amp;_Home_Memories/nid=243140">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lord-ripon.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. LORD RIPON">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. LORD RIPON
+</div>
+</div>
+</a>
+<a href="back-on-the-ladder.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. BACK ON THE LADDER">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. BACK ON THE LADDER
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

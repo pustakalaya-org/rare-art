@@ -1,0 +1,837 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-b28711270-0002-text/japanese-architecture.html">
+<link rel="prev" href="chinese-architecture.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. JAPANESE ARCHITECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-japanese-architecture" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. JAPANESE ARCHITECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">History of Indian and Eastern architecture (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-indian-and-eastern-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORY OF INDIAN AND EASTERN ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jaina-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. JAINA ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="northern-or-indo-aryan-style.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NORTHERN OR INDO-ARYAN STYLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="civil-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CIVIL ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-saracenic-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INDIAN SARACENIC ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-eastern-architecture-further-india-china-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORY OF EASTERN ARCHITECTURE FURTHER INDIA, CHINA AND JAPAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="further-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FURTHER INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="china-and-japan.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHINA AND JAPAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chinese-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHINESE ARCHITECTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. JAPANESE ARCHITECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="japanese-architecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. JAPANESE ARCHITECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-japanese-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 JAPANESE ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-japanese-architecture" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 JAPANESE ARCHITECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-japanese-architecture">Chapter 8: JAPANESE ARCHITECTURE<a class="headerlink" href="#chapter-8-japanese-architecture" title="Permanent link">&para;</a></h1>
+<h2 id="81-japanese-architecture">8.1 JAPANESE ARCHITECTURE<a class="headerlink" href="#81-japanese-architecture" title="Permanent link">&para;</a></h2>
+<p>CHRONOLOGY—ORIGINAL SOURCES, ETC.</p>
+<p>Yedo (now T&amp;kio) founded Accession of the first Mikado</p>
+<p>660 by leyasu</p>
+<p>1590 of Korea by Conquest the</p>
+<p>Hide-yoshi invades Korea a . d.</p>
+<p>i 592- 1 598 Empress Jin-go</p>
+<p>201</p>
+<p>Toku-gawa dynasty Buddhism from introduced</p>
+<p>Shoguns</p>
+<p>A.D. 1603-1868 Korea</p>
+<p>552</p>
+<p>Japan closed all foreigners by lemitsu</p>
+<p>1640 Ki6-to made the capital</p>
+<p>794 treaties with Euro-</p>
+<p>First The</p>
+<p>Shogunate established pean powers</p>
+<p>1857-1S59 at Kama-kura by Yori-tome a.d. 1192</p>
+<p>The Shogunate abolished Ashi-kaga dynasty of Shoguns and the Mikado restored a.d. 1868</p>
+<p>1338-1573 The architecture of Japan owes origin to Chinese sources, its earliest examples remaining being those which were built the</p>
+<p>The Japanese temples, by carpenters sent over from</p>
+<p>Korea. whether Buddhist or Shinto, are all of the Chinese T’ing type, and the roofs covering them of I’rimoya design, as shown in Woodcut</p>
+<p>In Japan in China the later developments have</p>
+<p>489.</p>
+<p>only enrichments, the elaborate rule resulted further</p>
+<p>Japanese Buddhist carving temples being the carried</p>
+<p>In the Shinto temple, on the other hand, the greatest excess.</p>
+<p>more importance being attached the simplicity prevails, quality of the wood employed, and to execution, structural its</p>
+<p>The pagoda than to any display of diagram work or carving. in Japan still retains the ancient design and timber construction earliest example remaining, at Horiuji (Horiuzi), which of the was built by Korean carpenters in A.D. 607, and may be looked all events, the Korean pagoda. upon as the original type of, at The scarcity of wood in China would be sufficient to account for the employment of either brick or stone for the construction of their pagodas, and this is borne out by the two Chinese drawings in the National Library of Paris referred to on page 467, where are shown lower construction the storeys solid</p>
+<p>The pagodas, on</p>
+<p>Japanese the other brick either stone. hand, even down in timber the present day, are built all resist the shock of earthquakes, and being better able may be looked upon, therefore, as the survivals of those which they are now in which formerly</p>
+<p>Korea, country existed however in stone brick.</p>
+<p>The principal source of information on Japanese architecture is derived from photographs, but much is that which to be learnt from the meischos or guidebooks to the various provinces, prints by which in Japan are largely illustrated, and from the</p>
+<p>The most valuable works Hiro-shige, Yei-sen, and Toyo-kuni. on the subject are those by Herr F. von Baltzer,^ in which plans section and elevations are given of temples, pagodas, and other</p>
+<p>The papers contributed by Prof. Josiah Conder^ to structures. the transactions and journal of the Institute of British Architects contain the most complete account of some of the temples and</p>
+<p>Of other works consulted are palaces, and are well illustrated.</p>
+<p>Mr. W.</p>
+<p>and those</p>
+<p>Chamberlain,</p>
+<p>B. Mason,®</p>
+<p>Prof.</p>
+<p>Ralph and</p>
+<p>Morse,^</p>
+<p>Cram,®</p>
+<p>Titsingh,®</p>
+<p>Dresser.^</p>
+<p>It was not till the second half of the 6th century that Japan emerged from a state of barbarism, and its earliest architectural the commencement date from structures of the</p>
+<p>7th century, when the introduction of Buddhism from China through Korea and its revelations stirred the Japanese people to a loftier conception than those which the older Shinto religion had inspired.</p>
+<p>The temple and pagoda</p>
+<p>Nara</p>
+<p>Horiuji near</p>
+<p>607), the buildings to have been erected earliest existing, are said by carpenters from Korea, and their design and execution present a completeness of style which must have taken several<sup id="fnref:p593-1"><a class="footnote-ref" href="#fn:p593-1">1</a></sup><sup id="fnref:p593-2"><a class="footnote-ref" href="#fn:p593-2">2</a></sup><sup id="fnref:p593-3"><a class="footnote-ref" href="#fn:p593-3">3</a></sup><sup id="fnref:p593-4"><a class="footnote-ref" href="#fn:p593-4">4</a></sup><sup id="fnref:p593-5"><a class="footnote-ref" href="#fn:p593-5">5</a></sup><sup id="fnref:p593-6"><a class="footnote-ref" href="#fn:p593-6">6</a></sup><sup id="fnref:p593-7"><a class="footnote-ref" href="#fn:p593-7">7</a></sup><sup id="fnref:p593-8"><a class="footnote-ref" href="#fn:p593-8">8</a></sup><sup id="fnref:p593-9"><a class="footnote-ref" href="#fn:p593-9">9</a></sup><sup id="fnref:p593-10"><a class="footnote-ref" href="#fn:p593-10">10</a></sup> centuries to develop, but of which the sources are gone in conthe early architecture annihilation sequence the all</p>
+<p>The earliest remains in the latter country are those of China.</p>
+<p>t’ai or pagoda, which are almost universally octagonal on the in stone or brick, whereas the example plan, and are built plan, and constructed entirely is square on in timber. Horiuji This would lead us at once to doubt the origin so far as China in the early records of the Chinese is concerned, especially as as being usually square, some- Empire the are described t’ais times of great height and always serve stone built watch towers, treasuries, or store-rooms.</p>
+<p>in plan and the material</p>
+<p>If, on account of their differences is any doubt as to the origin of the of their construction, there can be none regards that the pagoda, Japanese there simpler type of the</p>
+<p>Horiuji, which the represents temple identical with those of T'ing design with Frhnoyci side gables the temples, palaces, and great halls already described in China. It is, however, not only in the main design but in their construcresemblance general and that the decorative details five</p>
+<p>; the groups of brackets which support the eaves of the shown Horiuji temple and pagoda are found in all the Chinese temples the employment of the later examples halls, and and in the is found both bracket-groups as the decoration friezes their it would be impossible, except for in Japan and China, so that those of the temple distinguish between other reasons, to the Forbidden and</p>
+<p>City Nikko and the temples halls Pekin.</p>
+<p>in China, where the stereotyped form of roof</p>
+<p>In Japan, as and its supports seems to have been fixed for all time, the only variety the architect would seem to have been allowed to introits over-elaboration with painting and duce into his design was carving, and this during the last two centuries has in a measure</p>
+<p>^ The framing of earlier work. destroyed the simplicity of their the Japanese roofs, however, is, as a rule, superior to that of the for those of the smaller structures, Chinese, and in the designs or drum the Kord tower as the Shoro or belfry and such enclosures, and doorways, entrance fences, the temple their they display domestic and architecture, screens their fertility of invention and a remarkable execution in the framing like the places them carpenters;</p>
+<p>rank which the first Chinese, however, they have never understood how to truss their is the same ponderous contimbers, so that in their roofs there struction with immense beams one above the other similar those found in China.</p>
+<p>halls have no stated, the Chinese temples and</p>
+<p>As already light being admitted only through the clerestory windows, the rear of the verandah, but in doorways and the windows in the at Horiuji and Nara the more ancient temples designs of which were introduced from China through Korea, there are large openings above the verandah roof and between main these roof;</p>
+<p>the beams which carry columns and the some other paper with probably closed were openings transparent material, and to give facilities to keep l^bis m proper repair, narrow balconies are carried round as shown in Plate KX.</p>
+<p>at a very early period the column verandah was Already also in the majority of the temples, its place being dispensed with taken by a balcony carried on corbels or brackets tenoned into the columns of the main hall, this balcony being always earned round on three sides and sometimes in the rear.</p>
+<p>the weather was given this protection from</p>
+<p>Sufficient balcony by the wide projection of the eaves of the main roo and consequently the double eaves of the Chinese temple were not required.</p>
+<p>the main temple the most important structure</p>
+<p>Next in China the chief entrance was through the entrance gateway at a long distance a p‘ai-lu, which was sometimes isolated and each entrance forms the</p>
+<p>Japan from temple.</p>
+<p>the one of the is generally in two storeys earliest enclosure, and</p>
+<p>Plate LX. between the temple and examples is that shown if this is compared with the Y6-mei-mon the pagoda at Horiuji Gate at Nikko built under the Toku-gawa Shoguns, Plate LXI., will be the style decadence which taken place has great in the over-elaboration of the more^ modern recognised easily every carved and where dragons unicorns are structure,</p>
+<p>I rimoya possible position, and in which the simple curves of the roof have been changed for those of a more complex nature.<sup id="fnref:p596-1"><a class="footnote-ref" href="#fn:p596-1">11</a></sup><sup id="fnref:p597-1"><a class="footnote-ref" href="#fn:p597-1">12</a></sup></p>
+<p>CHAPTER Japanese Temples at Horiuji, Nara, and Nikko— Pagodas— Palaces</p>
+<p>Domestic Architecture. The Japanese temples, like those in China, consist of a number of isolated structures situated generally within three enclosures, the number of these structures and dimensions varying their according to the importance of the temple and its requirements, some of them not being found in those temples for the built also much the architecture the Shintd latter religion plain white Keyaki wood are employed simpler, and posts examples and which, the earlier carry the roofs still with only importance, covered thatch temples small are the Buddhist temples, on the other hand, are not only richly painted, lacquered and enriched with carving gilded, but are of the most elaborate description.</p>
+<p>their temples, ascending of the the selection for sites hill, would seem ground, often the side of a preferred, eminence the main shrine only obtain greater for not Hondo</p>
+<p>Hofiden</p>
+<p>Shinto</p>
+<p>Buddhist, temple),</p>
+<p>{Ho7ido more approach wide dignity the flights but give avenues alternating with stone between trees steps, or bronze memorial</p>
+<p>Generally speaking, the outer lanterns.</p>
+<p>with wood of a low only wall fence the enclosure consists second was of more importance, the enclosure sometimes taking priests, and it was covered promenade for the the form of a magnificent gateway {V6-mei-inon)</p>
+<p>in two through entered</p>
+<p>The third a muniment room. storeys, the upper one used as was which temple placed consisted the enclosure panelled and enriched with pierced screens wall lofty screen tile roof with projecting elaborately carved and covered with this case the entrance gateway might eaves on both sides consist of a porch only {Kara-mon') with extremely rich decorapreceded by gateways are flights cases the tions.</p>
+<p>all in number the slope of the according varying steps site.</p>
+<p>plans of both Shinto This was the usual arrangement the was sometimes departed from and</p>
+<p>Buddhist temples, but for a more in cases where of the called the irregularity site of which the grouping the structures several picturesque</p>
+<p>This grouping is himself. Japanese artist never failed avail</p>
+<p>509, a reproduction of one of the in the woodcut No. shown a Japanese meischo or guidebook which illustrations repre-</p>
+<p>The</p>
+<p>Ikegami sented</p>
+<p>Buddhist temple near the</p>
+<p>Tokio. Soshi-do founder’s celebrated as the</p>
+<p>(Fig.</p>
+<p>spot hall where the Buddhist saint Nichiren died in 1282 a.d.</p>
+<p>It will be noted here that the roofs of all the structures are of the I’rimoya in Woodcut shown</p>
+<p>Another remarkable type,</p>
+<ol>
+<li>example is the temple at Miyajima or Itsuku-shima which was built on an island, and here the</li>
+</ol>
+<p>Tori-i, which precedes all the Shinto temples, and sometimes the Buddhist, stands right out in the sea, the temple being built on piles as the various other all of which connected by open are structures, the galleries, whole temple being surrounded by water at high tide.</p>
+<p>The general design of the Japanese temples and mausolea in many the more important cases (for buildings within the</p>
+<p>Daimyos enclosure the are burial-places of the</p>
+<p>Princes), corresponds with</p>
+<p>China, where closely those the roof always the ruling feature, and dictates the number and position of the columns provided to carry</p>
+<p>There would seem to be some definite standard probably regulated by the Ken or mat which with and the are floors covered, this prescribes the intercolumniation of the columns and supports.</p>
+<p>Sometimes the temple block is divided into three halls, the oratory {Haiden) one intervening hall and the sanctuary (Hondo) with the reliquary all come under one shrine, and these roof, an arrangement not found in China.</p>
+<p>The main level of the floor of the temple is always raised from 4 ft. above the ground, so to 6 that a flight of steps required in front leading to the entrance doors of the oratory, and to a verandah carried round the whole structure, over which the widely projecting eaves of the roof projects.</p>
+<p>This verandah is generally carried on projecting brackets attached to the main columns of the temple which are supported on isolated stone piers and bases, and not on a continuous wall such as exists in all European foundation</p>
+<p>Sometimes walls.</p>
+<p>in addition to this verandah or gallery there is a colonnaded loggia along the front of the building extending down the sides, the roof of this loggia main sloping</p>
+<p>The that the like roof ancient temple Horiuji (Plate LX.) is thus planned, and the inner row of columns being much loftier than those in the front, give the appearance</p>
+<p>The same arrangement is found occasionally of an upper storey. in later examples as in the Nishi Hongwanji temples at Nagoya and Kio-to, thus retaining the traditional features of the Chinese temples with their double eaves.</p>
+<p>In front of the temple and over the flight of steps leading thereto is a portico carried by columns over which a portion of the main prolonged, and roof this during the Toku - gawa period was further accentuated by the raising of the roof in the is covered by a gable</p>
+<p>; sometimes, however, the portico centre roof cutting into the main roof, this gable having a double curve</p>
+<p>The at the top and concave near the eaves. being convex introduction of this intersecting gable would seem to date from</p>
+<p>European century, and probably owes origin</p>
+<p>17th its the</p>
+<p>The raising of the roof eaves in the centre of the main sources. front is often found in cases where there is no porch, probably in order to give more importance to the entrance door underneath, it is almost invariably found in the entrance gateconsequently is the principal, if not almost the only, development ways, and introduced in later times.</p>
+<p>is so nearly identical with</p>
+<p>The design of the Japanese roof is necessary, except in China that no further description that place of the bright yellow, blue and green glazed that in the tiles found in China, those in Japan of the present day are either the more important some smoke-burnt, even black tile work has been replaced by wooden arid tiles temples the copper</p>
+<p>This, separately with thick plates.</p>
+<p>covered terminals effect of the glazed however, has not the fine decorative tiles, but the weight over the roof must in consequence be considerably diminished.</p>
+<p>As in China, the ridge at its termination and the heavy rolls descending at each end are all more or less accentuated by their dimensions, and by grotesque representations of dragons</p>
+<p>; the elaboration of the brackets under the eaves is carried still further by carving the more projecting portions in the shape of dragons, to run wild on the is virtually allowed and this fabulous animal porches of both entrance gateways and temples, so that in the more modern examples, where the wall surfaces and columns are also either carved or painted, there is absolutely no repose.</p>
+<p>Passing to the internal design of the temples in the earlier examples the roof would seem to be of that description which roof, showing timber the is known to us as an open rafters</p>
+<p>The has absence trussing entire which the carry tiles.</p>
+<p>roofs, and speaking of Chinese been referred already the example of Sangatsu-do at Todaiji Nara (Woodcut No. 510)</p>
+<p>it shows that at dating from the 8th century, is interesting as this early date roof timbers of considerable size were employed, and that the beams were cambered or curved upwards in the however, strange sagging.</p>
+<p>against provide centre that the Japanese carpenters whose work as regards execution and finish is of the highest order, should have remained ignorant of the value of the trussing of timber, and of the employment of diagonal bracing; to the absence of this knowledge, and in some measure to the weakness of the foundations consisting only ot in the earth on which the columns square piers of stone sunk the complete wrecking which at times rest, must be ascribed their temples and houses have undergone through earthquakes. It would conceive a worse system difficult, fact, the Japanese support than that found temples, instead of having continuous walls below the ground, such as exist in all European structures, into which the piers carrying the columns should be built and, sinking the bases of the columns into these piers, they rest on the top only, the result being that with any oscillation of the ground through earthquakes, the columns are shaken off, and in consequence of the immense weight of the roof</p>
+<p>The preservation of the pagoda at complete ruin takes place.</p>
+<p>probably due it was Horiuji to the fact that erected foundation, and in more recent concrete the brick and times in the European manner have stood whilst stone walls erected structures have</p>
+<p>The timber succumbed. the of the ceilings Japanese temples comparatively low; they are are rule horizontal, being divided by ribs single or coupled into square is carried round panels cove hall, and below fluted the which bracketed the important constitutes frieze, decorative feature in Chinese architecture space between</p>
+<p>; the in Japan the brackets filled with rich carvings of birds and fabulous, and flowers of which the chrysanreal and animals</p>
+<p>The themum columns and peony the the are favourites. supporting the ceiling and roof are either circular or square with and both rounded</p>
+<p>China, cases the edges the off beams tenoned brackets the are into resting horizontal column—there being no capital of any description</p>
+<p>; the walls in the rear of the hall are panelled and, on the outside towards the left open between the columns for the loggia or gallery, one is, however, subdued by blinds admission of light which in rich</p>
+<p>The brick walls which in China are built in between the casing.</p>
+<p>in Japan, probably on account of wood columns are not found their place as a rule is taken the danger in case of earthquakes panelling which protected projecting eaves.</p>
+<p>timber Sometimes under the bracket frieze is a second deep band which is carved in panels of the same type as that referred to between the brackets and, if opening into the loggia or under the eaves,</p>
+<p>Th? columns of the interior are generally lacquered, is pierced.</p>
+<p>with patterns diaper upper being painted portions the reproduced from embroideries or carpets, and to that similar</p>
+<p>In the sanctuary beyond which is found in the Chinese temples.</p>
+<p>in gold as also the all diapered the main hall these patterns are main portion of the beams and ceiling above, and the great altar-</p>
+<p>The most shrines of the Shoguns pieces and are gilded.</p>
+<p>all is that which is found important display of these carved panels in the immediate enclosure of the temple where the upper range flowers, the middle range with birds and carved with will clouds and flying storks, and the lower range with geometrical devices.</p>
+<p>An example of this type of decoration is shown in Plate LX I.</p>
+<p>gateway temple entrance the great the representing Nikko, the work of the Toku-gawa dynasty.</p>
+<p>Here also will be noticed the overloading of the structure with enriched ornament, where the ends of the brackets are carved with dragon heads, unicorns being employed to emphasise what in the earlier temples viz., the projecting tenons of the was only a constructive detail,</p>
+<p>The horizontal beams which were thus secured to the columns.</p>
+<p>the centre of the principal and side facades curved gables with their heavy ridge crestings have quite destroyed the simpler</p>
+<p>As a contrast to the design as shown in the Temple at Horiuji. gorgeous ostentation of the Buddhist temples and mausolea, and built during the Toku-gawa dynasty, the more especially those Shinto temples are sometimes of the greatest simplicity, and the wood employed a kind of native elm called Keyaki, is left plain, trusting to the grain for its effect, the only decorative work being the brass mounts of various kinds, including those enclosing the when work employed columns preserve the base of the</p>
+<p>496, page face</p>
+<p>LXI.</p>
+<p>497 »</p>
+<p>[ 'I'oftu c</p>
+<p>The roofs of the Shinto temples often are exposed to damp.</p>
+<p>therefore comparatively much lighter only, and are thatched</p>
+<p>The entrance grounds of a Shinto than the Buddhist tiled roofs.</p>
+<p>are usually preceded by one or more tori-i, a structure temple which consists of two circular posts carrying an upper and lower cross beam—the upper of double thickness and slightly rising</p>
+<p>The origin of these is doubtless the Indian Torana, at each end.</p>
+<p>regarded now as for the birds, rests though usually they are which frequent these temples; like the pagodas, however, they were probably introduced from China, and constitute a simple version of the gateways of the stupas and temples in India as in Woodcut No. shown to be no distinction appears in China, there</p>
+<p>In Japan, between the temples and mortuary chapels, and the mausoleum ground has the triple</p>
+<p>Nikko rising leyasu built enclosure with three entrance gatebesides the main temple ways, and or mortuary chapel, has all the independent accessories such as the tori-i, stable, store-houses, pagoda, sacred drum-tower, belfry, priests’ library, residence, etc., which forms the com-</p>
+<p>Buddhist plement of an important a winding temple, and addition pathway up numerous flights of steps leading to the upper mortuary chapel and monumental tomb.</p>
+<p>to the buildings</p>
+<p>In addition ready described, the enclosures of the</p>
+<p>Shinto temples con- Buddhist and</p>
+<p>3o Feel tain a number of isolated structures,</p>
+<p>Plan of the Horiuji Pagoda.</p>
+<ol>
+<li>of which in the Buddhist enclosures</li>
+</ol>
+<p>‘ Architektur der</p>
+<p>From Baltzer,</p>
+<p>Kultbauten Japans.’ the most important are those of the which are pagodas</p>
+<p>(Go-ju-no-to),</p>
+<p>In contradistinction to the Chinese found all over the country. pagodas, which are invariably octagon on plan, those in Japan,</p>
+<p>The most at Bessho, are always square. with one exception ancient example is the pagoda at Horiuji, said to have been built the then Chinese carpenters from Korea style, if so, represents a type which has entirely disappeared in China; there is one example with square plan at Korea, but this, following the</p>
+<p>Great forests are said to have Chinese custom, is built in brick. always existed in Korea, so that in the first centuries of our era there may have been an abundance of timber resulting in wood construction, the perfected type of which we see in the pagoda at</p>
+<p>(Plate LX II.) where, the adjoining temple, will Horiuji be found all the features of the Japanese such style still form the leading characteristics of the later temples and other structures.</p>
+<p>The pagoda at Horiuji has five storeys, each one set back slightly below the one below.</p>
+<p>have widely projecting All eaves, carried on brackets and external gallery. raised on base 4 to stone high, with terrace and</p>
+<p>The crownverandah round. ing feature lofty finial tfl round, on metal with rings and which hung, are bells finial and from through this its summit is suspended immense beam.</p>
+<p>In the older examples the foot of this beam rests on the stone floor of the pagoda, as it does at Horiuji, SS'tt but in more modern examples is a space in order there left to allow of the shrinkage of timbers the several the the object this storeys, beam being together tie the framing of these storeys. These beams are kept in posiframework round tion them but are intervals, only attached the finials. The central beam at Horiuji ft. square at is 100 ft. long, 3 the bottom and 9 the</p>
+<p>In order to support the top. timber carrying the plates projecting eaves, and widely more especially at the angles, flying timbers similar to the framing carried inside are down, and the ends of these are left as decorative features on which bells are suspended.</p>
+<p>LXIII<sup id="fnref:p612-1"><a class="footnote-ref" href="#fn:p612-1">13</a></sup> Of about the same date a second pagoda exists at Hokujo near</p>
+<p>At Yakushiji was erected in 680 A.D. Nara with three storeys. a third example with three storeys, and projecting balconies with eaves covering the two upper storeys, which destroys the rhythm earlier examples, and was fortunately not repeated of the</p>
+<p>In the exceptional octagonal pagoda at Bessho, later structures.</p>
+<p>The only example date existing.</p>
+<p>four storeys, the there are</p>
+<p>Osaka five -storied pagoda not of the famous</p>
+<p>Tenno-ji and brackets other carving of the known, elaborate but the with dragons and unicorns suggests constructional features if not the actual rebuilding, of the same. complete restoration, in the temple grounds consist</p>
+<p>The other temple structures of the belfry {S/ioro), the drum tower {Kord), various secondary</p>
+<p>{Kagura-de7i revolving the library dancing stage shrines, a pagoda of two shape the constructed {Rinzo)</p>
+<p>often latter of</p>
+<p>Priests’ rooms and monastic dwellings, the storeys.</p>
+<p>The domestic work.</p>
+<p>from not simple construction differing</p>
+<p>I’rimoya type roof with with the usual covered belfry four eaves carried and projecting widely gables</p>
+<p>It is probable raised on a platform about 10 ft. high. columns bell, the platform account of the great weight of the that on was built in stone originally, which would account for the peculiar to withstand the walls, provided earthconcave batter of the quakes, such as in the example at Kawa-saki (Plate LXIII.) near</p>
+<p>Now these platforms outside the wooden cage carrying T6kio. the structure have an external casing of timber, which follows</p>
+<p>This shown on stone pedestal.</p>
+<p>the traditional the batter at Nikko and Plate LXIV.</p>
+<p>temple in the the leyasu also</p>
+<p>5, Woodcut No. 509)* at Ike-gami temple enclosure</p>
+<p>(Fig.</p>
+<p>their design and construction are repetithe older structures the same with smaller of temple buildings scale tions tendency in later examples to over-elaboration of ornament and carving.</p>
+<p>Palaces.</p>
+<p>The palaces of Japan which originally were simple, unostenwithout defences have, since the military buildings tatious been within domination the i6th century, built fortified</p>
+<p>The walls from 20 to enclosures surrounded by moats.</p>
+<p>batter, the masonry of the quoins high are built with a concave dipping down in order apparently to run less risk of being overthrown by earthquakes, as in the event of an upheaval the stones would fall back by their own weight into their original position (Plate LXV.), representing the walls of the inner castle at Yedo (Tdkio), gives some idea of their construction</p>
+<p>; the masonry of is either built in horizontal courses, as here shown. the main wall as polygonal masonry, in which or with that generally known</p>
+<p>Towers blocks of irregular shape are closely fitted to one another.</p>
+<p>stores, and ancient military used are for angles the built prints show that originally stout timber palisades (Fr. hourds)</p>
+<p>towers, behind which were the wall between the Lrmounted</p>
+<p>The at Nagoya.</p>
+<p>palaces, barracks as frequently the soldiers’</p>
+<p>floor being of one the storey only, are like the temples, all ft. above the ground, and externally, in their raised from 4 to 8 design, belong to the T'ing type with Vrinioya gables like those</p>
+<p>In plan they consist of a number of blocks put in the temples. in communication one with the other by covered corridors, not the Forbidden</p>
+<p>City those symmetrically like arranged to overlook gardens and small lakes. Pekin but disposed so externally, when compared with the The difference principal less height and much flatter pitch given to temples, lies in the roof, so much so that they are not concave m section, the the</p>
+<p>_ Although pternal y roofs having generally one uniform slope. the blocks have the appearance of constituting a single hall, into several screens subdivided sliding usually they are</p>
+<p>Irnperial block the residential rooms thus the ft. by 60 ft, is divided by partitions Kio-to' measuring about 100 only of which ighted one centre rooms, the fourteen into</p>
+<p>Mikados sleeping the rooms, constituted outer through the</p>
+<p>The three rooms on one side of this block form a apartment. suite in which the floors are raised slightly one above the other, dais with raised highest room furnished and the further</p>
+<p>Imperial Throng</p>
+<p>Access to all indicating the position of the obtained by the external in a subdivided block the rooms verandah which constitutes the principal feature in all Japanese rooms the floors reception the great</p>
+<p>Although houses.</p>
+<p>residential portions they are consist of polished boards, in the ft. by with mats {Ken) about 3 thick covered in the Imperial Palace ft- by 3 ordinary houses, and 7 is noted by the number of of each room and the dimensions</p>
+<p>In one of the blocks of the palace u.sed for mats covering after the summer ram, the largest ot enjoying the cool breezes is subdivided has only four mats, into which the four rooms</p>
+<p>1 ft.—a small room for a palace.</p>
+<p>VVhilst ft. by and is about 14 the sliding screens which divide the rooms are about 7 ft. high, rooms are about twice that height, covered with coffered ceilings</p>
+<p>Mikados palace the</p>
+<p>The decorations and coves round.</p>
+<p>the temples, which are always contrast strongly with those the palace gilded, whereas painted, and lacquerld^ richly is employed the mounts bronze plain white wood with gilt walls being painted with flowers and other decorations by the</p>
+<p>The palaces of the Shoguns or mihtar&gt; great artists of Japan.</p>
+<p>PLATE LXV.<sup id="fnref:p617-1"><a class="footnote-ref" href="#fn:p617-1">14</a></sup> Regents follow much on the same lines as those of the Mikado, is much more solid, and their decoration but their construction fortified enclosures round them</p>
+<p>The much bolder in character.</p>
+<p>at Kunamoto now are increased in number, those of the castle destroyed, which was built by Kato Kyomasa towards the end century, resembling somewhat the castles of the of the</p>
+<p>1 6th Middle Ages with two or three outer courts and a keep within the inner enclosure.</p>
+<p>Domestic Architecture.</p>
+<p>If in the palaces of the Mikado and the Daimyos architecture is reduced to its simplest expression, in the Japanese houses in the great is non-existent, so that the aspect of the streets</p>
+<p>The entrance cities presents a dull and monotonous appearance.</p>
+<p>is some in which there doorway the only external feature is only the most important houses but even variety, in the more ordinary temples, simplified version of those found against display regulations being there similar street</p>
+<p>The houses have rarely an upper storey, and the design China. consists of a square or rectangular block covered with a tiled roof, the interior being subdivided into rooms by sliding screens there may houses the {fusmna)</p>
+<p>about better high.</p>
+<p>courts with buildings on all sides or all sometimes be internal</p>
+<p>The chief feature of the Japanese house is the verandah round.</p>
+<p>gardens, and passage the which serves the faces all in. above</p>
+<p>The of the house raised about rooms.</p>
+<p>floor kind, and of any being no basement the ground, the there importance of the room depends on the number of mats which ft. by measure 6 mats each. cover the those floor room may have dwelling chief reception a middle-class the fifteen or sixteen mats, the smaller rooms four to eight or ten the screens the whole house can be thrown by pushing aside into one room, and, as a rule, the side facing the south is thrown</p>
+<p>The design of the open during the day to ventilate the house. verandahs is of the greatest simplicity, with none of the elaboraand found</p>
+<p>China, decoration the interior tion the confined to the upper part of the walls above the screens. the chief reception room in which is always a or alcove recess known hanging kakemonos suspended, but pictures are</p>
+<p>The never more than three in number, and a vase of flowers.</p>
+<p>stored away of the house are always fireproof treasures of mud or clay, and known storehouse made with walls godown.</p>
+<p>foresee what the throwing open of is not yet possible to civil and in the development of their is likely to evolve Japan whether</p>
+<p>Buddhist domestic</p>
+<p>Their temples, architecture.</p>
+<p>numerous with other the Shinto, the structures sacred enclosures, will probably still be built in the old timber style their customs and as being most in conformity with religious thirty years a large number rites, but already within the last and such banks, of buildings, palaces, colleges, hospitals, other commercial structures, as also a few private houses, have or stone which are more or been erected copies in brick less of similar work in Europe and</p>
+<p>United the</p>
+<p>States.</p>
+<p>their worn mansions and houses</p>
+<p>Japanese the private dress, still throughout the country, requires that the living rooms should customs, and this has accordance with led to a native larger mansions a wing has been compromise, whereby in the in what reception rooms added in which the are built all known</p>
+<p>“Western</p>
+<p>Hitherto their domestic the style.” buildings extreme simplicity and an avoidance of ostentation rule, extending even to the royal palaces, has always been the style may be expected that no evolutions of architectural civil work rule has not been in that this direction.</p>
+<p>their if we may judge by representations which few observed, the the new have been however, skeleton published.</p>
+<p>steel structures which, starting in the United States, have now been in European towns, are found to be capable generally adopted their employment the shocks earthquakes, of resisting Japan might lead to a new development of architectural style, seeing that, in another branch of construction, that of carpentry, the workers occupy a very high position.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0599.jpg" alt="Page 599 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 599.</strong> Page 599 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0600.jpg" alt="Page 600 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 600.</strong> Page 600 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0605.jpg" alt="Page 605 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 605.</strong> Page 605 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0606.jpg" alt="Page 606 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 606.</strong> Page 606 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0607.jpg" alt="Page 607 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 607.</strong> Page 607 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0608.jpg" alt="Page 608 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 608.</strong> Page 608 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0611.jpg" alt="Page 611 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 611.</strong> Page 611 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0612.jpg" alt="Page 612 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 612.</strong> Page 612 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0613.jpg" alt="Page 613 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 613.</strong> Page 613 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0614.jpg" alt="Page 614 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 614.</strong> Page 614 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0617.jpg" alt="Page 617 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 617.</strong> Page 617 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0618.jpg" alt="Page 618 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="1091">
+<figcaption><strong>Scan page 618.</strong> Page 618 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 592–620 of the <a href="https://archive.org/details/b28711270_0002">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p593-1">
+<p>Das</p>
+<p>Haus</p>
+<p>Japanische</p>
+<p>Bau-</p>
+<p>and 181-84.</p>
+<p>eine&#160;<a class="footnote-backref" href="#fnref:p593-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-2">
+<p>Die Archi-&#160;<a class="footnote-backref" href="#fnref:p593-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-3">
+<p>Murray’s</p>
+<p>Handbook technische Studie</p>
+<p>(1903).</p>
+<p>Japan,</p>
+<p>8th tektur des Kultbauten Japans&#160;<a class="footnote-backref" href="#fnref:p593-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-4">
+<p>(1907).</p>
+<p>edition, 1907,&#160;<a class="footnote-backref" href="#fnref:p593-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-5">
+<p>Notes</p>
+<p>Homes</p>
+<p>Japanese</p>
+<p>Architecture,’</p>
+<p>‘Japanese</p>
+<p>and</p>
+<p>Sur-</p>
+<p>their in ‘Transactions R.I.B.A., 1877-78,’ vol.</p>
+<p>roundings,’</p>
+<p>1895.&#160;<a class="footnote-backref" href="#fnref:p593-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-6">
+<p>Further Notes and a xxviii. pp. 179-92.&#160;<a class="footnote-backref" href="#fnref:p593-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-7">
+<p>Illustrations of Japan</p>
+<p>; Memoirs of Description of the Mausoleum at Nikko’</p>
+<p>the Djogouns,’</p>
+<p>1822.</p>
+<p>‘Transactions New&#160;<a class="footnote-backref" href="#fnref:p593-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-8">
+<p>Impressions the</p>
+<p>Series,</p>
+<p>1885-</p>
+<p>of Japanese</p>
+<p>Architec-</p>
+<p>and</p>
+<p>ture and the Allied Arts,’ 1905.</p>
+<p>vol.</p>
+<p>185-214,</p>
+<p>third&#160;<a class="footnote-backref" href="#fnref:p593-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-9">
+<p>Domestic Architecture of&#160;<a class="footnote-backref" href="#fnref:p593-9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p593-10">
+<p>‘Japan, paper on</p>
+<p>the</p>
+<p>and</p>
+<p>Architecture,</p>
+<p>Art,</p>
+<p>its Japan,’</p>
+<p>1886-87,</p>
+<p>Art Manufactures,’ 1882.</p>
+<p>103-27</p>
+<p>vol.</p>
+<p>iii.&#160;<a class="footnote-backref" href="#fnref:p593-10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p596-1">
+<p>]''ounder's Hall (Soshi-do). Entrance gateway (Y6-inei-mon).</p>
+<p>Reliquary (Tahd-to). 2. Ex-voto Hall (Ema-clo).</p>
+<p>Library (Rinz6). Belfry (Sh6r6).</p>
+<p>Priest’s rooms (H6j6). 4. Main temple (Hondo). Ike-gami, near Yedo. (From a Japanese Print.) Reception rooms (Kyaku-den). 13. Drum Tower (Koro). 10. Treasure house (H6z6). 14. Pagoda (Go-jd-no-t6). Kitchen (Dai-dokoro). 15. Stone lanterns presented as 12. Water cistern (Ch6zu-bachi). offerings (Ishi-doio).&#160;<a class="footnote-backref" href="#fnref:p596-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p597-1">
+<p>Handbook to Japan,' p. 41. These names are taken from Murray’s</p>
+<p>Eighth edition.&#160;<a class="footnote-backref" href="#fnref:p597-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p612-1">
+<p>THE liELl'KV AT KAWA-SAKI.</p>
+<p>l'o face page 499, ’of. lializcr.] ]-'rom J. ll‘:-VASU TKMI'UC AT HKl.KKY [Skt.] 'J'llK Fnmi J. I To face page 499, Faltzcr.]&#160;<a class="footnote-backref" href="#fnref:p612-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p617-1">
+<p>CASTI.IC OF [Skt.] </p>
+<p>[ 7 b face page 500,&#160;<a class="footnote-backref" href="#fnref:p617-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chinese-architecture.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. CHINESE ARCHITECTURE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. CHINESE ARCHITECTURE
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

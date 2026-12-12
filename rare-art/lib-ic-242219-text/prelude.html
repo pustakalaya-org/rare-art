@@ -1,0 +1,1061 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-242219-text/prelude.html">
+<link rel="prev" href="dramatis-personae-2.html">
+<link rel="next" href="act-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PRELUDE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#prelude_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Select Specimens of the Theatre of the Hindus Vol. I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="select-specimens-of-the-theatre-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+SELECT SPECIMENS OF THE THEATRE OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatic-system-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIC SYSTEM OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ACT VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="remarks-on-the-toy-cart.html" class="md-nav__link">
+<span class="md-ellipsis">
+REMARKS ON THE TOY-CART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="prelude.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#prelude_1" class="md-nav__link">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ACT III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="remarks-on-the-hero-and-the-nymph.html" class="md-nav__link">
+<span class="md-ellipsis">
+REMARKS ON THE HERO AND THE NYMPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uttara-rama-charitra-continuation-of-the-history-of-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. UTTARA-RAMA-CHARITRA, CONTINUATION OF THE HISTORY OF RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ACT I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ACT V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#prelude_1" class="md-nav__link">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="prelude">PRELUDE<a class="headerlink" href="#prelude" title="Permanent link">&para;</a></h1>
+<h2 id="prelude_1">PRELUDE<a class="headerlink" href="#prelude_1" title="Permanent link">&para;</a></h2>
+<p>Enter the M a n a g e r. May that Siva* who is attainable by devotion and faith;f who is the sole male + of the Vedanta,§ spread through all space, to whom alone the name of Lord|| is applicable, ana who is sought with suppressed breath 1T by those who covet final emancipation,** bestow upon you final felicity.<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">1</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">2</a></sup> 196 th e hero a n d th e n y m ph. Man. (Looking off the stage.) Ho! Mdrisha* come hither.</p>
+<p>Enter A ctor. A d. Here am I, sir. Man. Many assemblies have witnessed the compositions of former dramatic bards:+ I therefore propose to exhibit one not hitherto represented, the drama J of Vikrama and Urvasi. § Desire the company to be ready to do justice to their respec­ five parts. Act. I shall, sir. Man. 1 have now only to request the audience that they will listen to this work of Kalidasa with attention and kindness, in consideration of its subject and respect for the author.||<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">3</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">4</a></sup></p>
+<p>THE HERO AND THE NYMPH.</p>
+<p>(.Behind the Scenes.)</p>
+<p>Help, help ! if in the middle sky</p>
+<p>A friend be found, to aid us fly ■ Man. W hat sounds are these in the air, that like the plain five bleat of lambs, break in upon my speech 1</p>
+<p>Was it the murmur of the bee or /coil’s distant song, or do tin nymphs &lt; f heaven as they pass above warble their celestial strains. no ! it is the cry of distress.</p>
+<p>The fair creation of the the friend of JVara, Urvasi, has been carried oft bj a ^ on her return from the halls of the sovereign of K u ila&lt;, her sisters are invoking some friendly powei to theii an ■<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">5</a></sup></p>
+<p>t h e h ero a n d t h e n y m p h.</p>
+<p>A C T I.</p>
+<p>Scene F irst.</p>
+<p>P art of th e H imalaya R ange of M ountains. Enter in the A ir a Troop of Apsarasas or Nymphs of Heaven. Nymphs. Help, help ! if any friend be nigh,</p>
+<p>To aid the daughters of the sky ! Tnter P uriJravas* in a heavenly car, driven by his Charioteer. Pur. Suspend your cries ; in me behold a friend,</p>
+<p>Pururavas, returning from the sphere</p>
+<p>Of the wide-glancing sun : command my aid,</p>
+<p>And tell me what you dread. ftarnbhd. A demon’s violence. Pur. What violence presumes the fiend to offer ? Menakd. Great king, it thus has. chanced: we measured back</p>
+<p>Our steps from an assembly of the gods</p>
+<p>Held in Kuvera’s* hall.</p>
+<p>Before us stepped</p>
+<p>The graceful Urvasf, the nymph whose charms</p>
+<p>Defeated Indra’s stratagemst and shamed</p>
+<p>The loveliness of tbr# the brightest ornament</p>
+<p>Of heaven : when on our path the haughty Dunum,</p>
+<p>Kesin, the monarch of the golden citj,§</p>
+<p>Sprang fierce and bore the struggling nymph away. Pur. Which path pursued the wretch 1 Sahajanyd. ’Tis yonder. Pur. Banish your fears;</p>
+<p>I go to rescue and restore your friend. liambhd.</p>
+<p>The act is worthy of your high descent. Pur. Where wait you myr return 1 Ra'iiibhd. Here, on this peak.</p>
+<p>The towering Hemalcufa. Pur. (To the Charioteer.) Bend our course</p>
+<p>To yonder point, and urge the rapid steeds</p>
+<p>To swiftest flight.</p>
+<p>’Tis done ; before the car</p>
+<p>Like volley’d dust the scattering clouds divide;</p>
+<p>The whirling wheel deceives the dazzled &gt;} 1 &gt;</p>
+<p>And double round the axle seems to circlo.</p>
+<p>The waving ehowrie on the steed s bioad</p>
+<p>Points backward, motionless as in a picfcuii.,</p>
+<p>And backward streams the banner fiom tin</p>
+<p>We meet— immovable.^</p>
+<p>W e should outst i The god of riches.<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">6</a></sup> 200</p>
+<p>THE HERO AND THE NYMPH.</p>
+<p>The flight of Vainateya * and must surely</p>
+<p>O’ertake the ravisher.</p>
+<p>[E xeunt. RarnbM. Now, sisters, on, and blitliely seek</p>
+<p>The golden mountain’s glittering peak;</p>
+<p>Secure the king extracts the dart</p>
+<p>That rankles in each anxious heart. M t n a b i . We need not fear. R a m b h d . Yet hard to quell,</p>
+<p>The demon race. M e n a k d . The brood of hell</p>
+<p>Shall feel his prowess.</p>
+<p>Aid to bring</p>
+<p>From mortal realms to Swarga's king—</p>
+<p>He comes, and to his hand is given</p>
+<p>Command o’er all the hosts of heaven.</p>
+<p>[They proceed, l i a m h h i. Joy, sisters, joy, the king advances;</p>
+<p>High o’er yon ridgy rampart dances</p>
+<p>The deer-emblazoned banner.</p>
+<p>See</p>
+<p>The heavenly car rolls on ;—’tis he. E n te r Puitl'RAVAS in h is c a r s lo w ly ; UitVAsf in the ca r f a i n t i n g, pim ported by C h itr a lek h a'. C h itr a l. Dear friend, revive. Pur. Fair nymph, resume your courage.</p>
+<p>Still wields the thunderer his bolt, and guards</p>
+<p>The triple world from harm : the foes of heaven</p>
+<p>Are put to flight :—why cherish this alarm</p>
+<p>When its just cause is o’er?</p>
+<p>Unclose those lids—</p>
+<p>The lotus opens when the night retires. C h itr a l. Alas ! her sighs alone declare her conscious. l ’ur. Soft as the flower, the timid heart not soon</p>
+<p>Foregoes its fears.</p>
+<p>The scarf that veils her bosom<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">7</a></sup></p>
+<p>Hides not its flutterings, and the panting breast</p>
+<p>Seems as it felt the wreath of heavenly blossoms</p>
+<p>Weigh too oppressively. Chitral. Revive, my friend;</p>
+<p>This weakness ill becomes a nymph of heaven. Pur. Have patience; she recovers, though but faintly.</p>
+<p>So gently steals the moon upon the night</p>
+<p>Retiring tardily; so peeps the flame</p>
+<p>Of evening fires through smoky wreaths, an thus,</p>
+<p>The Ganges slowly clears her troubled uaw,</p>
+<p>Engulphs the ruin that the tumbling bank</p>
+<p>Had hurled across her agitated course, ^ ^</p>
+<p>And flows a clear and stately stream again. Chitral. Awake, dear friend, the enemies of heaven</p>
+<p>Are baffled in despair. Urv. (Meiiving.) By Indra’s prowess. Chitral. By prowess not inferior to Mahendras.</p>
+<p>By this most holy prince,! Pururavas. Crv. (Looking at Pwr&amp;ravas ; then apart)</p>
+<p>What thanks I owe the D.inava ! Pur. (A fte r looking at UrvaM; then apart.) W l.at m a n e.</p>
+<p>The nymphs celestial blushed with humble&lt;</p>
+<p>When, to rebuke their wantonness, the sage</p>
+<p>Willed that this wondrous beauty shook appeal.</p>
+<p>The creature of a sage !—it cannot be.</p>
+<p>flow could an aged anchoret, + giown<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">8</a></sup><sup id="fnref:p266-2"><a class="footnote-ref" href="#fn:p266-2">9</a></sup><sup id="fnref:p266-3"><a class="footnote-ref" href="#fn:p266-3">10</a></sup> 2 0 2</p>
+<p>THE HERO AND THE NYMPH.</p>
+<p>In dull devotion, and to feeling dead,</p>
+<p>Conceive such matchless beauty—oh no ! love</p>
+<p>Himself was her creator, whilst the moon</p>
+<p>Gave her his radiance, and the flowery spring</p>
+<p>Taught her to madden men and gods with passion. Urv. Where are our friends ? Chitral. The king will lead us to them. Pur. Trust me, they mourn your loss ; nor is it strange</p>
+<p>That they, your friends, should miss you, when the eye</p>
+<p>In whose delighted path you once have moved.</p>
+<p>Cannot dmt grieve to lose your lovely presence. Urv. {Apart.) Delightful words! they fall like drops of nectar.</p>
+<p>Nor wonder nectar from the moon should flow.</p>
+<p>{Aloud.) Not less my eagerness to see again</p>
+<p>The friends I love. Pur. Behold them there ! they keep</p>
+<p>Tlieir anxious watch on llcmakufa’s brow,</p>
+<p>And mark your coming, safe from the demon’s grasp,</p>
+<p>Like the bright moon emerging from eclipse. Chitral. Why do you gaze on me, dear friend ? Urv. The same delight and pain my eyes imbibe as— Chitral. Whose? Urv. My friends.</p>
+<p>th e i^ero AND THE NYMPH. Ramblid. Attended by each brilliant star,</p>
+<p>Like Chandra* in his radiant car,</p>
+<p>The king appears, and with him borne</p>
+<p>Behold our sister nymphs return. Menakd. For both the boons our thanks be poured</p>
+<p>The prince unharmed and friends restored. Sahajanyd. Now, sister, see how hard to quell</p>
+<p>By mortal might the sons of hell. Pur. To yonder lofty mountain guide the car.</p>
+<p>(Apart.) Not vain our journey hitherward : ’Us much</p>
+<p>In the unsteady rolling of the chariot</p>
+<p>But for a moment to have touched the form</p>
+<p>Of this celestial nymph ; the blissful contact</p>
+<p>Shoots ecstasy through every fibre, lieu (a</p>
+<p>The maid s companion i</p>
+<p>Arrest our course.</p>
+<p>Press on to her embrace, like flowery vines,</p>
+<p>That bend to catch the beauty of the spring. Chorus. Joy to the king.</p>
+<p>Propitious heaven</p>
+<p>Has victory to his prowess given. Pur. Behold in these my triumph !</p>
+<p>[Presenting UrmH and Chdraldha. Urv. My dear, dear sisters, little did 1 hope</p>
+<p>But late to feel once more this lovt“1 them. Chorus. May countless ages blest survey</p>
+<p>The mighty Pururavas’ sway. Charioteer. (To the king.)</p>
+<p>Sire, from the east the rushing soum</p>
+<p>Of mighty chariots; yonder like clou, s</p>
+<p>Along the mountain cliffs; now there al fc</p>
+<p>A chief in gorgeous raiment, like t w</p>
+<p>Of lightning playing on the towering p Nymphs. Our king, great Chitrarathu.<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">11</a></sup></p>
+<p>THE HERO AND THE NYMPH. Enter C h itra ra th a, the king of the, Ga/ndharbas* (attended). Chitrar. Illustrious victor, friend of Indra, h a il! Pur. King of the heavenly quiristers, receive</p>
+<p>The welcome of a friend.t</p>
+<p>What brings you hither ? Cliitrar. When Indra learnt from Narada the rape</p>
+<p>Of this fair damsel by the Daitya, KeSin,</p>
+<p>He bade me gather the Gandharba train</p>
+<p>And hasten to her rescue.</p>
+<p>I obeyed;</p>
+<p>But ere we marched, news of your triumph came</p>
+<p>And stopped our progress.</p>
+<p>For your friendly aid</p>
+<p>I bear you now our monarch’s thanks, and more—</p>
+<p>His wish to see you in the heavenly courts</p>
+<p>Your worth has opened to your welcome visit.</p>
+<p>This service is most dear to him.</p>
+<p>The nymph</p>
+<p>Is now your boon—first given by Ndrdyana</p>
+<p>To grace the halls of Swarga—now redeemed</p>
+<p>From hands profane by your resistless valour. Par. You rate the deed too high.</p>
+<p>Not mine the glory,</p>
+<p>But bis, the Thunderer’s, from whom derived</p>
+<p>The strength of those who conquer in his cause.</p>
+<p>The very echo of the lion’s roar,</p>
+<p>As through the rocky rifts it spreads and deepens,</p>
+<p>Appals the mighty elephant. Chitrar. ’Tis well.</p>
+<p>This modesty becomes your worth.</p>
+<p>Humility</p>
+<p>Is ever found the ornament of valour. Pur. Excuse me to the, monarch.</p>
+<p>Other claims</p>
+<p>Demand my distant presence; lead the nymph</p>
+<p>Back to the king. Chitrw. Your will shall be obeyed.<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">12</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">13</a></sup> Urv. {A part to Chitralekhd.)</p>
+<p>Speak for me, my dear friend; my lips refuse</p>
+<p>To bid adieu to my protector.— Speak. ('hitral. (To the king.)</p>
+<p>Illustrious sir, my friend commands me ask</p>
+<p>Your leave to carry back with her to heaven,</p>
+<p>As one she dearly cherishes, your fame. Tur. Farew ell!—I trust ere long to meet again. The. G a n d h a h b a s and APSARASAS ascend; U iu A ^ r I n k ) -s and pretends to be stopped. t rv. A moment pause!</p>
+<p>(To Chitralekhd.)</p>
+<p>Deal &amp;hl, tlii straggling vine</p>
+<p>Has caught my garland—help me to get loose. ( 'hitral. No easy task, I fear—you seem entangled</p>
+<p>Too fast to be set free: but come what may,</p>
+<p>Depend upon my friendship. tjrv. Thanks, thanks,</p>
+<p>Be mindful of your promise.</p>
+<p>[Chitralekhd employed in disengaging her. T ur. A thousand thanks, dear plant, to whose kind aid</p>
+<p>I owe another instant, and behold,</p>
+<p>But for a moment and imperfectly,</p>
+<p>Those half-averted charms. Charioteer. Come, royal sir,</p>
+<p>Let us depart.</p>
+<p>The demon foes are hurled</p>
+<p>Deep in the ocean wave—just punishment</p>
+<p>For their rebellion against Sieargas kin._-</p>
+<p>Now let the shaft, whose headlong force resembles</p>
+<p>The blast of fate, sleep in its wonted quiver,</p>
+<p>As cowers the snake within his gloomy</p>
+<p>[They mount. Tur. Ascend the car. Urv. Ah ! m e; ah : when again</p>
+<p>Shall I behold my brave deliverer!</p>
+<p>[D eparts with Chitralekhd and the nymph,:. yQ 6 t h e HEIt0 AND THE n y m p h. Pur. (Looking after her.)</p>
+<p>What idle dreams does frantic love suggest!</p>
+<p>What arduous tasks inspire !</p>
+<p>The beauteous nymph</p>
+<p>Bears off my heart in triumph through the path</p>
+<p>Her sire * immortal treads : so flies the swan</p>
+<p>Through the mid air, charged with its precious spoil,</p>
+<p>The milky nectar of the lotus stem.<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">14</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">15</a></sup></p>
+<p>207 t h e hero a n d th e n y m ph.</p>
+<p>A C T I I.</p>
+<p>T iie G arden of th e palace of P uimJravas at</p>
+<p>P rayXga (Allahabad).*</p>
+<p>Enter M ai&#36;AVAKA, the Vidushaka. It is mighty inconvenient this, for a Brahman like mjself, one so much sought after and subject to such frequent invita­ tion, to he burthened with the Icing’s secret!</p>
+<p>Going so much into company as I do, I shall never be able to set a guard upon my tongue.</p>
+<p>I must be prudent, and will stay here by myself in this retired temple, until my royal friend comes forth from the council chamber.</p>
+<p>(Sits doicn and covers his face with hts hands.)</p>
+<p>Enter MipuNtka, an Attendant on the Queen. The daughter of the king of Kdsf + is quite suie, that 'i'1f the king returned from the regions of the sun, lie is n&lt;&gt; Ion., the same ; he must have left his heart behind him,</p>
+<p>"hatels&lt; can be the reason ?</p>
+<p>I must try and find it out : it that craft) Brahman be in the secret, I shall easily get at it. A secret can rest no longer in his breast than morning dew upon the grass. Where can he b e l-e h !—yes, there he sits deep m thought,<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">16</a></sup> ^ZunUN' like a monkey in a picture.</p>
+<p>Now to attack him, that is all 1 have to do.</p>
+<p>Ary a * MMavaka, I salute you ! Man. Prosperity attend you.</p>
+<p>{Apart.) The king’s secret is bursting forth at the mere sight of that hussy NipuhikA. {Aloud.) Well, NipuhikA, how is it you leave your musicpractice + for the garden ? Nip. The queen has sent me to pay you a visit, sir. Man. And what may be her Majesty’s- commands? Nip. She bids me say that she has ever esteemed you as her good friend, and that it is, therefore, with some surprise she finds you utterly indifferent to her present anxiety. MM. Why, what’s the matter?</p>
+<p>Has my royal friend done anything to displease her ? Nip. Oh, that is not the point!</p>
+<p>My mistress knows the cause of his melancholy well enough ; nay more, he let out the secret himself, and, in a fit of absence, addressed the queen by the very name of his new love.</p>
+<p>Oh, if bis Majesty cannot keep his Man. {Apart.) Indeed ! own secrets, why should 1 bo plagued with them? {Aloud.) Why, what the deuce, Nipuiiika, did he call the queen?—Urvasf ?</p>
+<p>Nip. And, pray, who is Urvasi?</p>
+<p>MM. The nymph, the Apswras.</p>
+<p>Ever since the king saw her, he has been out of his senses; he not only neglects her grace, but annoys me and spoils my dinner.</p>
+<p>Nip. {Apart.) So, so ; 1 have settled that matter, as J expected.</p>
+<p>{Aloud.) Well, 1 must return to the queen.</p>
+<p>What am I to say to her ?</p>
+<p>MM. Tell her I am weary of attempting to cure my friend, the king, of this idle fancy of his.</p>
+<p>The only remedy is the sight of her lotus countenance.</p>
+<p>Nip. You may depend upon me.</p>
+<p>{Exit.</p>
+<p>The Hoarder. ( IVithnut.)</p>
+<p>All hail to the monarch who toils through the day,<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">17</a></sup></p>
+<p>t h e h ero and t h e ny m ph.</p>
+<p>To shed o’er liis subjects the light of his sway,</p>
+<p>As travels unceasing the sun in liis sphere</p>
+<p>To chase from the universe darkness and fear.</p>
+<p>The lord of lone splendour an instant suspends</p>
+<p>H is course at mid-noon ere he westward descends;</p>
+<p>A nd brief are the moments our young m onarch knows,</p>
+<p>Devoted to pleasure or paid to repose.* Man. {Listening.) H a ! m y royal friend has arisen from his<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">18</a></sup></p>
+<p>THE HERO AND THE NYMPH.</p>
+<p>Enter P u r u r a v a s. Pur. One glance sufficed ; the unerring shaft of love</p>
+<p>Laid bare the path, and gave a ready access</p>
+<p>To that celestial nymph, to seat herself</p>
+<p>Throned in my heart. Man. (To himself.) Ah! that is exactly what the poor daughter of Kdslrdja complains of. Pur. (To the Vidushaka.) You have kept my secret safe? Alan. (Apart.) That baggage must have betrayed me ! Why else should he ask the question ? Pur. (Alarmed.) How, you are silent? MM. Don’t be alarmed; the fact is, that my tongue is so accustomed to the restraint I have put upon it, that I cannot answer off-hand even your inquiries. Pur. ’Tis well !</p>
+<p>Now then for recreation—</p>
+<p>What shall we do ? AIM. Pay a visit to the kitchen. Pur. With what intent ? MM. W h y , th e very sigh t o f th e savoury dishes in course o f preparation w ill b e sufficient to . dissipate all m elan ch oly ideas. Pur. With you it may, for what you covet there</p>
+<p>You may obtain; what my desires affect</p>
+<p>Is hopeless !</p>
+<p>Where should I then seek diversion ? Mdn. May I ask if the person of your Highness was not beheld by the lady Urvasi? Pur. What then ? MM. Why, then, I should think her not quite so uncomeatable. Pur. The fit compeer of beauty such as hers</p>
+<p>Must needs be more than human. Man. What you say only adds to my surprise.</p>
+<p>What sig­ nifies madam Urvasi’s unrivalled beauty ? Am I not equally without a peer, in ugliness ?</p>
+<p>Pur. Words cannot paint her every excellence.</p>
+<p>Hear her, M&amp;iiavaka, described in brief. .K'jvv.</p>
+<p>THE HERO AND THE NYMPH.</p>
+<p>2 1 J Min. I am all attention. Pur. Her loveliness yields splendour to lier ornaments,</p>
+<p>Her purity gives fragrance to her periumes;</p>
+<p>All the similitudes that poets use</p>
+<p>To picture beauty, it were gross flattery</p>
+<p>To them, to name with her surpassing charms. Min. This is mighty w ell! but in the will-o’-the-wisp * fancy for such superhuman excellence, J should think your Majesty had taken the chdtaka t for your model.</p>
+<p>Where, please you, shall we go ? Pur. To melancholy moods the only solace</p>
+<p>Is solitude go onwards to the grove. Man. (Apart.) Wliat absurdity !</p>
+<p>(Aloud.) This way, sir j here is the boundary of the grove, and the southern wind % advances with due civility to meet you. Pur. He comes to teach me, as he amorous sports</p>
+<p>Amongst the blossoms of the mMhaxl §</p>
+<p>And dances frolic with the kunda || flowers,</p>
+<p>With all the impassioned fervour of desire</p>
+<p>And graceful ingenuity of love—</p>
+<p>I mark in him my pictured sentiments. Min. The only likeness I see is your mutual perseverance. But here we are ; please you to enter? Pur. Precede !</p>
+<p>I fear my coming hither vain,</p>
+<p>Nor yield these shades relief to my affliction—</p>
+<p>Though with intent to gain tranquillity,</p>
+<p>I seek these paths of solitude and peace;</p>
+<p>I feel like one contending with the stream,</p>
+<p>And still borne backwards by the current’s force.<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">19</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">20</a></sup></p>
+<p>t h e h e e o a nd t h e n y m ph. Pur. How avoid them 1</p>
+<p>What I affect is of no light attainm ent:</p>
+<p>T he very thought presum ption, and now love,</p>
+<p>The five-armed god,* whose shafts already pierce me,</p>
+<p>Call to his aid these passion-breathing blossoms,</p>
+<p>The mango’s fragrant flowers and pallid leaves,</p>
+<p>Light wafted round us by the southern breeze. Man. Away with despondence!</p>
+<p>Be assured that in a little time Ananga + will be your friend, and help you to obtain your desires. Pur. I take your words as ominous. Mail. But now let your Highness notice the beauty of this garden, heralding, as it were, the presence of the spring. Pur. I mark it well.</p>
+<p>In the kuram/ca,</p>
+<p>Behold the painted fingers of the fair</p>
+<p>Bed-tinted on the tip and edged with ebony;</p>
+<p>Here the aiobi puts forth nascent buds</p>
+<p>•Tust bursting into flowers, and here the mango</p>
+<p>Is brown with blossoms, on whose tender crests</p>
+<p>Scant lies the fragrant down; methinks I see</p>
+<p>The pride of spring on either hand attended</p>
+<p>By budding infancy and flowering youth. Mdn. The bower of jasmines yonder, with its slab of black marble, is studded thick with blossoms, and the bees crowd about them in heaps ; it invites your Majesty to repose.</p>
+<p>[They enter the arbour. Pur. As you please. MdA. Now, seated in this shade, you may dissipate your cares by contemplating the elegant plants around us. Pur. How should I learn composure 'I</p>
+<p>As my eye</p>
+<p>The Hindu Cupid is armed with a bow strung with bees and five arrows, each lipped with a flower, and exercising peculiar influence on the heart t Lore, the unembodiod deity ; having been once destroyed by &gt;4&lt;va, burnt to milieu by i|10 firn of bis eye, in roaontmont of K d m a 'i aiming bin darts at him.</p>
+<p>Rests on the towering trees, and from their tops</p>
+<p>Sees the lithe creeper wave, I call to mind</p>
+<p>The graces that surpass its pendulous elegance.</p>
+<p>Come, rouse your wit, and friendship may inspire</p>
+<p>Some capable expedient to secure me</p>
+<p>The object of my wishes. Mdn. Well, I will turn the matter over in my m ind; but you must not disturb my cogitations by your sighs. Pur. (Feeling his eyes twiulde.)</p>
+<p>The moon-faced maid is far beyond my reach,</p>
+<p>Then, why should love impart such flattering tokens !</p>
+<p>They teach my mind to feel as if enjoyed</p>
+<p>The present bliss, hope scarcely dares imagine.</p>
+<p>[They retire.</p>
+<p>Enter URVAs'f and Ch itrALEKHa in the air. Chitral. Tell me, dear girl, your purpose: whither go we ? Urv. Nay, tell me first, do you recall the promise</p>
+<p>You made me jestingly upon the brow</p>
+<p>Of IfernaMfa, when your friendly hand</p>
+<p>Detached my vesture from entangling thorns 2</p>
+<p>If it be still within your recollection,</p>
+<p>You need not ask me whither we proceed. Chitral. You seek the moon of monarchs, Purdravas. Urv. Right, girl; though ill it argue of my modesty. Chitral. Whom have you sent the envoy of your coming ! Urv. None, but my heart; that has long gone before me. Chitral. But first consider. Urv. Love impels m e; how can I delay I Chitral. 1 have no more to offer. Urv. Assist me with your counsel, which way best</p>
+<p>We may proceed, to meet with no impediment Chitral. There is no fear : the all-wise preceptor*</p>
+<p>Of the immortals has imparted to you<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">21</a></sup> 'C '1</p>
+<p>THE h ero and t h e ny m ph.</p>
+<p>The spell that renders you invincible,</p>
+<p>And mightier than the mightiest foe of heaven.* Urv. My heart is confident, and yet my fears</p>
+<p>W ill sometimes bid me doubt. Chitral. Behold where meet</p>
+<p>Gangd and Yamuna / in the bright mirror</p>
+<p>Of the broad waves, the palace of the king,</p>
+<p>The crest-borne gem of Pratishfhina views</p>
+<p>Complacently its own reflected glory. Urv. The scene in truth might tempt us to believe</p>
+<p>The fields of heaven were here in prospect spread—</p>
+<p>But where to find its lord, the pitying friend</p>
+<p>Of all the helpless children of misfortune! Chitral. Let us alight and hide us in this garden,</p>
+<p>&gt;gl I<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">22</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">23</a></sup></p>
+<p>Whose groves may vie with Indra’s, till we learn</p>
+<p>Some news of him we seek.</p>
+<p>Yonder I view him !</p>
+<p>[They descend.</p>
+<p>He waits thy coming to display his beauty</p>
+<p>With undiminished brightness, like the moon,</p>
+<p>That newly risen, expects a while his bride</p>
+<p>The soft moonlight, ere he put forth his radiance. Urv. More graceful seems he than when first he met</p>
+<p>My gaze. Chitral. No doubt; come, let us approach. Urv. No, hold a moment! let us conceal ourselves</p>
+<p>In veiling mist,* and lurking thus unseen</p>
+<p>About the arbour, we may overhear</p>
+<p>What thoughts lie utters in this solitude,</p>
+<p>Communing with one only friend.</p>
+<p>[They become invisible to the king and, the Vidashaka. Mdti. I have i t ; difficult as it is, I have hit upon a plan for securing you an interview with your charmer. Urv. [Behind.)</p>
+<p>How ! who ! what female is so blest to be</p>
+<p>The object of his anxious thoughts? Chitral. Employ</p>
+<p>Your meditation to discover her. Urv. I fear too soon to know what may befall. Man. Did your Majesty hear me observe I had devised an expedient? Pur. Say on ; what is it ? Man. This it is : let your Majesty cherish a comfortable nap; your union will then be effected by your dreams; or<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">24</a></sup> delineate a portrait of the lady Urvasi, and recreate your imagination by gazing on her picture. Urx. Be of good cheer, my heart! Pur. I fear me both impracticable.</p>
+<p>How can I hope to taste repose that dreams</p>
+<p>Might give me Urvasi, while fierce the shaft</p>
+<p>Of Kama * rankles in my breast!</p>
+<p>And vain</p>
+<p>The task her blooming graces to portray;</p>
+<p>The tears of hopeless love at every line</p>
+<p>Would fill my eyes, and hide her beauties from me. Chitral. You hear? Urn. I do,—yet scarcely yet confide. Man. Ah w ell! my ingenuity extends no farther. Pur. Cold and relentless ; little does she know,</p>
+<p>Or knowing, little heeds my fond despair.</p>
+<p>Yet cannot I reproach the archer god,</p>
+<p>Although, by givihg to my hope such aim,</p>
+<p>He tortures me with barren, wild desires. Chitral. What say you now 1 Urv. I grieve that he should deem me</p>
+<p>Cold and unfeeling.</p>
+<p>I cannot now appear</p>
+<p>Before I make these charges some reply</p>
+<p>I ’ll make a bhurja leaf,t and will inscribe</p>
+<p>My thoughts on it, and cast it in his way.</p>
+<p>[She writes upon the leaf and lets it fall near the</p>
+<p>Vidi'ishaka, who picks it up. Md/i. H olla! what is here, the slough of a snake dropped upon me to eat me up 1 Pur. It is no snake-skin, but a leaf audTsomcthing written on it. MdA. No doubt the lady Urvasi, unperceived, has over­ heard your lamentations, and sends this billet to console you.<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">25</a></sup> Pur. Hope dawns upon my passion.</p>
+<p>(Reads the leaf.) Your guess was right. Mdh. Oblige me, then, by letting me hear what is written. Urv. Indeed! sir, you are curious. Pur. (Reads.)</p>
+<p>“ Thou wrongst me, lord, to think I do not feel</p>
+<p>Alike the pains that o’er thy bosom steal.</p>
+<p>The breeze that softly floats through heavenly bowers,</p>
+<p>Reclined upon my couch of coral flowers,</p>
+<p>Sheds not on me its cool reviving breath,</p>
+<p>But blows the hot and scorching gale of death</p>
+<p>O’er all my form the fevered venom flies,</p>
+<p>And each bright bud beneath me droops and dies.” Man. I hope you are pleased.</p>
+<p>You have now as much cause for rapture, as I should consider it to be civilly asked to dinner when I felt hungry. Pur. How say you ! cause for rapture 1</p>
+<p>This dear leaf</p>
+<p>Conveys indeed assurance most delightful:</p>
+<p>Yet still I sigh to interchange our thoughts,</p>
+<p>Met face to face, and eye encountering eye. Urv. Our sentiments accord. Pur. The drops that steal</p>
+<p>Fast from ray tremulous fingers may efface</p>
+<p>These characters traced by hor tender hand</p>
+<p>Take you the leaf, and as a sacred trust</p>
+<p>With care preserve it. MU. Phoo ! what matters it now 1</p>
+<p>Since, by the. assenting sentiments of the lady Urvasi, your desire has borne flowers, will it not bear fruit ? Urv. Now, Ckitralekka, whilst I summon courage</p>
+<p>To issuo into view, do you appear,</p>
+<p>And give the monarch notice of my purpose. Chitral. 1 shall obey.</p>
+<p>(Becomes visible.) Hail, to the king Pur. Fair damsel, you are welcome; yet forgive me,</p>
+<p>The less, your lovely friend comes not along</p>
+<p>T he sacred stream s before us show less stately</p>
+<p>U n til they flow in unison. Chitral. R oyal sir,</p>
+<p>T he cloud precedes th e lightning. Pur. W here is U rvasi 1</p>
+<p>You are inseparable. Chitral. She salutes th e king,</p>
+<p>A nd m akes th is her request. Pur. Say, h er com mand. Chitral. Once, by th e enem y of the gods assailed</p>
+<p>A nd captive m ade, your valiant arm redeem ed h e r .'</p>
+<p>A gain in peril, she applies to you,</p>
+<p>A nd claim s your guardian shield against a foe</p>
+<p>M ore form idable still, from Madana *</p>
+<p>YV horn you have arm ed against her. I ur. Y ou tell me, gentle nym ph, your fair friend pines</p>
+<p>W ith am orous p assio n ; b u t you do n o t see</p>
+<p>The ardour th a t consumes this h cart for her.</p>
+<p>Alike our glowing flame : then quickly aid</p>
+<p>O ur union to cement, as close combines</p>
+<p>Iron w ith iro n ,t w hen each fiery bat</p>
+<p>YV ith equal radiance glows. Chitral. Appear, m y frie n d !</p>
+<p>The potent deity w ith like releutlessness</p>
+<p>Afflicts the prince, and now to you I call</p>
+<p>The herald of his sufferings. Urv. Faithless friend,</p>
+<p>T hus to desert m e ! Chitral. I t will soon be seen</p>
+<p>YV liich m erits best the title of d eserter;</p>
+<p>B ut now, be present. Crv. (Appearing.) T rium ph to the king ! Pur. The wish is victory,<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">26</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">27</a></sup></p>
+<p>When from the sovereign of the gods transferred</p>
+<p>By lips celestial to a mortal monarch.</p>
+<p>[Tales her hand and leads her to a seat. Mari. Fair lady, I am the Brahman of the king, and his friend, and so may claim some notice.</p>
+<p>(UrvaH hows to him smiling.)</p>
+<p>Prosperity attend you.</p>
+<p>A M essenger of the Gods in the air. Mess. Ho, ChitralekM !</p>
+<p>Urvasi, repair</p>
+<p>Swift to the palace of the Lord of air;</p>
+<p>There your appointed duties to fulfil,</p>
+<p>And give expression to the wondrous skill</p>
+<p>Of Bharata, your master. +</p>
+<p>To the dome</p>
+<p>Divine, the world’s protecting rulers + come,<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">28</a></sup> 2 2 0</p>
+<p>Eager to view the scene that genius fires,</p>
+<p>That passion animates, and truth inspires. K dm adeva—of the A psarasns. N a n d i, the bull of /Sira f all quadrupeds. H ira n y d k sh a and J lir a n y a k a sip u—of the D aityas. V ip ra ch itti—of the D dnavas. M a h d kd la—of the G anas or S iva ’s attendants. Y fitra —of the children of A n d yu slia , the wife of T w a ih tri. R d h ii— the son of S im h ikd—of evil portents and prodigies. Sam vatsara—of the divisions of time, from the twinkling of an eye to the period of an age. SuparA a— oi birds of prey. Garuda—of the winged race. A ru iia—the brother of G aruda, was made by Indra ruler in the East. Y a .na, the son of A d itya—in the South. The son of K ahyapa, A m b u rd ja—in the West. P in g a la , the son of P u la stya — in the North. Having thus nominated the presiding spirits, various Lokas or districts were created by S w a y a m b h i, as brilliant as the sun or lire, radiant as lightning, or chastely beaming as the moon, of various colours, movable at will, many hundreds of yojanas in extent, the fit abodeB of the pious, exempt from sin and pain. Those Brahmans whose merit shines con­ spicuous are elevated to these regions, those who practise piety and worship devoutly, who are upright and benevolent, free from cupidity and cherishcrs of the poor. Having thus distributed his sons, B ra h m d departed to his own dwelling P ushkara. The deities rambled through the districts, and engaged in the charges respectively assigned them, being all cherished by M ahendra. The gods, with Indra at their head, as placed by SiDayanibhd, discharging their guardian duties obtained fame and heaven, and receiving their Bhare of sacrifices enjoyed prosperity and happiness. Some of the early sections of the KdSi-khaA&amp; a of the S ka n d a -P u rd n a , or from the 0th to the 23d, contain a description of the several Lokas, the cities or spheres of the different divinities, as they are traversed by Siv-jsarm an on his way from earth to the region of S iva.</p>
+<p>He passes in this route the Lokas of the nymphs, of the sun, of In d ra , A yn i, N ir r ila , V aruA a, Vdyu. K u vera , of the Ganas, or attendants of S iv a , of Som a, of the lunar asterisms, of B udha, &amp; ukra, B haum a, G uru, and Si m i, or the planets Mercury, Venus, Mars, Jupiter, and Saturn, of the seven flishin, of D hruva, the Lokas, called M uharloka, Ja n a lo ka , and Tapoloka, and that called Satyaloka, the abode of B ra h m d , and V aikuA t/ia and K a ila sa , or the regions severally of Vt'sAnu and &amp;iva. This disposition of the spheres, how­ ever, has evidently received a peculiar colouring from the Pauririik cosmo graphy, and the aectarial bias of the S ka n d a P urdna</p>
+<p>THE HERO AHP THE NYMEH. Chitral. Hear you, my friend 1 be speedy in your parting. Urv. I cannot speak. Chitral. My friend, great prince, requests</p>
+<p>Permission to depart.</p>
+<p>She owes obedience</p>
+<p>To heaven’s high king, and dreads lest her delay</p>
+<p>Incur his wrath. Pur. Not mine to interrupt</p>
+<p>The tasks your mighty Lord assigns.</p>
+<p>Farewell!</p>
+<p>Do not forget me !</p>
+<p>[UrvaU and Chitralekhd depart. Pur. (To the Vidushaka.) She disappears!</p>
+<p>What else deserves my gaze'? Mdn. Why, perhaps, this. (Looking for the bhurja leaf.) (Apart.) Bless me, I have been so fascinated myself by the smiles of the lady Urvatf, that the leaf with her billet upon it has unconsciously slipped out ot my hands. Pur. You were about to speak. Mdn. Yes, I was going to say, do not lose your fortitude. The nymph is firmly attached to you, and her going hence will not relax the attachment. Pm. Of that I feel assured.</p>
+<p>The sighs that heaved</p>
+<p>Her panting bosom as she hence departed,</p>
+<p>Exhaled her heart, and lodged it in my bosom,</p>
+<p>Free to dispose of it, although her person</p>
+<p>Be forced to wait upon a master's will.* Mdn. (Apart.) I am all in a flutter lest he should ask me for that abominable leaf. p ur. What shall console my eyes !</p>
+<p>Give me the leaf. Mdd. The leaf! dear me, it is not here !</p>
+<p>it was a leaf of heaven, and must have gone after UrvasL</p>
+<p>Pur. Heedless blockhead!​<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">29</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">30</a></sup></p>
+<p>THE HERO AND THE NYMPH. jl/ttw. Let us search for it.</p>
+<p>Here, here !</p>
+<p>[They search for the leaf and retire. Enter in the foreground, A u ^ /n a r i, the Qu e e n , with N ipu n ik a and Attendants. Auk. You saw his Highness, you are sure, Nipuhikd,</p>
+<p>Entering the arbour with Maiiavaka. Nip. Why should your Majesty doubt my report ? Auk. Well, let us seek him then, and unobserved,</p>
+<p>Amidst these shades we may detect the truth.</p>
+<p>But what is yon that meets us like a shred</p>
+<p>Of some rent garment, floating on the wind ? Nip. A bhojpatra leaf •—there seem to be some marks like letters upon i t ; it is caught by your Grace’s anklet.</p>
+<p>(Picks it up.) Will it please you read it 1 Auk. Glance o’er its tenor, and if not unfit</p>
+<p>To meet our ear, peruse what there is written. Nip. It looks like a memorial verse.</p>
+<p>Eh, no ! now it strikes me, they must be lines addressed by Urvasi to the king; this is some carelessness, now, of that blockhead Maiiavaka. Auk. Bead, I shall conceive its purport. Nip. (Reads the lines as above.) Auk. Enough !—proceed ; and with this evidence</p>
+<p>We shall confound our nymph-enamoured swain. They go round the arbour, the K ing and M a Havana advance. MM. E h! is not that the leaf yonder on the mount, just on the edge of the garden ? Pur. Breeze of the south, the friend of love and spring,</p>
+<p>Though from the flower you steal the fragrant down</p>
+<p>To scatter perfume, yet why plunder me</p>
+<p>Of those dear characters, her own fair hand,</p>
+<p>In proof of her affection, traced 1 Thou knowest,</p>
+<p>The lonely lover that in absence pines</p>
+<p>Lives on such fond memorials. M&amp;A. No, I was mistaken ; I was deceived by the tawny hue of the peacock’s tail. Pur. I am every w ay unhappy.</p>
+<p>AusfNARl and her train advance. AvM. Nay. my good lord,</p>
+<p>I pray you be consoled, if, as I deem,</p>
+<p>The loss of this occasion your distress.</p>
+<p>[Offering the leaf. Pur. (.Apart.) T he q u een! {Aloud.) M adam, you are wel­ come. &gt; A uH. You do not think me so. Pur. (To the Vidushaka apart.) What is to be done MM. I don’t know: what excuse can a freebooter offer when he is taken in the fact ? Pur. This is no time to jest. (Aloud.) Be ic e me, in.-u am,</p>
+<p>This leaf was not the object of my search,</p>
+<p>Nor cause of my anxiety. Ausi. Excuse me,</p>
+<p>If I suspect that your denial seeks</p>
+<p>But to conceal the truth. Man. Your grace had better order dinner : that will e m o st effectual rem ed y for h is M ajesty’s bile. A vM. You hear, Nipuhiki, this most sage counsellor j</p>
+<p>And how he would remove his friend’s distress. Man. Why not, madam 1 Is not everybody put into gooi humour by a hearty meal l Pur Peace, blockhead ! you but heighten my offence. AvM. Not yours the offence, my lord : ’tis mine, who tarrj</p>
+<p>Here, where my presence is not wished; tis soon</p>
+<p>Removed. Pur. Yet stay, I own myself to blame,—</p>
+<p>Curb your resentment, that alone convicts me</p>
+<p>When monarchs are incensed it cannot be</p>
+<p>But that their slaves are guilty.</p>
+<p>[}'a s a la f e ' AuH. Think me not</p>
+<p>So light of purpose, as to bo beguiled</p>
+<p>By such assumed respect. You make, my lord,</p>
+<p>An awkward penitent: I cannot trust you. 224</p>
+<p>THE HERO AND THE NYMPH. Nip. Come, madam, come !</p>
+<p>[The queen repels the king, and exit. Man. Her Majesty has gone off in a hurry, like a river in</p>
+<p>(To the king, who has continued the rains.</p>
+<p>You may rise. prostrate.) Pur. I might have spared myself the pains.</p>
+<p>A woman is clear-sighted, and more words</p>
+<p>Touch not her heart.</p>
+<p>Passion must give them credit.</p>
+<p>The lapidary, master of his craft,</p>
+<p>With cold indifference eyes the spurious gem. Man. You care very little about this, I suppose; the eye that is dazzled with light cannot bear the lamp. Pur. Not so. ’Tis true that Urvasi engrosses</p>
+<p>My heart, but Kisintja’s daughter claims</p>
+<p>My deference ; less indeed, that her contempt</p>
+<p>Disdains my protestations, and this scorn</p>
+<p>Will justify requital M ail. Well, let us have done with her Majesty, and think a little of a famished Brahman. It is high time to bathe and eat. Tur. ’Tis past mid-day.</p>
+<p>Exhausted by the heat,</p>
+<p>The peacock plunges in the scanty pool</p>
+<p>That feeds the tall tree’s root : the drowsy bee</p>
+<p>Sleeps in the hollow chamber of the lotus</p>
+<p>Darkened with closing petals : on the brink</p>
+<p>Of the now tepid lake the wild duck lurks</p>
+<p>Amongst the sedgy shade; and even here,</p>
+<p>The parrot from his wiry bower complains,</p>
+<p>And calls for water to allay his thirst.</p>
+<p>[Exeunt.</p>
+<p>END OF THE SECOND ACT.</p>
+<p><em>Scan pages 260–289 of the <a href="https://www.indianculture.gov.in/rare-books/title=Select_Specimens_of_the_Theatre_of_the_Hindus_V.../nid=242219">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p260-1">
+<p>The term used in the text is SthiiA u, a name of Siva, from sthd to stay or be* the existent or eternal. f B h a k ti faith, and yoga the practice of abstract meditation.&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>The ekajmrusJiay the active instrument in creation. [Skt.] The theological or metaphysical portion of the edas. II ix iv a m , which is derived from</p>
+<p>to have power, or as, to pervade : m the latter case the vowel is changed. ^ The exercise of p rd n d yd m a , or breathing through either nostril alter­ nately, and then closing both during the repetition mentally of certain formulae.</p>
+<p>Inferior enjoyment in heaven is not an object of do-ire to the UK lC enthusiastic of the Hindus, as it is but finito, and after its c a tio n the inui • vidual is born again in the world, and exposed to the calamity - o a 1,1,1 existence. The great aim of devotion is union with the supreme and nrnvereal spirit, in which case the soul no more assumes a perishable hiapc. cbaractcr of this benediction corresponds with that- of *.*al ,niu •' an M dlavikdgnim ibray and all three indicate the author's b&lt; longing o modification of the Hindu fuith in which the abstract deism o t .c ci i n a ^ qualified by identifying the supreme, invisible, and inappio iu c spin with a delusive form, which was the person of</p>
+<p>or - 1,' more practical character, therefore, than pure T</p>
+<p>and it is ° lua different from both the metaphysical and theistioal</p>
+<p>H is., ni tact, the doctrine of the £aw a-P urdlias. (See A s. Xes., vol. *vii.) The Brail mana of the south and west arc mostly of this sect ; and whatev er Sait a ra ^ rvi,n in may ha ve taught, it ia that of his descendants the D asnumi-Gosains l"ho sect is probably the oldeBt of all now existing in India.&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>A term by which it is proper to address one of the principal per­ formers. t Kiilidd&amp;a is therefore not the oldest dramatic writer. t The T roiaka, a drama in five, eight, or nine acts, the characters of which are mixed, or heavenly and human. Sec the Introduction, p. xxxi. [Skt.] Mr Lens, in his very excellent edition and version of this play (Berlin, 1833), seems to think the title, V i</p>
+<p>n na, l/rva tu p incessus, would be preferable to that of VikramnrrnH,', as the latter, if not a D wandwa compound, is not capable of satisfactory translation, and if a U icandw a compound, is not conformable to rule : the latter is matter of little moment with the poet* ; and that Vilcram orvaji is the author’s reading, appears from the text. The addition of ndm a, V ikram orvaSi m im a trutakam, makes no difference, as indeed the commentator shows, who entitles his comment, V ikram orvaki-prakdsihx, the explanation of the V ikram a ami l/rrast.</p>
+<p>With regard to the meaning of V ikram a, which is properly&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>heroism/’ it may be observed, that it is often used in a way where “king” or “ hero” alone can be signified by it : thus Vik ram dditya is as often called simply V ikram a as not.</p>
+<p>The traditions relating to him arc termed the V ikram acharitra : the nine gems are said to be ra tn d n i nava Vikram osya. The Word b applied also attributiveJy, as D tpoktanU r iti kky&amp;Lo tdtfdb •djya-vikratnafi : There was a king named Ih /x ik a n U , the V ikra m a of the realm. Here it might be thought equivalent to the Alexander or the Caesar of his age, but it could not be so employed as a synonym of the Hindu Alexander himself, nor could it be so used in the universally-current (in India) title of the play. There cun lx* no doubt,therefore, that byapoclie liccuhc hf.roisiu [Skt.] here put for hero, and the compound is of the Dtcanduxi class, in despite of the grammarians.</p>
+<p>original may be so understood, although it is not quite clear. Prariayishu drikshinyna*ad jadi viisadvastu purusha-bahu manat—krinula I E / X U. manohhir avahitaih' krivitm iinSm Kalidisasya- It i» of except that, in the sense preferred it indicates the fame of the author to be established when this piece was written.&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>K u v e ra , the God of wealth, whose capital A la U is supposed to be situated on mount K v re r a. P u ru ra v a s is a king of high descent, being sprung by his mother ltd from the sun, and his father B u d h a from the moon, being the grandson of the latter and great grandson of the former. His origin is ultimately derived from Bralimit, thus: BRAHMA. Dakslia. A tri Aditi-Kusyapa. Soma. Vivaswat, the sun. Vaivaswatn Budha-111 Pururavas.&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>See the note J: in page 201. X The wife of V ish n u , goddess of prosperity and Ua [Skt.] Hira.Ayapu.ra, is the name in the text. li The golden or snowy peak.</p>
+<p>lust, occurs In the *i A very similar description, but less pieturesqu ^</p>
+<p>utriking by a beginning of S a k u n ta l i, and the truth of it is</p>
+<p>^ mpB.0hSuiara-sikli i, loose translation. Sir William Jones translates . i“</p>
+<p>the chowries on ‘‘thoytosEcdtheirmanos,” whenit meanB“ thei' manes a</p>
+<p>^uiiotit their heads are unagitated,” that is, they point</p>
+<p>the waving—a pndleate much more indicative of a rap</p>
+<p>whj. breeze than the undulation of either. The chuinara m tushy tail of the Tibet cow, fixed on a gold or ornamented shaft, rose from between the curs of the borne like the (.1 umo of the war horse of chivalry; the haulier or banneret, with the device of the chief, rose at the back of the ear: sometimes several little triangular flags were mounted on its sides.&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>Chii .'ila, the son of Vinritd.&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>t -vnMided, to convey more</p>
+<p>The idea in the last four lines is gomewha</p>
+<p>lluul]H.r would at distinctly to European readers what one-fourth oi</p>
+<p>(j(^ orjptJ0u.</p>
+<p>Tinonce convey to thoao acquainted with the subjoi-t 0 original lines are exceedingly sweet and beauti ul.</p>
+<p>P, the&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-2">
+<p>H e is always called a Uitjarahi (lWja</p>
+<p>of kingly sage, classin sation of &gt;&#160;<a class="footnote-backref" href="#fnref:p266-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-3">
+<p>-s lUi re an: thro, "f ler# , ' such an J amaica; the Brahuiamhi, or lirahuiau *•**&lt; that D cva rsh u or divine bh '0. ae N auada. X A W . ana N iirO yaua were two aainU, the sons of they devoted themselves to ageetic exorcises which a »im i-u Indra sent K d m a and V a ta n ia , or love and spring, with the nymphs o£ heaven to inflame the sages with passion, and thus end their penance. N d n h ja n a , observing the gambols of the party, suspected their purpose. He invited them to approach, and treated them with so much civility, that they thought their object was attained. The sage, however, taking up a flowerstalk, placed it on hia thigh, when a beautiful nymph appeared, the superiority of whose charms covered the nymphs of heaven with shame. .'Vdrdyatia then told them to return to Indra, and bear him a proof he needed not the company of beauty, in the present he made him of the new-born nymph, who accompanied the A p ’.ra m s to Sw arga, and was culled Urnt.U from u rn a thigh ( Vein,: n a -P u rd n a .) The Commentator on the drain:; says, Afora and N d rd yu iia were A vatdra*, descents or iucarna tione of A ryuna uud KrinhAa. , viiAlcha. one of the lunur&#160;<a class="footnote-backref" href="#fnref:p266-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>Like llio moon with the two startt o asterisms containing two stars.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>The G arniliarbat ar the male attendants and choristers in the court* ot S ira , In d ra , and K u m ra. t The stare direction here is,</p>
+<p>They shake iiandu:&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>Parasparaui hnataii Bjrfisatafi.”&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>[Exit in his car.&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>Ndrdyaia or V ish n u , according to the commentator.</p>
+<p>END OF THE FIRST ACT.&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>II is aUo iQ ° ther Pfaces called P rati«liiWua, and</p>
+<p>t 8houId confluence 0f the Ynmumland Ganges on theb«</p>
+<p>tb(j anoisnt fity</p>
+<p>, 11 ,,li 1 teai, seem, therefore, bo late as the oompositi.m of</p>
+<p>{!familto,’, still stood opposite to its present site</p>
+<p>[Skt.] " ‘"^‘ X'lges are still to be seen at Jliusi on the left bank 0 O e n ^ H c s o f &lt;ke Jliu d u s.) Allahabad or PrVdg* £ having been the scat of B h a ra d a d ja s hermitage, u n til Akbev made it ono. t The ateieut name of Benares, which is reeogni-aldo in the of Ptolemy.&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>A term of respect. t Stuujida-mdbara tor Sawjita^vydpUra . practice of music, singing and dancing. seat, and is coming h ith e r; I will await him.&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>Frequent occasion will occur to notice the V a iid lika , a sort of poetical warder or hard, who announces fixed periods of the day, as dawn and evening, fee., in measured lines, and occasionally pours forth strains arising fro m any incidental occurrence. He here announces the arrival of the sixth hour or watch of the day, about two or three o’clock, in which alone he says the king cau follow his own inclination. It appears, indeed, that the royal station was by no means a sinecure.</p>
+<p>The A g n i-P u rd n a lays down rules for the apportioning of the regal day ; but the same are more fully detailed in the last story of the D a sa -K u m d ra , upon the authority of Chti fiakt/a, the celebrated minister of C liandragupta, who is always cited as the author of the N iti, or Institutes of Government. From the P a S a -K u m d ra it appears that the day and night was each divided into eight portions, corres­ ponding accordingly to one hour and a half, and they arc thus disposed of • Day—first portion, the king being dressed is to audit his accounts; second, he is to pronounce judgment in suits appealed to him; third, he is to break­ fast; fourth, he is to receive and make presents ; fifth, to discuss political questions with his ministers and councillors ; sixth, he is, as stated in the drama, his own master; seventh, he is to review the troops; eighth, he holds a military council. Night—first portion, the king is to receive the reports of his spies and envoys; second, lie sups or dines; third, ho retires to reBt after the perusal of some sacred work ; the fourth and fifth portions, or three hours, are allowed for sleep ; in the sixth, ho must rise uud pun y himself; in the seventh, ho holds a private consultation with his [Skt.] ™&gt; and furnishes the officers of government with instructions ; ami the Dig is appropriated to the P u ro h ita or priest, the Brahman and religious cere­ monies, after which the business of the day is resumed.</p>
+<p>Th e ant lor o play has conformed to this distribution: bringing Purura the sixth portion of the day. The precise hour depends upon the permit of the yeur, the different portions being reckoned from sunrise. infer that the poet intouds this to be about two v.u ., as at the end ot tno aot he makes the king describe the time as being past noon, v h .1 ie ica is moBt oppressive; the sixth watch accordingly begins in the lama a ou one o’clock.</p>
+<p>VOL.I.&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Min. Why entertain such feelings ? * * * [Skt.]&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>Literally, being desirous of the waters of the mirage. t A bird said to drink no water but rain. t During the hot weather the prevailing breere in Hindustan is from the south. [Skt.] A creeper with white flowers.</p>
+<p>II A kind of jasmine.,&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>V rihaijiati, the planet Jupiter and teacher of the guilts.&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>In a former note on this passage some doubt wa3 expressed as to its purport, the text being read “ Abarrfidam ifdma, siifiha-bandhanim vijjam,” explained by the commentator, “ Ap&amp;rdjitdrii mima sikluibandkanilti vidydm,” the crest-binding science named the invincible. The term apart!jitA occurs in “ [Skt.] a h tn la ld : abantidd numa su ram ah au slrendered by the late M. Chezy, “ Cot amulctte d’unemature toute divine, et celebre sous lo nom do l'invincible (a p a rd d jitd),” and he ha3 proposed to read the similar passage in this place, Simha-bandhana-vidyd, which he translates,&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>un talisman nornmd ap a rd jitd , capable d’enchalner les lions ” Mr. Lenz, following his authority, reads here, Sitndha-bandhani vidyd, “ Leonum domandorum scientia.” I am afraid that both are wrong.</p>
+<p>S ikh d is the explanation given by the commentator. The Priikfi t representative of this is n k d , os it occurs in the Calcutta edition, the dental being substituted for the palatal sibilant, by the rule in Yararuchi’s Grammar Sasholi sail, as ifiw'i for nU d, and h for kh , by the role K ha-tjha Iha-dhn bhdm. h a K ; as tiJiam for aukham : so a little farther on wc have n h d -b h a ra A a ih td a m for H khd-hharaiia bhutam.</p>
+<p>Again, the word could not be S itnfia if it were even intended for the same Sanskrit word signifying a lion. It would be atha, the anuam lra being rejected, and the vowel made long, as in aakka A ha for xdhja-uim ha, according to the rule, Itsimha-jihvayoscha, ex. for A h'had, aiho; jih v d , jih d . Tho only correction needed, therefore, was the elision of the anusuxtra reading, instead of H thhd, ni/td, the PrAkrti form of ■iU/ui, as it occurs in the comment. Taming lions, sb the faculty of a super­ human being, would need neither talisman nor drug, and the binding of the crest or braid of hair in an act of much more mystical importance in Hindu estimation : apparently the power is merely that, of bocomiug invisible.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>Being visible to the audience and invisible to individuals on tho stage is a contrivance familiar to the plays of various people, especially our own, as the Ghost of Uamlct that of Ranquo, Ariel in the Tempest, and Angelo in the Virgin Martyr, who repeatedly enters invisible.</p>
+<p>Iho wardrobe of some of our old Comedians comprised a robe to walk invisible, which Gifford supposes was a dress of light gauzy texture. Something of the kind is used here apparsnily, as the stage directions are “'covered with a veil, and “ throwing aside the veil.”&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>The. Hindu Cupid. t A kind of L.ircli, the leaf of which is used as paper in some parts of Upper India, ns that of the palm is in the Peninsula.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>Another name of A 'dm a or Cupid.&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>! 1,0 art of welding iron was, therefore, known to tko Hindus.&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>That is, the customary wish with which Indra is addressed, when applied by you to a mortal, is in fact a boon to that effect. Tho words are, J a a d u ja a d n m ahdrdo, “ May the great prince conquer.” y Bharata is the supposed inventor of dramatic composition. J The Lolcapdlas, or guardians of the world, are sometimes confounded with the deities presiding over the different cardinal points ; but this is not quito correct, and they are more properly the divinities who were appointed by B ra h m d upon the creation of the world, to act as rulers over the differ­ ent kinds of created things.</p>
+<p>The list occurs in several P u d d a s ; but the following is from the M a h d b h u ra ta , the H a riv a v isa portion. In d ra , sovereign of the tbroo L okas, or earth and the regions above and below. Som a—of sacrifices, ascetic rites, the lunar and solar asterisms, Brahmans, and healing herbs. P a keh a—of the P ra jd p a tis, the patriarchs or first-created and pro genitors of mankind. V a ru n a --of the waters. V a iiv d n a ra—of the P itr it or manes. V d yu- o f the G andharbas, of unembodied element of time « £ * * * * M ahi'ulcea—of the M d trU , of the spirits of ill. of k.ne, of portents and planets, of infirmities and diseases, and of ghosts.</p>
+<p>V a iir o r .a h a - o i the Y a k,h a * , M h h a s a s , G u h ya ka ,, of wealth and of a,I precious gems. S a h a —of the entire serpent race. V d su ki—of the fifdgae or ophite tribes of P dhita. T a k sk a ia , younger brother of l ho A ditya*-- of snakes. P a rja n ya — a t oceans, rivers, clouds, and rains. (H iitraratha- of the G andharloi.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>Rowe is less daring, although in the R iva l «««&gt;» he make* Alexander say something of lhi»kind&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>AUr,. (To S ta tira .) My fluttering heart, tumultuous with itfl hv», would leap into tby bosom.”&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="dramatis-personae-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: DRAMATIS PERSONAE (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+DRAMATIS PERSONAE (2)
+</div>
+</div>
+</a>
+<a href="act-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ACT III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ACT III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

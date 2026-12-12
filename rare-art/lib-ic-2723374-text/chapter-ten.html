@@ -1,0 +1,935 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-2723374-text/chapter-ten.html">
+<link rel="prev" href="chapter-nine.html">
+<link rel="next" href="chapter-twelve.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. Chapter Ten - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-chapter-ten" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A History of Fine Art in India & Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-history-of-fine-art-in-india-ceylon.html" class="md-nav__link">
+<span class="md-ellipsis">
+A HISTORY OF FINE ART IN INDIA & CEYLON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-plates.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF PLATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-its-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. INDIA AND ITS ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter Two
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-three.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter Three
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-four.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter Four
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-five.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter Five
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter Seven
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-eight.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter Eight
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-nine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter Nine
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ten.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. Chapter Ten
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-ten" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 Chapter Ten
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-twelve.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter Twelve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-thirteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter Thirteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-fifteen.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Chapter Fifteen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-ten" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 Chapter Ten
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-chapter-ten">Chapter 10: Chapter Ten<a class="headerlink" href="#chapter-10-chapter-ten" title="Permanent link">&para;</a></h1>
+<h2 id="101-chapter-ten">10.1 Chapter Ten<a class="headerlink" href="#101-chapter-ten" title="Permanent link">&para;</a></h2>
+<p>SO U TH ERN IN D IA</p>
+<p>Part I. ARCHITECTURE h e Dravidian or Southern style of architecture is sharply distinguished from the Northern by the fact that its tower or spire is straight-lined and pyramidal in form, divided into stories by horizontal bands, and surmounted by either a barrel-roof or a dome derived directly from the ancient wooden architecture. The central shrine originally stood alone, but in later times it was enclosed in an immense walled court, usually including numerous subsidiary temples, tanks, and sculptured halls or cloisters. The quadrangle is entered by lofty gateways {gopuram), which in later temples overtop the central shrine, and so spoil the effect of the architectural com­ position. But the great temple of Tanjore, its smaller replica at Gangaikondapuram, and some of the earlier temples at Conjeeveram (Kancht) are designed on correct principles, with the central mass dominating the composition. Sometimes there are several quadrangles, one within the other. The history of the style begins in the seventh century with the Dharmaraja Rathas of Ratha, the earliest of the rock-cut rathas at Mamallapuram , thirty-five miles M am allasouth of Madras, commonly known as the Seven Pagodas, which were ex- puram. cavated in the reigns of the Pallava kings of the South during the seventh century. I give an illustration of the Ganesa Ratha (c. a .d . 6 8 o ) , with a ridge roof (Plate 8i a ). Some of the others are crowned by domes. The next stage in the development of the style is marked by the structural structural temples at Conjeeveram {Katichi), the Pallava capital, which became known temples at only a few years ago, and have been described in detail by Mr. A. Rea. Six temples of the Pallava period exist in or close to the town.^</p>
+<p>Inscrip­ tions prove that the two principal edifices, the Kailasanatha and the Vaikuntha-Perumal, were erected by the sons of King Rajasimha, great-grandson of Narasimha-varman. The Muktesvara temple of about the same date, say A .D . yoo to A .D . 750, with a domical roof, is a typical example.^ Further development was effected under the patronage of the powerful Chola kings, Rajaraja and his son Rajendra (985 to 1035), the builders respectively of the Great Temple at Tanjore and its fellow at Gangaikondapuiam in the Trichinopoly District. At this period the shrine was designed on huge proportions, towering above the subsidiary gateways and pavilions.<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">1</a></sup><sup id="fnref:p219-2"><a class="footnote-ref" href="#fn:p219-2">2</a></sup></p>
+<p>The gigantic South-Indian temples, with vast quadrangular enclosures and gopvratus overtopping the central shrine, extend in date from the six­ temples, teenth centuiy to the present day. Fergusson speaks of upwards of thirty great Dravidian temples, or groups of temples, any one of which must have cost as much to build as an English cathedral—some a great deal more.</p>
+<p>Several such edifices, at Ramesvaram, Tinnevelly, Madura, and other places, are described in his book. The buildings at Madura are of special interest because they can be dated closely, having been erected by Tirumal Naik, a local chieftain, who reigned from 1623 to 1659. Plate 81 c gives a general view of the Madura temple, a typical example. The corridors or cloisters connected with such temples are of wonderfully large dimensions those of</p>
+<p>Ramesvaram, for instance, aggregating nearly 4,000 feet in length and are filled with weird, fantastic sculpture. Perhaps the most marvellous of all</p>
+<p>Dravidian temples is the well-known rock-cut Kailusu temple at Ellora, ex­ cavated from a hill-side by a Rashtrakuta king in the eighth century. In style the Kailasa is a development of the Pallava shrines, but its sculpture is than anything produced in the South. At Badami and Pattadkal in the</p>
+<p>Bijapur District are other shrines of the same type; these are all structural.</p>
+<p>The immense ruins of the city of Vijayanagar, dating from the fifte^th and The Vijayarjagar style, sixteenth Centuries, surrounding Hampi village in the Bellary District,</p>
+<p>Madras, present numerous examples of a special local variety of Dravidian architecture. The royal palaces and apartments here show signs of Islamic influence. The temples are purely southern Indian in style with high gate­ ways and many-pillared pavilions.</p>
+<p>The Style intermediate in both locality and character between the Northern The Deccan or Chalu-</p>
+<p>Southern styles is that which received from Fergusson the inappropriate</p>
+<p>Qhalukyan. It IS true that the Chalukya clan supplied one of the kyan style, leading royal families of the Deccan from the middle of the sixth to the middle of the eighth century, and again from a .d . 973 to the Muhammadan conquest, but the typical examples of the style are the work of Hoysala, not Chalukya kings; and, if a dynastic designation be given, the style should be named</p>
+<p>Hoysala rather than Chalukya. Territorial designations are, however, prefer­ able to dynastic, and if it be practicable to modify fergusson s established nomenclature, the style may be better described either as that of the Deccan, or that of Mysore, in which province the finest specimens occur, at Halebid, the ancient capital, Belur, and many other localities less known to fame.</p>
+<p>This Style, whatever name be bestowed upon it, is characterized by a richly The Belur and other carved base or plinth, supporting the temple, which is polygonal, star-shaped and roofed by a low pyramidal tower, surmounted^ by a vase-hke temples.</p>
+<p>ornament. The temple of Vishnu in the village of Nuggehalli, in the Tiplur</p>
+<p>Taluk, Mysore, as shown in Plate 83, from an unpublished photograph, gives a good notion of this extraordinarily ornate style. The stellate plan appears ^''^!i^23^ arly in the view of the Somnathpur temple (Plate 85 a ). The Belur temple is known to have been erected in a .d . 1 117 by a Hoysala king named Bettiga, converted from Jainism to faith in Vishnu. The more magnificent temples at Halebid, the Hoysalesvara and Kedaresvara, are somewhat later in date, and necessarily must have been under construction for many years. Not long ago the disintegrating action of the roots of a banyan tree unfortunately reduced the Kedaresvara to a heap of ruins.’' Plate 84, showing a small portion of the sculptures on the eastern end of Sculptures the Hoysalesvara temple, will give the reader a faint notion of ‘one of the</p>
+<p>Halebid. most marvellous exhibitions of human labour to be found even in the patient East’. The architectural framework, it will be observed, is used mainly as a background for the display of an infinity of superb decoration, which leaves no space uncovered and gives the eye no rest. ‘ T h e building’ , Fergusson w rites, ‘stands on a terrace ranging from 5 to 6 feet in height, and paved with large slabs. O n this stands a frieze of elephants, follow ing all the sinuosities o f the plan and extending to some 7 1 0 feet in length, and containing not less than tw o thousand elephants, m ost o f them w ith riders and trappings, sculp­ tured as only an Oriental can represent the wisest o f brutes. A b o ve these is a frieze of sardulas, or conventional lions— the em blem s of the H oysala Ballalas who built the tem ple.’^ T h e n com es a scroll o f infinite beauty and variety o f d esign ; over this a frieze of horsem en and another scro ll; over w hich is a bas-relief o f scenes from the Ramayana, representing the conquest of Ceylon and all the varied incidents o f that epic. T h is, like the other, is about 700 feet long. (T h e frieze of the Parthenon is less than 5 5 0 feet.) T h e n some celestial beasts and celestial birds, and all along the east front a frieze of groups from hum an life, and then a cornice, w ith a rail, divided into panels, each con­ taining two figures. O ver this are window s o f pierced slabs, like those o f B elur, though not so rich or varied .’ I ’he Hoysalesvara and several other buildings of its class are twin temples consisting of two distinct shrines set side by side and joined together. The beautiful building at Somnathpur is a triple temple. A special feature of interest in these Mysore temples is the record of the names of the Kanarese artists, who executed individual statues.</p>
+<p>At Belur there are twelve such signatures, and at the Hoysalesvara fourteen, all different. Eight signatures on the Somnathpur temple have been noted, among them that of Mallitanirnay who executed forty images.3 Certain temples near the Tungabhadra river situated in the western part The Ballari of the Beliary District, Madras, wedged in between Mysore territory on the temples.<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">3</a></sup><sup id="fnref:p221-2"><a class="footnote-ref" href="#fn:p221-2">4</a></sup><sup id="fnref:p221-3"><a class="footnote-ref" href="#fn:p221-3">5</a></sup> south and the Nizam’s Dominions on the north, form the subject of an ex­ cellent monograph by Mr. Rea, entitled Chalukyan Architecture. The title is so far justified that the buildings were erected to the order of Chalukya kings in the twelfth century. But the style is a modification of the Dravidian or Southern, not of the Deccan or Mysore style called Chalukyan by Mr. Fergusson. The plans are rectangular, not star-shaped, and the towers are distinctly Dravidian in design. The buildings, as Mr. Rea correctly obseiwes, ‘exhibit a preponderance of Dravidian forms. They might best be described as an embodiment of Chalukyan details engrafted on a Dravidian building.’ Although the statues, individually regarded, are not of high merit, and present much of the grotesqueness of commonplace Hindu sculpture, the ornament, considered as a whole, is superb. It is impossible, we are assured, to describe the exquisite finish of the greenstone or hornblende pillars, or to exaggerate the marvellous intricacy and artistic finish of the decoration in even the minutest details. The ornament is generally completely undercut, and is sometimes attached to the solid masonry by the most slender of stalks, pro­ ducing the effect of an incrustation of foliage on the wall. Both the intricate geometrical patterns of the ceilings and the foliated work covering every other part of the building exhibit the greatest possible exuberance of varied forms boldly designed and executed with consummate mastery of technical details. No chased work in gold or silver could possibly be finer, and the patterns to this day are copied by goldsmiths, who take casts and moulds from them, although unable to reproduce the sharpness and finish of the originals. Opinions may differ as to the propriety of employing such jewellers work A ceiling. as architectural decoration, but concerning the beauty of the rpult and the high standard of executive skill no two opinions are possible. The annexed plan of a ceiling in the Suryanarayanaswami temple at Magala may suffice to give some notion of the exquisite carving characteristic of the Bellary variety of the Dravidian style, as favoured by Chalukya Kings.</p>
+<p>Part II.</p>
+<p>S C U L P T U R E A N D B R O N Z E S The arts of sculpture and decorative carving in stone continued to be Character of Southern pj-actiscd in India to the south of the Narbada under the patronage of many throughout the medieval period, and even to this day are cultivated sculpture, with considerable success whenever encouragement on an adequate scale is offered. But, excepting certain Chola statuary of the eleventh century, which is pre-eminently excellent, the Southern figure sculpture does not often attain high quality. In quantity it is enormous, the gigantic temples and halls characteristic of the Dravidian kingdoms being commonly overloaded with sculptured ornament on every member. Mythological subjects from the Puranas and Tantras are the favourites, and the tendency is to treat the con­ ceptions of a luxuriant mythology' with exuberant fancy. The result too often<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">6</a></sup> Tem ple of Subrahm anya, Tanjore p i' / Ij Hoysalcsvara I ’cmple, Halehici; sculptures f)n cast end 5!L^imerely grotesque, and very few of the individual images can claim to be beautiful. The sculpture of the South is really the successor of the medieval art of the North. The figure-sculpture is purely iconographical, and executed exactly according to the literary'' canon. The purely decorative designs carved on the twelfth-century Chalukya and Hoysala temples and elsewhere are unsurpassed, but the statuary of the same buildings is too often conventional and rarely of much merit. During the seventh century the kings of the Pallava dynasty of Kanchi T h e Pallava (Conjeeveram) succeeded in making themselves the dominant power in dynasty. Southern India, overshadowing the ancient Chola, Chera, and Pandya dynasties of the Tamil region, and, for a time, obscuring the glory of the powerful Chalukya sovereigns of the Deccan. The Pallava king named Mahendra-varman I (c. a .d . 600-25), ^ builder, is responsible for many rock-cut temples in the North Arcot, South Arcot, Chingleput, and Trichinopoly Districts. The earliest rathas, or monolithic shrines, at Mamallapuram, or the Seven Pagodas, also probably should be ascribed to his reign. His son, Narasimha-varman I, surnamed Mahamalla, the most mighty prince of his line, gave his name to Mamallapuram, and constructed or rather caused to be excavated, some of the rathas at that place. The family taste for architec­ ture survived in the descendants of Narasimha-varman, the so-called ‘Shore Temple’ at Mamallapuram and the early structural temples at Kanchi being ascribed partly to his great-grandson, Rajasimha, and partly to Rajasimha’s sons. The most notable remains of Pallava art are those dating from the seventh Remains at and eighth centuries at Mamallapuram, which include, besides the well-known rathaSy numerous less familar monuments, comprising temples, statues in the round, and gigantic sculptures in relief carved on the face of the rocks. Among the sculptures in the round mention may be made of a lion, seven feet in length, which is said to be well-proportioned and of a noble appearance. Several authors concur in the opinion that the most artistic of the reliefs is Durga and the great composition depicting the victory of the Good, represented by the M ahishagoddess Durga mounted on a lion, over evil personified in the buffalo-headed demon, Mahishasura (Plate 87).</p>
+<p>The scene undoubtedly is full of life and movement, and the goddess is a dignified figure. The great bas-relief at Mamallapuram covers a sheet of rock 96 feet in T h e Great length and 43 feet in breadth. Around a central figure, now missing, all Bas-Relief, creation, heavenly and earthly are gathered in worship. Before the great deity even the animals do penance, while seers and lesser gods and the spirits of the air unite in adoration. This gigantic sculpture was erroneously identified as representing Arjuna’s Penance, after the story in the Mahabharata. Another and smaller relief of Pallava age at Trichinopoly (Plate 89 a ) seems to be of earlier date and is in a better style of art. This group, consisting of p^iy five large figures, in addition to the crouching dwarf on whose hand me central deity, apparently a form of Siva, rests his right foot, is symmetrically composed, due prominence being given to the god, who stands in a natural and easy attitude. He has four arms, but only two are prominent, and all the other figures are quite free from monstrosity. The kneeling worshippers are excellently modelled and pleasing in appearance. The style, in fact, is much more akin to that of Northern India, and especially to the work at Badami, than to the sculpture commonly seen in the South. Two spirited bas-relief sculptures from Mysore territory, now in the T h eB egur Bangalore Museum, although too crude to rank as fine art, perhaps deserve ' passing mention. The first, on the Bagur stone, dating from about a.d. 934-8, gives a vivid picture of a battle between the force commanded by a chief mounted on an elephant and another led by a rival on horseback. The second, on the Atakur stone dated a.d. 949-50, commemorating a set fight between a mighty hound and a great boar in which both combatants were killed, represents an incident in the struggle, the hound having his teeth fixed in the boar’s snout.^ The design is better than the execution. The Cholos, who succeeded the Pallavas as the paramount power in the T h e Chola dynasty, South, may be said to have filled the principal places in the Tamil countries with their edifices, religious and secular, all richly sculptured. Rajaraja the Great (985-1018), the most famous king of a capable dynasty, extended his power over nearly the whole of the Madras Presidency, Ceylon, and a large part of Mysore, while his navy ranged as far as the Laccadive and Maidive islands. A king so powerful and wealthy naturally spent freely on building, and the world owes to him the temple at Tanjore, his capital, the best designed of all the great South Indian temples. His son and successor, Rajendra-Choladeva I, surnamed Gangaikonda Gangai- C^holr continued and extended Rajaraja’s victories by sea and land. In pur^. i^cmory of the subjugation of the Ganga territory in Mysore, or, as others say, to commemorate his march northwards as far as the Ganges, Rajendra built a new' capital, Gangaikonda-Cholapuram, in the Trichinopoly District, and constructed there an enormous artificial lake with an embanWent sixteen miles long. The principal temple, designed on the noble model of the Tanjore temple, enshrined a huge monolithic lingam, thirty feet high, and the precincts of the city included a palace and many other notable buildings, now either vanished or in complete ruin. The sculptures in panels on the walls of the great temple are remarkable for their elegance and beauty (Plates 89 B and 90). The excessively exuberant, and yet fascinating, massed architectural sculp-<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">7</a></sup> B racket statu ette; K a rv a ti 'I ’cm p le of the Mysore temples built by the Hoysala kings in the twelfth century Twelfthhas been already illustrated sufficiently. The artists who designed such enormous sheets of rich sculpture aimed at producing an imposing effect by</p>
+<p>Mysore the splendour of a mass of carvings of the highest complexity, rather than by temples, inviting attention to individual figures. Nevertheless, the individual figures will bear examination in detail, the elephants especially being exquisitely true to nature. As already observed many of the larger statues of the Mysore temples are signed by the artists. The approximately contemporary temples erected in the Bellary District, Chalukyan Madras, under the patronage of the Chalukyan kings are remarkable for the unequalled richness and delicacy of their deeply undercut decorative carving. District. The figure sculpture is far inferior, and, notwithstanding the perfection of its mechanical execution, is generally conventional in design and semi-barbarous in style. In the year 1336 two Hindu brothers established a principality with its The kingcapital at Vijayanagar on the Tungabhadra river, which rapidly developed into an empire comprising all Southern India beyond the Kistna. I he st^e n^gar. attained the height of its prosperity early in the sixteenth century during the reign of Krishna Deva Raya, the contemporaiy of Henry VIII of England, who stoutly maintained the Hindu cause against the Muslim Sultans of the Deccan until 1565, when he was utterly defeated by the combined forces of the Muhammadan princes, and his capital taken. I he victors devoted their energies for five months to the deliberate destruction of the city, heaping up bonfires round the principal monuments, and hacking and mutilating the graven images. They succeeded in converting one of the richest and niost splendid capitals of Asia into the abode of wild beasts, which has remained desolate to this day,save for the huts of a tiny hamlet nestling amidst the ruins. The actual site of the city covers an area of nine square miles, but the Site of the fortifications and outposts include a space far larger. In the days of its great- ''' yness the capital was filled with magnificent granite edifices erected by forced labour, and adorned in the most lavish manner with every form of decoration agreeable to the taste of a semi-barbaric court. The extant detailed accounts of the glories of Vijayanagar in the sixteenth century recall the familar stories of the Aztec capital as it was seen by its Spanish conquerois, the administration of both courts combining unbridled luxury with ferocious entity. The semi-barbarism of the court is reflected in the forms of art. The giant Style of art. monolithic Man-lion {Narasimha) statue, 22 feet high, and the huge Monkeygod Hanuman, although wrought with exquisite finish, are hideous inartistic monsters; and the sculpture generally, however perfect in mechanical execu­ tion, is lacking in beauty and refinement.</p>
+<p>Bas-reliefs In the palace enclosure the most striking building is the temple known of Hazara Hazara Ramaswami, ‘the Thousand Lord Ramas’, used by the old kings as RamaswamL their Chapel Royal. The walls of the courtyard of this edifice are co verM ^ with bas-reliefs depicting scenes from the Ramayana, described by Mr. Rea as being ‘beautifully executed and carved with great life and spirit’. The specimens illustrated in Plate 91 will show how far such praise is justified.^</p>
+<p>Scroll, Hariharesvara temple, Bellary District.</p>
+<p>Makar a tor ana (arch), Malikarjuna temple, Kuruvatti.</p>
+<p>of the most notable of the ruins is the temple of Vishnu under the Sculptures .wanh rnmlte</p>
+<p>Vitthalaswami, begun early in the sixteenth century, and still un- '^^nTthroL^ finished when the city fell in 1 565, never to rise again. I ’he great hall in front of the shrine</p>
+<p>‘rests on a richly sculptured basem ent, and its roof is supported b y hu ge m asses o f granite, 1 5 feet high, each consisting o f a central pillar surrounded b y detached shafts,<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">8</a></sup></p>
+<p>. y ; l l f i PLATE 8 8 . Rock-sculpture (‘Arjuna’s Penance’), Mainallapuratn mounted on demons, and other ornament, all cut from a single block of stone. These are surmounted by an elaborate and equally massive cornice; and the whole is carved with a boldness and expression of power nowhere surpassed in the buildings of its class, showing the extreme limit in florid magnificence to which the style advanced. This beautiful building has been grievously injured by the destroyers of the city.</p>
+<p>Several of the carved pillars have been attacked with such fury that they are hardly more than shapeless blocks of stone, and a large portion of the centre has been destroyed utterly.’ {Imp.</p>
+<p>The sculptures on the walls of the throne are also commended, but no illustrations of the works referred to have been</p>
+<p>The best examples of the Vijayanagar Sculptures style are to be found, perhaps, not at the</p>
+<p>Tarpatri capital, but at Tadpatri (Tarpatri), Anantapur District, Madras, in gateways erected</p>
+<p>&lt;^uring the sixteenth century by a prince subordinate to the kings of Vijayanagar.</p>
+<p>Fergusson, who devoted two full-page plates to the illustration of the Tadpatri greenstone sculptures, judged them to be</p>
+<p>‘on the whole, perhaps, in better taste than</p>
+<p>The Margasahayar temple at Virinchi- T«/z, or</p>
+<p>North Arcot District, 7| miles Fa/?, or rampant lion,</p>
+<p>Fernale figure at '""at^Schfpuram.^’</p>
+<p>^he west of Vellore, is believed to have v'nnchibeen erected late in the fifteenth century, puram.</p>
+<p>persistence of a very ancient motive, common in Gandhara and Mathura art (see illustration p. 137). This late southern example preserves all the essentials of the design—the female figure, the crossed legs, the raised right arm, and the left arm twined round the stem.</p>
+<p>The palace of the Udaiyarpalaiyam zamindar in the Trichinopoly District Sculptures at Udaiyar- contains some good figure and decorative sculpture associated with Indopalaiyam. Muhammadan architecture, and evidently not older than the seventeenth century. It is executed in a rather soft stone. My attention was drawn to the sculptures by the remarks of Mr. J. P. Bedford, I.C.S., who made a com­ munication to the Archaeological Survey and wrote:<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">9</a></sup><sup id="fnref:p236-2"><a class="footnote-ref" href="#fn:p236-2">10</a></sup><sup id="fnref:p236-3"><a class="footnote-ref" href="#fn:p236-3">11</a></sup></p>
+<p>w — 2^t<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">12</a></sup></p>
+<p>power of expressing vigorous movement, and, in my judgement, is too harsh. Such figures appear to be unknown elsewhere, and it is not apparent how they became so much favoured in the Tamil country. Fergusson prob­ ably was right in his suggestion that the rampant horses, yalisy and heavy cornices with double curvature, characteristic of the Dravidian temples in the South, were derived from primitive terra-cotta forms.^ The Southern sculpture, remarkable, as already observed, for its enormous Character quantity, fantastic character, often degenerating into the grotesque, and marvellous elaboration, rarely, if ever, exhibits the higher qualities of art. The sculpture, sculptures being designed to be viewed in the mass, not as individual works, reproductions of a few separate figures cannot do full justice either to the sculptors’ intention or to the general effect.</p>
+<p>But, subject to that caution, a few specimens may be cited to give some idea of the style. The best of this class of work dates from the seventeenth century, while the most recent is the worst; indeed, modern figure sculpture, as a rule, hardly deserves to be called the work of artists. Examples of seventeenth- and eighteenth-century sculpture might be multi- Examples, plied indefinitely. Selected specimens from buildings in the Madura District will suffice as typical illustrations (Plate 93). One of the best images among the crowd at Tirumal Naik’s choultry (1623-65) is that of Siva in an unusual attitude as a supplicant to some other deity. The effigy of the woman holding a doll-like baby, from the Great Temple at Madura, is welcome as introducing a rare touch of human sentiment, but is far inferior to the treatment of a similar subject at Puri {antCy Plate 77 a). The blotchy appearance of the photograph is due to the whitewash or paint with which the statue has been smeared. The sculptures from the Ramesvaram temple are somewhat later, dating from the close of the seventeenth or the beginning of the eighteenth century. The image of the female carrying a male deity on her back is characteristically grotesque. It too has been smudged with paint or white­ wash. The modelling of the woman is not destitute of merit. The capabilities of modern sculptors in the South are best proved by the Modern decorations of the new palace in the town of Mysore, executed to the order sculpture, of H.H. the Maharaja and described and illustrated by Mr. A. Rea. Skill is not confined to the members of any one caste, and the Maharaja has been willing to employ capable men from any district. The material used is some­ times soapstone and sometimes stone of considerable hardness. The soap­ stone is employed in fairly large masses, a clever figure of Vishnu, for instance, being two feet in height. The drapery of that figure looks as if it had been imitated from photographs of Gandhara work. I ’he style throughout is frankly eclectic and imitative, and it is obvious that the artists have studied models of various periods and schools. One decorative motive is admittedly<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">13</a></sup></p>
+<p>borrowed from a picture by Ravi Varma, and the more direct influence of modern European art can be clearly traced. A relief representing the marriage of Rukmini looks as if it had been suggested by study of photographs of the</p>
+<p>Borobudur bas-reliefs. Some of the female figures are very pretty. Artisti­ cally, the best things are certain decorative soapstone panels wrought with floral and other designs, thoroughly Indian in character and of first-rate quality.* iMany images cast in copper by the cire perdue process exist and also a few South Indian brass and castings in brass. In modern times casting in brass has been carried on copper in Mysore and Western India, and not in the South. The better castings seem to range in date from the twelfth to the castings, eighteenth century. The modern work is usually on a small scale and of very poor craftsmanship.</p>
+<p>Exceptional interest attaches to the brass images reproduced in Plate 94, Vijayanagar brass which are certified by inscriptions on the shoulders to be portraits, apparently portrait contemporary, of Krishna Raya, the famous king of Vijayanagar in the early sixteenth century, and two of his queens. They stand inside a s a ues.</p>
+<p>temple on the sacred hill of Tirumalai or Upper Tirupati, and were photo­ graphed by a high-caste Hindu, no European or Musalman being permitted to enter any temple on the hill. The town of Tirupati is famous for the skill of its workers in brass.* The images, although formal in design, are defective in expression.</p>
+<p>Numerous figures of Siva Nataraja exist, some of which have been</p>
+<p>Siva Nataraja. illustrated ill the works of Dr. Coomaraswamy and Mr. Ilavell. The figure lent by Lord Ampthill to the Indian Museum, South Kensington, which was shown at the India Section of the Festival of Empire in 1911, is perhaps the finest of all (Plate 106). The explanation of the symbolism of these repre­ sentations of the dancing god will be reserved until the Ceylonese examples urc ciiscusscd*</p>
+<p>The best of these images, such as the Nataraja, described above, are The date of .Southern directly comparable with Pallava and Chola sculpture, and are probably pre- Indian deyenth century. It is very difficult to date the later works. As a whole, the castings is very much reduced. The jewellery and costume is castings.</p>
+<p>also over-emphasized, the waist-cloths of the goddesses being shown round the legs and not merely indicated by tooling on the legs. Many of the large, early figures are fitted with rings at the base for transport in processions.<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">14</a></sup> A &gt;. -A W -«isTV^*U-Ig- *i^. Southern Gopuram . (Jreat Temple, M adura. 17th century<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">15</a></sup> The later figures, for the most part on a small scale and much tooled, are probably to be associated with Tanjore. The image of Parvatiy now in the Boston Museum (Plate 95 a ), is not very dissimilar in style from the Polonnaruwa bronzes, and may, perhaps, date from about the same period, the twelfth century. It is well modelled ; the hands are specially good.</p>
+<p>Chapter Eleven</p>
+<p>CEYI.O N AND JAVA</p>
+<p>Part I.</p>
+<p>S IN G H A I.E S E A R C H IT E C T U R E A N D S C U L P T U R E T h e two t I AHE principal architectural remains in Ceylon are found at the two most notable of the ancient capitals, namely, Anuradhapura and Poloncapitals. A naruwa, both situated in the North Central Province. The former city, a royal residence for more than a thousand years, was superseded in the eighth century by Polonnaruwa, the glory of which lasted, with interruptions, until the early years of the thirteenth century. I'he antiquities, therefore, belong to two widely separated series. Those at Anuradhapura go back to the time of Asoka, but mostly date from the earliest centuries of the Christian era; whereas the most important buildings at Polonnaruwa were constructed during the second half of the twelfth century ( a .d . 1153-97) in the reigns of Parakrama Bahu the Great and Kirti Nissanka Malla.^ Anuradhapura, when in its prime, was a city of colossal proportions, ‘une Amiradhapura. veritable Rome bouddhique’, at least 8 miles in diameter, and crowded with magnificent buildings. After the removal of the court everything went to ruin, but many edifices were repaired and restored by Parakrama Bahu, to whose energy the splendours of Polonnaruwa also are largely due. After his death the ancient capital again became desolate, and remained buried in dense forest until recent times. During the last forty years the ruins have been systematically and efficiently explored, with the result that the principal remains have been exposed, mapped, and more or less completely described. The most conspicuous structures are the great Buddhist dagabas {stupas), Dagabas. far exceeding in dimensions anything of the kind now standing in India. That commonly called the Jetawanarama, still 251 feet high, stands on a stone plat­ form nearly 8 acres in extent, while the space included within the walled enclosure measures nearly 14 acres. The Abhayagiri dagabas, almost equal in mass, is said to have been originally erected in the first century b .c . The earliest, the Thuparama, built in the days of Asoka, has been covered up in recent times, like most of the others, by later additions.^<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">16</a></sup></p>
+<p>e dagabas, huge masses of masonry, wonderful as stupendous menu- Other sacred ments of laborious engineering, are not in themselves interesting as examples buildings, of architectural art. The work of the artist must be sought in the numerous and splendid associated buildings. The stone railing never attained in Ceylon the development which in India made it the vehicle for much of the highest art of the country. The only considerable example in the island, situated at Anuradhapura, and discovered and rebuilt by Mr. Bell, was a well-designed structure of uncertain date, perfectly plain, as at Sanchi, except for sculptured guard-posts at the entrance. It surrounded a rectangular pillared hall, not a dagaba (Plate 96 a ) .* The monasteries and temples connected with the dagabas included every variety of edifice needful for the accommodation of thousands of monks and for the ritual of a highly ceremonial religion. Mr. Bell’s description of the Vijayarama at Anuradhapura, erected in or Atypical about the eighth century for the use of a community of Tantric Mahayanist monastery. Buddhists, will serve to give a notion of the form and extent of an early monastic establishment of the more important kind in Ceylon. ‘ H ere existed ’ , he w rites, ‘a typ ical sangharama, or B u d d h ist establishm ent, perfect in itself, w ith its shrines and m eetin g-h ail, its p riestly residences, b ath -h ou se, store­ room s, p o n d s, &amp; c. B ro a d ly, the m onastery consisted o f a raised q uadrangle, 28 8 feet north and south b y 26 8 feet east and w est, w alled , w ith entrances at the cardinal points, enclosing a dagaba and three vihares [tem ples], and h avin g an open hall attached to the north. O utside this temenos w as first a w alk , then tw elve annexes, even ly gro u p ed , surrounded b y a m oat, w ith the ch ief pansala [m on ks’ residences], a b ath in g-h o u se, and a few other buildin gs on the south and w e st; the w hole co verin g an area o f i2|- acres, bou nded b y a q u ad rangu lar w all o f stone, 20 0 yard s b y 30 0 ya rd s, traces o f w h ich m ay still be seen. F ro m the lodge (mura-ge) a broad street led straight to the inner q u ad ran gle.’ - It would be difficult to point out the ruins of an Indian monastery equally extensive. The unlimited field for the exercise of the painter’s and sculptor’s arts presented by such a mass of buildings was sedulously cultivated. The Buddhist temples in Ceylon, differing widely from Indian models, Temples, ordinarily were rectangular buildings of either brick or stone, approached through a vestibule, and sometimes with only a single entrance, but often with four entrances facing the cardinal points. They were frequently arranged quincunx fashion in groups of five, four small shrines being placed symmetri­ cally round a larger central one. Shrines of the Hindu gods find honoured places among the Buddhist buildings, Vishnu, for instance, being regarded as the protector of Ceylon, and worshipped in subordination to Buddha. Hindu temples intended for<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">17</a></sup> Brahmanical worship, as practised by the Tamil invaders, also exist. One illustration of such a temple at Polonnaruwa, dedicated to Siva, and dating probably from the eleventh or twelfth century, may be given to show how far the Ceylonese Hindu buildings resemble the South Indian Chola types.* The Tivanka Vihare at Polonnaruwa, built by Parakrama Bahu, and generally miscalled the Thuparama, has a high pyramidal roof in Dravidian style, and, generally speaking, the Polonnaruwa buildings have a distinctly Dravidian character, but the huge Dravidian gateways (gopuram) are unknown in Ceylon. The basements are sometimes adorned with relief figures in stucco of some Stucco reliefs, merit (Plate 96 c). Circular temples or shrines, of which three notable examples are known, Circular most original and peculiar of Ceylonese buildings. That at Polon­ shrines, naruwa, erected by King Nissanka Malla at the close of the twelfth centur}', is considered by Mr. Bell to be ‘the most beautiful specimen of Buddhistic stone architecture existing in Ceylon’. He declares that ‘no photographs or drawings can adequately reproduce, nor can words but faintly outline, the inexpressible charm’ of the inner platform. The structure, about 80 feet in diameter, is circular, standing on a terrace, also circular, and 125 yards in diameter. It was intended for the reception of the tooth-relic. The centre was occupied by a small dagaba surrounded by sixteen statues, and two concentric circles of granite columns, twenty and sixteen in number respectively. The entrance was through a portico on the north-east. The elaborate decoration was lavished chiefly on the stylobate of the inner platform and on the staircase. A portion of the exterior is shown in Plate 97 a , and the western stairs in Plate 97 B.2 A second and earlier building of the same class has been discovered at a The Medinginya place Called Medirigiriya in the Tamankaduwa District, North Central examp e. P j-g,ym gg^ hidden in the heart of the forest, six miles from the nearest village. It stands on the highest point of a mass of rock, and like its fellow at Polon­ naruwa is surrounded by a slab wall, carved with surface ornament. There are ‘three concentric rows of graceful columns (sixty-eight in all) of the type seen at Thuparama and Lankarama, Anuradhapura. The inner and second rowfsj of pillars bear single lions and pilasters on their capitals, the outermost [bears] posturing ganas (dwarfs). In height this row of columns is but 9 ft. 9 in,, while the two inner rows<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">18</a></sup><sup id="fnref:p250-2"><a class="footnote-ref" href="#fn:p250-2">19</a></sup></p>
+<p>^^6 ft in</p>
+<p>16 ft. A ll are octagonal, and all are unbroken, save fo u r; b u t several have lost iH eir spreading capitals. W ith in the circle o f pillars, seated on an asanaya, is a Buddha in sto n e; probably one o f four cardinally placed, w ith their backs to a sm all central dagaha. T h e design on the stone slab wall encircling the dagaha and colum ns is the “ Buddhist railing pattern, in this differing from the flow ered ornam entation o f the Polonnaruw a *‘ Wala~da-ge'' An inscribed pillar close by w'as erected in the third year of King Kasyapa V (929-39), which may be taken as the date of the building.* Plate 97 c shows the best-preserved part of the enclosure. The third example, discovered in 1894, to the north of the great Toluvila The monastery at Anuradhapura, is of small size, with an enclosure 37 feet in Toluvila diameter, surrounding a miniature dagaba with a diameter of only 8 feet, and two concentric rings of slender columns.^ Such concentric circles of detached, slender, monolithic columns are a Circles of characteristic feature of Ceylonese architecture. They occur, in addition to columns, the examples already cited, at the Thuparama and Lankarama dagabas of Anuradhapura, as well as at the Ambusthala dagaba of Mihintale, distant eight miles from the early capital. Their purpose has been much discussed. Mr. Smither has demonstrated that those at the Thuparama could not have carried a roof of any kind.^ It is possible that in some cases they may have been used to support sacred Buddhist symbols, but ordinarily, as Mr. Parker argues, those round the large buildings appear to have been intended primarily as a barrier against evil spirits, and secondarily to support festoons of lamps suspended on great occasions. At the wata-da-ge shrines, according to Mr. Bell, the pillars were intended to ‘hold up a roof to shelter the small stupa and worshippers at the shrine’.^ The forms of shaft and capital, differ- shafts and ing widely from Indian types, are illustrated on a larger scale on Plate 9 8 . capitals of But it is impossible to go into detail here, or to discuss the age and evolution columns, of the various types. Mr. Parker supposes the Thuparama columns to date from the period between 100 B .c . and a .d . i o o J This necessarily slight notice of architecture in Ceylon may be concluded Sat M a M by mention of a unique building at Polonnaniwa known as the Sat Mahal Prasadaya. Prasadaya, a seven-storied square brick tower, built in diminishing stages, and rising from a low basement, which measures 39 feet 2 inches each way at ground level. The brickwork was covered with fine lime plaster, probably<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">20</a></sup><sup id="fnref:p255-2"><a class="footnote-ref" href="#fn:p255-2">21</a></sup><sup id="fnref:p255-3"><a class="footnote-ref" href="#fn:p255-3">22</a></sup><sup id="fnref:p255-4"><a class="footnote-ref" href="#fn:p255-4">23</a></sup> once coloured, and twenty niches contained as many stucco statues, eleven of which still exist. The edifice was erected by order of King Nissanka Malla a little before a .d . 1 2 0 0 , in imitation of Cambodian models, and probably for the use of the Cambodian mercenaries then in the service of the Ceylonese monarch.*</p>
+<p>Ceylon is rich in sculpture of many kinds, beginning probably from the Ceylonese a^ndanT centuries of the era. Fergusson’s belief that the ‘almost total absence ■ of sculpture’ was one of the most striking peculiarities of Ceylonese art has been disproved abundantly by the fruitful researches of the Archaeological Department. But it is extremely difficult to affix dates, even approximate, to the numerous specimens of the Ceylonese sculptors’ skill. Dated dedicatory inscriptions, so common in India, are rare in the island, and the principal monuments have been subject to such extensive alterations at various times that it is almost impossible to distinguish the sculptures of different periods. It is possible that when systematic study shall be applied to the local styles of art closer discrimination will be feasible, but in the present state of knowledge anything like accurate chronological classification of the sculptures of Ceylon is unattainable. The brief discussion of the subject which limits of space permit will be arranged under two headings, Early and Medieval; the former comprising everything up to about a .d . 7 0 0 , and the latter everything later. Ceylon has not produced any noticeable modern sculpture. Mr. Hocart, the present Commissioner, is engaged upon an analysis of the sculptures which bids fair to solve these problems. An epigraphist has also recently been appointed. The general impression on my mind is that, with the exception of some of Inferior in colossal statiies, the bronzes, which are very good, but may have been quality to " '"*■ cast in India, and a few other works, the production of the island sculptors is by no means equal to that of the best artists on the mainland. The style is Indian, with a difference. We must remember that many of the Ceylonese images were originally plastered and coloured, and that the rough, weather­ worn blocks now visible do not produce the effect designed by the artists. The highly decorated stelae at the entrances to chapels connected with the Stelae. great dogmas are characteristic of Ceylonese art. The examples chosen from the Abhayagiri dagaba at Anuradhapura may be assigned with considerable probability to the time of Iving Gajabahu I, in the second century of the Christian era, but it is possible that they may be later, or even earlier. I ’he floral patterns differ widely from those u.scd in the medieval stelae of Polonnaruwa. The devices springing from vases (Plate 99 c) recall many examples of the same motive in Alexandrian and Indian art. The human figures in panels have a general resemblance to those at Sanchi,<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">24</a></sup></p>
+<p>are more advanced in style.* The dwarf in the Atlas pose may be noticed in Plate 100, Fig. A. The seven-headed Naga or cobra shown in Fig. B is a good example of an art form extremely common in Ceylon, and usually well sculptured; the number of heads varies, nine being the maximum. Doorkeepers intended to ward off the attacks of evil spirits were deemed essential for most Ceylonese buildings. This Naga at Ruwanveli (Plate 100, Fig. B) is a good example.^ Ugly dwarfs were regarded as very effective janitors. The specimens from the Ruwanveli and Jetawanarama dagabas (Plate lo i, Figs. A, B) are typical. They may be compared with the somewhat similar figures on the capitals of the western gateway at Sanchi, but are much later.^ Fig. C in the same plate is a characteristic example of the small grotesque figures used decoratively in Ceylonese art. Like Gothic gargoyles, they are cleverly done, though ugly, and very like the Badami dwarf-friezes. Portrait statues supposed to be those of ancient kings are said to be a Reputed i|' i speciality of Ceylonese art. Mr. Smither has described two battered examples which seem to be of high antiquity. One of these, traditionally believed to ifi represent King Devanampiya Tissa, the contemporary and friend of Asoka, which was found near the Ambusthala dagaba at Mihintale, eight miles from Anuradhapura, may be correctly attributed by the popular voice. It is described as follows: 'l'he stone was in four pieces, but these have been put together and the statue placed erect on its circular base. The figure, which is 6 feet 5 inches in height, originally stood facing the dagaba, and doubtless in a devotional attitude; the arms, however, are broken off close to the shoulders and cannot be found. The idng is clothed in the “ dhoti”, or waist-cloth wrapped round the loins and falling to the ankles, the upper body being uncovered. The head-dress consists of a plain and slightly elevated pear-shaped cap, encircled by a jewelled band, or diadem; the ears are adorned with pendant ear-rings, and tite neck with a jewelled neck-piece. The base is carved to represent an expanded lotus-flower, and is precisely similar in design to that found at the Thuparama dagaba. Both statue and base are much weather-worn, although originally sheltered beneath a covered structure of which three stone octagonal pillars, formerly surmounted by capitals, are the only remains.’ + The second example is the reputed portrait of King Bhatika Abhaya {Batiya Tissa), who reigned during the first century of the Christian era. It was found near the Ruwanveli dagaba, and has been set up, after undergoing repair. The material is hard dolomite, much weather-worn, and the height about 8 feet. The dress of the figure resembles that of another statue eomnionly believed to represent King Dutthagamini, which stands on the terrace</p>
+<p>Ruwanveli dagaba, and has been published by Mr. Havell.</p>
+<p>It seems<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">25</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">26</a></sup> probable that these works represent saints or religious teachers rather than kings. * A curious collection of eight life-size images on the embankment of a tank at Minneriya, N. C. P., is popularly believed to represent King Mahasena (c. A.D. 300) with his wives and courtiers. The images obviously are ancient, but too much injured for appraisement as works of art.* Large and often colossal images of Buddha, seated, standing, or recumbent, Buddhas. are numerous in the island, some of which undoubtedly must be ver&gt;' ancient. One of the oldest, probably, is a battered seated figure at Tantrimalai, which wears a conical cap, and is believed by Mr. Parker to date from about the beginning of the Christian era.* One of the best Buddhas of early age is the now well-known image from the Toluvila ruins, Anuradhapura, represented in situ in Plate 102 B, with a native seated beside it in exactly the same attitude. The photograph helps the European reader to realize the fa’cts on which the forms of the canonical images are based. j think that I am right in including among the early works a fine sculpture The Kapila uncertain date, proved by Dr. Coomaraswamy to represent Kapila, a relief. legendary sage (Plate 1 0 2 a ). It is cut in rather high relief on the face of the rock on the right-hand side of the Isurumuniya Vihara at Anuradhapura, where many other notable works of sculpture exist. They appear to be of various ages and to deserve more attention than they have received. The subject is a man curled up in the attitude technically described as ‘kingly ease’ {maharaja illa), with his left hand resting on the seat, and his right hand extended over the raised knee, holding the halter of a horse, the head of which appears on the rock, but is not included in the photograph. The man’s head, covered with thick hair, is partly turned towards the proper left and averted from the horse, which he seems to ignore. The expression is that of calm and abstracted but not unconscious dignity, while the difficult pose is modelled with consummate skill and yet with perfect simplicity The legend, as told in the Ramayana^ may be briefly summarized as fol­ lows: Sagara, King of Ajodhya, had by his queen Sumati 60,000 sons, whose impiety was such that the gods complained to Vishnu and the sage Ivapila. King Sagara, having undertaken to perform the rite of the horse sacrifice<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">27</a></sup><sup id="fnref:p258-2"><a class="footnote-ref" href="#fn:p258-2">28</a></sup><sup id="fnref:p258-3"><a class="footnote-ref" href="#fn:p258-3">29</a></sup><sup id="fnref:p258-4"><a class="footnote-ref" href="#fn:p258-4">30</a></sup><sup id="fnref:p258-5"><a class="footnote-ref" href="#fn:p258-5">31</a></sup> ^^^^^am edha) in token of his universal sovereignty, deputed the duty of guarding the intended victim to his 60,000 sons, who failed in the trust committed to their charge, and allowed the animal to be carried off to the nether regions (Patala). Their father having directed them to recover the horse, they dug down and down until they found him grazing in Hades, with the sage Kapila seated close by, and engaged in deep meditation. I'he princes menaced him with their weapons, but were reduced to ashes by the flames which darted from his person, when he turned his glance upon them. This relief seems to me to be one of the most remarkable productions of Indian art, whether on the mainland or in the island of Ceylon.^ The ‘moonstone’, a semicircular slab placed at the foot of a staircase and ‘Mooncarved elaborately in low relief, is specially characteristic of, although not stones.’ absolutely peculiar to, Ceylonese art. The design is always based on the open lotus flower, the pattern being arranged in concentric circles. At Anuradhapura, where some specimens may be very ancient, the standard arrangement is that of an outermost circle with the ‘cobra pattern’, resembling acanthus leaves in effect; then a procession of quadrupeds in a fixed order moving from left to right—horse, elephant, humped bull, and lion; next, a belt of graceful foliage, which is followed by a row of sacred geese, while the central circles represent the lotus in bud, leaf, and flower. The animal symbolism is perhaps the same as that of the Asoka pillars.* I'he notable statue of an aged bearded man cut in the face of a boulder to The the east of the Topaveva embankment at Polonnaruwa, popularly known as so-called the image of King Parakrama Bahu the Great, who reigned from a .d . 1153 JJXu'smue to 1186, certainly is not what it is supposed to be. The figure, cut in gneiss (granite), and 1 f e e t high, stands full face, fronting nearly south, in an easy attitude, with the right leg slightly bent. The costume is confined to a tall cap and simple loin-cloth held up by a band knotted in front. The hands support a model of a palm-leaf book (ola) held across the body. The ex­ pression of the face is grave, and the half-closed eyes look down upon the manuscript. A long rounded beard and drooping moustache add to the gravity of the countenance. These details are inconsistent with the popular attribution. Mr. Bell is of opinion that the book and the whole appearance and pose of the figure stamp it unmistakably as the portrait of a reverend religious teacher from the Indian continent. lie suggests that the statue may represent an ascetic named Kapila, for whom Parakrama Bahu built a richly adorned dwelling.*<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">32</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">33</a></sup></p>
+<p>Two seated Buddhas strike me as being excellent works and out of tne Buddhas, common—namely, the colossal image at the Pankuliya Vihare,Anuradhapura, and the smaller image from Vihare, No. 2, Polonnaruwa (Plate 103 AandB).</p>
+<p>The characteristic points of each appear sufficiently from the photographs without detailed comment. Mr. Bell conjectures that the Pankuliya statue may date from the tenth centur}'^; the Polonnaruwa image maybe two centuries later.</p>
+<p>The largest statue in the island, and perhaps the most impressive, is the Standing Buddhas, colossal Standing image of Buddha at Awkana, N. C, P., 46 feet in height, including the pedestal. It is cut from the face of an enormous boulder, prac­ tically in the round, being joined to the rock only by slight support. Local tradition attributes the work to the reign of Parakrama Bahu. The expression of calm majesty is given successfully (Plate 103 c). A similar, and nearly as large, but less effective colossus, carved merely in high relief, and inferior in execution, stands at Saseruwa, N. W. P., and may be assigned to the same period.'</p>
+<p>The Stately colossal standing image at the Gal-vihare, Polonnaruwa, popu­ ‘Ananda.’</p>
+<p>larly known, and apparently rightly, as that of Ananda, the disciple of Buddha, is one of the most imposing and interesting statues in Ceylon (Plate 104).</p>
+<p>The faithful attendant stands watching a colossal recumbent figure of his dying Master.</p>
+<p>No monument in the island is more extraordinary than the gigantic ‘stone The ‘stone</p>
+<p>' book’ (gal-pota) at Polonnaruwa, a monolith brought from Minintale, eighty miles distant, at the close of the twelfth century by Nissanka’s ‘mighty men’, as recorded in a long inscription on its surface. It is nearly 27 feet long, 4 feet</p>
+<p>7 inches broad, and varies in depth from i foot 4 inches, to 2 feet 2 inches.</p>
+<p>The relief sculpture treats of the common Indian subject, elephants pour­ ing water over Sri or Lakshmi—the goddess of good fortune.</p>
+<p>More artistic bas-reliefs of uncertain date occur elsewhere. Perhaps the Bas-relief scenes, fjjost remarkable is that at Pokuna (masonry tank) A, Anuradhapura, which vividly depicts elephants bathing, and then charging away when scared. The relief is so low that the photographs are not sufficiently distinct for successful reproduction. Mr. Bell describes this w'ork, which is in two sections, as an absolutely unique piece of carving, and without exception the most spirited and life-like to be seen anywhere among the ruins of Anuradhapura.* It is supposed to date from the time of Parakrama Bahu.</p>
+<p>Part II. SIN G H A L E SE M E T A L C A S T IN G S Ceylonese ' The remarkable richness of Ceylon in art-works of metal, chiefly copper, copper realized until recent discoveries compelled attention to the fact.</p>
+<p>Before 1905 a few objects of interest had been collected by the casual exertions<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">34</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">35</a></sup></p>
+<p>duals, but since that date the numerous additions to the public col­ lections have been acquired by the systematic operations of the Archaeo­ logical Survey. Few, if any, of the castings are earlier than the tenth century, and most of them are a great deal later. As a whole there is little that is distinctive about them and it is better to consider them as one with the Southern Indian castings. Perhaps the most notable of the Ceylon bronzes is an image of the goddess Pattini Devi. Pattini Devi^ found near the north-eastern coast somewhere between Trincomalee and Batticalwa, and presented to the British Museum in 1830. It stands 4 feet 9I inches in height and is composed of a metal which looks like brass, but may be a pale bronze (Plate 105). It seems to have been originally gilt. The age of the work is doubtful. The cleverness with which the trans­ parency of the skirt is shown recalls similar skill exhibited in the Gupta sculp­ ture of the fifth century in Northern India, but it would be rash to attribute such an early date to the Ceylonese image for that reason only, and it is difficult to find any other test of its age. The nudity above the waist, which may offend the European eye, is in accordance with the ancient custom of Southern India and Ceylon, not wholly disused even in these days. The waist is rather too much attenuated, in con­ formity with common Indian practice, examples of which may be found even in the Bharhut sculptures; but, except for that defect, the modelling is good, and the hands especially are admirable. Pattini is one of the most popular deities in Ceylon, and her worship is still kept up on the mainland also, whence it was introduced into the island, most probably in the reign of Gajabahu I at some time in the second century of the Christian era. The cult seems to have originated in the Chera territory (Coimbatore and Salem), but some of the legends connect its beginnings with a Pandya King of Madura. The goddess is considered to be the guardian of female cha.stity, and is also credited with power over epidemics, whether of man or beast. Two wooden images of her and her husband found jn a cave at the Nikawaewa monastery are supposed to date from the eleventh century. The British Museum casting may be quite as early.* Some good castings, believed to date from about the tenth century, have Bronzes been obtained from various localities within the «rca of the ancient capital, Anuradhapura. They include a pair of miniature feet apparently belonging to pura™ *” a lost statuette, and only three inches in length, which are described as ‘ex­ cellently modelled’.* Like the great Buddha in the Birmingham Museum,<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">36</a></sup><sup id="fnref:p263-2"><a class="footnote-ref" href="#fn:p263-2">37</a></sup> tic point of view, is a statuette supposed to be that of a Bodhisattva (Plate 107 a ). The statuette, 2oJ inches high, was found to the south of the Thuparama. The person represented stands in the pose with a double bend, known technically as tivanka. The drapery is gracefully treated, the modelling, especially of the hands, is truthful, and the serene expression of the face is pleasing.* The style closely resembles that of some of the Polonnaruwa castings, which are ascribed to the twelfth century, and the Anuradhapura statuette may be as late. The few figures collected at Polonnaruwa in 1906, forming the first series Bronzes the Colombo Museum (Nos. 40- 52), are not of much importance; but the from Polonthird series, excavated in 1907 and 1908 from the Siva Dewale naruwa. and neighbouring sites, may be fairly said to add a new chapter to the history of art in Ceylon. Nothing like them was known before, except the Anuradha­ pura Bodhisattva, if that be the correct designation for it. A few of the best have been selected from a set of good photographs taken by Dr. Andreas Nell and kindly supplied by the Government of Ceylon. The identification of the images has been effected by the Honourable Mr. P. Arunachalam. These figures, all massive and very heavy, are ascribed to the twelfth and thirteenth centuries. Their large size proves that the artists of those days knew how to overcome the difficulties of casting copper on a considerable sc^e, and gives the images an importance and dignity which cannot be claimed by miniature works a few inches high. In the opinion of Dr. A. Willey, h.R.S., late Director of the Colombo Museum, they ‘are Polonnaruwa bronzes for better or for worse’, and certainly were not imported from the mainland.^ But I am disposed to agree with Mr. Bell that they were executed in India. The place of honour may be given to the spirited images of Siva as Siva Nataraja. Mataraja, ‘Lord of the Dance’, the first of their kind to be found in Ceylon (Plates 106, 107 b ) ; which compare favourably with the best examples of similar compositions in Southern India. A specimen in the Madras Museum arouses enthusiasm, which few can share fully, in the breast of Dr. A. K. Coomaraswamy, who first published photographs of the work. In order to make the Ceylonese bronzes intelligible, the explanation of the legend of Siva’s manifestation as ‘Lord of the Dance’, given in the Koyil Puramm, and<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">38</a></sup><sup id="fnref:p264-2"><a class="footnote-ref" href="#fn:p264-2">39</a></sup><sup id="fnref:p264-3"><a class="footnote-ref" href="#fn:p264-3">40</a></sup></p>
+<p>offerings, and there was produced a monstrous serpent, which He seized and ^wreathed about His necL Then He began to dance; but there rushed upon Him a last monster in the shape of a hideous malignant dwarf. Upon him the God pressed the tip of His foot, and broke the creature’s back, so that it writhed upon the ground; and so, His last foe prostrate, Siva resumed the dance of which the gods were witnesses. OAe'interpretation of this legend explains that He wraps about Him as a garment, the tiger fur&gt;' of human passion; the guile and malice of mankind He wears as a neck­ lace, and beneath His feet isflfor ever crushed^^e embodiment of evil. More character­ istic of Indian thought is thetfvmibolism, in terms of the marvellous grace and rhytlim of Indian i^ncing, the effort|fes ease with which the God in his grace supports the cosmos; it is his sport. The five acts of creation, preservation, destmetion, embodiment and gracious release are his ceaseless mystic dance. In sacred Tillai, the “ New Jeru­ salem” , the dance shall be revealed; and Tillai is the very centre of the Universe, that is, His dance is within the cosmos and the soul.’ ‘ The more prosaic description of the group by Mr. Arunachalam, slightly The condensed, will enable the student to appreciate the intention of the formal symbolism, symbolism. The god’s hair is braided, forming a crown at the top and a circular coil at the back, the lower braids whirling in the dance, which is named Tandava. The mermaid on the right braid (indistinct in the photo­ graph) symbolizes the Ganges; a crescent moon and serpent decorate the left braid. Other serpents coiled round his body are regarded as symbols of Siva’s energy. His three eyes, one in the forehead, represent the sun, moon, and fire; the skull at the base of the crown is a symbol of destruction, and the necklace, composed of skulls of Brahmas, Vishnus, and Rudras, sym­ bolizes the evolution and involution of the universe throughout the aeons. The bisexual nature of the deity is indicated by the long man’s ear-ring in the right, and the woman’s circular ear-ring in the left ear. Fire, a symbol of both destruction and divine purifying grace, is held in the left upper hand, aiid also surrounds the group. The small drum in the right upper hand is supposed to suggest vibration, the first stage in evolution. 'Fhe right lower hand is raised in assurance of protection to the worshipper, while the left lower hand points to the uplifted foot, the refuge of the suppliant. The mon­ ster trampled on personifies the powers of evil and illusion from which the deity delivers the soul. The composition as a whole is understood to represent the control of the operations of the universe by Siva. Fhe greater part of the foregoing commentaries has nothing to do with the Limits of merits of the compositions as works of art. Any competent coppersmith can make to order rings symbolizing fire and other formal attributes in accor­ dance with written rules, and such accessories, whether well or ill made, will be equally significant to the devout Hindu versed in the legends and meta­ physics of his faith. The general lipcs of the principal image, too, are deter­ mined by pattern sketches, of which Dr. Coomai*a3Vamy has published a<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">41</a></sup> Specimen. Consequently, a perfectly correct group, with all the needful aj^ paratus for edification, can be made passably well by any skilled bronze founder, whose work need not be anything higher than mere manufacture. The scope for the display of aesthetic feeling and creative skill, which dis­ tinguish an artist from a skilful mechanic, is restricted almost exclusively to the manner of rendering the action of dancing with passion, including, of course, the modelling of the principal figure. When various examples of the treatment of the prescribed theme are examined and compared they will be found to differ widely according to the degree of artistic power possessed by the maker of each. Among good examples may be classed Dr. Coomaraswamy’s favourite in the Madras Museum, the Tanjore specimen, and No. i from Polonnaruwa (Plate io6). The No. 15 Polonnaruwa image (Plate 107 b), without the ring of fire, is the most artistic of all. It is described as being ‘the best finished of all the bronzes and is deserving of the care spent on its production. A third Polonnaruwa specimen (No. 24) is coarsely executed and of inferior quality. The same criticism applies to a second example in the Madras Museum, to another in the British Museum, and to the South Kensington image from Malabar. The ‘belle statue de bronze ancien’ in the Musee Guimet may be placed in the higher class.* The standing image of Siva (No. 12), striking an attitude in another of his dances {sandhyanirtta), is gracefully posed, and well modelled, save for the excessive thickness of the arms. The figure of the Sun-god (No. 18), with a halo, holding a lotus bud in each hand, is dignified, and the type is unusual (Plate 108 b). One ideal of the goddess Parvati, consort of Siva, is expressed in No. 7, with the characteristic Indian bend (Plate 109 a). The image closely resembles that labelled as Lakshmi in the Musee Guimet (Petit Guide III., Plate p. 62). Another conception of Parvati (No. 20) is showm in Plate 109 b. The figure and pose are natural and pleasing. An interesting group of images deals with popular Tamil saints, whose Images of Tamil ejffigies have been identified by Mr. Arunachalam. Probably the best of this group is No. 16, representing Sundara-murti Swami, an apostle and psalmist of Siva about a.d. 700. He was a native of Tiruvarur, near Negapatam in the Madras Presidency; called to be an apostle on his wedding-day, hence dressed in the clothes and ornaments of a bridegroom.</p>
+<p>The clothes are somewhat scanty. The artist has rendered with remarkable success the attitude and facial expression of religious ecstasy powerful enough to tear away a bride-<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">42</a></sup> Sculptured stelae ft Abhayagiri dagaha, Auuradhapura North stele, east chapel,</p>
+<p>Abhayagiri</p>
+<p>PI.ATR t o o from the side of his bride (Plate 108 c). The image has strong claims to be considered the finest of the Polonnamwa bronzes, or, at least, to be placed second only to the Nataraja, No. 15. Certain small miscellaneous bronze images from Ceylon, of which the exact Statuette of find-spots are not recorded, are of sufficient interest to deserve special notice. Avalokites- A little figure, presumably that of the Mahayanist deity (if the expression be allowed) named Avalokitesvara or Padmapani, only 3I inches in height, in Dr. Coomaraswamy’s collection now at Boston, and ascribed to the sixth or seventh century, is regarded by him, and not without reason, as the best of all the Ceylonese images (Plate n o a ). Pie praises the ‘perfection and ab­ straction of the style’, claiming that ‘the divine ideal is fully realized both in expression and in physical form’. Another excellent little image, 3i- inches high, from the same collection, Jambhala, represents the minor deity Jambhala, or Kiwera, the well-contented god of</p>
+<p>K.uvera. riches (Plate hob), whose effigy in various forms is frequently found in the ruins of Buddhist monasteries in India and Java. Plis right hand grasps a fruit; the left rests upon the mongoose, or ichneumon, sacred to him. Dr. Coomaraswamy’s criticism is as follows: ‘The artistic interest of this figure lies in its frank realism, contrasting with the idealistic treatment of the figures so far referred to. The God of Wealth, far less remote and hard to reach than so exalted a being as a Bodhisattva, is worshipped for material rather than spiritual benefits; he is represented as the very image of a fat trader seated in his booth awaiting customers. The patron saint of prosperity and trade is a comfortable, worldly person! The realistic treatment of the firm flesh is as masterly in its own way as the generalization of the more ideal types, such as the Avalokitesvara.’ * The Cplombo Museum possesses many other bronze objects, including T h e Badulla several Buddhas. One of these (Plate iio c ), a Buddha ‘of unique design’ Buddha, and uncertain date, found below Badulla, possesses considerable merit.^ It belongs to the same early period as the two Boston figures described above.<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">43</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">44</a></sup><sup id="fnref:p271-3"><a class="footnote-ref" href="#fn:p271-3">45</a></sup> The extensive and long-continued emigration from India to the Far East— Indian colonies including Pegu, Siam, and Cambodia on the mainland, and Java, Sumatra, F ar East^ Bali, and Borneo among the islands of the Malay Archipelago—and the con- ’ sequent establishment of Indian institutions and art in the countries named, constitute one of the darkest mysteries of history.’' The reality of the debt due to India by those distant lands is attested abundantly by material remains, by the existence to this day of both the Buddhist and Brahmanical religions in the island of Bali to the east of Java, by Chinese history, and by numerous traditions preserved in India, Pegu, Siam, and the Archipelago. But when the attempt is made to transmute vague, conflicting traditions and imperfectly known archaeological facts into orderly history the difficulties in the way of success appear to be largely insurmountable. But, in order to render at all intelligible the fact of the existence of magnificent achievements of Indian art in Java, to which island the summary observations in this work will be confined, some attempt, however imperfect, at historical explanation is indis­ pensable. In Java the forms of art are thoroughly Indian in subject and style, of high aesthetic quality, and sufficiently dated to permit of their correlation with the art of India. The less purely Indian and less meritorious ramifica­ tions of Hindu art in the other countries of the Far East must be left un­ noticed.</p>
+<p>It is certain that during the early centuries of the Christian era India Some traditional possessed an active and enterprising seafaring population on both coasts—</p>
+<p>Bengal on the east, and that of the Arabian Sea on the west; c ates. and it is highly probable that from the first to the eighth century emigration to the Malay Archipelago continued to proceed from both sides of India. If Javanese tradition may be believed, a large body of Indian emigrants, led by Aji Saka, landed in the island from the east of India in the year i of the local era, equivalent to a.d. 75 or a.d. 78 according to various computations, but the details of the story are obviously open to sceptical criticism. The observation of Fa-hien, the Chinese Buddhist pilgrim who visited Java in a.d. 414, and found ‘plenty of heretics and Brahmans, but not enough Buddhism to be worth mentioningV is excellent evidence that a strong Indian colony professing the Brahmanical religion must have been then already settled in the island for a long time. The statement made in a late Chinese work that an Indian colony arrived in Java during the reign of the Han emperor, Kwang Wu~ti (a.d. 25-57), is credible, although the authority on<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">46</a></sup><sup id="fnref:p272-2"><a class="footnote-ref" href="#fn:p272-2">47</a></sup><sup id="fnref:p272-3"><a class="footnote-ref" href="#fn:p272-3">48</a></sup> x^T ^^ich it is based has not been found.^ From the testimony of Fa-hien and other indications there is no doubt that Brahmanical Hinduism reached Java long before Buddhism. According to the Chinese History of the Sung Dy nasty, the conversion of the island to Buddhism was effected by Gimavarman, Crown Prince of Kashmir, who had renounced his rank in order to become a monk. Fie then joined a monastery in China and died at Nanking in A.D.431. This statement dates the conversion immediately after Fa-hien’s vivsit.^ Javanese writers, supported to some extent by local traditions of Gujarat and Southern Marwar in Rajputana, affirm that in the year a .d . 603 a numerous body of colonists sailed from Western India to Java.^ The Siamese annals record that in the year a .d . 685 {Saka 607) ‘great political disturbances occurred all over India, and the inhabitants, finding it impossible to make a living, were forced in large numbers to leave their home and country and settle among other nations. . . . At that time four tribes of Brahmans, consisting of a considerable number of persons, made their way eastward from “ Wanilara” to Burma, Pegu, then independent, the Laos States, Siam, and Cambodia.’'^ Traditional dates like those cited notoriously require to be treated with caution, but in this case both the dates in the seventh century happen to be credible, as marking times of ascertained political disturbance in India. The earlier date, a .d . 603, which falls within the period of anarchy and strife due to the Hun invasions, precedes by a few years the consolidation of the empires founded by Harsha in the north and by Pulakesin II Chalukya in the Deccan. The later date, a .d . 685, approximately coincides with the fall of Valabhi, which is believed to have been destroyed about that time by the Arabs then settled in Sind.^ The Chinese statement in the History of the Sung Dynasty dating the conversion of the island between a .d . 414 and 431 is the most trustworthy of all, though of. course the assertion that the whole population was converted cannot be accepted. As in India, Brahmanical Flinduism con­ tinued to exist side by side with Buddhism. The earliest known dated Indo- Javanese inscription is said to be one of the year a .d . 732.'’ We are, therefore, justified in believing that the ancient Indian Brahmanical colonies i.n Java received strong reinforcements from the mother-country during the fifth, seventh, and eighth centuries. Considering that all, or nearly all, the Bud-<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">49</a></sup><sup id="fnref:p275-2"><a class="footnote-ref" href="#fn:p275-2">50</a></sup><sup id="fnref:p275-3"><a class="footnote-ref" href="#fn:p275-3">51</a></sup><sup id="fnref:p275-4"><a class="footnote-ref" href="#fn:p275-4">52</a></sup> dhist remains in the island are later than the middle of the eighth century, we may further infer that the new-comers were largely Buddhist in religion, and included many skilled craftsmen. The most ancient objects in the island possessing value as works of art are Buddhist. The late Dr. Brandes, who had a good right to express an authoritative opinion, held that the buildings at Borobudur, with their incomparable sculptures, should be dated between A .D . 778 and 928 (=700-850 Saka). According to M. Tissandier the Kali Bening and Sari temples at Prambanam (Brambanam) were begun in A.D.779.^ Other Indo-Javanese works, however, are much later, the Chandi Sewa temple, for example, being assigned to a .d . 1098. The Hindu kingdom of Majapahit in Eastern Java was overthrown by the Muhammadans in a .d . 1478, when the persecuted Hindus fled to Bali, where their descendants still practise Brahmanical rites, including sati (suttee) in its most appalling form, while another section of the population is Buddhist. From these facts it follows that the whole history of Indo-Javanese Bud­ dhist art must lie between a .d . 420 and 1478, a period of more than a thousand years. The finest works may be assigned to the ninth century. In Java, as elsewhere, the late Mahayanist Buddhism so closely approxi- Hinduized Buddhism. mated to Hinduism that sculptures which at first sight appear to be purely Brahmanical may be really Buddhist. ‘Brambanam and Chandi Sewa’, Mr. Sewell observes, ‘are to all external appearances purely Brahmanical, though we learn on examination that Brahma, Vishnu, and Siva were there held to be Bodhisattvas and not gods. And this is the case everywhere in Eastern Java, the temples being mostly Hindu in type (though always with a difference), and having statues adapted generally from Brahmanical originals.’ Xhe best known monument in the island is the vast pyramidal pile of Boro­ Borobudur, budur, ‘a hill in nine stages’, combining the character of a stupa or dagaba with that of a temple. As an architectural composition the building, more than 400 feet square at the base, is of small account. Its importance in the history of art depends upon the immense series of about 2,000 bas-reliefs adorning the galleries, which, if laid end to end, would extend more than two miles. The best reliefs are the panels of the so-called ‘second gallery’, ex­ ceeding two hundred in number, which are arranged in two series. The upper series presents in easily recognizable stone pictures the life of Buddha, as told in the ancient Sanskrit work the Lolita Vistara. The scenes of the lower series, artistically of equal merit, resisted interpretation until lately, but have now been proved to be illustrations of the Divyavadana and other Buddhist romances, including some of the JatakaSy or stories of the former lives of Buddha. About two-thirds of the 120 panels in that series have now been identified, and in time the balance probably will yield their secrets. The intention of the designer of the monument was that the worshipper, while<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">53</a></sup></p>
+<p>his ritual perambulation {pradakshina) of the building, should be instructed ocularly in the whole doctrine of Buddhism, according to the system of the Mahay ana ^ or ‘Great Vehicle’.* It is difficult to choose among the numerous beautiful reliefs of the ‘second Exam ple of gallery’ of Borobudur. Several of the best have been reproduced by Mr. bas-reliefs. Havell and in the new edition of the History of Indian and Eastern Architec­ ture, I select one from the lower series (Plate in ). All critics can go so far as to concur in M. Tissandier’s rather faint praise Criticism, that the bas-reliefs are ‘motifs ciseles dans la pierre avec une puissance rare’; or M. Foucher’s more liberal criticism that they are justly celebrated for their good proportions, naturalness of gesture, and the variety of attitude in the figures. But not eveiy’^body can agree with Mr. Havell that the reliefs exhibit ‘supremely devout and spontaneous art’, far excelling by their sim­ plicity, unaffected naivete, artistic feeling, imagination, and magnificent con­ ventionalism of the accessories the work of Ghiberti on the bronze doors of the Baptistery at Florence, wffich Michael Angelo declared ‘to be worthy to be the gates of Paradise’. The same critic holds that the simple life led by the artists of Borobudur left them in peace to concentrate their whole soul on this work, and kept their minds free and able to listen to the voices of Nature and of their owm inspiration—‘the soul of Nature speakipg to the soul of man’. In reality, as M. Foucher truly observes, the immense processions of scenes at Borobudur have a ‘caractere livresque’ in virtue of their being illustrations of sacred story-books, which deprives them of the spontaneity and emotional {vibrant) expression that can spring only from contact with living oral tradition. The compositions were prompted, not by the ‘voices of Nature’, but by a business-like, systematic endeavour to give visual expression to set passages in favourite authors; and we have not the slightest reason for believing that the artists led particularly simple lives. We know, in fact, nothing whatever about them or their lives. A certain uniformity of effemi­ nacy {mollesse) characterizes the forms, as it does some of the much earlier compositions of Gandhara. But, although it is true that the reliefs are care­ fully planned and must be criticized as selected book illustrations rather than as the spontaneous utterance of simple souls in direct contact with nature, they are extremely good and charming. Fergusson thought that the art of the later cave-temples was ‘nearly identical’ with Borobudur.^ As a whole<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">54</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">55</a></sup> the Pallava and Ghola sculpture of the South is nearer to the Javanese work. They deserve the most careful critical study by professional sCulptors, who alone would be in a position to realize how much praise is due to artists capable of executing more than two miles of stone pictures, almost uniform in beauty and the display of technical skill of a high order. Notable sites, crowded with ancient buildings, are far too numerous in Numerous ancient Java to be even named. The most important, perhaps, after Borobudur is cities, prambanam {Brambanam), an early capital, where the temples are said to include six large and 1 50 small ones, supposed to date from about the tenth century. The Javanese sculptures, in addition to reliefs, comprise multitudes of Detached images and ja^-gg detached stone images and small bronzes, of which only a small number specimens can be illustrated here. From van Kinsbergen’s plates I select bronzes. a very pleasing image of Sarasvati, consort of Brahma and goddess of speech and learning, who is represented enthroned. The mongoose or ichneumon is her special attribute (Plate 112 a ). The other illustrations are from photographs' kindly supplied by Dr. Coomaraswamy and already published by him, and also, in part, by Mr. Havell. The stone Buddha (Plate 113 a ) is one of several siniilar images, nearly equal in quality, which exhibit the Indian yogi ideal in an exceptionally dignified and agreeable manner. The expressive modelling of the right hand deserves special commendation. Plate 1 1 2 B gives a side view of the beautiful image of Prajna-Paramita now at Leyden, of which Mr. Havell has published a front view. The name is that of the most sacred book of the Mahayanist scriptures, ascribed to Nagarjuna, and thence transferred to a personification of Supreme Wisdom in female form. Mr. Havell, who regards the image as being ‘one of the most spiritual creations of any art, Eastern or Western’, compares it with the Madonnas of Giovanni Bellini. The little bronze (Plate 113 b ), supposed to represent Manjusri, is one of the most attractive of the Raffles cpllection in the British Museum.<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">56</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0224.jpg" alt="Page 224 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 224.</strong> Page 224 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0225.jpg" alt="Page 225 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 225.</strong> Page 225 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0226.jpg" alt="Page 226 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 226.</strong> Page 226 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0230.jpg" alt="Page 230 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 230.</strong> Page 230 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0233.jpg" alt="Page 233 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 233.</strong> Page 233 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0234.jpg" alt="Page 234 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 234.</strong> Page 234 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0242.jpg" alt="Page 242 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 242.</strong> Page 242 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0247.jpg" alt="Page 247 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1111" height="871">
+<figcaption><strong>Scan page 247.</strong> Page 247 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0254.jpg" alt="Page 254 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 254.</strong> Page 254 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0267.jpg" alt="Page 267 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 267.</strong> Page 267 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0268.jpg" alt="Page 268 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 268.</strong> Page 268 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0269.jpg" alt="Page 269 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 269.</strong> Page 269 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0270.jpg" alt="Page 270 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 270.</strong> Page 270 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0273.jpg" alt="Page 273 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 273.</strong> Page 273 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0282.jpg" alt="Page 282 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 282.</strong> Page 282 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0283.jpg" alt="Page 283 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 283.</strong> Page 283 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0284.jpg" alt="Page 284 of the scan: a picture, a plate or a page with little text." loading="lazy" width="871" height="1111">
+<figcaption><strong>Scan page 284.</strong> Page 284 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 219–284 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_History_of_Fine_Art_in_India_&amp;_Ceylon/nid=2723374">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p219-1">
+<p>Rea, Pallava Architecture, 4to, Madras, 1909,</p>
+<p>Pallavas. &gt;eing vol. xxxiv of yli'c/iaeo/. i&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-2">
+<p>For relation of Pallava caves and temples see imp. benes, and vol. xi of the Southern India</p>
+<p>Venkayya,‘The Pallavas’</p>
+<p>work is Jouveau-Dubreuil,</p>
+<p>1906-7, pp. 226-35), and Dr. Hultzsch (Ep. Ind., Architecture du Sud de Unde, See also his</p>
+<p>vol. x, pp, i-i.i). 3as»&#160;<a class="footnote-backref" href="#fnref:p219-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>Hoysala kings, but as part of the canonical&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-2">
+<p>The principal temples in this style range in date between a.d. 1 1 1 7 and 1268 (Rice, Mysore</p>
+<p>scheme of decoration— elephants, lions, horses, and Coorg from the Inscriptions, Constable, 1909,</p>
+<p>men,</p>
+<p>See Workman, Through Town and</p>
+<p>^ In Epigraphia Carnatica, vol. v, Part I, pp. Jungle (1904), ch. v, with many excellent illustra-</p>
+<p>xxxvi, xxxviii, M r. Rice describes and illustrates</p>
+<p>several temples. Scoaiso Ann. Rep. Archaeol.S,,&#160;<a class="footnote-backref" href="#fnref:p221-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-3">
+<p>The lions are there, not as the emblem of the</p>
+<p>Mysore, 19 0 9 -10 , para. 25.&#160;<a class="footnote-backref" href="#fnref:p221-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p223-1">
+<p>A . Ganesa Ratha, Mamallapuram</p>
+<p>R. Muktesvara Tem ple, Kanchi, from</p>
+<p>the south-west</p>
+<p>C, M adura Tem ple, general view</p>
+<p>PLATE 8 1&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>Fleet, ‘Three Western Ganga Records in the</p>
+<p>graph of the Begur stone in Ep. Carnatica, vol. M ysore Government Museum at Bangalore’</p>
+<p>xi, frontispiece. {Ep. Ind., VI, p. 40, with plates). A larger photo- ■ ^ ^ « v 4 s b l t jfa«iwWE8t;&lt;g..*&amp;-W *8iih&gt;j&gt;.i&amp;Jt.. .iBst» A . Som n ath p ur'I'em p le, Alysore. A .i'. 12OS B. Plan of ceiling in Suryanarayanasvvam i T em p le at M agala PLATE 85&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>For the history see Sewell, A Forgotten Empire</p>
+<p>M eadows Taylor and Fergusson, Architecture in (Vijayanagar), a Contribution to the History of</p>
+<p>Dharwar and Mysore (atlas foi., 1866).</p>
+<p>T h e India (1900), a valuable and deeply interesting</p>
+<p>whole of the Ramayana reliefs is given in Pis. book. A photograph of the M an-lion faces p.</p>
+<p>L X V I I I , L X I X of that work. 163. T h e M onkey-god forms the frontispiece to&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>One of the big halls is in general design something after the fashion of Tirum al N aik ’s famous hall in M ad u ra; but the spandrels of the arches are one mass of carving of birds, flowers, See., showing extraordinary fancy and spirit, while the arches them ­ selves are worked out in the most exquisite tracery, with a niche above each column containing some god or saint. A b ove the level of the spandrels is a deep colonnade running round the.whole hall, corresponding to the clerestory of an English cathedral — also a mass of spirited carving in relief. T h e effect o f the whole is, so far as the w riter’s experience goes, absolutely unique so far as an Indian building is concerned; but it is very suggestive of N orthern European G othic, say the porches o f Chartres Cathedral.’ * The numerous gigantic temples of Southern India in the Dravidian style, Seventeenth-century erected from the sixteenth century to the present day, with their appurtenant sculpture. cx»rridors and ‘halls of 1000 columns’, are covered with sculpture, mostly of a fantastic and outre character. The most famous princely builder was Tiru­ mal (Trimul) Naik, who ruled at Madura from 1621 to 1657. His celebrated pillared hall, or choultry, at that city is 333 feet long and 105 feet wide, with four ranges of columns, all different, and all most elaborately sculptured.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-2">
+<p>T h e fa&lt;pade of this hall,’ Fergusson observes, ‘like that o f almost all the great halls Fergusson’s criticism, in the south of India, is adorned either with yalis— monsters of the lion type trampling on an elephant— or, even more generally, by a group consisting of a warrior sitUng on a rearing horse, whose feet are supported on the sfuelds of foot-soldiers, sometimes slaying men, sometimes tigers. T h ese groups are found literally in hundreds in Southern India, and, as works exhibiting difficulties overcome by patient labour, they are u n ­ rivalled, so far as I know, by anything found elsewhere. ‘A s works of art they are the most barbarous, it m ay be said the most vulgar, to be found in India, and do more to shake one’s faith in the civilization of the people who produced them than anything they did in any other department of art. W here these monstrosities are not introduced, the pillars of entrances are only enriched a little more than those of the interior, where the ornamentation is in better taste, and generally quite sufficiently rich for its purpose.’ ^ Fergusson’s criticism fails to give the Southern sculptors due credit for&#160;<a class="footnote-backref" href="#fnref:p236-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-3">
+<p>Ann. Progr. Rep. A . -S'. Madras and Coorg,</p>
+<p>^ Hist, of Ind. and E. Archil. (1899), p. 36 3; ed. 1604-5, p. 44.</p>
+<p>1910- vol- A. Siva; cave-temple (Pallava), Trichinopoly. ythcenturv H. Siva ami Parvati; on north wall of j^rcat temple (Chola). (ianyaikonda- Cholapuram, 'I'richinopoly. i tth century P1..V 1K 8 9 [Skt.] l4i5? »n p &lt;4fc P IP ^ &lt; A. Siva and Parvati; on north wall of great temple (Chola). Gangaikonda-Cholapuram, Trichinopoly. nth century i p z&#160;<a class="footnote-backref" href="#fnref:p236-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>'. "filjji^'l.V</p>
+<p>iirtt«lMittlfr-..&gt;*i =-^.i*. .r</p>
+<p>IIIiiHi rt -r- HtJ B. Siva. Darasuram, Tanjore District. 10th century</p>
+<p>f&gt; I.A [Skt.] 9 0&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>However, the use of large terra-cotta figures to decorate gateways, &amp; c., is comparatively modem.&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>A . Rea, Monograph on Stone Carving and In-</p>
+<p>India, 1902-3, p. 227; citing Hultzsch {Progr. laying in Southern India, with thirty-one plates;</p>
+<p>Report, 1903, in Madras G. O. Public, Nos. 655, Madras Government Press, 1906; quarto in</p>
+<p>656, dated 24 July 1903). Dr. Hultzsch’s recompaper covers. The half-tone blocks cannot be</p>
+<p>mcndation to have the images photographed by reproduced. Some of the best objects are shown</p>
+<p>a high-caste Hindu was carried out by the in Pis. X X IV -X X V I.</p>
+<p>Survey in the following year, but no description Im p.Gaz., s.v. Tiniraala; Annual Report, A .S.,</p>
+<p>of the statues was recorded. [Skt.] 91. Ramavana reliefs, Hazara Rama I'emple, Vijayanagar&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>Siva ; Tirum al N aik ’s</p>
+<p>W om an and b ab y; G reat Tem ple, choultry, M adura I'cinale carrying male deity;</p>
+<p>Kamesvaram temple</p>
+<p>PLATE 9 3 F[,‘TF [Skt.] ( ast brass portrait iniat'f's of Krisfma Raya ot N ijayaiiatrar (a ' d . 1510 2()) and his ()uL-cns; in the Sri Nivasa IVniinal tt-mplr on the hill of d'irumalai near Tinipati, . Arcot District&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>Polonnaruwa, alias Kalingapura, or Pulasti-</p>
+<p>Ruined Structures. Measured, drawn, and depura, the modern Topavewa or Topaw a, repre-</p>
+<p>scribed by James G . Smither, F .R .I.B .A ., late sents a much more ancient city, Wijitapura, of</p>
+<p>Architect to the Government of Ceylon. SLxtywhich some remains seem to</p>
+<p>be traceable</p>
+<p>seven Plates. Published by order of the Ceylon (Parker, Ancient Ceylon, pp. 2 3 9 -4 1). For the</p>
+<p>Government (Atlas folio, N . D .). T h e drawings, dates of the medieval kings see Epigraphia</p>
+<p>firished in 18 77, were not published until 1894. Zeylamca, vol. i, p. 156. T h e traditional date</p>
+<p>M r. Parker {Ancient Ceylon, p. 300) gives good for the foundation of Anuradhapura is 457 B.c.</p>
+<p>reasons for believing that the real Abhayagiri is Polonnaruwa was abandoned finally in a .d . 1240.</p>
+<p>now miscalled the Jetavana. T h e true Jetavana, ^ See Architectural Remains, Anuradhapura, Cey-</p>
+<p>according to him, stands to the cast of the Sela ion: comprising the Dagabas and certain other</p>
+<p>Chaitya. A . Um a B. Siva ataraja [Skt.] 95. Southern Indian, copper castings now in the Boston Museum A. Stone railing at Anuradhapura, as restored B. Siva temple No. i, at Polonnaruwa, west wall (.'. Stucco reliefs on porch of the Mctadage, Polonnaruwa PLATE 9 6&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>Full details in</p>
+<p>C&lt;3^/on, for 1892</p>
+<p>^ Ann. Rep. A . S., Ceylon, for 1891 (xxxvi, (xxxvii, 1904), p. I, As a decorative pattern the</p>
+<p>1904), p. 4. The existence of Tantric Maharailinp; was familiar in the island (see</p>
+<p>yanist Buddhisna in Ceylon deseixxs special p. 278).</p>
+<p>notice.&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>Fully described and illustrated in Ann, Rep.</p>
+<p>extension of the eastern wall of the enclosure of A . S ., Ceylon, 1907, pp. 17-24, 36, Pis. X V I-</p>
+<p>this temple, to which they evidently belonged. X IX , and plan. This purely Brahmanical build-&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-2">
+<p>The building is fully described and illustrated ing is locally miscalled the Dalada Maltgawa, or</p>
+<p>by half-tone blocks in Mr. Bell’s Ann. Rep. for ‘Shrine of the Tooth Relic’. The fine Hindu</p>
+<p>1903,1904, and 1907 (Sess. Papers L X V , L X V I bronzes described post, chap, vii, sec. 7 b, were</p>
+<p>of 1908, and V of 1911). It has been extensively found by digging a trench outside a southern</p>
+<p>restored by the replacing of fallen members. p*'' ’ inWi'’ . i PLATE 1 1 5. Water-sprite, &amp; c.; fresco at Dandan-Uilip A. Mounted princes or saints ; wooden Hactrian cam el; Indian ink-drawing on panel from Dandan-L iliq paper from Endere PLATE 1 1 6 A. Circular shrine {ivata-da-ge) at Polonnaruwa; part of north-eastern quadrant R. The same; western stairs C. Circular fhrinc (tvuta-da-gr) at McdiriRtriya, N.C.P. IM.ATE 9 7 A and R, Capitals at Abhayagiri Viharc, Anuradhapura Column in Ruwanvdi area, Anuradhapura; Q ft. 4 in. high PLATE f&gt;8&#160;<a class="footnote-backref" href="#fnref:p250-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>Bell, Ann, Rep. for 1897, p. 7 ; for 1907, Pb.</p>
+<p>Toluvila. These seem to be different from the X X V III, X X IX (Sess. Papers X L II, 1904; V,</p>
+<p>wata-da-ge type described in the text. 1911).</p>
+<p>^ General de Beylie maintains that the Thupa-&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-2">
+<p>Ann. Rep. A . S., Ceylon, 1904, p. 2 (Scss.</p>
+<p>rama column.s supported ‘tin toit k I’indienne, k Paper L X V I of 1908).</p>
+<p>In Ann, Rep. A . S.,</p>
+<p>Stages superposes’ (VArchitecture hindoue en Ceylon, 1907, p. 3, Mr. Bell notes the existence</p>
+<p>Extrime-Orient, Paris, 1907, p. 361). of six small circular brick shrines (wata-getal)&#160;<a class="footnote-backref" href="#fnref:p255-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-3">
+<p>Ancient Ceylon,</p>
+<p>Ann. Rep. A . S.,Ceylon, at the Vessagiriya Monastery, Anuradhapura,</p>
+<p>1904, p. 2. besides one at the Abhayagiriya and one at the&#160;<a class="footnote-backref" href="#fnref:p255-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-4">
+<p>Ancient Ceylon, p. 268.&#160;<a class="footnote-backref" href="#fnref:p255-4" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Ann. Rep. A . S ., C tylm , 1903, pp. 14 -16 , PI*. X l i l - X V (Sew . Paper L X V of 1908). Sec .ilao Ann. Rep., 1906, p. 17.&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>I bird century (?). In India these figures can</p>
+<p>and also the pose.</p>
+<p>be compared to Kushan art.</p>
+<p>^ Seventh century (?). Seventh century (?). The costume is medieval&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>Smither, Anuradhapura, p, it.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>Smither, op. at., p. 1 1 ; Havell, Indian Sculp-&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-2">
+<p>Bell, A , S . Rep., 1906, p. 8. Neither M r. Bell ture and Painting, PI. X I I;</p>
+<p>Parker, Ancient</p>
+<p>nor M r. Cave mentions the Kapila relief, the Ceylon, Fig, 72.</p>
+<p>'Phe dates of early kings of</p>
+<p>merit of which was first recognized by D*"' Ceylon are uncertain; Bhatika Abhaya is assigned</p>
+<p>Coomaraswamy. T h e critical opinion expressed to A.D. 4 2-70 , and Dutthagamini to 10 6 -84 B.C.</p>
+<p>in the text is confirmed by M r. Lawrence&#160;<a class="footnote-backref" href="#fnref:p258-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-3">
+<p>Ann. Rep. A . S ., Ceylon, 1893, p. 10; photo-</p>
+<p>Binyon, who holds that ‘the rock-cap'cd “ Kagraphs A. 344-7, C. 8 ^.</p>
+<p>pila” in Ceylon is a tremendous work, impossible&#160;<a class="footnote-backref" href="#fnref:p258-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-4">
+<p>Parker, Ancient Ceylon, pp. 2 19 , 24 4 ; Bell,</p>
+<p>to forget when once seen’ {Sat. Rev., 18 Feb. A . S . Rep., 1896, p. 8.&#160;<a class="footnote-backref" href="#fnref:p258-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-5">
+<p>11). A. Dwarf door-keeper, Ruwanveli B. Dwarf right-handed door-keeper of south porch of west chapel dagaba of Jetawanarama C, Part of dado, Ruwanveli dagaba^ viharc PI.ATl- l O I A. Kapila relief, Isurumuniya, Anuradhapura H. Seated Buddha [5 ft. q in.] in situ at Toluvila, .Afiiradhapura; now in Colombo Museum Pl,.VTi: 102&#160;<a class="footnote-backref" href="#fnref:p258-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>lor the identification see Cooniaraswamy in&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>A good early example from the Dalada Maliopoita Zeylm ka, vol. vi (1909), p. 132. The</p>
+<p>gawTi in Sinither, PI. L V Il. See also Tennent,</p>
+<p>Ceylon, and cd., p. 619. legend is given in Dowson, Classical Diet, of Hindu Mythology, s.v.Sskgam. Some description</p>
+<p>^/I. S , Rep., 1906, p. ii, PI. X I ; Guide to</p>
+<p>Colombo Museum (1905), p. 2 1 ; Ruined Cities o f of the shrines of Isurumuniya is given in Cave, Jhe Ruined Cities of Ceylon, pp. 47-9.</p>
+<p>Ceylon (iSgy), p. 119.&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>Bell, A . S . Rep., 1 [Skt.] , pp. 6, 12 ; Tcnnent,&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>Ann. Rep. Arch.</p>
+<p>photographs A. Ceylon, 2nd ed., vol. ti, p. 604, with woodcut.</p>
+<p>405, 406, C. 1304. they were cast on a core, in this case of iron. The best piece, from the aesthc-&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>I he legend of the goddaw is too long to quote,</p>
+<p>wooden images arc figured in Parker, Ancient oec The Tamilian Antiquary^ No. 3 (1909), p. vii</p>
+<p>Ceylon, Fig. 27a. note; tbid., No. 5, p. 47; and Dr. Coomaraswamy&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-2">
+<p>Bell, Anuradhapura and the North-Central Proin7. R . A . S ., 1909, p. 293, with references. The</p>
+<p>vince, p h Progress Report (xili, 1896), Pi. X V II. said to be familiar to all southern worshippers of the god, is quoted from the eloquent pages of the author referred to: The legend.&#160;<a class="footnote-backref" href="#fnref:p263-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>Siva appeared in disguise amongst a congregation of the thousand sages, and in the course of disputation, confuted them and so angered them thereby, that they en­ deavoured by incantations to destroy Him. A fierce tiger was created in sacrificial flames, and rushed upon Him, but smiling gently, He seized it with His sacred hands, and with the nail of His little fing-^r stripped off its skin, which He wrapped about Himself as if it had been a silken cloth, undiscouraged by failure, the sages renewed&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-2">
+<p>See Burlington Magazine, 1910, p. 87, PI. I, 3.&#160;<a class="footnote-backref" href="#fnref:p264-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-3">
+<p>Spolia ZeyUmka, Sept. 1909, p. 67 note.&#160;<a class="footnote-backref" href="#fnref:p264-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>Tht A im of Indian Art (pamphlet, Essex House Press, 1908).&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>The S. Kensington bronze, two feet in height,</p>
+<p>of Higginbotham’s edition, Madras, 1864), hut found long ago at Chaoghat in Malabar, was pre-</p>
+<p>the engraving is not faithful, having been ‘imsented by Jonathan Duncan, Governor of Bom-</p>
+<p>proved’ by the artist. For the 'belle statue’ see bay, to the India Office Museum, and thence</p>
+<p>figure on p. 94 of the Petit Guide lllustri du has passed into the Indian Section of the Victoria</p>
+<p>Musie Guimet. The subject is often treated in and Albert Museum. It is engraved as PI, X IV</p>
+<p>stone sculpture, of Moor’s Hindu Pantheon (i8to;*afronti5piccc P L A T E 1 0 5 , I ’ a t i i n i i)cvi. Cast brass. Singalese, now in the British M useum PLATE to6. Siva Nataraja (3 ft.). Copper casting. N o. i, from Polonnaruvva (Colom bo M useum ) _ , L r ; f T A R I A T U S ItA ffY&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>Coomaraswamy, “Mahayana Buddhist Images</p>
+<p>N o. xii, St. P^tersbourg, 1910 ). ‘Jambhala of from C eylon an dJava’.y . i R .^ .5 ., 1909, p. 288.</p>
+<p>Ceylon’ was known even in distant Nepal 'Phat valuable</p>
+<p>article, and another entitled</p>
+<p>(Foucher, Iconographie houddhiquc, PI. IX . 2). ‘Indian Bronzes’ in Burlington Magazine, M ay</p>
+<p>^ A rough list of bronzes and other objects is&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>10 , discuss in detail many images which can-</p>
+<p>printed in the Catalogue of Finds, Archaeological not be noticed here.</p>
+<p>Kuvera ( = Jambhala =</p>
+<p>Survey of Ceylon; deposited in the Colombo Vaisravana) was chief of the Yakshas, He was</p>
+<p>Museum, 19 0 6 -7, p. 27, supplied by tile CTOvernspecially honoured in Khotan and Chinese</p>
+<p>ment of Ceylon,</p>
+<p>T h e Guide to the Museum i'urkestan generally. A manuscript from Turfan</p>
+<p>(1905) is published in Spolia Zeylanica, Part IX. calls him ‘the highest of the gods’ (von Holstein,</p>
+<p>Badulla is in the lull country; the image was found&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-3">
+<p>Tisastvustik,’ pp. 97, 122 note, Bihl. Buddhica,</p>
+<p>in the plain below.&#160;<a class="footnote-backref" href="#fnref:p271-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>T h e Hinduized Javanese founded considerable</p>
+<p>tially with Giles.</p>
+<p>Fa-hien’s statement is corcolonies in Madagascar during the early cen-</p>
+<p>roborated by certain nearly contemporary inturies of the Christian era {Journal Asiatique,</p>
+<p>scriptions in Java and at Koetei in Borneo (Kern,&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-2">
+<p>10 , p. 330).</p>
+<p>‘Gedenkteekenen der oude indische beschaving&#160;<a class="footnote-backref" href="#fnref:p272-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-3">
+<p>Travels, chap, xl, in Giles’s version. T h e other</p>
+<p>in Kam bodja,’ Onze Eeuzo, 4 Jan. 1904, p. 46). versions (Laidlay, Beal, Legge) agree substan- A. Bodhisattva. Copper casting. Anuradhapura [No. 97], now in the Colombo Museum R. Siva Nataraja. Copper casting. Polonnaruwa [No. 15] P L A T E 107 A . Siva. [ H t . I f t , io [Skt.] .] PoJon- B. Surya, th e Sun-god F H t i f t - i in '' n .ru „a [ N o . .a] ft. 8 in.] P L A T E I o 8. C o p p e r c a stin g s in th e C o lo m b o M u s e u m&#160;<a class="footnote-backref" href="#fnref:p272-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>The Pilgrimage o f F a H ian (Calcutta, 1848),</p>
+<p>M r. Sewell ( J . R . A . S ., 1906, p. 4 2 1).</p>
+<p>Earlier p. 36 3, L aid lay’s translation of K laproth’s note.</p>
+<p>Indian inscriptions not bearing precise dates&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-2">
+<p>de Beylie, UArchitecture hindoue en Extreme-</p>
+<p>exist from the fifth century. In Cam bodia the Onew/, p .3 3 5 ; PtWioty Bull. E</p>
+<p>earliest recorded Indian ruler, Srutavarm an or ^ A . M . Jackson in Bovibay Gazetteer (1896),</p>
+<p>Kaundinya, lived in the middle of the fifth vol. i, Part I, A p p.</p>
+<p>century.</p>
+<p>In the following age Bhavavarman ^ A . Steffen, art. N o . 12 5 , Mariy 1902.</p>
+<p>'W an i-</p>
+<p>founded m any temples in honour of Indian lara’ has not been identified. Quaere dots lara—</p>
+<p>deities, especially Siva, at which daily readings L a ta = G ujarat?</p>
+<p>of the epics and Puranas were held.</p>
+<p>Indian&#160;<a class="footnote-backref" href="#fnref:p275-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-3">
+<p>A . S . W . l.y vi. 3 ; ix. 4.</p>
+<p>influence was at its height in Cam bodia in the&#160;<a class="footnote-backref" href="#fnref:p275-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-4">
+<p>According to the late D r. Brandes quoted by</p>
+<p>sixth century (K ern, op. cit., p. 47).&#160;<a class="footnote-backref" href="#fnref:p275-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Cambudge e tja v a , Paris, 1896, p. 126. nH91 ■hhB A . P arvati. [H t. i ft. 8 in.] B . Parvati. [lit. i ft. 4^ in.] P olonn aruw a [N o . 2 3 ] P olonnaruw a [N o . 20] PL/TE 1 0 9. C o p p er castings in the C olom bo M u seu m A. Avalokitesvara, or Padmapani. B. Jambhala, or Kuvera. Singalese. Singalese. Boston Museum Boston Museum j ilA'gfcitAiJitilUi' C. Seated l^ndciha. Copper casting. Colombo Museum PI.ATE I lO&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>T h e name Boro-Budur means ‘the many Bud-</p>
+<p>encased in a structure of later masonry.</p>
+<p>T h e dhas’ (cf. Sanskrit, Brihad-devata). T h e older</p>
+<p>literary works illustrated by the reliefs all belong books give erroneous interpretations. T h e build-</p>
+<p>to the M ula-Sarvastivadin school of Buddhism, ing, although apparently a staged pyram id, is</p>
+<p>to which the seventh-century pilgrim, I-tsing, really constructed on the plan of a circular</p>
+<p>adhered (Foucher, ‘Notes d ’archeologie bondall the angles being inscribed in circles. T h e so-</p>
+<p>dhique’,</p>
+<p>B . E . F . E . O .,</p>
+<p>Ja n v.-M a rs,</p>
+<p>1909, called ‘second gallery’, designed to be the first,</p>
+<p>pp. 1--50). became the second when the original plinth was&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>Hist. Ind. and E . Arch. (19 10 ), ii, p. 426.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>PLATE I I I.</p>
+<p>Offerings to a Bodliisattva A . T h e Bodliisattva’s descent to earth.</p>
+<p>B . T h e story of Prince Siidhana. Relief-panels in the first gallery, Borobudnr, Java Sarasvati enthroned; from B- Prajna Param ita. Javanese Jogyokaita, java PLATE 1 12 A. Seated Buddha. Javanese B. Manjusri. Copper casting. Javanese. British Museum PI,ATE 1 1 3 Pl.ATh’ 1 1 4. Persian Fiodhisattva; rev. of wooden panel, D . vii, 6, from D andan-Uiliq&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-nine.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. Chapter Nine">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. Chapter Nine
+</div>
+</div>
+</a>
+<a href="chapter-twelve.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. Chapter Twelve">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. Chapter Twelve
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

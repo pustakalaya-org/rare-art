@@ -1,0 +1,532 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-242219-text/introduction-2.html">
+<link rel="prev" href="remarks-on-the-toy-cart.html">
+<link rel="next" href="dramatis-personae-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-hero-and-the-nymph" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Select Specimens of the Theatre of the Hindus Vol. I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="select-specimens-of-the-theatre-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+SELECT SPECIMENS OF THE THEATRE OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatic-system-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIC SYSTEM OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ACT VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="remarks-on-the-toy-cart.html" class="md-nav__link">
+<span class="md-ellipsis">
+REMARKS ON THE TOY-CART
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-hero-and-the-nymph" class="md-nav__link">
+<span class="md-ellipsis">
+THE HERO AND THE NYMPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELUDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ACT III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="remarks-on-the-hero-and-the-nymph.html" class="md-nav__link">
+<span class="md-ellipsis">
+REMARKS ON THE HERO AND THE NYMPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uttara-rama-charitra-continuation-of-the-history-of-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. UTTARA-RAMA-CHARITRA, CONTINUATION OF THE HISTORY OF RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dramatis-personae-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+DRAMATIS PERSONAE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ACT I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ACT V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-hero-and-the-nymph" class="md-nav__link">
+<span class="md-ellipsis">
+THE HERO AND THE NYMPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-2">INTRODUCTION (2)<a class="headerlink" href="#introduction-2" title="Permanent link">&para;</a></h1>
+<h2 id="the-hero-and-the-nymph">THE HERO AND THE NYMPH<a class="headerlink" href="#the-hero-and-the-nymph" title="Permanent link">&para;</a></h2>
+<p>TRANSLATED FROM TUB ORM IN AL
+SANSKRIT.
+<em>Scan pages 251–251 of the <a href="https://www.indianculture.gov.in/rare-books/title=Select_Specimens_of_the_Theatre_of_the_Hindus_V.../nid=242219">original scan</a>.</em></p>
+<h2 id="introduction-2_1">INTRODUCTION (2)<a class="headerlink" href="#introduction-2_1" title="Permanent link">&para;</a></h2>
+<p>T h e dram a o f VTkjRAMA AND U rVaM :s one o f the three plays attrib uted to K X l id/ s a , already advantageously know n to th e w estern w orld as the author o f Sahrntald.</p>
+<p>T he intro­ du ctory observation o f th e M anager in the prelude evidence to th is effect; and it is corroborated by the corres­ pondence o f these tw o com positions, in many of tli 1 teristic m erits and defects.</p>
+<p>T he subject o f each is taken from heroic m yth ology, an d a royal dem igod and nym ph o more than hu m an m ould are th e hero and heroine of eith er, th e sam e v iv a city o f description and tenderness o f f*1 ln» both ; th e lik e delicate beauty in th e thoughts, and e. elegance in th e style.</p>
+<p>It m ay be difficult to decide to w the palm b e lo n g s; b u t th e story o f the present play is P®r *“P* m ore sk ilfu lly w oven, and th e incid en ts rise out o f each ot ^ m ore natu rally than in S'skuntald, w hile, on the other there is perhaps no one personage in it so interesting a* heroin e o f th at drama. Although, however, there is no reason to dou &gt;t play is the work of the same hand as that ttans ate W illiam Jones, the concurrence does not throw any vVo CttU O iuy lig h t upon th e date or h istory o f the author, infer, from th e observance o f the sam e chaste s } c position , and the absence o f any forced c o n str u c ts sive conceits, th at th ey are both th e production o anterior to th e reign o f B ho ja, nfrhen hi# ^ ALn o f fancy and taste, could descend to w rite a u h o<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">1</a></sup> a ccession o f F u r u r a v a s to th e se term s URVAfSf becam e liis b rid e, an d th e y d w elt to g e th er in th e forest o f Chaitramtha, near Alalcd, th e ca p ita l o f Kuvera, for six ty -o n e years,* in p erfect h a p p in ess an d u n d im in ish ed affection. The absence of U r v a s i was very soon felt in the upper sphere, and the inhabitants of Swavga found their enjoyments stale and unprofitable, no longer heightened by the agreeable manners and entertaining society of the nymph.</p>
+<p>The whole body of Apsarasas, Siddhas, Gandlinrbas^ and other tenants of Indra’s heaven, regretted her loss, and determined to attempt her recovery as soon as the period of her exile, as denounced by the imprecation, should have expired.</p>
+<p>When this period arrived, they deputed some of the Gandharbas on the expe­ dition, who undertook to bring about the violation of the terms on which the alliance of the king and the nymph depended.</p>
+<p>With this intent they entered the sleeping cham­ ber of the monarch, and carried off one of the rams.</p>
+<p>The bleat of the animal woke U r v a s i, who echoed its cries with her lamentations, and aroused the prince. Apprehensive, however, of appearing before his bride undressed, Pnu'KAVAs hesitated to pursue the thief, and thus incurred the angry reproaches of his spouse for his indifference to her loss.</p>
+<p>Presently the Gandharbas bore away the second ram, and the grief of U r v a s i was afresh excited; the king’s indignation also could no longer bo restrained, and, determined to pursue and punish the ravishers, he leaped naked out of bed, trusting that the darkness of night would screen him from the eye of his con­ sort.</p>
+<p>This was what his enemies desired, and he was no sooner off the couch than a vivid flash of lightning revealed him to view, and put an end to his union with the nymph of Swwrgn. U avast immediately disappeared, accompanying the Gan-<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">2</a></sup></p>
+<p>introduction.</p>
+<p>189 When P u r Dra va s was conscious of his loss, his gi’ief was so intense that it affected his intellects, and he long wandered frantic over the world in quest of his bride.</p>
+<p>After many years had elapsed he came to a lake in Kurukslidra, where he found several nymphs sporting on the bank; amongst them was UitVAsi.</p>
+<p>Recognizing her at once, he ran to her and with wild energy implored her return ; the nymph, however, was no longer disposed, even if she had been permitted, to comply with his wishes, and was deaf to all his entreaties , and at last she succeeded in convincing him of the unreasonable­ ness of his solicitations, and prevailed on him to lesume his station, and the duties of a king, engaging on those terms to pay him an annual visit.</p>
+<p>P u r iJr a v a s, however reluctantly, was compelled to submit, and returned sorrowfully but com posed to his capital.</p>
+<p>His annual interviews with L u A-'’ "ore punctually repeated, and the fruit of this intercourse vas birth of six sons,* A 'y u s, D h im at, A mAVASU, isw Avasu, S'a tXy u s, and S'r i t A y u s, w ho were the progenitors of t i e lunar race of kings. The occasional interviews with his bride granted to kCRi Havas were far from satisfying his desires, and ho still for the permanent enjoyment of her society.</p>
+<p>The Gandharbas at last, pitying his distress, engaged to promote his reunion with the nymph, and sent the king a brazier charged^ wit fire, with which they directed him to perform a saciitic'1 in 1 1 forest, to attain the gratification of all his wishes, din ting repaired to the woods, but reflecting that he ha U rvajSi in order to celebrate this rite, giving up tin for the shadow, he returned to seek the nymph, have 0 vessel of fire in the thicket.</p>
+<p>Not finding his consort, he again directed his steps to the forest, but there the hrazhi wa oon s and on the spot where it had stood, a iavu f and &lt;t&amp;<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">3</a></sup><sup id="fnref:p254-2"><a class="footnote-ref" href="#fn:p254-2">4</a></sup> 190</p>
+<p>INTRODUCTION. had sp ru ng up.</p>
+<p>A fter a little con sid eration P u r u r a v a s broke a branch from eith er tree, an d carried th em b ack to th e palace, w h ere, recitin g th e G dyatrl * and ru b b in g th e stick s togeth er, h e gen erated fire w ith th e fr ic tio n : th is p rim eval fire h e d iv id ed in to three p ortions, an d w ith th em h e perform ed variou s sacrifices and oblations, u n til h e obtained th e rank o f a Gandharba, and b ein g elevated to th e region s o f Swarga, there en joyed the con stan t so ciety o f h is b eloved Tin VAST, fi The latter circumstances of this legend seem to indicate the introduction of fire-worship into India by P u r u r a v a s, con­ sidered as a historical personage.j</p>
+<p>There may have been some old tradition to that effect, whence the Paurdnih writers derived the groundwork of their fable ; but it is not noticed in the play, neither is any allusion made to it in the version of this story in another work in which it is found, the Vrihcit-Kathd, which differs in many particulars from both the play and the Purdria.</p>
+<p>The story there, however, is very concisely narrated, and the author has clearly taken merely the personages and course of the fable from what was currently known, and given his own colouring to the incidents.</p>
+<p>It adds, therefore, nothing to the history of the narrative, and may bo either anterior or subsequent to the forms in which it is now presented to</p>
+<p>Another authority, however, the Mulsya- English readers. Purdiia, tells the story more agreeably to the tenor of the drama, as follows:</p>
+<p>hen a year had elapsed, the divine Tdrd bore a sqn of surpassing splendour, arrayed in celestial raiment of a yellow colour, and richly decorated with heavenly gems.</p>
+<p>From his youth he was versed in regal duties, and was so skilled in the<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">5</a></sup></p>
+<p>INTRODUCTION.</p>
+<p>1 9 1 training of elephants that he taught the art, and acquired the appellation of Gajavedhaka.</p>
+<p>The gods being assembled at the mansion of her husband, Vrihaspati, to perform the rites due to his birth, inquired of Tdrd whose son he was, and with much reluctance she acknowledged the royal Soma was his father.</p>
+<p>Soma therefore took the boy, and named him B-udba, and gave him dominion on the earth, and inaugurated him supreme over the world.</p>
+<p>Brahmd and the rest conferxed upon him the dignity of a planetary power, and then took their departure. “ The holy Budha begot by 17A a son, who performed by his own might a hundred aswamcdhas.</p>
+<p>He was named PURtr- RAVAS, and was revered by all worlds.</p>
+<p>He worshipped Vishnu cm the peaks of Himalaya, and thence became the monarch of the sevenfold earth.</p>
+<p>K esin and in) riads of Daityas fell before his prowess, and VRVAsf, fascinated b} his personal graces, became his bride.</p>
+<p>“ Virtue, Wealth, and Desire, once paid this monarch a visit, curious to ascertain which of them held the firth place iu esteem.</p>
+<p>The king received them with respect, but paid Virtue his profoundest homage.</p>
+<p>Wealth and 11cmn- were offended by the preference shown to their companion.</p>
+<p>ff M denounced a curse upon him, that Avarice should occasi &gt;n i full; and Desire declared that he should be separated b°m bride, and on that account suffer distinction in the b 1 Kumui-a on the GandhamiUlana mountain; hut l trim 1 l(- he should enjoy a long and pious life, that his disc should continue to multiply as long as the sun an endured, and should ever enjoy the dominion of • «. After this the divinities disappeared.<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">6</a></sup> 192</p>
+<p>INTRODUCTION. established Indra on his throne, which the demon had en­ dangered.</p>
+<p>For this service Indra repaid the monarch with liis friendship, and gave him additional power, splendour, and glory. *' H:lv'no invited the king to a festival, at which was repre­ sented the celebrated story of Lalcskml’s election of a husband, the invention of B iia r a t a , I n d r a commanded M en a kX, RaMB,C^ an d U r v a si to perform their respective parts’ U rvasI, who represented Lcikshmi, being engrossed by ad­ miration of the king, forgot what she had to enact, and thereby incurred the high displeasure of the sage, who sen­ tenced her to separation from the prince on earth, and con­ demned her to pine fifty-five years transformed to a vine, until restored to the regrets of PuaijRAVAS.</p>
+<p>UllVAhf having made the king her lord, resided with him, and after the term of the curse had expired bore him eight sons: Ayus, Dhrildyus, Aiwdyus, Dhandyus, Dhri'timat, Vasa, Dmjdta, and Sdtdyus, all endowed with more than human power/ 7 Tins story is evidently that of the play, although related less in detail, and with a few variations according to Paurdnik taste; but it is clear that it is either derived from a common source with the narration of the drama, or which is not im­ probable, that it has borrowed from the latter its general complexion.</p>
+<p>The nature of the relation which exists between the fiction as it appears in the drama, and in the PurdAas, our i coders will be able to appreciate for themselves after perusal of the former.</p>
+<p><em>Scan pages 252–257 of the <a href="https://www.indianculture.gov.in/rare-books/title=Select_Specimens_of_the_Theatre_of_the_Hindus_V.../nid=242219">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p252-1">
+<p>Nalodaya, for instance, in a strain of verbal paltering am succession o f jin glin g sounds. dJuirhas to th e h alls o f I n d u a.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>* Ttiin ;.j, however, a mere moment in the extravagant duration of the ife of Pt'rAravtit according to the Purunnt: there is nothing of the kind in the play.&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>All this part of the story, Ur rail’s loss and rerovciy, ami the bntU Ayus, are totally diffe en in the play.&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-2">
+<p>Mimosa suma.</p>
+<p>I Religious fig.&#160;<a class="footnote-backref" href="#fnref:p254-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>The holiest verse of the Fca’as. t The play makes no allusion to tip c incidents, closing with the appear­ ance of the elder son, AyuR. .T The three fires arc : the gdrhapatya, or perpetual fire maintained by a householder ; the lU uiraniya, or Consecrated fire taken from the preceding and prepared for receiving oblations; and tile (Mshd'uigni, fire taken from either of the former and placed towards the south.&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>P u r u r a v a s was in the habit of paying a visit to i . i i everyday.</p>
+<p>Having ascended his car, accompun} in in liis southern course, lie beheld on one occasion the t K esin seize and carry off the nymphs Chitrah’Ui &gt; and l R ...i. The king attacked the demon, and destroyed him with tin shaft of Vdytt, by which ho not only rescued the nymphs, but&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="remarks-on-the-toy-cart.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: REMARKS ON THE TOY-CART">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+REMARKS ON THE TOY-CART
+</div>
+</div>
+</a>
+<a href="dramatis-personae-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: DRAMATIS PERSONAE (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+DRAMATIS PERSONAE (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

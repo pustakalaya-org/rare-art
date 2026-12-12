@@ -1,0 +1,803 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-240274-text/the-teedlwa-lun.html">
+<link rel="prev" href="coptsu-tini-wuj-o-hurdedoss-gossain.html">
+<link rel="next" href="prt-seni-state-of-brhictah-mi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. The Teedlwa-lun - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-teedlwa-lun" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. The Teedlwa-lun
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Travels of a Hindoo to Various Parts of Bengal and Upper India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="travels-of-a-hindoo-to-various-parts-of-bengal-and-upper.html" class="md-nav__link">
+<span class="md-ellipsis">
+Travels of a Hindoo to Various Parts of Bengal and Upper India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="great-mogul-babiuloor-shall-sir-0-metcalfe-resident.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Great Mogul.—Babiuloor Shall,—Sir 0 . .'Metcalfe, -Resident.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-brindabun-the-ruth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. To Brindabun,^—the Ruth.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jun-i-q1-of-kanya-and-miraculous-wheel.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Jun-i-Q1 of Kanya and miraculous Wheel.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coptsu-tini-wuj-o-hurdedoss-gossain.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Copt’su tini.— $;;wuj o/ Hurdedoss Gossain.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. The Teedlwa-lun
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-teedlwa-lun.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. The Teedlwa-lun
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-teedlwa-lun" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 The \ Teedlwa-lun
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="prt-seni-state-of-brhictah-mi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Prt'.seni State of Brhictah'mi.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="legend-of-the-origin-of-goverdkuu.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Legend of the Origin of Goverdkuu,.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancient-dell-the-bon-j-d-ar.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Ancient Dell.,,—the bon J'd/ar.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="traditions-of-the-iron-pillar.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Traditions of the Iron Pillar.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="overthrow-j-the-dynasty-of-tamaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Overthrow <j the Dynasty of Tamaras.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lexploits-of-pirlhi-raj.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. lExploits of Pirlhi-raj.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mu9-ecdim-footub-tu-islam.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Mu9 ecd’im footub-tU-Islam.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tomb-of-khaiuja-kontul-d-deeri.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Tomb of Khaiuja Kontul "d-deeri.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inscriptions-in-the-kvotith-minor.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Inscriptions in the Kvotith Minor.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-kootnb-minar.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. History of //-■■ Kootnb Minar.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tbtnumdnjec-togfukamd.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. tbtnumdnjec.— -TogfukaMd.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tomb-of-nizam-ud-dcen-otdia.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Tomb of Nizam-ud-dcen Otdia.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="feroxalad.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Feroxalad.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="perozabad.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Perozabad.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="village-of-hotu-khass.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Village of Hotu-Khass.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="invasion-o-f-timoor.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Invasion o f Timoor.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-of-restoration-in-delhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Progress of Restoration in Delhi.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jrl-a-j-hce-o-f-the-lad-emperor-b-a-k-m-h-r-shah.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. )jrl»a-j,hce o f the lad Emperor, B a k m h r Shah,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="t-t-jmnmn-musjeed.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. T/t.' Jmnmn Musjeed.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peacock-throne.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The Peacock Throne.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="scenes-before-the-peacock-throne.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Scenes before 'the Peacock Throne.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sk-ih-bang.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Sk'ih Bang,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nadir-shahs-plunder.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Nadir Shah’s Plunder,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="t-te-rfiazi-nd-d-n-college.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. T/te (rfiazi-nd-d& n College.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fohou-hebers-imeutation-to-the-emperor.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. fohou Heber’s I’meutation to the .Emperor.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="present-to-and-from-native-princes.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Present•; to and from Native Princes.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-mogul-in-his-sin-ecurism.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Great Mogul in his Sin'ecurism.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poverty-of-the-great-mogul-court.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Poverty of the. Great Mogul'; Court.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-mogul-after-he-mutiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Great Mogul after (he' Mutiny.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-mogul-after-the-mutiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. The Great Mogul after the ‘Mutiny.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="execution-of-apnawab.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Execution of apNawab.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-s-g-f-d-d-lti.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. The S*g* ° f D d lti‘
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-tp-j-jb-wmtr-and-present-population-of-delhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. v tp? J •jb'wmtr and present Population of Delhi,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="delhi-compared-n-h-calcutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Delhi, compared n <:h Calcutta.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trade-manufactures-and-arts-in-delhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Trade, Manufactures, and Arts in Delhi.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statue-of-jeimul-and-put-oo.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Statue> of' Jeimul and Put/oo.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-government-coueqc.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. The Government: CoUeqc.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-durbar-fete.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. The Durbar Fete.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-durbar-fete-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. The Durbar Fete,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Conclusion.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eh-kata.html" class="md-nav__link">
+<span class="md-ellipsis">
+EH KATA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-history-of-em-i-ia.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HISTORY OF EM I) IA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-teedlwa-lun" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 The \ Teedlwa-lun
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-teedlwa-lun">Chapter 5: The \ Teedlwa-lun<a class="headerlink" href="#chapter-5-the-teedlwa-lun" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-teedlwa-lun">5.1 The \ Teedlwa-lun<a class="headerlink" href="#51-the-teedlwa-lun" title="Permanent link">&para;</a></h2>
+<p>fioedom of nature.</p>
+<p>The playful squirrel sported amid the th/idc foliage of its favourite itaunte. From 111. mummeries of a deformed and degraded religion,it was a positive relief to make a tour of the, garden that was in the fulness of its verdant beauty.</p>
+<p>Life' must have been intolerable in Brindabun, if a brief jhour or two could not be spent in the midst of this bewitching scenery. , Oar next excursion was to the Needho'o-him, another of the extra-holy places in Yrij, where:■.Krishna, alias fieri, daily used to play amorous ditties on Itis flute, and flirt and sin with his Glorias and Ohlpes—Ms pastoral •sultanas.. Uo sooner had the shades of evening closed the career of day—-and' if ‘ the broad moon rose circling, on the east,’ it was all for the better--than ho punctually used to retire to this charming bower, to refresh biniself from the labours of his pasturage. took care not to be accompanied by any of his associates in the field.</p>
+<p>Left alone to himself, he iw d to be amused lor a while by-plucking the choicest flowers, and weav­ ing them into one or more garlands.</p>
+<p>Then, tired, per­ haps, of being on lii. legs and strolling through the ••• bower, he v, mild ascend lib favourite 'Kndmnlo tree, and, sitting thereon upon a branch reclined against ’ the trunk, play upon his reecl to keep off his loneliness. The-enchauting mckxlies rang through'the silent air; of Brindabun. To the Gopinoes, it was the signal to quit their homes and run to his embraces.</p>
+<p>Nightly thus did harmless Faniya—-for he had no fault of his own, ii</p>
+<p>1 "fr -{vf' ' was all the fault of his music, and of Ju.hoda for mak­ ing him lastv with overfeeding of cream and butter-- chase away the thoughts of deprived sovereignty weigh­ ing upon, his mind, and none dared to cross or read a moral lesson to him who was One day to wear a crown. One night he stole away from the Lower, to please him­ self with a fresh flower.</p>
+<p>JNext day, he found the whole Need boo-bun in ah uproar, and jtadha ii a towering passion.</p>
+<p>The warm blood of i Rajpootnefe.boiled inker veins.</p>
+<p>Proud of her youth and charms, proud of her lineage and rank, she could hot, without agonies of grief and rage,- see herself deserted and insulted for a rival. The other Gopinees all made common course with their mistress.</p>
+<p>Kaniyn, putting on a melancholy and scutimental visage, and in speech well calculated to win forgiven ess, pleaded his pardon.</p>
+<p>But indignant Iladha fled his presence, resolving to keep herself confined to home from all flirtations. .The hours of remorse' and separation were a severe penance to Karriya,.</p>
+<p>lie lost 'his appetite,, and.left untested the curds and cream of Jushoda’s dairy.</p>
+<p>In the field, he cared not to tend his kine, In bed, he ‘ sighed upon a midnight pillow'.1 His.wretched condition Was- reported toRadha.</p>
+<p>Though not, the less affected by sleepless nights and thereby in­ wardly disposed to relent,,-she showed no inclination to patch up'the quarrel without a suitable lesson.</p>
+<p>By the mediation of the other Gopinees, it was arranged that Racllia should preside as the sultana, and Kimiya do her the homage of a penitent subject.</p>
+<p>To play the frolic out, a seat was nosed for a mimic- throne under tkc arborescent canopy of the XecdhOo-lmn.</p>
+<p>Jiadlm put on. the dress of "Kaniyit ami hi.- coronet. TheGopinoes •stood round her, as: attendant ministers and courtiers. ' hie of thorn held an umbrella over her head, while an­ other waved a peacock-feathered ian in. semblance of the insignia of royalty.</p>
+<p>Nothing loth to act his part in the L ’ammr drama, humbled Saniya, dressed in a cbjbbdar’s livery and bearing a sword and shield in his arms, stood near the foot of the throne, ready to execute the ' behests of his queen.</p>
+<p>Thus submitting to work out his penalty and supplicate for forgiveness, and promising to give over his slips, he was once more allowed to take back Radha in his embraces.</p>
+<p>The Needhoo-hnn is a low-walled oblong plot of ground, just in the heart of the town, and overgrown with bushes of the pearl-tree, giving it the woodland character of a bower.</p>
+<p>The plant is a thorny species, growing to the height of three or four cubits, and bear­ ing a kind of wild berry'of the size of pearls.</p>
+<p>The low’ interweaving branches hardly admit a passage through tiiem, and a stranger is bewildered by the mass of thick foliage intercepting his view.</p>
+<p>There is a tank called the NuUila Icoond.</p>
+<p>Pilgrims are fond of "exploring this ‘ trysting place,’ and, puzzled in the intricate labyrinth of verdure, overlook the ingenuity of man, and acknow­ ledge it as ‘ Love’s recess,’ secure from all intrusion. In a corner of the bower; stands a little shrimp in which a middle-aged • Byragee was reading to: two womenwidows from Bengal—-the story of Krishna’s amours, from the Phagbut.</p>
+<p>Our 'arrival interrupted them for a moment.</p>
+<p>'ITic 'two women looked very sentimental under their pious edification.</p>
+<p>Olio of them was middleego d, the other young enough—having a pair of lm &gt;K ’ slack eyes, winch she raised up as if to read us through. From 'a'caged bird longing to be freed, she flutters here in thu sunshine of a world without the purdah.</p>
+<p>The Rvragee civilly invited us to sit down to his sermons. But the scene and employm it, in which we found the party would have made our presence a bore, and so leaving them to their business we went a Way on our own.</p>
+<p>Koturning to our lodge, we found it all in an uproar from the depreciations of monkeys, who are a great nuisance here, and abound in such large numbers, that, it i- found impossible to keep anything safe from their pilfering propensities,. Kamiiies are .constantly missing one thing or another from their apartments.</p>
+<p>.lienee t he windows and doors of every domicile are protected by latticed frameworks suspended again*, them.</p>
+<p>The monkeys coobae out in the early morn from the gardens an the neighbourhood, arid nit reconnoitring on the house-tops to bt gin their purloining mission.</p>
+<p>They are noticed running or climbing upon the walls and roof's at all hours of the day, or assembled upon a tnrmmiul tree in gangs of some forty or fifty of them—-one fellow . ( hatting or grinning, another mouthing Or grimacing,, ■a third occupied in entomological research on his hirsute neighbour, and the matrons perched secure with their families on the remotest branches.</p>
+<p>Forgetting the cau­ tion of rhe landlady, our servant, had exposed a piece,of</p>
+<p>Monka/s, k J J b J. . X X ^ X ii&lt; vf wearing apparel to di.y in. the sun. on Iho terrace. It h.&gt;. o- iud by t, m nki'i. which can.e after it as soon as tin bad (vrned their backs, and scampered off*with it to a tree.</p>
+<p>The servants ran after the brute; shouted and pelted at him, and at lust showed Tin some food, but all in. vain.</p>
+<p>The felloe sat grimacing in an endless variety ,, mindless alike of the tin eat or coaxing;..till lie had tarn off the cloth in shreds.</p>
+<p>Similarly, another1 chap had ' made Oif with a lotah, that was not recovered.</p>
+<p>Smart­ ing under the losses, arid in a desperate lag© to revenge, the h n ants laid a -oaro, by exposing some food in one of the windows. Soon a fellow wad' attracted to. the spot, mad while in the act of drawing,away the food, ho was suddenly Ijmght hold of by the arm.</p>
+<p>Tire beast imytle a forge struggle to extricate himself, and by loud. .screeches gathered a troop of his race to besiege the window. 'Luckily it was protected1 by stout bars, and we came in time to apprize the servants of the danger­ ous cono'::jue.necs of. their sport.</p>
+<p>Two officers had once . shot at one of these creatures, and the whole; qrifitiirjtnanous Iribo gathered in an arnr to chase them away, mid pursuing the mwith the most boisterous Beret filings towards the Jumna, across which they hud thought of milking their escape, Blades thorn-, sink in that stream with the ■ leplumt on which they rode.</p>
+<p>Not. a: day passes without children or even adults being pounced upon for food.</p>
+<p>The iadsf. 'tormented of all are.tlfo “fruit­ erers and shopkeepers.</p>
+<p>To give an instance occurring to &lt;-ur owrt knowledge, our worthy tradesman bad be. n, going on to a noighbou- with some sweetmeats ill his voi,. u. .baud1, when all of a sudden a most audacious fellow l eaped upon hi shoulders from the roof of a hut, a,ul, taking to his heels with the food, male, faces so comical that the)' disarmed him of his anger.</p>
+<p>They sometimes oven give a slap in the face to snatch away their booty. "I i Muttra, they are mischievous enough, to pelt stones at passengers, and on one occasion threw an old woman from a terrace as she had been looking down at a pro­ cession passing below. The accident happened under the very eyes of the police, and in defiance of all penal retaliation.</p>
+<p>Though so much a plague, none dares to say anything to them. They are esteemed as the sacred metamorphose* of deceased Try-bashers, and are daily fed with fried gram in more than -one -temple.</p>
+<p>The celebrated. Mahratta chieftain, Madhajee Scindia, has left a fund for their provision.</p>
+<p>In his time, one of the creatures used to' he treated with peculiar attention, as its tameness,- caused by an .accidental hurt,.-.was-.con­ sidered a point of resemblance to their benefactor, who, in his flight from the battle of 1’aniput, had been, over­ taken by an Affghau, and so severely cut by him with a, battle-axe on the right knee, that he lost the use of that leg for life.</p>
+<p>The finny tribe also is under the especial protection of ivani va. Ko man risks his sound hones to eat fish in Brinduhun. This tenderness to the ape.and •’■fish is certainly in imitation of the Buddhists, who maintained the tenet of .non-cruelty to animal life.' It fis no wonder that the apes should swarm, here in pro­ digious numbers— being allowed to multiply and grow without any Malthusian1 .apprehensions for their- food. Mr Ape always keeps a seraglio larger than that of Solomon or of Akber, and is no less a cavalier to wage a fierce epic war for the rescue of a lady from bis zenana than Menelaus for Helen or llama for Seota.</p>
+<p>Mot a spot ip jjjrindabun hut is cousccn.twl by some legend.</p>
+<p>The quarter in which we have taken up our abode is famous in VMmuvi*o history as. the spot of Hupa CiosMiin’Sretreat*</p>
+<p>In romantic seclusion, that retreat could scarcely have h'kin equalled.</p>
+<p>Txit the slfe . of his holy hermitage, and the' woodland scenery in ■ which.it !uV, have long- gi on place to well-paved streets and an array of stately edifices. There is the temple of fhe Rajah of Bhmtporo, which is one of the most grace­ ful haiidi, kgs in all the town. The quarter is now known under the mane of Gonndo-mithulla, from an image which llapa is said to have, .raised and set up for worship,</p>
+<p>Originally, that image la y imbedded ill the \: earth close to his abode'. The spot, overgrown by bushes, laid formed a thicket.</p>
+<p>But every day a cow penetrated into the depths to feed the god with its milk, which flowed spontaneously from the udders.</p>
+<p>One night the . god appeared, in a dream to the ascetic, and directing him to the spot frequented* bv the cow, desired him to take h ie image out of the earth.</p>
+<p>Ii/upn, duly attending to the divine injunction-,, and disinterring the god, set him up for adoration.</p>
+<p>;Out; upon a. fresh tour in the afternoon, as there art' yet remaining to be seen many places .famous in Vishnuvite hi U ry.</p>
+<p>In B rindaW life is a perpetual holi­ day-..your time is 11 left to yourself, and you can</p>
+<p>Travel* of a Hwafoo.</p>
+<p>kJA~J hardly be in any oilier humour. than to ' idler lounge, anti stroll si way, in the luxurious consciousness of having nothing to do.</p>
+<p>This time to .the quarters, oi-'Muddi’-it rMolmna..-or lie who intoxicates with desire. . The an­ tiquity of this pwnito is traced to the days of' Ranee Juibja, by whom it is said to have been first set op for Worship,</p>
+<p>The',image had disappeared on the fall of Muttra, and, after lying hid for many centuries, turned up in the house of a Choivbanee, who nursed and fostered the god as a playmate of her hoy. Tired of living in obscurity under hov roof, he chose to depart will* Sonatun Gossain to Brintlabun, and there put himself lip it) his hermitage,</p>
+<p>Tho'.Gossaiir built, him a cot of reeds and leaves, and daily worshipped arid fed him with his own huii hie fare, In time, the indifferent food upon which the hermit chose to live, palled on the taste of the god. It became impossible for him to'relish any cop|cry prepared without salt, To improve the savour, the Gossnin procured a little of the desired condiment, Ho was next, told to get up more luxurious-' dishes' of. butter; and .Niochftrme preparations. Tho wtia-impos­ sible for a man who depended for bis livelihood upon precarious beggary, and ho told the epicure god to look about himself for the means of Sarclanapilitic banquets. It happened, tin t merchant was: criming down the • Jnnma in' a boat laden with goods for sala 'at Muttra The vessel struck against a sandbank, and get hightuid dry upon land? Coining to grief on an iriitihobited shore Where no hands could be procured to float the boat, the merchant extremely bewailed hi; loss.</p>
+<p>Landing to ace V V S ^ V /</p>
+<p>’ I'tmple of Muddun Mahuna.</p>
+<p>■ foe |ffo f f whether any chance existed for help, he came to the shrine of Muddun Mohi-na, ami, falling prostrate before the god, invoked his aid by promising to dev !o the profits heanight reap to h is services.</p>
+<p>Thuspfopitiatihg, the merchant went back to his vessel., and .found it to glide down safely.to its dr hi nation.</p>
+<p>The sale o f the goods realized a profit beyond his expectations, and, faith­ ful to Iris promises, he built a temple to 'he god, and en­ dowed it with funds necessary for a decent support. The monument of his -piety still exists. to confirm the .story, •Hid the deity who performed the miracle in his favour, has been Malted,to rank in the trio of gods dominant in Brindabun. Multitudes of pilgrims repair from far distant lands to offer gifts at his shrine, and prostrate themselves at Iris altar in the earnestness and sincerity of an undoubfinp faith in his incarnate godslup.</p>
+<p>But t-heimageofthoscductive lover of Rmllmand theGopinees is disfiii*■ u‘ -&gt;hod only by a difference of nomenclature, and not by any specific peculiarity of sculptural work­ manship.</p>
+<p>His old temple -&lt;t colossal structure of red '••udstone— 1- more a curiosity than Muddun Moluma himself,</p>
+<p>’i t&gt;o real per,at. c-rahlished by■Sonnhm Gossam is now at Jeypoor.</p>
+<p>The old temple is now a de­ serted - met nary—and topless, like the Maitn-mundecr,</p>
+<p>Muddun Mohuna’s.quarters are x pon a Ufa, or eminence, that does not seem to be a natural formation, but an. accumulation of the rubbish, of the old city; tkat ex­ isted before the Mussulmans. High upon the brow of this Ufa, had Sonatun chosen his abode—the old tempi© occupying the very site of his hermitage.</p>
+<p>They show</p>
+<p>Travels of a }!indoa.: his1 mmaj or torn!) in this locality. Itnpa .n ! Sonrilvnv were two brothers—••originally Mai ionic dans, and known under the names of Dabir and Kasliash.</p>
+<p>They were both high functionaries on the staff of Syud Husseinbeing ministers to that Viceroy, in the Court of Gqur. The two brothers renounced their Prophet, and became followers of Vislnlu, under the guidance of ...Choitunya. They left the vice-regal court of Bengal to embrace a life of poverty and abstinence, and proved to be eminent members o f.the sect of the modem Byragces.</p>
+<p>From Itahomedaus a n d ex-ministers, ( hey rose to be pious Gossains, and the heads of the Shomaj at Brindahnn. Their names are very sacred in the annals of Cb.oitun.yaism.</p>
+<p>The spot from which Choitunya held reconnaissance of Brindabun, and the tamarind tree under which hi sat., are shown in. this neighbourhood. The hallowed spot is marked by the prints of his footstep; which are much too small to be genuine, .being of the Sine of the feet of a boy of eight or ten years—an ago too tender for preaching a religion, or inaugurating an anli-caste movement, and making converts from Mahomeclanism. The footprints are not of stone, as elsewhere, but of wood—resembling a pair- of common sandals.</p>
+<p>The tamarind tree is also suspicions—it is now in I he prime of its growth, arid does by no moans look to be three hundred years old.</p>
+<p>Nee-koonj-bun.—This again is another trydi-ngplaee, in which Krishna, used to make himself snug- with his itadha. The god is said yet to haunt the favourite spot,. —-ami the rustling* of leaves heard in the dead of the night, is ascribed to his nocturnal strolls through the bower.</p>
+<p>In a little room Lore is» soon, a bedstead with, quilts and cushions.</p>
+<p>This is gait-jr adorned every even-', ing with flowers, garlands, and nosegays, and after ves­ pers is left with closed doors.</p>
+<p>Next morning, die bed is found pressed and disordered as if,somebody lied been sleeping there, the. flowers strewn upon it squeezed and crushed, and the nosegays out of their places.</p>
+<p>No nun dares intrude here after nightfall-.</p>
+<p>Many years ago, an individual tarrying concealed in the gardens to pry into the mysteries, was found dead the next .morning. another occasion, a second man had hazarded the same espionage, and the result 'was that he became crazed, and lost, the powers of his speech—his mouth closed against any impious revelation.</p>
+<p>In the present appear­ ance of the Nce-koonj-hm, not a vestige can be recog­ nized of the superb description of the Bhagbut.</p>
+<p>The shrubberies and walks, the boughs and foliage, the flowers and evergreens of all kinds, that made it thevery region of romance, and which, have been so minutely described in the immortal verse of Jovdova, exist no longer. The lovely Nee-koonj-bun—the delicious garden in which Love trod ‘ the primrose path of dalliance — is now a mere sun-beaten field, rank with gross and weeds, and swarming with monkeys.: The stubborn earth boars no trams of the scenes that have passed upon its surface.</p>
+<p>The garden is enclosed by a low fence. There stands in it a single tree, remarkable for its bark being knotted like the mk, and reverenced as the idon-</p>
+<p>1 w'f ■: licfil tree on wh i«:l» Krishna used to hong his lute. Nearly all the branches have dropped off, the trunk has got shrunk and lean, and, bent down by ago, is almost prostrate with the ground.</p>
+<p>To all appearance, the tree induces a. belief of great antiquity.</p>
+<p>Baka-Behary—the largest image in all .Brindabuis, and the especial god of the' Vrij-bashees—the others being of the Bengalees;. He has no Rudha by his side. They had. trifed once, t wice, and thrice, to place an idol of the goddess by him ; but the god threw it away each time, disgusted with a, sham</p>
+<p>He is said to spend all the night with the real End ha, and docs not got up from bod till nine in 'the morning, which is the fixed hour to open the door of his shrine.</p>
+<p>It is really sur­ prising to see with what apparent devotion all ranks, and ages, and sexes flock and kneel to this statue. Regularly, towards sunset, the greater part of the Vrij-bashee population turns out to see here the ceremony of vespers.</p>
+<p>It. is a beautiful -picture to behold the court­ yard then thronged with Tri.jnnaee women, in then flowing drapery and long veils, waiting till the door of vhe temple should be opened.</p>
+<p>No sooner the time comes, than a rush is made for entrance, and the crowd is carried almost headlong-into the body of -the temple, amid vows, and whispers, and prayers, from every mouth.</p>
+<p>Near the doorway stands a monk to receive the gifts of the pilgrims. As we had chosen to lag be­ hind rather than commit the ungullantry of robbing should'srs with women, and as our dress marked.us out as different persons from the crowd .be!‘ore us, the lladha-rumim. superior ordered a passage and place for us at the heml of the shriiip, expecting a better contribution.</p>
+<p>But he must have been a good deal scandalized, at our being on legs while all others prostrated themselves before, the imago; and also- at the broad laugh with which we \:t replied to his recital of the story of the freakish god to kick iml cuff away the doll of a Radha from his bed. We had never heard of such an incident in the history f§ Krishna, nor in all probability has the reader ; but the Vrij-bashees in .Brinclabim have a great deal more of such knowledge than they gain from the Bhagbut., ■ Jif/d/m-rdmtm— onginiilly a din or naligrmi, and worshipped by Gopal Bhutto Gossain.</p>
+<p>The imago is a miracle, having burst forth from ! the sifa and ' as­ sumed the present form, in order to wear the ornamenteband clothes which a wealthy pilgrim bad brought to - the shrine.</p>
+<p>In proof of the voracity of the story, the sila is seen yet attaching to the back of the imago. The unsculptured and spontaneous form is regarded as typical of Jc ,n r,K rish n a in his perfect god d m .; and well may his followers, the females especially, madden in the vision, arid say— ‘</p>
+<p>‘ &amp;&#36;peared'pt thou not to JSrunda in this guise'‘1</p>
+<p>Or to more deeply blest Qopine&amp;9?’&gt;</p>
+<p>Out; by one, nearly all the principal sights and scettos comoorated in Vishndvito history had been seen, till night put. an cud to out round of visits to tlm holy places.</p>
+<p>But in a tour of the antiquities of Brindalmn, . there is, we fear, great occasion for scepticism with respect to the authorities on which the sites of the holy places Inivo been icleiit i fieri.</p>
+<p>Very grave suspicion* arise as to the site of that Briiuiulmii itself, the. holi­ ness of which is so much dwelt upon by the .Bhagbut. It is mentioned, that to remove to Brindabun., the shepherds of &lt;xoknl collected a large number of carts to cany the women mid children. No allusion exists as to any boat for transportation, across the Jumna, thing like a river is mentioned to have interrupted the progress of the emigrants to their new abode.</p>
+<p>May it not have been, that the Jumna had a different course in the ago of Krishna from that in our age P</p>
+<p>In that case, all hypothesis is defied to identify the site of Brindabtm.</p>
+<p>Here, at any rate, we arc in. the hallowed lands of the Bhagbut,—mnd far from all cavil and scoff, wo would fain, have .the slightest evidence for tire'foundation of the faith which has'inspired with pious hopes to re than • fifty' generations of Hindoos.</p>
+<p>But the pilgrim who comes animated by the fresh, and almost the virgin, feel­ ing awakened by the perusal of the Shusters, to see; vs hether the objects hallowed by high, and holy associa­ tions be true, will, feel himself grievously disappointed to find those' hallowed objects, or at least what are pointed out .as such, to have little conformity with the descriptions given in the sacred books.</p>
+<p>If he does not (some to find more pleasure in believing than in raising doubts, his faith is severely tested.</p>
+<p>Much is. learnt from personal observation that dissolves away the charm. Idle legends of later days are found mixed with refer­ ences to Bhagbut history,</p>
+<p>Most of the holy places painted out in Tjriodabun, and adorned and transformed by tile false but well-meaning piety of (ho Vishnuyitea, have no better claim to authenticity than the credulity of a weak and pious old woman</p>
+<p>Doubts bad arisen in the mind of Choitunya, and he had got up on a a emi­ nence, to 1 ike in a survey of Vrij.</p>
+<p>The prospect lay be­ fore hint just as nature had left it- There yeas no relic, spared by th desecrating hand of man to confirm the ' localization of a holy spot.</p>
+<p>He wits unwilling to take things as he found them, and loth to perpetuate a de­ ceit.</p>
+<p>But however he may.have taken pains to guard himself against deception, his determined enthusiasm must-have.had a great deal the better of his earnest piety.</p>
+<p>Proofs of trickery and falsehood are constantly peeping from under, the disguises put upon many of the objects,—destroying the interest with which, the pilgrim would otherwise have looked upon them. Though the Virdninvites would have us believe that the distinction between the sign and the thing signified is never lost, sight of, still no man in his fatuity can over­ look the'consequences to society-</p>
+<p>It is common to hear of the attraction and fascination of the sights and cere­ monials at Brindabun. But as to the great majority of sights, it must he'confessed, that all we. obtain for our Inborn is the knowledge that they are not worth seeing 5 though this is a knowledge that no one is willing i.o receive upon the authority of another, but would have it from his own personal experience. In our case, the. • barefoot; tour of the temples only gave us sore feet. There is nothing particular in the fed of Muddun Midiuna, or in the breast of Gopinath, which in Yishnuvite opinion arc regarded to bear an exact resem­ blance to the feet and breast of Krishna</p>
+<p>The lace of Govinjce‘has no . charms for .ns, though Usha, Bujro’s mother, may have taken her veil at its exaoi similitude to the face of her father-in-law.</p>
+<p>No scene of miracles interested ns—no ceremonials produced any effect upon our minds.</p>
+<p>The. reader has not any wondrously-edify-'. vug tale to hear from us.</p>
+<p>Vishhuvissm has for its basis only a single act of the great and eventful drama of Krishna's life, and its scenes are as ti resold® as turning upon lx ion’s wheel.</p>
+<p>A mid all the doubts ami 'confu­ sion;. that present themselves for reflection," the only' thing lb. f is sufficient for our enjoyment of those scenes is to know that we are in the memorable land of Vrij —that w .re l ending upon a soil, and breathing in an. atmosphere,'which have been trodden upon and breathed in by Krishna: arid under the' crowd of associations that press upon the .mind, we give ourselves up to the illusion which it is far more agreeable to sustain, than to dissolve. No'Young Bengal can so fur overcome the prejudices of his education as not to feel a sentiment of •1 isgust at the representations got up to (voimemonite the adventures of Krishna.</p>
+<p>In constructing a formal doctrine out of a poetic idea, in preferring a state of loving faith to mere prayers, Vishnuvism has added moral to physical causes, in making the nation more voluptuous, and aggravating the condition'of India. There is no exposition of undefiled Hindoo faith mors beautiful t-hap the last words of Sancara.</p>
+<p>Infidel as</p>
+<p><em>Scan pages 85–100 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Travels_of_a_Hindoo_to_Various_Parts_of_Ben.../nid=240274">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="coptsu-tini-wuj-o-hurdedoss-gossain.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Copt’su tini.— $;;wuj o/ Hurdedoss Gossain.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. Copt’su tini.— $;;wuj o/ Hurdedoss Gossain.
+</div>
+</div>
+</a>
+<a href="prt-seni-state-of-brhictah-mi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Prt&#39;.seni State of Brhictah&#39;mi.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. Prt'.seni State of Brhictah'mi.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

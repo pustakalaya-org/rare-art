@@ -1,0 +1,1371 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-art/rare-art/lib-ic-243288-text/character.html">
+<link rel="prev" href="handwriting.html">
+<link rel="next" href="judicial-notice.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=1ab737ee05"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>22. CHARACTER - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#221-character" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+22. CHARACTER
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Law of Evidence Applicable to British India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="law-of-evidence-british-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+LAW OF EVIDENCE BRITISH INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-relevancy-of-facts.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. RELEVANCY OF FACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="state-of-mind-or-body.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. STATE OF MIND OR BODY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="course-of-business.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. COURSE OF BUSINESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="admissions.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ADMISSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="irrelevant-confessions.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. IRRELEVANT CONFESSIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="information-leading-to-discovery.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. INFORMATION LEADING TO DISCOVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="confessions-of-co-accused.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONFESSIONS OF CO-ACCUSED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statement-by-persons-not-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STATEMENT BY PERSONS NOT WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="documents-relating-to-rights-and-customs.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DOCUMENTS RELATING TO RIGHTS AND CUSTOMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="depositions-in-former-trials.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. DEPOSITIONS IN FORMER TRIALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="books-of-account.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. BOOKS OF ACCOUNT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="entry-in-public-record.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ENTRY IN PUBLIC RECORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statements-in-maps.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. STATEMENTS IN MAPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="statements-in-law-books.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. STATEMENTS IN LAW BOOKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judgments-in-probate-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. JUDGMENTS IN PROBATE, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judgments-on-matters-of-a-public-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. JUDGMENTS ON MATTERS OF A PUBLIC NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="other-judgments.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. OTHER JUDGMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fraud-collusion-incompetency.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. FRAUD : COLLUSION : INCOMPETENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="experts.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. EXPERTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="handwriting.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HANDWRITING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+22. CHARACTER
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="character.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+22. CHARACTER
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-character" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 CHARACTER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="judicial-notice.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. JUDICIAL NOTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oral-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. ORAL EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="documentary-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. DOCUMENTARY EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="primary-and-secondary-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. PRIMARY AND SECONDARY EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proof-by-secondary-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. PROOF BY SECONDARY EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notice-to-produce.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. NOTICE TO PRODUCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="attestation.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ATTESTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="records-of-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RECORDS OF EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="documents-admissible-in-england.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. DOCUMENTS ADMISSIBLE IN ENGLAND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maps.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. MAPS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-character" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 CHARACTER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-22-character">Chapter 22: CHARACTER<a class="headerlink" href="#chapter-22-character" title="Permanent link">&para;</a></h1>
+<h2 id="221-character">22.1 CHARACTER<a class="headerlink" href="#221-character" title="Permanent link">&para;</a></h2>
+<p>N&gt;Sv^^f</p>
+<p>In civil cases the fact that the character of any person in civil concerned is such as to render probable or improbable any character conduct imputed to him is irrelevant, except in so far as such conduoMmcharacter appears from facts otherwise relevant.</p>
+<p>mt-ant,rre"</p>
+<p>Principle.-— Evidence of character is excluded in civil cases as being too remote, and at the best affording but slight assistance towards the determin­ ation of the issue.(1)</p>
+<p>Such evidence is foreign to the point in issue and only calculated to create prejudice.(2) 3- 55 (Meaning of term“ character.")</p>
+<p>s. 140 (Witnesses to character may be cross- 3 Illust. (e) (“ Fact.’ ’)</p>
+<p>examined and re-examined.) s- 55 (Character as affecting damages.)</p>
+<p>Steph. Dig. Art, 55 ; Taylor Ev., §§ 354, 355 ; Wharton, Ev., §§ 47-56 ; Roscoe, N. P. ®v‘&gt; 87 ; Best on Ev., § 256, et seq., Norton Ev., 230.</p>
+<p>COMMENTARY.</p>
+<p>The meaning of the term “ character,” as used in this and the following Character In pection, is defined in the Explanation to section 55, post, which must he read civil cases. !n conjunction with the present section.(3)</p>
+<p>The term “ persons concerned ” is vague, but this section, it is presumed, refers to the character of parties to yhe suit, and not to the character of witnesses(4), whose credibility is always m issue(5), and represents the old state of the law, according to which, in actions unconnected with character, the character of either of the parties is irrelevant and evidence introduced with the sole object of exposing the character of a Party to the view of the Court is excluded. (6)</p>
+<p>But under this section, as under section 54, a distinction must be drawn between cases (a) where the character of a party is in issue, and (b), where it ls not in issue, but is tendered in support of some other issue.(6)</p>
+<p>In case («), the party’s general character being itself in issue, proof must necessarily be received of what the general character is or is not. (7)</p>
+<p>This sec- '°n only excludes evidence of character for the purpose of rendering probable 0r miprCbable any conduct imputed to him.</p>
+<p>So where the question in a suit wVi ^ lether a governess was “ competent, lady-like and good tempered ” kile in ]ler employer’s service, witnesses were allowed to assert or deny her not ^ competency, good manners and temper.(S)</p>
+<p>And in such cases it is , only competent to give general evidence of the character of the party</p>
+<p>?. inference to the issue raised, but even to enquire into particular facts ex t s’ to establish it.(9)</p>
+<p>These cases, however, can scarcely be deemed an *P *on to the rule of exclusion ; for it is clear that, as in cumulative offences, m ° 1 as treason, or a conspiracy to carry on the business of common cheats, Wav^ acts are giyen m evidence because such crimes can be proved in no other eviil ’ So wBere general behaviour of a party is impeached, it is only by general - ehce that the charge can be rebutted. (10)</p>
+<p>ease (6), where character is not in issue hut is tendered in support of e other issue, it is excluded as irrelevant, except so far as it affects the !i ! jfyy'or, Ev., § 354; v. note, post.</p>
+<p>Roscoe, N. P. Ev., 87.</p>
+<p>os“ e' N- P- Ev., 87.</p>
+<p>(8) Fountain v. Boodle, 3 Q. B„<sup id="fnref:p557-1"><a class="footnote-ref" href="#fn:p557-1">1</a></sup> xSy amount of damages.(l)</p>
+<p>As evidence of general character, can, at best, afford only glimmering light where the question is whether a party has done a certain act or not, its admission for such a purpose is exclusively confined to criminal proceedings(2), in which it was originally received in favorem vita. (3)</p>
+<p>So in an action of ejectment brought by the heir-at-law against a devisee, where the defendant was charged with having imposed a fictitious will on the testator in extremis, he was not permitted to call witnesses to prove his general good character ; and a similar rule was laid down in an action for slander, where the words charged the plaintiff with stealing money from the defendant, though the latter, by pleading truth as a justification, had put the character of the former directly in jeopardy.(4)</p>
+<p>So also in a divorce case, the husband cannot in disproof of a particular act of cruelty, tender evidence of his general character for humanity.(5) 11 Except in</p>
+<p>That is to say when facts relevant, otherwise than for the purpose of showso far as ing character, are proved, and those facts, in addition to their primary inferterClappears’ ences» raise others concerning the character of the parties to the suit, they from facts become relevant not only for the purposes for which they were directly ten­ relevant8” dered&gt; t)ut als0 for tlle purpose of showing the character of the parties con­ cerned.</p>
+<p>The Court may, of course, form its own conclusion as to the character of the parties or witnesses from their conduct as exhibited by the relevant facts proved in the case ; and it is perfectly legitimate for a Court to draw, from the opinion which it has so formed of the character of a party or witness, the inference that he might probably enough have been guilty of the conduct imputed to him or that he is not worthy of credit.(6) in criminal</p>
+<p>In crim in al proceedin gs the fa ct th a t the person vfoul gSod accu sed is o f a g o o d ch aracter is relevant. character relevant. Previous</p>
+<p>In crim inal proceedin gs the fa ct th at the accused ter1 notarac" p erson has a bad ch aracter is irrelevant;, unless evidence has exoeptAn ^ een giyen th a t lie has a g o o d character, in w hich case it becom es reply. relevant.</p>
+<p>Explanation 1.— This section does not apply to cases in which the bad character of any person is itself a fact in issue.</p>
+<p>Explanation 2.— A previous conviction relevant evidence of bad character.(7)</p>
+<p>Principle.—Evidence of good character is allowed to be given on grounds of humanity for the purpose of raising a presumption of innocence, and as tending to explain conduct(8); but evidence of bad character is in general excluded as being too remote(9), and as tending to prejudice(lO) the accused whose guilt must be established by proof of the facts with which lie is charged and not by presumptions to be raised from the character which lie bears.(11)</p>
+<p>(8) Taylor,</p>
+<p>352;</p>
+<p>Stephen’s &lt;?&gt; S. 53, post.</p>
+<p>General View of the Criminal Law of (3) laylor, Ev., § 354.</p>
+<p>England, pp. 311, 312. 14) lb.; and cases there cited.</p>
+<p>(9) Stephen's op. cit. 399. 310 (5) Naracoit v. Naracott. 3.1 L. J. P. K</p>
+<p>(10) R. v. BykUnt Nath 10 W R M. 61 ; and see Jones v. James. 18 L. T.<sup id="fnref:p558-1"><a class="footnote-ref" href="#fn:p558-1">2</a></sup> The exceptions are, firstly, where the character is itself a fact in issue, as dis­ tinguished from cases where evidence of character is tendered in support of some other issue.</p>
+<p>Being a fact in issue, it must necessarily be proved. Secondly, where the accused has by giving evidence of good character challenged enquiry it is as fair that such evidence, like any other, should be open to rebuttal, as it is unjust that he should have the advantage of a character ■which in point of fact is undeserved. (1) 3 Illust. (e) (“ Fact.” )</p>
+<p>s. 14 Explanation (2) Illust.</p>
+<p>(6) Rele- 3 (“ Relevant.” )</p>
+<p>vancy of previous conviction.) s- 55 Explanation (Meaning of term</p>
+<p>3 (“ Evidence.” )</p>
+<p>“ character.” )</p>
+<p>3 (“ Fact in issue.” ) s- 155 Cl. (4) (Character of prosecutrix.)</p>
+<p>a. 140 ( Witness to character may be cross-examined and re-examined.)</p>
+<p>Taylor, Ev., §§ 349— 353 ; Wharton, Cr. Ev,. §§ 57, 84 ; Roscoe, Or. Ev., 13th Ed., 86; Phipson, Ev., 5th Ed., 172 ; Steph. Dig., Art. 56 ; Best, Ev. § 256 etseq ; Wills, E v ., 2nd ®4., 84; Norton, Ev., 231-233 ; Stephen’s General view of the Criminal Law of England, foc cit.; Cr. Pr. Code, ss. 310, 311, 221, 511 ; Penal Code, a. 75 ; Act VI of 1864, as. 3, 4 ; Act V of 1869 Art. 117.</p>
+<p>COMMENTARY.</p>
+<p>Section 53 is in accordance with the English rule.</p>
+<p>“ Though general evi- Previous dence of bad character is not admitted against the prisoner, general evidence character, of good character is always admitted in his favour.”</p>
+<p>This would, no doubt be an inconsistency justifiable, or at least intelligible, on the ground of the humanity of English law, if such evidence were not often of great importance as tending to explain conduct..</p>
+<p>A loses his watch ; B is found in possession of day- atld says he found it, and was keeping it for the owner.</p>
+<p>If A and B are strangers, and if B can call no one to speak to his character, this is a very poor excuse ; but if B is a friend of A ’s and of the same position in fife, and if he calls many respectable people, who have known him from childhood and say he is a perfectly honest man, the story becomes highly probable.</p>
+<p>If the same thing happened to a thoroughly respectable, well-established inhabitant of the town, say, for instance, to the Rector of the Parish being a man of first-rate character and large fortune, no one would tlfink twice of it.</p>
+<p>These illus­ trations give the true theory of evidence of character.</p>
+<p>Judges frequently tell juries that evidence of character cannot be of use where the case is clearly proved, except in mitigation (or possibly aggravation) of punishment; but lat if they have any doubt(2), evidence of character is highly important.</p>
+<p>This always seems to me to be equivalent to saying ‘ if you think the prisoner guilty say so ; and if you think you ought to acquit him independently of the evidence of character, acquit him rather the more readily because of it.’</p>
+<p>Evidence of character would thus be superfluous in every case.</p>
+<p>“ The true distinction ls that evidence o f character may explain conduct, but cannot alter facts.” (3)</p>
+<p>v. notes, post; Wills, Ev., 2nd Ed., stands a boy, of most excellent character, rot who h*8 stolen six pairs of silk Stockings;"</p>
+<p>when the point at issue is whether and see Hyde, C. J., observation to the jury no accused has committed a particular in R. v. Turner, 6 How. St. Tr.. 613, R. v. nmmal act, evidence of his general good</p>
+<p>Nur Mahomed, 8 B.. 223 at p. 227 (1883) ar?®ter obviously entitled to little</p>
+<p>[no importance can be attached to evidence weignt, unless some reasonable doubt exist of this kind when the case against the to Ins guilt; and, therefore, in this accused is clear], event alone will the jury he advised to act</p>
+<p>(3) Stephen's</p>
+<p>General View the Pon such evidence.” Taylor. Ev., § 351;</p>
+<p>Criminal Law of England, pp. 311, 312;</p>
+<p>. °. Norton, Ev„ 231, in which the and sec Best, Kv„ § 262; Taylor, Ev.. 351; se ls R'ven of an Irish Judge who summed</p>
+<p>Wharton, Cr. Ev., § 66. Ul&gt; thus ‘ Gentlemen of the Jury, there Where the act done is in itself indifferent, or, in other words, where theacfc amounts to an offence only by reason of being done with a vicious intention, evidence of character is valuable as to the probability or otherwise of the existence of such an intention.</p>
+<p>Where, on the other hand the intention is not of the essence of the act, such evidence may be of use, only if it be doubtful whether the prisoner was the person who committed the aet.(l)</p>
+<p>Evidence of the good character of the accused may be given either by cross-examining the witnesses for the prosecution, or by calling separate witnesses on behalf of the accused.(2)</p>
+<p>This section must_ be read in conjunction with the E x ­ planation to section 55, post.</p>
+<p>According to English and American law, the character proved must be of the specific kind impeached, as honesty where dishonesty is charged, good character in other respects being irrelevant (3), and must relate to a period proximate to the date of the charge. (4) Previous</p>
+<p>By the provisions of section 54, evidence of bad character, except in reply bad is inadmissible, for a man’s guilt is to be established by proof of the facts and charac er. nQt by proof o{ ^ character.(5)</p>
+<p>Such evidence might create a prejudice but not lead a step towards substantiation of guilt.</p>
+<p>This principle has been carried so far that, on a prosecution for an infamous offence, evidence of an admission by the accused, that he was addicted to the commission of similar offences was rejected as irrelevant.(6)</p>
+<p>This section is in accordance with English law(7) and its provisions were followed in India even before the enactment of this Act.(8)</p>
+<p>“ A man’s general bad character is a weak reason for believing that he was concerned in any particular criminal transaction, for it is a circumstance common to him and hundreds and thousands of other people, whereas the op­ portunity of committing the crime and facts immediately connected with it are marks which belong to very few, perhaps only to one or two persons. general bad character is too remote, a fortiori, the particular transactions, of which that general bad character is the effect, are still further removed from proof ; accordingly it is an inflexible rule of English Criminal Law to exclude evidence of such transactions ’ (9)</p>
+<p>And when in England a person charged with an offence is called as a witness in his own defence in pursuance of the Criminal Evidence Act, 1898, he can only be cross-examined as to character subject to the provisions set out in that Act.</p>
+<p>It is sufficiently clear from this section that in criminal proceedings the fact that the accused person lias a bad character is not relevant for the purpose of raising a general inference from such bad character that the accused person is likely to have committed the crime charged.(lO)<sup id="fnref:p560-1"><a class="footnote-ref" href="#fn:p560-1">3</a></sup><sup id="fnref:p560-2"><a class="footnote-ref" href="#fn:p560-2">4</a></sup><sup id="fnref:p560-3"><a class="footnote-ref" href="#fn:p560-3">5</a></sup><sup id="fnref:p560-4"><a class="footnote-ref" href="#fn:p560-4">6</a></sup><sup id="fnref:p560-5"><a class="footnote-ref" href="#fn:p560-5">7</a></sup> 'I x^j,^ twta&lt;?' 41us section, as originally framed(l), allowed a previous conviction to be in tdi cases admissible in evidence against an accused person for the purpose of prejudicing him, and in so doing deliberately departed from the rule of English law already mentioned.(2)</p>
+<p>The framers of the Act gave as their reason for such departure that they were unable to see why a prisoner should not be prejudiced by such evidence if it was true.(3)</p>
+<p>In consequence of the decision of the Full Bench in the case of R. v. Kartich Chunder Das(4), the present section was amended by Act III of 1891, so as to bring it into more general accordance with the English law on the same subject.(5)</p>
+<p>And now a previous conviction is not admissible against an accused person under this section, except where evidence of bad character is relevant(6); i.e., (a) when evidence of bad character is admissible to rebut evidence given of good charac­ ter, for here the accused challenges or invites enquiry, and the reply of a pre­ vious conviction by the prosecution is fair and legitimate enough(7) ; and (6) where the fact of bad character is itself a fact in issue, namely, where the charge itself implies the bad character of the accused.(8)</p>
+<p>But a previous conviction may bo admissible otherwise than under this section.</p>
+<p>Thus, firstly, a previous conviction is admissible in evidence in cases in which the accused is liable to enhanced •punishment on account of having been previously convicted.(9) Secondly, where, upon the trial of a person accused of an offence, the previous commission by the accused of an offence is relevant within the meaning of sec­ tion 14, ante, the previous conviction of such person is also a relevant fact. it has been held that having regard to the character of the offence under s. 400 of the Penal Code (punishment for belonging to a gang of dacoits) previous commissions of dacoity are relevant under the fourteenth section;</p>
+<p>and (1) The original section ran as foleffect of this decision R. v. Naba Kumar, lows :—<sup id="fnref:p561-1"><a class="footnote-ref" href="#fn:p561-1">8</a></sup><sup id="fnref:p561-2"><a class="footnote-ref" href="#fn:p561-2">9</a></sup> convictions previous to the time specified in the charge or to the framing of the charge are relevant under the second explanation to that section : aliter as to</p>
+<p>Thirdly, a previous conviction may he admissible subsequent convictions.(1) as a fact in issue or relevant otherwise than under section 14 or 54, as for example, under the eighth section as showing motive.(2)</p>
+<p>In a recent case in the Calcutta High Court it was said that proof of previous convictions must always be strict.(3)</p>
+<p>And it was held that a register produced from the Central Bureau and purporting to contain prisoner’s thumb-impressions and descriptive rolls and list of previous convictions was insufficient in the absence of evidence to show how it was made and lodged in the Central Bureau.</p>
+<p>Where, with a view of raising a presumption of innocence, witnesses to good character are called by the defence, the prosecution may rebut this pre­ sumption either by cross-examining these witnesses(4) as to particular facts or as to the grounds of their belief, or by calling separate witnesses to prove the bad character of the accused, though such evidence is seldom resorted to in English practice.(5)</p>
+<p>And in England when a prisoner elects to give evidence on his own behalf under the Criminal Evidence Act, 1898, he mav be cross-examined as to character if he has been put forward as a man whose character is unblemished. (0)</p>
+<p>The present section must be read in conjunction with the Explanation to section 55, post.</p>
+<p>The words “ unless evidence has been given ” are ambiguous They may refer either to the evidence of witnesses called for the defence” or to evidence elicited in cross-examination from the witnesses for the prosecution.(7) Explana-</p>
+<p>The section does not apply to cases in which the bad character of any pertions” eon is itself a fact in issue.(8)</p>
+<p>The first Explanation aims at that class of cases in which the charge itself implies the bad character of the accused. (9) Under the second Explanation a previous conviction is made relevant as evidence of bad character.</p>
+<p>Therefore, whenever evidence of bad character is admissible, a previous conviction will be admissible, namely, to rebut evidence which has been given of good character, and in cases under the preceding Explanation where the bad character is itself a fact in issue.(lO)</p>
+<p>It has been 1 2 3 4 5 6 7 (1) R. v. Naha Kumar, 1 C. W. N., examination from the witnesses for the 146 (1897); s. 14; Explanation (2) and prosecution, that the prisoner has home a must, (b) [added by Act III of 1891,</p>
+<p>Rood character, a previous conviction might s. 1]; see p.</p>
+<p>192, ante; and note (5),</p>
+<p>*,t: put in evidence against him in like p. 455, supra.</p>
+<p>For recent case where pre-manner as if witnesses to character had vious conviction was taken into considersbeen called.</p>
+<p>R. v. Gadbury, 8 C. &amp; P., tion in awarding punishment see Emperor % yy®m dhat the character of the accused not being a fact in issue in the offence or belonging to a gang of persons associated for the purpose of habitually committing theft punishable under section 401 of the Indian Penal Code, evidence of bad character whether by proof of previous conviction or otherwise is inadmissible.(1)</p>
+<p>But this decision has been questioned in a later case in which it was held that when in a case under section 401 of the Penal Code the other evidence sufficed to establish association for the purpose of abitually committing theft, then under section 14 of this Act evidence of previous conviction or of bad livelihood was admissible to prove the habit ox such offences. (2)</p>
+<p>And evidence of commission of offences other than dacoities xought against persons accused of belonging to a gang of dacoits, has been held o be evidence of bad character and as such excluded by this section. (3) charge under cl. (/), s. 110 of the Criminal Procedure Code, could not formerly be proved by general reputation, but there must be evidence of the facts charged.(4) is only in the case of a person who is an habitual offender and is called llP011 to furnish security for good behaviour that the fact of his being an habitual onender may be proved by evidence of general repute, for a provision of law winch is in itself an exception to the general rules of Evidence must be only applied to the cases to which it is expressly confined.(5)</p>
+<p>Where a person is Ca e(f upon to furnish security to keep the peace, evidence of general repute be made use of to show that such person is likely to commit-, a breach ox the peace or disturb the public tranquillity [or to do any wrongful act that uiay probably occasion a breach of the peace or disturb the public tranquillity.]​(6) pon the objection that the evidence given before a Magistrate was not that general repute, but of specific acts spoken to by witnesses from mere earsay , it was held that though the evidence given was hearsay yet it amounted 0 evidence of repute and that hearsay evidence amounting to evidence of general repute was admissible for the purpose of proceedings under Ch. VIII of the m’Ef^An f&gt;roce^ule Cede.</p>
+<p>When there is direct evidence of any offence comxit ed by a person, the action taken against him by way of prosecution is one a punitive character; but when the object of the Legislature is simply te px'ovide preventive measures, evidence of repute, though hearsay, is admis-</p>
+<p>Ihe second Explanation does not say that a previous conviction is ever relevant unless evidence of bad character is relevant or is itself a fact issue.</p>
+<p>Evidence that the accused had been previously convicted of the mo offence is admissible to show guilty knowledge or intention.(8)</p>
+<p>Character o f party prosecuting— See Notts to section 155, clause ,4 post.</p>
+<p>In civil cases the fact that the character of any person Character<sup id="fnref:p563-1"><a class="footnote-ref" href="#fn:p563-1">10</a></sup><sup id="fnref:p563-2"><a class="footnote-ref" href="#fn:p563-2">11</a></sup><sup id="fnref:p563-3"><a class="footnote-ref" href="#fn:p563-3">12</a></sup><sup id="fnref:p563-4"><a class="footnote-ref" href="#fn:p563-4">13</a></sup> [except as provided in section 54]​(1) evidence may be given only of general reputation and general disposition, and not of particular acts by which reputation or disposition were shown.</p>
+<p>Principle.— la suits in which damages are claimed, the amount of the damages is a fact in issue.(2)</p>
+<p>Therefore, if the character of the plaintiff is such as to affect the amount of damages which he ought to receive, such char­ acter becomes relevant for the purpose of the determination of that fact in issue.</p>
+<p>As to the reasons for the definition given of the term ‘ character,’ see Notes ‘post.</p>
+<p>3 (Relevant.)</p>
+<p>amount of damages.) s. 13 (Facts tending to determine the s. 140 (Witnesses to character.)</p>
+<p>Steph., Dig., Art., 57 ; Taylor, Ev., §§ 35G—302 ; Mayne on Damages, 8tk Ed., 530, 572, 579, 582, 586 ; Roscoe, N. P. Ev.,</p>
+<p>87 ; Wharton, Ev., §§ 47—56 ; Wigmore, Ev„ § 1608, et seq.</p>
+<p>COMMENTARY. os affecUn-</p>
+<p>In a suit for (lama?es&gt; evidence of the character of the plaintiff, if it afEects damages. ° (that is, increases or diminishes) (3) the amount of damages which he ought to receive, is relevant under this section.</p>
+<p>According to the section, the person whose character is made relevant is the person who is to receive the damages In England evidence impeaching the previous general character of the wife" or daughter, in regard to chastity, is admissible in a petition by the husband for damages on the ground of adultery or in an action by the father for seduction. And in these cases not only is evidence of general bad character admissible in mitigation of damages, but the defendant may even prove particular acts of immorality or indecorum.(4)</p>
+<p>But in such a suit for damages for adultery or seduction, evidence of the character of the wife or daughter will not be admis­ sible under the present, though perhaps it may be so under the twelfth section of this act, because in such cases the character is that of a third person and the person who is to receive the damages is not the person whose character would affect the amount of damages to be recovered.(5)</p>
+<p>Character may be admis­ sible in mitigation of damages, in the following, amongst other, cases': (a) Breach o f promise o f marriage.(6)</p>
+<p>Promises must be kept to persons of bad character as welt as to those of good character.</p>
+<p>But when a woman claims that her character has been damaged, and her feelings crushed by such breach of promise, then in mitigation of damages it may be shown that she had no character to be hurt by the breach and no feelings that would be particularly shocked. Defamation.</p>
+<p>It has been much discussed, whether, in an action for defama­ tion, evidence impeaching the plaintiff's previous general character, and show­ ing that at the time of the publication, he laboured under a general suspicion 1 2 3 4 (1) The words and figures in brackets ing his domestic happiness. The damages in the explanation to this section were should therefore be commensurate with this inserted by Act III of 1891, s. 7.</p>
+<p>pain, whidi must vary according as the</p>
+<p>(2) v. a n te.</p>
+<p>character of wife or daughter had been</p>
+<p>(3) Norton, Ev., 233; Taylor, Ev., 5 previously Unblemished or otherwise, 356.</p>
+<p>(5) Field, Ev., 6th Ed., 202.<sup id="fnref:p564-1"><a class="footnote-ref" href="#fn:p564-1">14</a></sup> r^i-itaym g been guilty of the charge imputed to him by the defendant, is admis­ sible as affecting the question of damages.(1)</p>
+<p>It seems, however, to be now clear that evidence may be given to show that the plaintiff had before the pub­ lication a general bad character, without reference to whether report has cre­ dited him with having committed the particular offence laid to his door by the defendant.</p>
+<p>“ In every case of slander or libel the defendant, without justi­ fying that the words published were true in substance and in fact, may say that whether they were or not the plaintifE had a bad reputation.” (2)</p>
+<p>The English rule, as gathered from the case-law, has been stated to be that, in civil cases the fact that a person’s general reputation is bad, may, it seems, be given in evidence in reduction of damages ; but evidence of rumours that his reputation was bad, and evidence of particular facts showing that his disposition was bad, cannot be given in evidence.(3)</p>
+<p>And it has been held by the Calcutta High t-ourt that evidence of bad character is admissible in mitigation of damages but that evidence of suspicions or rumours of bad character is not. (4)</p>
+<p>The plaintiff's general character is in issue in this section and the defendant m ay show that the plaintiff’s reputation has sustained no injury, because he had no reputation &gt; o lose,</p>
+<p>(c) Petition fo r damages fo r adultery.</p>
+<p>The husband’s general character tor infidelity may be proved, for in such a case he can hardly complain of the loss of that society upon which he has himself placed so little value.(5)</p>
+<p>In aggravation of damages the plaintiff cannot, according to the English riiie, give evidence of general good character, unless counter-proof has been hrst offered by the defendant; for until the contrary appear, the presumption ot law is already in his favour.(6)</p>
+<p>The Act includes in the term ‘ character ’ both reputation and disposi- Meaning of tion, and thus departs from the Engish law, according to which character is the word confined to reputation only.</p>
+<p>The subject is considered at length in R. y. “ character." R ow tonfl)</p>
+<p>The Indian Legislature has adopted the opinion of Erie, C. J., and files, J., in. that case, who held that evidence of character extended to r |sposition as well as reputation ; and of Taylor(8), who says that the ruling °1 the majority in this case rests more upon authority than reason.(9)</p>
+<p>There is a distinction between ‘ character ’ and ‘ reputation ’ ; ‘ character ’ “ Repula- Sigmfying the reality, and reputation what merely is reported, or understood tlon." rom report to be the reality about a person.(10)</p>
+<p>‘ Reputation ’ means what Is thought of a person by others, anti is constituted by public opinion; it is the general credit which a man has obtained in that opinion.(11)</p>
+<p>When a !nan swears that another has a good character in this sense, he means that he aas heard many people, though he does not particularly recollect what people U) See Phipson., Ev., 5th Ed., 176, 177;</p>
+<p>coll, 33 L. J. P. &amp; M„ 61; in Field, Ev.,</p>
+<p>Sampson, L. R., 8 Q. B. D.,</p>
+<p>491;</p>
+<p>6th Ed., 203, it is suggested that it may</p>
+<p>Durham, 21 Q. B. D., 501; Field, be that this rule will be affected by the rot d ’ *k' Ed., 202.</p>
+<p>above section. ; 7 Per Manisty, J., in Wood v. Earl of</p>
+<p>(7) 1 I, &amp; C., 520; 10 Cox, 25.</p>
+<p>0888), 21 Q. B. D„ 505 &amp; Taylor,</p>
+<p>(8) Taylor, Ev„ § 350; see Steph. Dig., pp. 78, 179. v . ^teph. Dig., Art. 57; see Scott v.</p>
+<p>(9) Norton, Ev., 334. all A * ’, 1'' R'’ 8 Q‘ B- D” 491 ■ in which</p>
+<p>(I0) Pcr 1&gt;urfc&lt;' c - J-, in State v. W il-<sup id="fnref:p565-1"><a class="footnote-ref" href="#fn:p565-1">15</a></sup><sup id="fnref:p565-2"><a class="footnote-ref" href="#fn:p565-2">16</a></sup><sup id="fnref:p565-3"><a class="footnote-ref" href="#fn:p565-3">17</a></sup> speak well of him, though he does not recollect all that they said.(l)</p>
+<p>One consequence of the view of the subject taken by English, law is “ that a witness may with perfect truth swear that a man, who to his knowledge has been a receiver of stolen goods for years, has an excellent character for honesty, if he has had the good luck to conceal Iris crimes from his neighbours.</p>
+<p>It is the essence of successful hypocrisy to combine a good reputation with a bad dis­ position, and according to R. v. Rowton the reputation is the important matter. The case is seldom if ever acted upon in practice.</p>
+<p>The question always put to a witness to character is,— What is the prisoner’s character for honesty, morality or humanity ? as the case may be : nor is the witness ever warned that he is to confine his evidence to the prisoner’s reputation.</p>
+<p>It would be no easy matter to make the common rim of witnesses understand the distinction.” (2) “ D isposi-</p>
+<p>‘ Disposition’ comprehends the springs and motives of actions, is pertion-’ manent and settled, and respects the whole frame and texture of the mind.(3) When a man swears that another has a good character in this sense, he gives the result of his own personal experience and observation or his own individual opinion of the prisoner’s character, as is done by a master who is asked, by another for the character of his servant.(4)</p>
+<p>From this section it thus appears that there are two forms in which a question as to character may be put to a witness.</p>
+<p>So if an accused be charged with theft a witness to character might be asked either— What was the general reputation of the accused for honesty ? or lie might be asked— Was the accused generally of an honest disposition ?</p>
+<p>These two questions differ very widely.</p>
+<p>The witness would answer one from what was generally known about the accused in the neighbourhood where he lived ; but he would, or might, answer the second from his own special knowledge of the accused.(5) Both must</p>
+<p>In either case evidence may be given only of general reputation and general general, ^ p ^ j^ o n.</p>
+<p>Both lie in the general habit of the man rather than in particular acts or manifestations.</p>
+<p>When it is said that the reputation must be general, it is meant “ that the community as a whole must be agreed on this opinion in order that it may be regarded as a reputation.</p>
+<p>If the estimates vary and public opinion has not reached the stage of definite harmony, the opinion cannot be treated as sufficiently trustworthy.</p>
+<p>On the other hand, it must be impossible to exact unanimity, for there are always dissenters. define precisely that quality of public opinion thus commonly described as general is therefore a difficult thing....................... there is on this subject often an attempt at nicety of phrase which amounts in effect to mere quibbling, because the witness will not ordinarily appreciate the discriminations.</p>
+<p>Such requirements definition should be avoided unprofitable.” (6)</p>
+<p>Where evidence of character is offered, it must be confined, to general character; evi­ dence of particular acts, as of honesty, benevolence, or the like, are not receiv­ able.</p>
+<p>“ For, although the common reputation in which a person is held in society may be undeserved and the evidence, in support of it must, from its very nature, be indefinite, some inference varying in degree according to circum­ stances, may still fairly be drawn from i t ; since it is not probable that a man who has uniformly sustained a character for honesty or humanity will forfeit that character by the commission of a dishonest or a cruel act.</p>
+<p>But the mere proof of isolated facts can afford no such presumption.<sup id="fnref:p566-1"><a class="footnote-ref" href="#fn:p566-1">18</a></sup> and The most consummate villain may be able to prove, that on some occasion he has acted with humanity, fairness or honour,” (1)</p>
+<p>Negative evidence such as “ I never heard anything against the character of the man ” is cogent evi­ dence of good character, because a man’s character is not talked about, till there is some fault to be found with it.(2)</p>
+<p>The words and figures inserted in the Explanation by Act III of 1891 were so inserted because by section 54, in certain cases, a previous conviction which is a particular act by which charac­ ter is shown, is made admissible.</p>
+<p>And further, particular acts may be relevant when the bad character is itself a fact in issue. (3) (1) lb., § 351.</p>
+<p>536 ; Wigmore, Ev., § 1614. (2) R. v. Rowton, 1 L. &amp; C., 520, 535,</p>
+<p>(3) v. ante, notes to ss. 53, 54.</p>
+<p>P A R T II.</p>
+<p>O N P E O O F.</p>
+<p>One of the main features in the Act consists in the distinction drawn by it between the relevancy of facts and the mode o f 'proving facts(l), which is effected by the evidence of witnesses, inspection, presumptions and judicial notice and which is subject to a few exceptions, generally the same in civil and criminal cases.</p>
+<p>Its first part deals with the relevancy of facts or with the answer to the question what facts may you prove ? ’ while the present part proceeds to enact lules as to the manner in which a fact, when relevant, is to be proved.(2)</p>
+<p>‘ ihis introduces the question of proof.</p>
+<p>It is obvious that, whether an alleged fact is a fact in issue or a collateral fact, the Court can draw ?i° inlv.reii?&lt;v t01? 7 eP stenc.e</p>
+<p>^ believes it to exist; and it is also obvious that the belief of the Court m the existence of a given fact ought to proceed upon grounds altogether independent of the relation of the fact to the object and nature of the proceeding m which its existence is to be determined.</p>
+<p>The question is whether A wrote a letter.</p>
+<p>The letter may have contained the terms of a contract.</p>
+<p>It may have been a libel.</p>
+<p>It may have constituted the motive for the commission of a crime by B.</p>
+<p>It may supply proof of an alibi in favour o f A.</p>
+<p>It may be an admission or a confession of crime: but whatever may be the relation of the fact to the proceedings, the Court cannot act upon it unless it believes that A did write the letter, and that belief must obviously be produced, in each of the cases mentioned, by the same or similar means If, for instance, the Court requires the production of the original when the writing of the letter is a crime, there can be no reason why it should be satisfied with a copy when the writing of the letter is a motive for a crime.</p>
+<p>In short, the way in which a fact should be proved depends on the nature of the fact and not on the relation of the fact to the proceeding.</p>
+<p>The instrument by which the Court is convinced of a fact is evidence.</p>
+<p>It is often classified as bein'* either direct or circumstantial.</p>
+<p>W e have not adopted this classification</p>
+<p>If the evidence establishes a collateral fact, evidence is classified not with distinction is that direct evidence establishes a fact in issue, whereas circums­ tantial reference to its essential qualities, but with reference to the use to which it is</p>
+<p>■“ &gt;lf Paper 7 T t0 7 ° dcflnef not. bT reference to its component elements, f°r writing or for printing.</p>
+<p>We have shown that the mode T S u n/fibe Pr^ e d , depends on its nature, and not on the use to be made of it</p>
+<p>Evidence, therefore, should be defined, not with reference to s7m et7ir « fh tk&lt;Vfa7 T bloLlt 1S to prove, but with reference to its own nature. Sometimes the distinction is stated thus : direct evidence is a statement of what a man has actually seen or heard.</p>
+<p>Circumstantial evidence is something from which facts in issue are to be inferred.</p>
+<p>If the phrase is thm used the word evidence m the two phrases (direct evidence and circumstantial evidence) opposed to each other, has two different meanings.</p>
+<p>In the first, it means testimony ; in the second it means a fact which is to serve as the foundation for an inference.</p>
+<p>It would indeed be quite correct, if this view is taken, to say circumstantial evidence must be proved by direct evidence.</p>
+<p>This would be a most.clumsy mode of expression, but it shows the ambiguity of the word evidence, which means either— (a) words spoken or things produced in order (It See ) roceedines in Council on the nnttec on the Kvidence Hill (Cn»nHn Evidence Bill, 31st March. 1871</p>
+<p>India July 1 1871) (2) Draft Report of the Select Coinnee the Court of the existence of facts; or (b) facts of which the Court is so convinced which suggest some inference as to other facts.</p>
+<p>W e use the word ‘ evidence ’ in the first of these senses only, and so used it may be reduced to three heads :— (a) oral evidence; (b) documentary evidence; (c)</p>
+<p>material evidence.” (l)</p>
+<p>In the first place, the fact to be proved may be one of so much notoriety that the Court will take judicial notice of i t ; or it may be admitted by the parties.</p>
+<p>In either of these cases no evidence of its existence need be given. Chapter III, which relates to judicial notice, disposes of this subject.</p>
+<p>It is taken in part from Act II of 1855, in part from the Commissioner’s draft bill, and in part from the Law of England.</p>
+<p>If proof has to be given of any facts, it may be so given by either oral, or documentary, evidence.</p>
+<p>The Act accordingly proceeds in Chapters IV and V to deal with the peculiarities of each of these kinds of evidence.</p>
+<p>With regard to oral evidence, it is provided that it must in all cases what­ ever, whether the fact to be proved is a fact in issue or collateral fact, be direct. That is to say, if the fact to be proved is one that could be seen, it must be proved by some one who says he saw it.</p>
+<p>If it could be heard, by some one who says he heard i t ; and so with the other senses.</p>
+<p>It is also provided that, if the fact to be proved is the opinion of a living and producible person, or the grounds on which such opinion is held, it must be proved by the person who holds that opinion on those grounds.</p>
+<p>If, however, the fact to be proved is the opinion of an expert who cannot be called (which is the case in the majority of cases in this country), and if such opinion has been expressed in any pub­ lished treatise, it may be proved by the production of the treatise.</p>
+<p>This provi­ sion taken in connection with the provisions on relevancy contained in Chapter II, sets the whole doctrine of hearsay in a perfectly plain light, for their joint eSect is this :—</p>
+<p>(a) the sayings and doings of third persons are, as a rule, irrelevant, so that no proof of them can be admitted;</p>
+<p>(h) in some excepted cases they are relevant;</p>
+<p>(c) every act done, or word spoken, which is relevant on any ground, must (if proved by oral evidence) be proved by some one who saw it with his eyes, or heard it with his own ears.</p>
+<p>With regard to the Chapters which relate to the proof of facts by docu­ mentary evidence, and the cases in which secondary evidence may be admit­ ted, the Act has followed with few alterations, the previously existing law.</p>
+<p>The general rule is that primary evidence must, if possible, be given, subject to certain exceptions in favour of ‘ public documents.’</p>
+<p>Chapter V further con­ tains certain presumptions, which in almost every instance will be true—-as to the genuineness of certified copies, gazettes, books purporting to be published at particular places, copies of depositions, etc. (2)</p>
+<p>Two sets of presumptions '"'ill sometimes apply to the same document.</p>
+<p>For instance, W'hat purports to be a certified copy of a record of evidence is produced.</p>
+<p>It must, by section 76, be presumed to be an accurate copy of the record of evidence.</p>
+<p>By section 80 the facts stated in the record itself as to the circumstances under which it was taken, e.g., that it was read over to the witness in a language which he under­ stood, must be presumed to be true.(3)</p>
+<p>Lastly, Chapter VI deals with certain cases in which writings are exclusive evidence of the matters to which they relate. (-1 ) 0 ) Draft Report of the Select Com-</p>
+<p>(2) Draft Report of the Select Comniittee (Gazette of India, July 1, 1871);</p>
+<p>mittee ( Gazette of India, July 1. 1871).</p>
+<p>to material evidence, ante. pp. 108,</p>
+<p>(4) Ik Tlfej rules</p>
+<p>(a) Judicial notice ; facts admitted.— Certain facts are so notorious in to tnroofard themselves&gt; or are stated in so authentic a manner in well-known and accessible may be publications, that they require no proof.'</p>
+<p>The Court, if-it does not know them, thus sumcan inform itself upon them without formally taking evidence.</p>
+<p>These facts are marised. said to be judicially noticed.</p>
+<p>Further, facts which are admitted need not be proved.</p>
+<p>(b) Oral evidence.</p>
+<p>All facts, except the contents of documents, may be proved by oral evidence which must, in all cases, be direct.</p>
+<p>That is, it must consist of a declaration by the witness that he perceived by his own senses the fact to which he testifies,</p>
+<p>(c) Documents.</p>
+<p>The contents of documents must be proved either by the production of the document, which is called primary evidence, or by copies or oral accounts of the contents, which are called second­ ary evidence.</p>
+<p>Primary evidence is required, as a rule, but this is subject to seven important exceptions in which secondary evidence may be given.</p>
+<p>The most important of these are (a) cases in which, the document is in the posses­ sion of the adverse party, in which case the adverse party must in general (though there are several exceptions) have notice to produce the document before secondary evidence of it can be given ; and (b) cases in which certified copies of public documents are admissible in place of the documents themselves, (d) Presumptions as to documents.</p>
+<p>Many classes of documents which are defined in the Act are presumed to be what they purport to be, but this ‘ presumption is liable to be rebutted,</p>
+<p>(e) Writings when exclusive evidence.</p>
+<p>When a con­ tract, grant, or other disposition of property is reduced to writing, the writing itself, or secondary evidence of its contents, is not only the best, but is the only admissible evidence of the matter which it contains.-' It cannot be varied by-oral evidence, except in certain specified cases.</p>
+<p>It is necessary in applying these general doctrines in practice to go into considerable detail, and to introduce provisos, exceptions, and qualifications which are mentioned in the following sections.(l) 1</p>
+<p>C H A P T E R H I.</p>
+<p>Facts which need not be Proved,</p>
+<p>All facts in issue and relevant facts must, as a general rule, be proved by evidence, that is, by the statements of witnesses, admissions or confessions of Parties, and production of documents.(1)</p>
+<p>To this general rule there are two exceptions which are dealt with by this chapter, viz., (a) facts judicially noticeable ; (b) facts admitted.</p>
+<p>Neither of these classes of facts need be proved.(2)</p>
+<p>Of the private and peculiar facts, on which the cause depends, the Judge Facts judiis (as in trial by jury, the jury are) bound to discard all previous knowledge; dally hut it is in the nature of things that many general subjects to which an advo- noticeable cate calls attention should be of so universal a notoriety as to need no proof.(3) certain facts.are so notorious in themselves, or are stated in so authentic a wanner in well-known and accessible publications, that they require no proof. he Court, if it does not known them, can inform itself upon them without forhudlv taking evidence.</p>
+<p>These facts are said to be judicially noticed.(1)</p>
+<p>‘ Uni­ versal notoriety ’ is a term which is vague and scarcely susceptible of definition. •it must depend upon many circumstances; in one case perhaps upon the Progress of human knowledge in the fields of science, in another upon the extent ot information on the state of foreign countries, and in all such instances upon ,,® accident of their being known or having been publicly communicated.” ktui more must the limits vary (in reality, though perhaps not so apparently) according to the extent of knowledge and previous habits of the Judge.</p>
+<p>One I 1 bad made chemistry his study, would not need the accumulated opinions ( °r scientific chemists ; one to whom a foreign language was familiar, would lead a document without translations, or comments ; one who had resided in Sdia, would hear and speak of the customs there, as matters of course.</p>
+<p>Other udges might, with proper diffidence, require evidence on which they could *cly ; birt after all it is obvious that there are many subjects on which were not for the learning of the Judge, any quantity of evidence would fail of supplying the defect.” (5)</p>
+<p>The list of matters made judicially noticeable bv section 57 is not complete.(G)</p>
+<p>It may be doubted whether an absolutely com­ plete list coidd be formed, as it is practically impossible to enumerate every- Ping which is so notorious in itself, or so distinctly recorded by public authority, hat it would be superfluous to prove it.(7)</p>
+<p>The English Courts take judicial notice of numerous facts, which it is Facts herefore unnecessary to prove.</p>
+<p>Theoretically, all facts which are not judici- admitted. a*v noticed must be proved; but there is an increasing tendency on the part °l Judges to import into cases heard by them their own general knowledge ot Watters which occur in daily life. (8)</p>
+<p>These need not be proved.(9)</p>
+<p>And obviously so, for a Court has to try the questions on which the parties are at issue not those on which they are<sup id="fnref:p571-1"><a class="footnote-ref" href="#fn:p571-1">19</a></sup><sup id="fnref:p571-2"><a class="footnote-ref" href="#fn:p571-2">20</a></sup> agreed.(l)</p>
+<p>Facts may be so admitted (a) by agreement at the hearing, or (b) before the hearing, or (c) by the pleadings."(2)</p>
+<p>It often happens that it is advisable for each party to waive the necessity of proof, and to admit certain facts insisted upon by the other, but insufficiently proved by the pleadings.</p>
+<p>This may be either for the purpose of mutually avoiding the expense and delay of a commission for examining wit­ nesses, or for the sake of respectively purchasing advantages by concessions, or of saving some expense to the estate ; or there may be a mixture of these and other motives.(3)</p>
+<p>Formal proof of a document, even when it is required to be proved in a certain way, may be waived by the party whose interest it may afiect, although such waiver does not affect the legal character of the document or its validity.(4)</p>
+<p>There is no provision in the Indian Law of Procedure as in England, for enabling one party in a suit to call upon the other to admit a fact, other than the genuineness of a document(5), and in the event of the other party not doing so to throw upon him the expense of the proof.</p>
+<p>Some such provision might be a useful addition to the Code, and a clause to this effect was proposed when the Code of 1877 was drafted.</p>
+<p>was, however, probably, considered, to be too much in advance of the general intelligence; and section 117 of the Code now provides that at the first hearing the Court shall ascertain from the parties what facts they respectively admit or deny.(6) There is, however, nothing to prevent such a notice being given.</p>
+<p>And if the parties either upon such notice, or without such notice, agree in writing to admit a fact, the latter need not be proved. (7)</p>
+<p>If the party to whom Buch a notice is given does not agree to admit the fact in question, the Court may possibly, where the circumstances so warrant, take that matter into consider­ ation in dealing with the costs of the suit or application.</p>
+<p>The function of admissions made on the pleadings is to limit the issues and therewith the scope of the evidence admissible.(8)</p>
+<p>But the effect given in the English Courts to admissions on the pleadings has always been greater than that given to admissions in the less technical pleadings in the Courts in India.(9)</p>
+<p>The function of pleadings in narrowing the issues and limiting the number of facts which it is necessary to prove is, in India, mainly fulfilled by the procedure which regulates the settlement of issues.(lO)</p>
+<p>Where, however, by any rule of pleading in force at the time, a fact is deemed to be admitted by the pleadings, it is unnecessary to prove such fact. (11)</p>
+<p>The Court may, however, in all these cases, in its discretion, require the facts admitted to be proved otherwise than by such admissions.(12) Fact</p>
+<p>No fact of which the Court will take judicial notice need be proved. noticeable proved.01 1,6 “• 1 2 3 4 5 &lt;“ •*’« * ’’&gt; a. 3 (“ Proved.’')</p>
+<p>Principle.— See Introduction, ante.</p>
+<p>COMMENTARY. ' Need not</p>
+<p>According to the definition contained in the third section “ a fact is said be proved." t.0 be proved when after considering the matters before it, the Court believes it to exist.”</p>
+<p>Such matters are those brought before the Court by the parties</p>
+<p>(1) Burjorji</p>
+<p>Cursctji</p>
+<p>Munchorji</p>
+<p>(6) Cunningham, Ev., 205. Kuvcrji, 5 B., 152 (1880).</p>
+<p>(7) S. 58. post.</p>
+<p>(2) S. 58, post.</p>
+<p>(8) Wills, Ev., 2nd Ed., 150.</p>
+<p>(2; Gresiey, Ev., 47.</p>
+<p>(9) v. notes to S-. 58, post.</p>
+<p>(4) Baijnath Singh v. Ml. Birai Koer,</p>
+<p>(10) v. notes to s. 58, post.<sup id="fnref:p572-1"><a class="footnote-ref" href="#fn:p572-1">21</a></sup> '''^'otherw ise appearing in the particular proceedings.</p>
+<p>In the case of the facts dealt with by this section, the Judge’s belief in their existence is induced by the general knowledge acquired otherwise than in such proceedings and independently of the action of the parties therein.</p>
+<p>This section and the last two paragraphs of the next come to this :— With regard to the facts enumerated ln section 57, if their existence comes into question, the parties who assert the existence or the contrary need not in the first instance produce any evidence support of their assertions.</p>
+<p>They need only ask the Judge to say whether these facts exist or not, and if the Judge’s own knowledge will not help him, then he must look the matter up ; further, the Judge can, if he thinks proper, call upon the parties to assist him.</p>
+<p>But in making this investigation the Judge ls emancipated entirely from all the rules of evidence laid down for the investi­ gation of facts in general.</p>
+<p>He may resort to any source of information which e finds handy, and which he thinks helps him.</p>
+<p>Thus, he might consult any ook °r obtain information from a bystander.</p>
+<p>Where there is a jury, not only e J'idge, but the jury also, must be informed as to the existence or non-existence of any fact in question.</p>
+<p>In the cases mentioned in section 57, there- .°re, the Judge must not only inform himself, but he must communicate h’s n ormation to the jury(l), and when he relies on any document, e»r 'book of FtJflrence under this section he should also inform the Ylhues during the trial and so gftn them a chance to contradict its authority.(2)</p>
+<p>The Court, shall take judicial notice of the following Facta of facts:—</p>
+<p>&amp; which</p>
+<p>Court must</p>
+<p>(1) All laws or rules having the force of law now or here- Jmt?CeUdl0lal tofore in force, or hereafter to be in force, in anv part of British India.(3)</p>
+<p>(2) All public Acts passed or hereafter to be passed by</p>
+<p>Parliament and all local and personal Acts directed by Parliament to be judicially noticed.(4)</p>
+<p>(3) Articles of War for Her Majesty’s Army or Navy.(5)</p>
+<p>(4) The course of proceeding of Parliament^) and of the Councils for the purpose of making Laws and</p>
+<p>Regulations established under the Indian Councils</p>
+<p>Act(7), or any other law for the time being relating thereto</p>
+<p>Explanation. — The word ‘ Parliament,’ in clauses (2) and '“*)&gt; includes—</p>
+<p>(1) the Parliament of the United Kingdom of Great</p>
+<p>Britain and Ireland;</p>
+<p>(2) the Parliament of Great Britain;</p>
+<p>(3) the Parliament of England; R j.5' Markhy’s</p>
+<p>Evidence Act,</p>
+<p>49. See</p>
+<p>(3) See Taylor, Ev., § 5. Crsai ‘V as</p>
+<p>Judicial Notice. Wharton,</p>
+<p>(4 ) Taylor, E, §§ 7,' 8, 1523. f’ 88 276-340.</p>
+<p>L a St0n v- Peary Mohan</p>
+<p>D**&gt; 40 Du , ° (1913;, per Woodroffe.</p>
+<p>see</p>
+<p>Printed in the collection oi Statutes v. Ram Doya’l Chaudhnri, relntim’, to India. c -&gt; m (.1910;.</p>
+<p>(4) the Parliament of Scotland ; and</p>
+<p>(5) The Parliament of Ireland.</p>
+<p>5) The accession and the sign manual of the Sovereign for the time being of the United Kingdom of Great</p>
+<p>Britain and - Ireland(l)</p>
+<p>(6) All seals of which</p>
+<p>English</p>
+<p>Courts take judicial notice(2), the seals of all the Courts of British India, and of all Courts out of British India, established by the authority of the Governor-General or any</p>
+<p>Local Government in Council : the seals of Courts of</p>
+<p>Admiralty and Maritime Jurisdiction and of Nota­ ries Public, and all seals which any person is authorized to use by any Act of Parliament other Act or Regulation having the force of law in</p>
+<p>British Zj.Aia;</p>
+<p>(7) The accession to office, nameJ, + hies, /unctions and signatures of the persons filling for the time being any public office in any part of British India, if the fact of their appointment to such office is notified in the Gazette of India, or in the Official Gazette of any</p>
+<p>Local Government</p>
+<p>(8) The existence, title and national flag of every State or Sovereign recognized by the British Crown(3)</p>
+<p>(9) The divisions of time, the geographical divisions of the world, and public festivals, fasts and holidays(4)</p>
+<p>notified in the Official Gazette ( 10) The territories under the dominion of the British</p>
+<p>Crown.(5) (11) The commencement, continuance and termination of hostilities between the British Crown and any other</p>
+<p>State or body of persons(O)</p>
+<p>12) The names of the members and officers of the Court, and of their deputies and subordinate officers and assistants, and also of all officers acting in execu­ tion of its process, and of all advocates, attorneys, proctors, vakils, pleaders and other persons authorized by law to appear or act before it Cl) Taylor, Ev., § 14; Mightll v. Sultan of Jchore, 1 Q. B. (1894), 149.</p>
+<p>(5) lb.</p>
+<p>Oamodar Gordhan v. (2) Taylor, Ev., § 6, v. post.</p>
+<p>Dcoram Kanji. 1 B., 404 (1876) ; Lachmi (3) Taylor, Ev., t 5; Mighcll v Sultan</p>
+<p>Narain v. Raja Pariah. 2 A.. 17 (1878). of Johorc, 1 Q. B. (1894), 161. ^ 5 2 ^ 5 / (13) The rule of the road [on land or at sea].(l)</p>
+<p>In all these cases(2) and also on all matters of public history, iterature, science or art, the Court may resort for its aid to aPpropriate books or documents of reference.</p>
+<p>If the Court is called upon by any person to take judicial notice of any fact, it may refuse to do so unless and until such person produces any such book or document as it may consider necessary to enable it to do so. (3)</p>
+<p>Principle.— See Introduction, ante, and Notes, post.</p>
+<p>ta c t")</p>
+<p>37 (Presumption as to books o f reference.) j? ( Court.")</p>
+<p>s. H 4 (The Court may presume the existence</p>
+<p>Proved " )</p>
+<p>of certain facts.)</p>
+<p>Wharton, Ev., §§ 276—340 ; Taylor, Ev.", §§ 4—21 ; Steph., Dig., Art., 58 ; Best, Ev., 2ir233’ 254 : Phip8on’ Ev-&gt; r,th Ed-» 11 5 Wills, Ev., 2nd Ed., 19—27 ; Field, Ev., 6th Ed., 16-222 ; Roscoe, N. P. Ev., SO—84 ; Powell, Ev., 9th Ed., 146—149; Gresley, Ev., , •&gt; 420 ; Wigniore, Ev., § 2565, et seq.</p>
+<p>COMMENTARY.</p>
+<p>It has been pointed out(4) that the list given in this section of the facts judicial o which the Court shall take judicial notice is far from complete, and that, notloe. Anglo-Indian Courts take judicial notice of the ordinary course of nature(5) &gt;e meaning of English words(G) and all other matters which they are directed y any Act to notice(7), such as in Bengal, lists of landholders who have not mule road-cess returns (Ben. Act IX of 1880, section 19) ; in Madras, bye-laws famed by the Commissioner of Police (Mad. Act III of 1862, section 5 ; see now - ct III of 1888); in Bombay, notifications in the Gazette (Bom. Act X of 1866, - ! ° n 4 ; see now Act III of 1886); in Oudh, the list of Talukdars and grantees Y V v i</p>
+<p>^7 the Chief Commissioners (Act I of 1869, section 10; see now Act</p>
+<p>H I of 1920).” (8)</p>
+<p>It is submitted that since (as was pointed out with fo T 'i t0 corresPondang section of Act II of 1855(9) the section does not r ^ ie ^ ourts to take notice of any facts other than those mentioned, the fa u S ma-v an(I will take judicial notice of, generally speaking, all those other the S’</p>
+<p>^casb °I which English Courts, take judicial notice.</p>
+<p>Thus, though<sup id="fnref:p575-1"><a class="footnote-ref" href="#fn:p575-1">22</a></sup><sup id="fnref:p575-2"><a class="footnote-ref" href="#fn:p575-2">23</a></sup> v W w jJ X it is apprehended, take judicial notice of matters appearing in its own proceed­ ings.(1)</p>
+<p>An enlargement of the field of judicial notice will further be in accord­ ance with that tendency of modern practice of which mention has been already made.(2) Clause (1).</p>
+<p>Under this provision by which the Courts are required to take judicial notice of all laws(3) or rules having the force of law, now or heretofore in force or thereafter to be in force, in any part of British India, notice will be taken of the Statute and Common Law and of all customs when settled by judicial determination or certified by proper authority to the Court, though not of all customs indiscriminately.(4)</p>
+<p>Thus in a recent case it was held by the Privy Council that the Mahomedan law of pre-emption has long been judicially recog­ nized as existing among the Hindus of Bihar.(5)</p>
+<p>In other cases customs must ordinarily be proved.</p>
+<p>So while the Courts will take judicial notice of the general recognised principles of Hindu law, the Court will not, it has been said, take judicial notice of what the Hindu law is with regard to Hindu custom, which must always be proved.(6)</p>
+<p>The judgment of the Privy Council in the case of the Collector o f Madura v. Mootoo Ratm linga(l) gives no countenance to the conclusion that in order to bring a case under any rule of law laid down by recognised authority for Hindus generally, evidence must be given of actual events to show that in point of fact the people subject to that general law, regulate their lives by it.</p>
+<p>Special customs may be pleaded by way of exception, which it is proper to prove by evidence of what is actually done.</p>
+<p>But to put one who asserts a rule of law under the necessity of proving that in point of fact the community living under the system of which it forms part is acting upon it, or defeat him by assertions that it has not been universally accepted or acted upon, would go far to deny the existence of any general Hindu law, and to disregard the broad foundations which are common to all schools, though divergencies have grown out of them.(8) As by the Bengal Civil Courts Act(9), the Legislature has enacted that the Mahomedan law shall be administered with reference to all questions regard­ ing any religious usage or institution, the Courts must take judicial cognisance of the Mahomedan Ecclesiastical Law, and the parties are relieved of the necessity of proving that law by specific evidence.(10)</p>
+<p>To ascertain the law, the Courts may refer to appropriate books or documents of reference.</p>
+<p>Sworn translations of little known Sanskrit works embodying Hindu law together with the fuheds, or opinions, of pundits versed in that law, have thus been referred to.(11)</p>
+<p>With regard to law reports under the provisions of the Indian Law Reports Act(12), no Court is bound to hear cited, or to receive or treat as an authority binding on it, the re-port of any case decided by any of the High Courts (established under 24 &amp; 25 Viet., cap. 104) on or after the day on which the Act came into force, other than a report published under the authority of 1 2 3 4 5 6 judicial notice of it.</p>
+<p>See Gokal Prasad v. (2) See ante;</p>
+<p>Powell,</p>
+<p>Radho, 10 A., 374, 383 (1888); Jadu Lai Ev., 9th Ed., 146, and remarks in note,</p>
+<p>Sahu v. Janki Kocr (1908), 35 C., 575; ante.</p>
+<p>as to Oie methods of ascertaining the (3) See as to the law in force in India, general law, see Bltagwan Singh v. Bhag- Field, Ev., 6th Ed., 2, 3, 216, 220.</p>
+<p>svan Singh, 21 A., 412, 433 (1898). (4) Taylor,_ Ev., §</p>
+<p>Goodeve,</p>
+<p>(7) 12 Moo. I. A., 437 (1868). 310; as to mercantile custom, see Taylor,</p>
+<p>(8) Bltagwan Singh v. Bhagwan Singh, Ev., 5 5; Sheikh Faiaulla v. Ramkantal<sup id="fnref:p576-1"><a class="footnote-ref" href="#fn:p576-1">24</a></sup><sup id="fnref:p576-2"><a class="footnote-ref" href="#fn:p576-2">25</a></sup><sup id="fnref:p576-3"><a class="footnote-ref" href="#fn:p576-3">26</a></sup> iiom looking at an unreported judgment of other</p>
+<p>Judges of the same Court.(l)</p>
+<p>Statutes are either public or private.</p>
+<p>Public Statutes apply to the whole Clause (2). community, and are noticed judicially, though not formally set forth by a party claiming an advantage under them.</p>
+<p>They require no proof, being sup­ posed to exist in the memories of all, though for certainty of recollection, reference may be had to a printed copy.</p>
+<p>Private or local and personal Acts operate upon particular persons and private concerns only.</p>
+<p>The Courts were formerly not bound to judicially notice them, unless as was customary, a clause was inserted that they should be so noticed.</p>
+<p>The effect of this clause was to dispense with the necessity of pleading the Act specially.</p>
+<p>Since, however, the commencement of the year 1851 this clause has been omitted, the Legis­ lature having enacted that every Act made after that date shall be deemed a public Act and be judicially noticed as such, unless the contrary be expressly declared.(2)</p>
+<p>As to the presumptions which exist in the case of Gazettes, news­ papers and private Acts of Parliament, see section 81, post.</p>
+<p>The Courts must judicially notice the Articles of War for His Majesty’s clause (3). Army or Navy.</p>
+<p>The Articles of War for the Government of the Native officers, soldiers and other persons in His Majesty’s Indian Army, are contained in Act</p>
+<p>1869.</p>
+<p>With regard to the Articles of War governing the British forces, whether in the naval, marine or the land service, including the auxiliary forces, - —that is, the militia, the yeomanry and the volunteers,— and also the reserve forces, see note below.(3)</p>
+<p>The course of proceeding of Parliament and of the Indian Councils is also clauses (4) the subject of judicial notice under this Act.</p>
+<p>The course of proceeding of and (51. Parliament may be proved by the Journals of the Houses or reports purporting to be printed by order of Government.(4)</p>
+<p>So also, it has been held in England that the Courts will notice the law and custom of Parliament, and the privileges and course of proceedings of each branch of the Legislature(S) ; as also the stated days of general political elections ; the date and place of the sittings of the Legislature ; and, in short, “ all public matters which affect the Govern­ ment of the country.” (6)</p>
+<p>So also both English and Indian tribunals notice Lie accession (as also in the case of English Courts, the demise) of the Sovereign(7), the Royal sign manual and matters stated under it.(8)</p>
+<p>“ The English Courts take judicial notice of the following seals:—-The clause (6). great Seal of the United Kingdom, and the Great Seals of England, Ireland and Scotland respectively; the Queen’s Privy Seal and Privy Signet, whether m England, Ireland, or Scotland ; the Wafer Great Seal, and the Wafer Privy ceal, framed under the Crown Office Act, 1877 ; the Seal, and Privy Seal of the JJuchy of Lancaster ; the Seal and the Privy Seal of the Duchy of Cornwall; the seals of the old superior Courts of Justice ; and of the Supreme Court, and its several divisions ; the seals of the old High Court of Admiralty, whether Jp1' England or Ireland ; of the Prerogative Court of Canterbury; and of</p>
+<p>Court of the Vioe-Warden of the Stannaries; the seals of all Courts con­ stituted by Act of Parliament , if seals are given to them by the A c t; amongst which are the seals of the Court for Divorce and Matrimonial Causes in England °t the Court for Matrimonial Causes and Matters in Ireland ; of the Central<sup id="fnref:p577-1"><a class="footnote-ref" href="#fn:p577-1">27</a></sup> office of the Royal Courts of Justice, and of its several departments, of the Principal Registry, and of the several District Registries of the Supreme Court of judicature ; of the Principal Registry, and of the several District Registries of the old Court of Probate in England and of the present Court of Probate in Ireland ; of the old and new Courts of Bankruptcy ; of the Insolvent Debtor’s Court, now abolished ; of the Court of Bankruptcy and Insolvency in Ireland (which since the 6th of August 1872, has been called ‘ The Court of Bankruptcy in Ireland ’ ) ; of the Landed Estates Court, Ireland ; of the Record of Title Office of that Court; and of the County Courts; Courts of law also judicially notice the seal of the Corporation of London.</p>
+<p>Various Statutes(l) render differ­ ent other seals admissible in evidence without proof of their "enuineness.” (2) Many bodies are by particular Statutes created corporations and given a seal, for instance County Councils, yet in each such case the seal must be formally proved in the absence of statutory provision that judicial notice shall be taken of it.(3)</p>
+<p>According to English law, the seal of a foreign or colonial Notary Public will not generally be judicially noticed, although such a person is an officer recognised by the whole commercial world.(-1)</p>
+<p>The present clause, however, draws no distinction between domestic and foreign Notaries Public. And so the official seal of a British Is otary Public has been judicially recognised.(5) The other seals of which Indian Courts are required to take judic al notice will be found mentioned in this clause.</p>
+<p>They will not, however, take notice of any seal which is not distinctly legible.(6) ‘ In K r is to N ath K o o m lo o v. T. F . B roiv n (7 ), a registered power of attorney was admitted under section 57 of this Act without proof, the Registering Officer being held to be a Court under the third section of the Act.</p>
+<p>But this decision has been dissented from in a later case, in which it was pointed out that mere registration of a document is not in itself sufficient proof of its execution. (8) Clause (7).</p>
+<p>The provisions of this clause are in advance of, and more extensive than those of the English law(9), according to which it has been said to be doubtful whether the Courts would recognise the signatures of the Lords of the Trea­ sury to their official letters.(lO)</p>
+<p>So the Court, prior to the passing of this Act, took judicial notice of the fact that a person was a Justice of the Peace(ll), and of the signature of a jailor under the 16th section, Act X V of 1869 (Prisoners’ Testimony Act).(12)</p>
+<p>But this clause requires that the facts of the appointment to office be notified in the G azette.</p>
+<p>So where the Court, was asked to presume that A was Kazi or Sudder Ameen of Chittagong in 1820, it was said__“ there is no evidence that any person named A held such appointment in July 1820. We think that we cannot take judicial notice of this fact under the seventh clause, section 57 of the Evidence Act, for there is nothing to show that A was gazetted to the appointment of Sudder Ameen in or about that year.</p>
+<p>The G azette o f In d ia was not in existence, and was not introduced until Act X X X I 1 * 3 4</p>
+<p>See Taylor, Ew, § 6, where these</p>
+<p>L. R., P. C., 331, 343 Statute w illbe found collected.</p>
+<p>(5) In the goods of Henderson. 22 C„</p>
+<p>491, 494 (1895); and see cases cited in (3) Ib., § 14.</p>
+<p>s. 82, .post. (4) lb., there have been decisions to a</p>
+<p>(6) Jakir Ali v. Raj Chundcr<sup id="fnref:p578-1"><a class="footnote-ref" href="#fn:p578-1">28</a></sup> ' o f l 863 was enacted, and we are not shown that there was, in the year 1820 or thereabouts, any official gazette in which the appointments of Sudder Ameens were usually notified; or that this particular appointment was^ notified m any such gazette; ” and the Court accordingly refused to take judicial notice of the appointment. (1)</p>
+<p>Clauses (8— 12) are in general accordance with the English law.(2)</p>
+<p>Under Clauses (8 the eighth section, the existence, title and national flag of every State or Sove­ reign recognised by the British Crown will be recognised.</p>
+<p>“ The status of a foreign Sovereign is a matter, of which the Courts of this country take judicial cognizance— that is to say a matter which the Court is either assumed to know or to have the means of discovering without a contentious enquiry, as to whether the person cited is or is not, in the position of an independent Sovereign.</p>
+<p>Of course the Court will take the best means of informing itself on the subject, if there is any kind of doubt, and the matter is not as notorious as the status of some great monarch such as the Emperor of Germany. (3) Under the ninth clause the Bengali, Willaiti, Fasli, Sambat or Hindi, Hijri and Jalus, Eras will be judicially noticed in those districts in which they are current, and reference may be made to the usual almanacs when occasion requires.(4)</p>
+<p>If it be true that the Indian Courts must take judicial notice of the territories of the King in India, then if there has been a cession of terri­ tory they must take notice of that, and they must do so independently of the Gazelle, which is no part of the cession but only evidence of it.(5)</p>
+<p>The Court " ’ill take judicial notice of hostilities between the British Crown and any other State.(6)</p>
+<p>But the existence of war between foreign countries will not be judi­ cially not,iced.(7)</p>
+<p>It was held that the Court might, for the purpose of taking judicial notice of hostilities between the British Crown and others, refer to a printed official letter from the Secretary to the Government of the Punjab to the Secretary to the Government of India ; though it was observed that the letter was not evidence of the facts mentioned in detail by the writer.(S)</p>
+<p>The custom or rule of the road on land in England, which is followed in Clauso.(13). this country, is that horses and carriages should respectively keep on the near or left side of the road except in passing from behind when they keep to the right.(9)</p>
+<p>At sea the general rule is that ships and steamboats, on meeting, end on, or nearly end on in such a manner as to involve risk of collision, shoidd port their helms, so as to pass on the port, or left side of each other; next, that steamboats should keep out of the way of sailing ships ; and next that every vessel overtaking another should keep out of its way.(10)</p>
+<p>The penultimate paragraph of the section is in accordance with the English Books or law, so far as it enables the Court to refer to appropriate books or documents</p>
+<p>“^rence °f reference upon matters it is directed to take ju d icia l n otice of (11) : but is in advance of such law, in so far as it permits the Court to refer to such books G ) Jakir Ali v. Raj Chundcr, 10 C. L.</p>
+<p>See s. 11.1, post.</p>
+<p>*»6», 475, 476 (1882).</p>
+<p>S. 57, cl.</p>
+<p>Dolder v. Huntingficld,<sup id="fnref:p579-1"><a class="footnote-ref" href="#fn:p579-1">29</a></sup><sup id="fnref:p579-2"><a class="footnote-ref" href="#fn:p579-2">30</a></sup><sup id="fnref:p579-3"><a class="footnote-ref" href="#fn:p579-3">31</a></sup><sup id="fnref:p579-4"><a class="footnote-ref" href="#fn:p579-4">32</a></sup></p>
+<p>documents on matters of public history, literature,, science or art. in England, while the Courts may refer to such books and documents upon matters which are the subject of judicial notice, they may not consult them</p>
+<p><em>Scan pages 557–579 of the <a href="https://www.indianculture.gov.in/rare-books/title=Law_of_Evidence_Applicable_to_British_India/nid=243288">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p557-1">
+<p>' otcs to s. 55, post.</p>
+<p>And see Brine v. Basalgctte, 3 Ex. R. 692; p 0rtoy Ev., .330.</p>
+<p>R. v. Weering. 5 Esp., 41. ss lac ^ 263 ; sec as to witnesses,</p>
+<p>(9) Best, Ev., [Skt.] 258; Wharton, Ev., [Skt.] (61 V 46’ 15-3’ *oti. E v&gt; 230•</p>
+<p>(10) Taylor, Ev., [Skt.] 355 ; and see Best, 4aylor, Ev„ 355 : Best. Ev.. 258;</p>
+<p>Ev., [Skt.] 258.&#160;<a class="footnote-backref" href="#fnref:p557-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p558-1">
+<p>(1868); R. v. Kartick’chunder 14 c ' N. S., 243.</p>
+<p>721 (1887).</p>
+<p>Norton. Ev.. 230.</p>
+<p>O ') ft. V. Tuber field. 10 Cox. 1 ; Amnia w ) i Ins section was substituted for the</p>
+<p>Lai Ifacra v. l.mpcror 42 C</p>
+<p>957 (1915) original s. 54 by Act HI of 1891, s. 6.&#160;<a class="footnote-backref" href="#fnref:p558-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-1">
+<p>1th [Skt.] 2°°-</p>
+<p>denC!, °f previ0U3 “ Actions to be given W Cf- s- 140, post.</p>
+<p>in order to prove guilty knowledge in cases Ev ^ 60*&#160;<a class="footnote-backref" href="#fnref:p560-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-2">
+<p>EV" [Skt.] 5M ! Wharton’ Cr’</p>
+<p>°-f rT</p>
+<p>en g00ds’ forms ™ except iiv., 9 oU.</p>
+<p>tion; laylor, Ev. 5 (4) R. v. Swendsen, 14 How. St. Tr.,</p>
+<p>Chunder, 14 C., 721 (1887) 596.&#160;<a class="footnote-backref" href="#fnref:p560-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-3">
+<p>A man is not born a knave; there</p>
+<p>(8) R. v. Gopal Thakonr 6 W R must be time to make him so, nor is he&#160;<a class="footnote-backref" href="#fnref:p560-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-4">
+<p>(1866) ; R. v. Bchary Dosadh 7 W r ’ presently discovered after he becomes one "</p>
+<p>Cr. (1867) ; R, v Phaoichand 8 W ' R ’ -fit</p>
+<p>L,0rdr ? °!V</p>
+<p>; R. V. hykunt Nath Baner-</p>
+<p>Hasra v- hmperor, 42</p>
+<p>,ec, 10 W. R„ Cr., 17 (1868). [Evidence of C., 9o7 (1915).</p>
+<p>character</p>
+<p>and</p>
+<p>previous</p>
+<p>conduct (6) S. 54: R. v. Ram Saran, 8 A., 304,</p>
+<p>prisoner, being matters of prejudice and 314 (1886), Norton, Ev., 232; K. v. Tuber-</p>
+<p>not direct evidence of facts relevant to the field, 10 Cox., 1, Best, Ev., [Skt.] 257; as to</p>
+<p>charge against the prisoner, ought not to evidence in rebuttal, see Taylor, Ev., [Skt.]</p>
+<p>be allowed to go to the jury] : R v Kultnn 352; Best, Ev., 5 261, 91; the subject is</p>
+<p>Sheikh, 10 W. R., Cr., 39 (1868) fully considered in R. v. Routon, 34 L. J.</p>
+<p>(9) Stephen's</p>
+<p>'General</p>
+<p>View of</p>
+<p>the</p>
+<p>C., 57.</p>
+<p>Criminal Law of England, pp. 309, 310. (7) v. post; and see also Taylor, Ev., [Skt.]</p>
+<p>(10) R. v. Alloomiya, 5 Bom 352: to this general rule the Statute 32 &amp;</p>
+<p>805, 819 (1903); s. c., 28 B., 129 (1903).&#160;<a class="footnote-backref" href="#fnref:p560-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-5">
+<p>Vic., cap. 99, s. 11, which allows evi-&#160;<a class="footnote-backref" href="#fnref:p560-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p561-1">
+<p>C. W. N„ 146, 148 (1897). In criminal proceedings the fact that the</p>
+<p>(5) lb.; s. 14,</p>
+<p>ante.</p>
+<p>Explanation (2) accused person has been previously convict-</p>
+<p>and Illust. (b) must be considered in deal­ er of any offence is relevant; but the fact</p>
+<p>ing with the effect of this amendment, that he has a bad</p>
+<p>character is irrelevant</p>
+<p>which, while removing the latitude relating unless evidence has</p>
+<p>been given that he has</p>
+<p>to the introduction of evidence of previous a good character, in which case it becomes</p>
+<p>convictions</p>
+<p>which</p>
+<p>prevailed</p>
+<p>under this relevant.</p>
+<p>Explanation.—This section does</p>
+<p>section as it originally stood, has yet not not apply to cases in which the bad charac-</p>
+<p>made such previous</p>
+<p>convictions wholly ler of any person is itself a fact in issue.</p>
+<p>inadmissible, v. post. (2) . See R. v. Kartich Chttnder, 14 C.,</p>
+<p>(6) S. 54.</p>
+<p>Explanation (2) cf. the fol- '21 (1887).</p>
+<p>Notwithstanding the express</p>
+<p>lowing earlier cases as to previous convic- Provisions</p>
+<p>the</p>
+<p>original section, the</p>
+<p>tions: R. v. Thakoordas Chootur, 7 W. R., Calcutta High Court, in the earlier case of</p>
+<p>Cr. 7 (1867) ; R. v. Phoolchand, 8 W. R., Roshun Dosadh v. R „ 5 C., 768 (1880),</p>
+<p>Cr., 11 (1867); R. v. Shiboo Mundlc, 3 refused to allow a previous conviction to</p>
+<p>W. R., Cr., 38 (1865), Roshun Dosadh v. “e given in evidence.</p>
+<p>R., 5 C, 768 (1880). (3) See First Report</p>
+<p>Select</p>
+<p>(7) S. 54, Norton, Ev., 232; in England</p>
+<p>the Committee on the Evidence Bill, p. 239,</p>
+<p>previous conviction is allowed to be given c*ted in R. v. Kartick Chunder, supra at</p>
+<p>in reply in certain cases only; Roscoe, Cr. P-729.</p>
+<p>It was apparently also considered</p>
+<p>Ev., 13th Ed., 86; Phipson, Ev., 5th Ed.,</p>
+<p>in such cases the matter had been</p>
+<p>172; Steph. Dig., Art. 56. reduced to legal certainty by the conviction;</p>
+<p>(8) S. 54, Explanation (1), v. post.</p>
+<p>v. Parbhudas, 11 Bom. H. C. R.,</p>
+<p>(9) Sec Cr. Pr. Code, s. 310. [Notwith-&#160;<a class="footnote-backref" href="#fnref:p561-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p561-2">
+<p>1 4 V °^4); E. v- Earn Saran, 8 A., 304,</p>
+<p>standing anything in this section, evidence</p>
+<p>U886); but as pointed out in Norton,</p>
+<p>of the previous conviction may be given -A '’ 231, the language of the original sec-</p>
+<p>at the trial for the subsequent offence, if n Was so</p>
+<p>wide as to include acts</p>
+<p>not</p>
+<p>the fact of the previous conviction is rele­ an CV? lt i*1 any real sense of the word at</p>
+<p>vant under the provisions of the Indian ■ . o r what bearing would a previous</p>
+<p>Evidence Act, 1872, Act III of</p>
+<p>1891, conviction for theft have on a question of</p>
+<p>s. 9] ; Cr. Pr. Code, s. 221 ; Penal Code, fw k on a</p>
+<p>charge of rape?</p>
+<p>Ana</p>
+<p>see</p>
+<p>s. 75; Act VI of 1864, ss. 3, 4 (Whipping r Phill., Ev., 606, 10th Ed.; Best,</p>
+<p>A ct); Act V of 1869, Art. 117 (Indian</p>
+<p>Articles of W ar); Cr. Pr. Code, s. 511 14) 14 C., 721 (1887).</p>
+<p>Sec as to the</p>
+<p>(mode of proving previous convictions). it was “ giving evidence ” within the v. Ismail Ali BUai, 39 B„ 326 (1915). meaning of that Act; R. v. Shrimbtnn 2 (2) S. 43, ante; see Illustrations (e) and Den. C. C. R., 319; Roscoe Cr Ev i?th (f ) i it cannot be said that these two Ed., 89. illustrations are exhaustive, and that in no (8) Explanation ( 1 ). other cases except those mentioned can a (9) Norton, Ev., 233; Field 6th previous conviction be relevant; this Ed., 201 ; cf. Cr. Pr Code ’ Ch V lII shown by Explanation (2) to s. 14; R. v. relating to the taking of s’ecuritv from Naba Kumar, 1 C. W. N., 146, 149 (1897). persons of bad character - under s 117 ib (3) Emperor v. Sheikh Abdul, 43 C„ the fact that a person is a habitual' offender nlay 'Jc Pr°ved by evidence of general (4) S. 140, post; 1 aylor, Ev., [Skt.] 3a2. repute. Rai Isri v. R , 23 C 621 (1895). (5) 1 aylor, Rv.,^ [Skt.] 352; though in Best, See as to Evidence of general repute; Rup Ev., [Skt.] 262, criticising this practice, it is Sing v. I?., i All. L. J., 616 (1904).' See said that witnesses to the characters of also Best, Ev., [Skt.] 258: and cf. Act XXVII parties are in general treated with great of 1871 (Criminal Tribes), Alep Pramanick indulgence—perhaps too much. v. R. (1906), 11 C. W. N„ 413 &amp; Chinta- (6) R. v. Hollamby (1908), C. C. C., man Singh v. R. (1907), 35 C., 243. V. 149, p. 168. (10) v. ante, p. 452; the amended section (7) It was held upon the repealed clears up an obscurity which existed in Statute 14 and 15 Vic., c. 19, that if a the old section; see Norton, F.v., 232. counsel elicited, cross-prisoner’s&#160;<a class="footnote-backref" href="#fnref:p561-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p563-1">
+<p>Sl!ch ds to affect the amount of damages which he ought to dxmaKesting receive is relevant.</p>
+<p>Explanation&#160;<a class="footnote-backref" href="#fnref:p563-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p563-2">
+<p>4 and 55, the word</p>
+<p>In sections 52, character ” includes both reputation and disposition ; but fiHoo 'Ma" /''Mra Parsi v- k ' 27 C-</p>
+<p>R - v. Naba Patnaik (1897). 1 C. W. N., jj. 91 '■ s- «■; 4 C. W. N.. 957, sub-nom</p>
+<ol>
+<li>j 'to.r ‘a Bunia v. R.</li>
+</ol>
+<p>In this</p>
+<p>case the</p>
+<p>(3) The Public Prosecutor v. Bonigiri l evi°us convictions were rejected as evi-</p>
+<p>Poltigadn (1908), 32 Mad., 179. to'h^ 0f bad character; it does not appear</p>
+<p>(41 KcUai Haidar v. R., 29</p>
+<p>779 nave been argued or considered whether</p>
+<p>(1901), alitcr now.</p>
+<p>convictions</p>
+<p>were admissible under</p>
+<p>(5) Muthu Pillai v. R. (19101. 34 M..</p>
+<p>(as was held in R. tv Naba Patnaik,</p>
+<ol>
+<li>trint' rW'</li>
+</ol>
+<p>146 (1897)’ which</p>
+<p>w a 9 3</p>
+<p>(61 R-</p>
+<p>V. Bidhyafati, 25 A., 273 (19031. at lor the commission</p>
+<p>of a cognate</p>
+<p>(7) R. v. Raoji Pulchand.&#160;<a class="footnote-backref" href="#fnref:p563-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p563-3">
+<p>Bom. I.. E., ottence under s. 400 of the Penal Code),&#160;<a class="footnote-backref" href="#fnref:p563-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p563-4">
+<p>(1903). °r ^ D,.°thcr sections of</p>
+<p>the Act, v. a n te.</p>
+<p>v. AUoomiya, 5</p>
+<p>Bom. L. [Skt.] Bhona v. R. (1911), 38 C„ 408 &amp;</p>
+<p>805. 819, 821 (1903), sec ss. 14. 15, ante.&#160;<a class="footnote-backref" href="#fnref:p563-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p564-1">
+<p>The (4) Taylor, Ev., [Skt.] 356, and cases there</p>
+<p>person</p>
+<p>whose</p>
+<p>character</p>
+<p>quescited.</p>
+<p>Compensation in such cases is in</p>
+<p>tion is therein assumed to he the same as reality sought for the pain</p>
+<p>which the</p>
+<p>the person who claims damages." defendant has caused the plaintiff to suffer</p>
+<p>(6) Taylor, Ev., [Skt.] 358 : Wharton, Ev., by disgracing the latter’s family and min-&#160;<a class="footnote-backref" href="#fnref:p564-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p565-1">
+<p>. tBe °ider cases are examined in</p>
+<p>the</p>
+<p>son, 15 R. I., 180; 1 All., 415 (Amer.); fnli8'116*?4</p>
+<p>Cave, J., Wharton, Ev., [Skt.] 53,</p>
+<p>see Wigmore, Ev., [Skt.] 1608, ct scq. flow ed in W oods v. Cox (1888), 4 Times</p>
+<p>(11) Taylor, Ev, [Skt.] 350: Wharton, Ev.,</p>
+<p>"It is possible for a man to have (19m l 1 17 Englishman, Ltd. v. Lajpat</p>
+<p>Rai</p>
+<p>a fair reputation who has not in reality</p>
+<p>, C, 760.</p>
+<p>a good character; although men of really f6t T i ° r' ? v'’ [Skt.] 858.</p>
+<p>£ood character are not likely to have a&#160;<a class="footnote-backref" href="#fnref:p565-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p565-2">
+<p>i</p>
+<p>Ev, [Skt.] 362; Jones v. James,</p>
+<p>bad reputation.”</p>
+<p>Crabb’s Synonyms.</p>
+<p>See&#160;<a class="footnote-backref" href="#fnref:p565-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p565-3">
+<p>• N. S, 243; Nanacott v. Narra-</p>
+<p>Rai Isri V. R., 23 C, 621 (1895).&#160;<a class="footnote-backref" href="#fnref:p565-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p566-1">
+<p>None are all evil,’ 1 111 Steph. Dig., p. 181. lliere was an already stated, a difference of (2) Steph. Dig., p. 179. opinion amongst the Judges as to which (3) field, Ev., 357, citing Crabb’s of these two was the proper form of rjues- Synonyrns; ib„ 6th Ed., 203. tion ; strong reasons are given in favour of (4) Taylor, b.y., [Skt.] 350. both; and no doubt this is why the Act (5) Markby, Ev., 45. 46. Tn the leading admits both, ib. case, R. v. Rowton, 1 L. &amp; C., 520, supra,</p>
+<p>(6) Wigmore, Ev&#160;<a class="footnote-backref" href="#fnref:p566-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p571-1">
+<p>i 1) See p. 112, ante. (7) Stcph. Dig., p. 179. (2) Ss. 56, (8) Powell, Ev., 9th Ed., 146.</p>
+<p>In San (3) Gresley, Ev.. 595, Wharton, Ev., [Skt.] Hla Bazt' v. Mikkoron, 45 I. C., 734; s. c.,&#160;<a class="footnote-backref" href="#fnref:p571-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p571-2">
+<p>76, ct seq.</p>
+<p>L. B. R., 160: it was held that</p>
+<p>the (4) Steph. Introd., 170.</p>
+<p>his ex- See Wigmore, judge was justified in alluding to *-v.i [Skt.] 2565. perience of the plaintiff's litigation in his (5) Gresley, Ev., 396, 395; and Court. Passim, ib„ 395—420. (9) S. 58, post. (6) v. notes to s. 57, post. W , LB&#160;<a class="footnote-backref" href="#fnref:p571-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p572-1">
+<p>Pat., 52 (1923).</p>
+<p>(IT) S. 58.</p>
+<p>(5) As to which, see Civ.</p>
+<p>Code,</p>
+<p>(12) Jb.</p>
+<p>s. 128.&#160;<a class="footnote-backref" href="#fnref:p572-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p575-1">
+<p>8ection does not expressly so provide, the Court here as in England will, trie!- ^aP 0r' Ev.,</p>
+<p>^ 5; the words in</p>
+<p>respect to this criticism it may, however, by a , -Jn s‘</p>
+<p>Para' (13), were inserted</p>
+<p>be observed that some</p>
+<p>matters</p>
+<p>which (21 'r</p>
+<p>of 1872, s. 5.</p>
+<p>might appear tp have been omitted are case iajdor' Ev., [Skt.] 21; for an additional</p>
+<p>dealt with by s. 114 (presumptions), post; see XIV of 1882, s. 4.11.</p>
+<p>Now</p>
+<p>e.g., the common course of natural events, W08, s. 84 and v. post, Notes</p>
+<p>(6) Jb.; so in R. v. Woodward. 1 Moo. (31 'T</p>
+<p>323, the Judges held that they were aylor, Ev., [Skt.] 21 ; Van Omeron v.</p>
+<p>bound to notice that hearts were a kind of ii, ggg ntley Stokes, Anglo-Indian Codes</p>
+<p>(7) So a Court must take judicial notice</p>
+<p>°f t*,e *act **lat a Eoreign State has not is „ ot °J' Ev, [Skt.] 16; c.g., that a man</p>
+<p>been recognized by Her Majesty, or by the access 't her of a child, where non-</p>
+<p>Governor-General</p>
+<p>Council,</p>
+<p>Civ. months S&#160;<a class="footnote-backref" href="#fnref:p575-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p575-2">
+<p>ready proved until within six</p>
+<p>Code, Part IV, s. 84 (2), 2nd Ed., p. 349. . is ncc the woman’s delivery.</p>
+<p>Nor it</p>
+<p>(8) Whitley Stokes, loc. cit. heny ?ssary to prove the course of the</p>
+<p>(9) R. v. Nabadurip Gosuami, 1 B. L. &gt;' bodies, or the like, ib.</p>
+<p>With</p>
+<p>R. O. Cr., at pp. 27, 28 (1868),&#160;<a class="footnote-backref" href="#fnref:p575-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p576-1">
+<p>A., 412, 423, 424 (1898), P. C. Milter, 2 B. L. R., O. C. J., 7, 9 (1868).</p>
+<p>(9) Act XII of 1887, s. 37. (5) Jadu I.al Sahu v. Janki Koar, P. C.</p>
+<p>(10) R- v. Ramzan, 7 A., 461 (1885).&#160;<a class="footnote-backref" href="#fnref:p576-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p576-2">
+<p>C., 915 (1912), see 35 C., 575 (1908).</p>
+<p>(11) Collector of</p>
+<p>Madura v.</p>
+<p>Moottoo (6) Juggni Mohinec v. Dwarha</p>
+<p>Ramalinga, 12 Moo. 1. A., 397 (1885) ; see</p>
+<p>Nath,&#160;<a class="footnote-backref" href="#fnref:p576-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p576-3">
+<p>C., 582, 587 (1882); per Garth, C. J.,</p>
+<p>the penultimate paragraph of s. 57, and the custom may he of such antiquity and</p>
+<p>post. so well known that the Court will take</p>
+<p>(12) Act XVIII of 1875. s. 3. 2R^-ir?a*‘omc‘* v- Motor Ali, 28 C„ (S') Ih.; as to proof of flic proceedings of the Legislatures, sec s. 78, cl. (2), post. Baylor, Ev., [Skt.] 1523. 5. (6) lb., [Skt.] 18; Taylor v. Barclay, 2 Sim, . ) Taylor, Ev., [Skt.] 5. and authorities 231. &lt;2 Cited' (” &gt; Taylor. Ev., I 18. f1J&gt; Englishman. Lid. v, Lajpat Rai&#160;<a class="footnote-backref" href="#fnref:p576-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p577-1">
+<p>4 ; Mighell v.</p>
+<p>Sultan of U 10&gt;&gt; 37 c., 760.</p>
+<p>Johare, 1 Q. B. (1894), 149.&#160;<a class="footnote-backref" href="#fnref:p577-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p578-1">
+<p>C. contrary effect; ib., a distinction must he</p>
+<p>L. R., 469, 476 (1882). drawn between cases of judicial notice of</p>
+<p>(7) 14 C., 176, 180 (1886) seals and these in which (whether his</p>
+<p>(8) Salnnatut 'Fatima</p>
+<p>v. Kovlashboti seal he or he not noticeable) the powers Narain, 17 C., 903 (1890) of the Notary Public with respect to the</p>
+<p>f9) Field, F.v., 376; ib</p>
+<p>6th Ed</p>
+<p>220 certification of documents are in question.</p>
+<p>(10) Taylor, Ev., [Skt.] 14 So according lo the law of England, the</p>
+<p>&gt;11) R. v. Nabadwip Goswami 1 B I mere production ,.f the certificate</p>
+<p>R., O. Cr„ 15 27, 28 33 34 (1868) ■' Notary Public stating that a deed had been</p>
+<p>W. R. Cr., 75 note executed before him would not in any way</p>
+<p>(2) Tamur Sing v</p>
+<p>Rov</p>
+<p>Kalidas dispense with the proper evidence of the</p>
+<p>B. L. R., O. C. )., 51 (1869)</p>
+<p>S'” now execution of the deed,</p>
+<p>Nyt v. Macdonald,</p>
+<p>Act III of</p>
+<p>1900 (The Prisoners’ Art)&#160;<a class="footnote-backref" href="#fnref:p578-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p579-1">
+<p>Vos., (3) Mighell v. Sultan of lohore, 1 Q.</p>
+<ol>
+<li>u. 1.1894), 149, 161, per Kay, L. J.</li>
+</ol>
+<p>(8) R. v. Amiruddin, 7 B. L. R.. 63, 70 's case the person cited was the Sultan</p>
+<p>(1871). Johore, and the means which</p>
+<p>the Judge</p>
+<p>(9) See Taylor, Ev., [Skt.] 5. took Ol inforiping himself as to</p>
+<p>his status</p>
+<p>(10) lb .: and for the regulations</p>
+<p>for ,and which was held to Ire a proper means)</p>
+<p>preventing</p>
+<p>collisions at sea, v. if)., note Was by enquiry at the Colonial Office, v.</p>
+<p>See</p>
+<p>also Abbott's Merchant</p>
+<p>Ship- P“ st. Lachmi Narain v. Raja Partab, 2 A.,</p>
+<p>ping, 13th</p>
+<p>Ed., p. 832, et set), lb., 14th&#160;<a class="footnote-backref" href="#fnref:p579-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p579-2">
+<p>(1878).</p>
+<p>Ed., 908, etc, ('») Field, Ev.. 6th Ed., 220.</p>
+<p>(11) Taylor, Ev., [Skt.] 21; see as lo refer- (5) Oamodar Gardltan v. Dcoram Kanji</p>
+<p>enre upon such matters. R. v. Amiruddin, •i 367, 404 (1876); per Lord-ISelbourue,&#160;<a class="footnote-backref" href="#fnref:p579-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p579-3">
+<p>B. L. R., 63, 70 (1871).&#160;<a class="footnote-backref" href="#fnref:p579-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p579-4">
+<p>'if&#160;<a class="footnote-backref" href="#fnref:p579-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="handwriting.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 21. HANDWRITING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+21. HANDWRITING
+</div>
+</div>
+</a>
+<a href="judicial-notice.html" class="md-footer__link md-footer__link--next" aria-label="Next: 23. JUDICIAL NOTICE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+23. JUDICIAL NOTICE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
